@@ -151,6 +151,33 @@
         "comments": 0,
         "checked": "2026-11-29"
       }
+    },
+    {
+      "date": "2026-11-29",
+      "topic": "Finale du Mondial de football des personnes de petite taille (Maroc 2026, 2e édition, 16 équipes, 1re en Afrique) : Maroc-Paraguay le dimanche 29/11 à 19h, salle couverte Skikina de Témara ; Maroc invaincu (3-0 contre le Mexique en quart, 7-2 contre la Bolivie en demie), Paraguay 4-1 contre l'Argentine",
+      "category": "sport",
+      "format": "carousel",
+      "trial": false,
+      "folder": "posts/2026-11-29-mondial-petite-taille",
+      "media_id": "18035444564682176",
+      "permalink": "https://www.instagram.com/p/DgU34S9iNC6/",
+      "hook": "المغرب كيلعب الليلة فينال كاس العالم لقصار القامة",
+      "sources": [
+        "برلمان.كوم",
+        "الصحراء المغربية",
+        "يابلادي",
+        "لو360",
+        "ماروك ديبلوماتيك"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
@@ -161,6 +188,22 @@
       "views": 19,
       "posts": 1,
       "note": "point de départ avant l'agent (vues = 30 derniers jours)"
+    },
+    {
+      "week": "2026-W48",
+      "followers": 5356,
+      "views": 119,
+      "posts": 6,
+      "accounts_engaged": 1,
+      "interactions": 1,
+      "likes": 1,
+      "comments": 0,
+      "saves": 0,
+      "shares": 0,
+      "best_post": "18148144753592960",
+      "reels_views": 94,
+      "carousels_views": 9,
+      "note": "vues du compte du 23 au 29/11 (29/11 partiel) ; posts de la semaine : 3 reels d'essai (82+7+5 vues) et 3 carrousels (4+5 vues, celui du 29/11 pas encore mesuré) ; 0 commentaire"
     }
   ],
   "errors": [
