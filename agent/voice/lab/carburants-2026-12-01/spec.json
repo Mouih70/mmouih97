@@ -19,7 +19,7 @@
    "say": "الغازوال غادي ينقص بحوالي درهم ف اللتر.",
    "title": "*الغازوال*",
    "stat": {
-    "value": "-1",
+    "value": "−1",
     "label": "درهم ف اللتر"
    },
    "icons": [
@@ -31,7 +31,7 @@
    "say": "وليصانص غادي تنقص بنص درهم ف اللتر.",
    "title": "*ليصانص*",
    "stat": {
-    "value": "-50",
+    "value": "−50",
     "label": "سنتيم ف اللتر"
    },
    "icons": [
@@ -56,9 +56,9 @@
    "map": {
     "view": "morocco",
     "pins": [
-     "casablanca",
-     "fes",
-     "marrakech"
+     "tanger",
+     "oujda",
+     "agadir"
     ]
    }
   }
