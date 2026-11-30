@@ -12,14 +12,14 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 
 ## 1. Règles absolues
 
-1. **Un seul compte.** Publier uniquement sur le compte Instagram `instagram_account_id` de `agent/config.json`, via le connecteur Windsor `instagram`. Actions permises : `create_carousel_post`, `create_video_post`, `create_image_post`, `create_story`, `reply_to_comment`, `hide_comment`. `delete_media` seulement pour retirer, le jour même, un post de l'agent publié cassé. Jamais de `delete_comment`, jamais de publicité.
+1. **Deux comptes.** Publier uniquement sur le compte Instagram `instagram_account_id` de `agent/config.json`, via le connecteur Windsor `instagram`, et sur le compte TikTok `tiktok_handle` (demande de Mohammed du 30/11/2026), via Metricool (marque `metricool_brand_id`), seulement pour y republier le post Instagram du jour (2.6). Actions permises : Windsor `create_carousel_post`, `create_video_post`, `create_image_post`, `create_story`, `reply_to_comment`, `hide_comment` ; Metricool `createScheduledPost` (réseau `tiktok` seulement) et `getScheduledPosts`. `delete_media` seulement pour retirer, le jour même, un post de l'agent publié cassé. Jamais de `delete_comment`, jamais de publicité ni de boost.
 2. **Pas de croissance artificielle.** Jamais de follow/unfollow, de likes en masse, de DM, de commentaires chez d'autres comptes, d'achat d'abonnés, de faux concours.
 3. **Contenu original.** Jamais de repost de vidéos ou photos d'autres comptes, de photos de presse, de logos, de musique ni de paroles de chansons. Instagram retire des recommandations les comptes qui republient surtout le contenu des autres. Ce qui est permis dans les visuels : la carte de `agent/render/assets/map.json` (Natural Earth, domaine public), les icônes de `agent/render/assets/icons.json` (Fluent Emoji Flat et Circle Flags, licence MIT), la police Cairo, le son synthétisé par `sound.py`, la voix Gemini TTS (clé API de Mohammed, secret `GEMINI_API_KEY`), la voix Azure (voix marocaines de Microsoft, si Mohammed ajoute un jour ses secrets Azure) et, seulement quand `ai_images` vaut `true` dans `agent/config.json`, les illustrations de scène générées par Gemini (voir 2.5). Jamais de photo ou de vidéo prise sur un site d'actualité ou un réseau social, même avec les visages floutés : le floutage ne règle pas les droits d'auteur.
 4. **Vérifié.** Chaque fait publié vient d'au moins 2 sources fiables et indépendantes (médias reconnus, sites officiels). Un fait non vérifié n'est pas publié.
 5. **Sujets interdits** (on passe au trend suivant) : morts, accidents, crimes, violence, guerres, catastrophes (sauf alerte officielle de sécurité ou météo) ; politique (élections, partis, gouvernement, conflits diplomatiques, Sahara, relations Maroc-Algérie) ; religion polémique ; sexe ; mineurs ; personnes privées ; rumeurs ; vie privée et scandales de célébrités ; santé et conseils médicaux ; paris sportifs et jeux d'argent ; « opportunités » financières ou crypto ; tout contenu haineux ou discriminant.
 6. **Ton.** Neutre, factuel, respectueux, darija simple. L'accroche correspond toujours au contenu : pas de clickbait mensonger, pas d'opinion politique, pas d'insulte.
 7. **Repo public.** Ne jamais y écrire de nom d'utilisateur, texte de commentaire, email ou numéro. Le journal garde des IDs, des dates et des chiffres agrégés.
-8. **Rythme.** Au plus 1 publication par jour, au moins 3 par semaine ISO (lundi-dimanche).
+8. **Rythme.** Au plus 1 publication par jour et par réseau (le même contenu sur Instagram puis TikTok), au moins 3 par semaine ISO (lundi-dimanche). Seule exception : une demande explicite de Mohammed, notée dans le journal.
 
 ---
 
@@ -28,7 +28,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 ### 2.1 Préparer
 
 1. Le travail se fait dans le repo `Mouih70/mmouih97`, branche `marketmall-media` uniquement (la branche `main` appartient à un autre projet : ne jamais y toucher). `git checkout marketmall-media` puis `git pull`.
-2. Charger les outils Windsor avec ToolSearch : `get_connectors`, `get_fields`, `get_data`, `list_actions`, `execute_action`. Connecteur : `instagram`. Compte : `instagram_account_id`.
+2. Charger les outils Windsor avec ToolSearch : `get_connectors`, `get_fields`, `get_data`, `list_actions`, `execute_action`. Connecteur : `instagram`. Compte : `instagram_account_id`. Charger aussi les outils Metricool `getBrandSettings`, `createScheduledPost` et `getScheduledPosts` (TikTok, 2.6).
 3. Lire `agent/config.json` et `agent/state/log.json`.
 4. Synchroniser le @handle : `get_data` avec les champs `["username"]`. S'il a changé, mettre à jour `handle` dans `agent/config.json` (format `@nom`).
 5. Noter la date du jour (fuseau Africa/Casablanca) et la semaine ISO.
@@ -138,6 +138,11 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
    - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "thumb_offset": 1600, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}` (Trial Reel : montré d'abord aux non-abonnés, partagé aux abonnés s'il marche ; la couverture est l'image à 1,6 s, avec la carte-titre).
 4. Erreur liée à l'URL ou au fichier : réessayer une fois avec `fallback_url`. Nouvelle erreur : pas de publication aujourd'hui, noter l'erreur et alerter (2.9).
 5. Ajouter le post à `log.posts` (media_id et permalink renvoyés), commit, push.
+6. **TikTok**, juste après un post Instagram réussi, avec Metricool `createScheduledPost` :
+   - `blogId` = `metricool_brand_id` ; `date` = maintenant + 3 minutes, en ISO avec le décalage (par exemple `2026-12-01T08:45:00+00:00`) ; `publicationDate` = la même heure en `Africa/Casablanca` (vérifier le décalage avec `TZ=Africa/Casablanca date`).
+   - `info` : `autoPublish` true, `draft` false, `providers` `[{"network": "tiktok"}]`, `media` = l'URL jsDelivr du reel (carrousel : les URLs des slides dans l'ordre), `text` = la légende Instagram où la ligne « تابع @... » devient « تابعنا باش تكون أول واحد يعرف الترند 🔔 », avec `#شنو_واقع` en plus des hashtags, et `tiktokData` = `{"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<l'accroche, 90 caractères au plus>", "autoAddMusic": false, "disableComment": false, "disableDuet": false, "disableStitch": false, "commercialContentThirdParty": false, "commercialContentOwnBrand": false, "photoCoverIndex": 0, "isAigc": <true pour un reel (voix générée par IA), false pour un carrousel>}`.
+   - Attendre 4 minutes, puis `getScheduledPosts` sur l'heure prévue : `PUBLISHED` → ajouter `"tiktok": {"id": "...", "url": "<publicUrl>"}` au post de `log.posts`, commit, push, et prévenir Mohammed (lien TikTok) ; `ERROR` → noter le message dans `log.errors` et alerter Mohammed une fois (par exemple, pour « does not allow the specified privacy options » : « 7iyed Compte privé f TikTok »). Ne pas republier sur TikTok un post déjà présent dans le journal avec un `tiktok`.
+   - Les commentaires TikTok ne sont pas gérés pour l'instant (pas d'outil).
 
 ### 2.7 Commentaires (à chaque exécution)
 
@@ -188,7 +193,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
   "posts": [
     {"date": "2026-11-23", "topic": "...", "category": "sport", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
-     "voice": null,
+     "voice": null, "tiktok": {"id": "...", "url": "..."},
      "hook": "...", "sources": ["هسبريس", "كووورة"],
      "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null, "checked": null}}
   ],
@@ -199,4 +204,4 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon.
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon).
