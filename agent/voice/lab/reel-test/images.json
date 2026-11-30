@@ -1,0 +1,17 @@
+{
+ "engine": "gemini",
+ "model": "gemini-nano-banana-2.1",
+ "aspect_ratio": "9:16",
+ "image_size": "1K",
+ "images": [
+  {
+   "file": "scene-01",
+   "prompt": "A football resting on the centre spot of a floodlit night stadium pitch, red and green confetti in the air"
+  },
+  {
+   "file": "scene-04",
+   "prompt": "An empty modern football stadium at dusk seen from the upper stands, warm orange sky"
+  }
+ ],
+ "nonce": 1796067346
+}

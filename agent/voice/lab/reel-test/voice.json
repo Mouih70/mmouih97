@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "واش أشبال الأطلس غادي يدوزو الشيلي اليوم؟",
+  "المنتخب ديال أقل من سبعطاش عام كيلعب دور تنين وتلاتين ف قطر.",
+  "المغرب تأهل تاني ف مجموعتو بربعة د النقط.",
+  "اللي ربح اليوم غادي يدوز لثمن النهائي.",
+  "تابعونا باش تعرفو النتيجة أول بأول!"
+ ],
+ "nonce": 1796067346
+}
