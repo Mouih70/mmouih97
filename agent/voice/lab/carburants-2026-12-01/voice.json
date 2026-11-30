@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "خبر زوين: الغازوال وليصانص غادي يرخاصو ابتداء من الثلاثاء فاتح دجنبر!",
+  "الغازوال غادي ينقص بحوالي درهم ف اللتر.",
+  "وليصانص غادي تنقص بنص درهم ف اللتر.",
+  "يعني اللي كيعمر خمسين لتر ديال الغازوال، يقدر يوفر حتى لخمسين درهم.",
+  "ولكن الثمن كيختالف من محطة لمحطة ومن مدينة لمدينة، قارن قبل ما تعمر!"
+ ],
+ "nonce": 1796068697
+}
