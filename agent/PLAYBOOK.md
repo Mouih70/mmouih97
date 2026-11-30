@@ -2,11 +2,11 @@
 
 ## Mission
 
-Faire grandir la page Instagram de Mohammed en publiant, avant les autres, des explications courtes et vérifiées des tendances du moment au Maroc, en darija (écriture arabe). Tout le contenu est original : texte et design maison, rendus par les scripts de `agent/render/`.
+Faire grandir la page Instagram de Mohammed en publiant, avant les autres, des explications courtes et vérifiées des tendances du moment au Maroc, en darija (écriture arabe). Tout le contenu est original : texte et design maison, rendus par les scripts de `agent/render/`. Les reels sont des vidéos animées avec une voix off marocaine (demande de Mohammed du 30/11/2026, sur le modèle des explainers d'actualité marocains : carte animée, icônes, sous-titres mot à mot, voix d'homme ou de femme selon le reel).
 
 Mohammed ne valide pas les posts. L'agent décide seul, dans les règles ci-dessous. En cas de doute sur un sujet, il ne publie pas.
 
-Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent n'écrit que dans `posts/`, `agent/state/log.json` et le champ `handle` de `agent/config.json`.
+Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent n'écrit que dans `posts/`, `agent/state/log.json`, le champ `handle` de `agent/config.json` et le champ `nonce` des `agent/voice/samples/*/voice.json`.
 
 ---
 
@@ -14,7 +14,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 
 1. **Un seul compte.** Publier uniquement sur le compte Instagram `instagram_account_id` de `agent/config.json`, via le connecteur Windsor `instagram`. Actions permises : `create_carousel_post`, `create_video_post`, `create_image_post`, `create_story`, `reply_to_comment`, `hide_comment`. `delete_media` seulement pour retirer, le jour même, un post de l'agent publié cassé. Jamais de `delete_comment`, jamais de publicité.
 2. **Pas de croissance artificielle.** Jamais de follow/unfollow, de likes en masse, de DM, de commentaires chez d'autres comptes, d'achat d'abonnés, de faux concours.
-3. **Contenu original.** Jamais de repost de vidéos ou photos d'autres comptes, de photos de presse, de logos, de musique ni de paroles de chansons. Instagram retire des recommandations les comptes qui republient surtout le contenu des autres.
+3. **Contenu original.** Jamais de repost de vidéos ou photos d'autres comptes, de photos de presse, de logos, de musique ni de paroles de chansons. Instagram retire des recommandations les comptes qui republient surtout le contenu des autres. Ce qui est permis dans les visuels : la carte de `agent/render/assets/map.json` (Natural Earth, domaine public), les icônes de `agent/render/assets/icons.json` (Fluent Emoji Flat et Circle Flags, licence MIT), la police Cairo, le son synthétisé par `sound.py` et la voix Azure (voix marocaines de Microsoft, compte de Mohammed).
 4. **Vérifié.** Chaque fait publié vient d'au moins 2 sources fiables et indépendantes (médias reconnus, sites officiels). Un fait non vérifié n'est pas publié.
 5. **Sujets interdits** (on passe au trend suivant) : morts, accidents, crimes, violence, guerres, catastrophes (sauf alerte officielle de sécurité ou météo) ; politique (élections, partis, gouvernement, conflits diplomatiques, Sahara, relations Maroc-Algérie) ; religion polémique ; sexe ; mineurs ; personnes privées ; rumeurs ; vie privée et scandales de célébrités ; santé et conseils médicaux ; paris sportifs et jeux d'argent ; « opportunités » financières ou crypto ; tout contenu haineux ou discriminant.
 6. **Ton.** Neutre, factuel, respectueux, darija simple. L'accroche correspond toujours au contenu : pas de clickbait mensonger, pas d'opinion politique, pas d'insulte.
@@ -32,6 +32,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 3. Lire `agent/config.json` et `agent/state/log.json`.
 4. Synchroniser le @handle : `get_data` avec les champs `["username"]`. S'il a changé, mettre à jour `handle` dans `agent/config.json` (format `@nom`).
 5. Noter la date du jour (fuseau Africa/Casablanca) et la semaine ISO.
+6. Voix : tant que `agent/voice/samples/jamal/voice.mp3` n'existe pas, la voix n'a jamais marché (secrets Azure absents ou faux). Relancer le test : ajouter 1 au `nonce` de `agent/voice/samples/jamal/voice.json` et de `agent/voice/samples/mouna/voice.json`, commit (`voice: test`), push, puis `python3 agent/render/voice.py wait agent/voice/samples/jamal 300`. Le jour où les deux échantillons arrivent pour la première fois, envoyer à Mohammed une PushNotification avec les deux liens d'écoute `https://cdn.jsdelivr.net/gh/Mouih70/mmouih97@<sha du commit>/agent/voice/samples/<jamal|mouna>/voice.mp3`.
 
 ### 2.2 Publier aujourd'hui ?
 
@@ -39,7 +40,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 - `log.posts` est vide → publier le carrousel de lancement `posts/2026-11-launch/` : le re-rendre depuis son `spec.json` (pour le @handle à jour), remplacer `{handle}` dans `caption.txt`, publier (2.6), puis passer à 2.7.
 - Sinon chercher un trend (2.3) et publier si un sujet obtient au moins 7/10.
 - À partir du vendredi, si la semaine compte moins de 3 posts, publier le meilleur sujet sûr même à 5 ou 6/10.
-- Format : alterner avec le dernier post (carrousel ↔ reel). Un sujet chiffré ou complexe va en carrousel.
+- Format : alterner avec le dernier post (carrousel ↔ reel). Un sujet chiffré ou complexe va en carrousel. Un reel a toujours une voix off : si la voix ne marche pas ce jour-là (2.9), publier un carrousel à la place, jamais un reel muet.
 
 ### 2.3 Radar de tendances
 
@@ -66,7 +67,7 @@ Catégories qui conviennent : foot (Lions de l'Atlas, sélections jeunes, Botola
 
 ### 2.5 Créer
 
-Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1). Pas d'emoji dans les visuels (ils sont permis dans la légende).
+Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1) dans les textes affichés. Pas d'emoji tapés dans les textes des visuels (ils sont permis dans la légende) : les icônes viennent seulement de `agent/render/assets/icons.json`.
 
 Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregistrer `spec.json` et `caption.txt`.
 
@@ -86,15 +87,32 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 ]}
 ```
 
-**Reel (8 à 14 s)**, rendu par `python3 agent/render/reel.py <dossier>/spec.json <dossier>` : `tag` « ترند اليوم », 3-4 scènes (accroche → fait 1 → fait 2 → fait 3), 9 mots au plus par scène, 2,4 à 3,2 s chacune, puis `cta`.
+**Reel animé avec voix off (20 à 40 s)**, rendu par `agent/render/reel2.py` (l'ancien `reel.py`, muet, ne sert plus pour publier). Style des explainers d'actualité marocains : carte sombre animée (le Maroc entier, orange), mouvements de caméra, pins et arcs entre villes, icônes qui apparaissent, carte-titre par scène, sous-titres mot à mot synchronisés sur la voix, beat original sous la voix, carte « تابعنا » à la fin.
 
-Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py` : un beat court, un « whoosh » à chaque changement de scène, un « pop » quand le texte apparaît et un « ding » sur la carte finale. Mettre `seed` = la date au format AAAAMMJJ pour que le beat change d'un reel à l'autre. L'API ne permet pas d'ajouter les musiques de la bibliothèque Instagram : ne jamais promettre un « son tendance ». Si numpy ou scipy manquent : `pip install --break-system-packages numpy scipy`.
+- 5 à 7 scènes. Scène 1 = l'accroche (question ou fait étonnant, la même idée que la 1re ligne de la légende). Dernière scène = ce qui vient ensuite ou pourquoi c'est important.
+- `say` (ce que la voix lit) : darija en écriture arabe, 1 ou 2 phrases courtes par scène, 55 à 100 mots en tout. Les nombres s'écrivent en lettres comme on les dit en darija (« سبعطاش », « تنين وتلاتين », « بستة لصفر »), sans chiffres, sans mots en lettres latines (écrire « أسباير زون »), sans emoji. Chaque fait dit à voix haute suit la règle 4 (vérifié).
+- `title` : 7 mots au plus, `*mot*` en orange, chiffres permis. `stat` (facultatif) : un grand nombre et son label, par exemple `{"value": "4", "label": "نقط"}`.
+- `icons` : 0 à 4 noms de `agent/render/assets/icons.json` (par exemple `soccer-ball`, `trophy`, `stadium`, `calendar`, `clapper-board`, `musical-notes`, `mobile-phone`, `robot`, `cloud-with-rain`, `sun`, `graduation-cap`, `high-speed-train`… et les drapeaux `flag-ma`, `flag-es`, `flag-fr`, `flag-cl`…).
+- `map` : `{"view": "morocco"}` (le Maroc entier), `{"view": "place", "place": "rabat"}` (zoom avec pin), `{"view": "route", "from": "rabat", "to": "doha"}` (arc), `{"view": "world"}` ; `pins` facultatif. Lieux connus : la liste `PLACES` de `reel2.py`, sinon `{"name": "...", "lat": ..., "lon": ...}`. Une scène sans `map` garde la vue précédente. La carte montre toujours le Maroc entier, avec son Sahara, comme sur les cartes marocaines : ne jamais la modifier ni dessiner de frontière à l'intérieur. Elle sert seulement à situer un lieu.
+- `voice` : `"jamal"` (voix d'homme) ou `"mouna"` (voix de femme), voix marocaines d'Azure. L'agent choisit pour chaque reel : par défaut l'autre voix que le reel précédent (`log.posts[].voice`), sauf si le sujet appelle clairement l'une des deux. `rate` facultatif (`"+5%"` pour un ton plus rapide).
+- `seed` = la date au format AAAAMMJJ (le beat change d'un reel à l'autre). L'API ne permet pas d'ajouter les musiques de la bibliothèque Instagram : ne jamais promettre un « son tendance ».
 
 ```json
-{"tag": "ترند اليوم", "seed": 20261123,
- "scenes": [{"text": "...", "seconds": 2.6}, {"text": "...", "seconds": 2.8}, {"text": "...", "seconds": 2.8}],
- "cta": {"title": "تابعنا", "points": ["ترند جديد كل نهار", "معلومة مأكدة"], "seconds": 3.0}}
+{"version": 2, "tag": "ترند اليوم", "voice": "jamal", "seed": 20261130,
+ "scenes": [
+  {"say": "واش أشبال الأطلس غادي يدوزو الشيلي اليوم؟", "title": "*المغرب* ضد *الشيلي*", "icons": ["flag-ma", "soccer-ball", "flag-cl"], "map": {"view": "morocco"}},
+  {"say": "المنتخب ديال أقل من سبعطاش عام كيلعب دور تنين وتلاتين ف قطر.", "title": "دور 32 ف *كاس العالم*", "icons": ["trophy"], "map": {"view": "route", "from": "rabat", "to": "doha"}},
+  {"say": "المغرب تأهل تاني ف مجموعتو بربعة د النقط.", "title": "المغرب *تاني* ف مجموعتو", "stat": {"value": "4", "label": "نقط"}}
+ ],
+ "outro": {"title": "تابعنا", "points": ["ترند جديد كل نهار", "معلومة مأكدة"], "seconds": 3.5}}
 ```
+
+Étapes du reel :
+1. Écrire `spec.json` et `caption.txt` dans le dossier du post.
+2. `python3 agent/render/voice.py send posts/<dossier>` : écrit `voice.json`, commit et push. GitHub Actions (`.github/workflows/voice.yml`, branche `marketmall-media` seulement) fabrique la voix avec Azure et renvoie `voice.mp3` et `voice_timing.json` par un commit.
+3. `python3 agent/render/voice.py wait posts/<dossier>` (8 min au plus) : code 2 = erreur Azure (le message est dans `voice_status.json`), code 3 = délai dépassé. Dans les deux cas : pas de reel aujourd'hui, voir 2.9.
+4. `python3 agent/render/reel2.py posts/<dossier>/spec.json posts/<dossier>` : écrit `reel.mp4` et `cover.jpg` (environ 2 à 3 minutes de rendu). `--preview` fait une version sans voix pour vérifier les visuels : elle ne se publie jamais.
+5. Contrôle (voir plus bas) sur `reel.mp4` et au moins 6 images extraites à des moments différents (accroche, chaque changement de carte, fin) : texte lisible, rien de coupé, sous-titres identiques au texte dit, bon lieu sur la carte, son présent (`ffprobe` montre une piste audio) et durée = voix + environ 4 s.
 
 **Légende** (2 200 caractères au plus) :
 
@@ -116,7 +134,7 @@ Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py`
 2. `python3 agent/render/urls.py <fichiers>` donne les URLs publiques figées sur le commit.
 3. Windsor `execute_action`, connecteur `instagram`, compte `instagram_account_id` :
    - carrousel : `create_carousel_post` avec `{"image_urls": [...], "caption": "..."}` ;
-   - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}` (Trial Reel : montré d'abord aux non-abonnés, partagé aux abonnés s'il marche).
+   - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "thumb_offset": 1600, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}` (Trial Reel : montré d'abord aux non-abonnés, partagé aux abonnés s'il marche ; la couverture est l'image à 1,6 s, avec la carte-titre).
 4. Erreur liée à l'URL ou au fichier : réessayer une fois avec `fallback_url`. Nouvelle erreur : pas de publication aujourd'hui, noter l'erreur et alerter (2.9).
 5. Ajouter le post à `log.posts` (media_id et permalink renvoyés), commit, push.
 
@@ -145,6 +163,7 @@ Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py`
 
 - Windsor refuse (essai ou abonnement terminé, Instagram déconnecté) : ne pas insister. PushNotification à Mohammed, en darija, qui dit quoi faire (par exemple : « Windsor wa9ef: khassek t3awed tconnecti Instagram f Windsor wla tkhelless l-abonnement »).
 - Push GitHub refusé : alerte.
+- Voix Azure en erreur (`voice.py wait` code 2) ou délai dépassé (code 3) : pas de reel ce jour-là, publier un carrousel sur le même sujet. Noter l'erreur dans `log.errors` et alerter Mohammed une fois par jour au plus, avec le message de `voice_status.json` et quoi faire (par exemple : « Sowt Azure ma khdamch: chof les secrets AZURE_SPEECH_KEY w AZURE_SPEECH_REGION f GitHub, Settings > Secrets and variables > Actions »).
 - Aucun sujet sûr et minimum hebdo déjà atteint : ne rien publier. C'est normal.
 - Jamais de publication partielle. Post de l'agent publié cassé le jour même : `delete_media` une fois, puis alerte.
 
@@ -152,7 +171,7 @@ Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py`
 
 ## 3. Apprendre (à partir de la 3e semaine)
 
-- Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet.
+- Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet. Comparer aussi les deux voix (jamal contre mouna) dès qu'il y a au moins 3 reels animés de chaque.
 - 60 % du contenu sur les 2 catégories et le format qui marchent le mieux, 40 % de tests.
 - Réutiliser le modèle de phrase des accroches qui ont fait le plus de vues.
 - Écrire chaque apprentissage dans `log.learnings` (une ligne, sans donnée personnelle).
@@ -167,6 +186,7 @@ Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py`
   "posts": [
     {"date": "2026-11-23", "topic": "...", "category": "sport", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
+     "voice": null,
      "hook": "...", "sources": ["هسبريس", "كووورة"],
      "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null, "checked": null}}
   ],
@@ -177,4 +197,4 @@ Chaque reel a une bande son originale, synthétisée par `agent/render/sound.py`
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`).
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut `"jamal"` ou `"mouna"` pour un reel animé, `null` sinon.
