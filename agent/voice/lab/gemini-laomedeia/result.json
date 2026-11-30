@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "source_sha": "24e6c736e952545daf445306d3bd18e65131e0732ffaf8db9bccd2535c04902f",
+ "error": "GEMINI_API_KEY manquant : ajouter le secret du repo (Settings > Secrets and variables > Actions)"
+}
