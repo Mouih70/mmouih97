@@ -33,6 +33,13 @@ Spec (spec.json):
   ],
   "outro": {"title": "تابعنا", "points": ["ترند جديد كل نهار", "معلومة مأكدة"], "seconds": 3.5}
 }
+Line-art style ("style": "lineart", optional "accent": "orange" | "yellow" | "pink" | "teal"): no map;
+white line drawings drawn on screen (agent/render/lineart.py) on a ground line, the title above them,
+words in *stars* in the accent colour. Per scene: "pill" (small tag above the title) and
+  "art": ["person-think", {"prop": "gas-pump", "x": 760, "y": 1210, "s": 1.0, "at": 0.4,
+                           "anim": "draw" | "pop" | "fall" | "slide", "loop": "bob" | "pulse" | "spin" |
+                           "swing" | "shake", "flip": false, "accent": "pink"}]
+(1 to 5 props; x/y default to a row on the ground line at y=1230, s to 1.2).
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 """
 import base64
@@ -46,6 +53,7 @@ import tempfile
 import wave
 
 from common import REPO_ROOT, THEME, esc, font_css, load_config
+import lineart
 
 W, H, FPS = 1080, 1920, 30
 LEAD = 0.35            # animation before the voice starts (s)
@@ -90,6 +98,10 @@ PLACES = {
 
 MAP = json.loads((ASSETS / "map.json").read_text("utf-8"))
 ICONS = json.loads((ASSETS / "icons.json").read_text("utf-8"))["icons"]
+ACCENTS = {"orange": THEME["orange"], "yellow": "#F5C518", "pink": "#FF4F7B", "teal": "#2BD4B4"}
+LINE = "#EEF0F6"
+GROUND_Y = 1230
+ROWS = {1: [540], 2: [330, 750], 3: [210, 540, 870], 4: [170, 410, 670, 910], 5: [140, 340, 540, 740, 940]}
 K = MAP["k"]
 
 
@@ -328,6 +340,37 @@ function cam(t) {
   const drift = 1 + 0.035*clamp((t - a.t) / Math.max(1, (b.t - a.t) || 4), 0, 1);
   c.s *= drift; return c;
 }
+const bounceOut = t => { const n = 7.5625, d = 2.75;
+  if (t < 1/d) return n*t*t; if (t < 2/d) return n*(t -= 1.5/d)*t + .75;
+  if (t < 2.5/d) return n*(t -= 2.25/d)*t + .9375; return n*(t -= 2.625/d)*t + .984375; };
+function drawArt(t) {
+  if (TL.ground) {
+    const gl = document.getElementById('groundline');
+    gl.setAttribute('stroke-dashoffset', (1 - easeOut(clamp((t - TL.ground.start)/.8, 0, 1))).toFixed(4));
+    gl.style.opacity = t > TL.ground.end ? 0 : .55;
+  }
+  for (const a of TL.art) {
+    const g = document.getElementById(a.id);
+    if (t < a.start || t > a.end + .35) { g.setAttribute('opacity', 0); continue; }
+    g.setAttribute('opacity', clamp((a.end + .35 - t)/.35, 0, 1));
+    const lt = t - a.start;
+    let tx = a.x, ty = a.y, sc = a.s, rot = 0;
+    if (a.anim === 'pop') sc *= backOut(clamp(lt/.45, 0, 1));
+    if (a.anim === 'fall') ty -= 720*(1 - bounceOut(clamp(lt/.8, 0, 1)));
+    if (a.anim === 'slide') tx += (a.flip ? 1 : -1)*760*(1 - easeOut(clamp(lt/.6, 0, 1)));
+    if (a.loop === 'bob') ty += Math.sin(lt*2.4 + a.phase)*10;
+    if (a.loop === 'pulse') sc *= 1 + .05*Math.sin(lt*5 + a.phase);
+    if (a.loop === 'spin') rot = lt*110;
+    if (a.loop === 'swing') rot = Math.sin(lt*2.6 + a.phase)*7;
+    if (a.loop === 'shake') rot = lt < 1.2 ? Math.sin(lt*38)*7*(1.2 - lt) : 0;
+    g.setAttribute('transform', `translate(${tx.toFixed(1)},${ty.toFixed(1)}) rotate(${rot.toFixed(2)},0,${(a.cy*sc).toFixed(1)}) scale(${(a.flip ? -sc : sc).toFixed(4)},${sc.toFixed(4)})`);
+    g.querySelectorAll('.ln').forEach((p, i) => {
+      p.setAttribute('stroke-dashoffset', (1 - easeOut(clamp((lt - i*a.stagger)/a.dur, 0, 1))).toFixed(4));
+    });
+  }
+  const pf = document.getElementById('progfill');
+  if (pf) pf.style.width = (100*clamp(t/TL.outro.start, 0, 1)).toFixed(2) + '%';
+}
 function scr(x, y, c) { return [FX + (x - c.cx)*c.s, FY + (y - c.cy)*c.s]; }
 function seek(t) {
   const c = cam(t);
@@ -371,6 +414,7 @@ function seek(t) {
     el.querySelector('img').style.transform =
       `translate(${(e.dir ? 1 : -1)*26*p}px, ${-16*p}px) scale(${1.05 + .11*easeIO(p)})`;
   }
+  drawArt(t);
   const svg = document.getElementById('arcs'); let html = '';
   for (const e of TL.arcs) {
     if (t < e.start || t > e.end) continue;
@@ -412,6 +456,26 @@ window.seek = seek;
 """
 
 
+CSS2 = """
+.pill{display:inline-block;font-weight:900;font-size:42px;color:#fff;background:var(--acc);border-radius:14px;
+  padding:2px 22px;margin-bottom:12px;unicode-bidi:plaintext}
+#art{position:absolute;inset:0;overflow:visible}
+#prog{position:absolute;left:150px;right:150px;top:1530px;height:7px;border-radius:4px;background:rgba(255,255,255,.16);
+  overflow:hidden}
+#progfill{position:absolute;right:0;top:0;bottom:0;width:0;background:var(--acc);border-radius:4px}
+.lineart #map,.lineart .grain{display:none}
+.lineart #stage{background:radial-gradient(ellipse at 50% 42%,#1C1F2E 0%,#12141E 58%,#0A0B11 100%)}
+.lineart .card{top:270px}
+.lineart .card .in{background:none;border:none;box-shadow:none;padding:0 10px}
+.lineart .card .t{font-size:80px;line-height:1.25}
+.lineart .card .stat{font-size:190px;color:var(--acc)}
+.lineart .hl{color:var(--acc)}
+.lineart .sub .w.on{color:var(--acc)}
+.lineart .sub{top:1310px}
+.lineart .sub .in{border-right-color:var(--acc);background:rgba(14,16,24,.80)}
+"""
+
+
 def build(spec, timing, photos=None):
     photos = photos or {}
     scenes = spec["scenes"]
@@ -424,7 +488,10 @@ def build(spec, timing, photos=None):
 
     # camera keyframes (intro zoom from far away, then one move per scene)
     cams, prev, starts = [], None, []
-    pins, arcs, cards, icons, needed, shots = [], [], [], [], [], []
+    pins, arcs, cards, icons, needed, shots, art = [], [], [], [], [], [], []
+    style = spec.get("style", "map")
+    if style not in ("map", "lineart"):
+        sys.exit('"style" must be "map" or "lineart"')
     slots = [(205, 770), (875, 740), (180, 1135), (900, 1110)]
     for i, sc in enumerate(scenes):
         view = sc.get("map") or ({"view": "morocco"} if i == 0 else None)
@@ -467,7 +534,24 @@ def build(spec, timing, photos=None):
                     st = {"prefix": m.group(1), "value": int(m.group(2).replace(",", "")), "suffix": m.group(3)}
             cards.append({"id": f"card{i}", "start": card_start, "end": card_end, "stat": st,
                           "title": sc.get("title"), "statraw": (sc.get("stat") or {}).get("value"),
-                          "label": (sc.get("stat") or {}).get("label")})
+                          "label": (sc.get("stat") or {}).get("label"), "pill": sc.get("pill")})
+        if style == "lineart":
+            items = [a if isinstance(a, dict) else {"prop": a} for a in (sc.get("art") or [])][:5]
+            row = ROWS.get(len(items), [])
+            for k, it in enumerate(items):
+                name = str(it.get("prop", ""))
+                if name not in lineart.PROPS:
+                    sys.exit(f"Unknown line-art prop '{name}' (see agent/render/lineart.py)")
+                anim = it.get("anim", "draw")
+                if anim not in ("draw", "pop", "fall", "slide"):
+                    sys.exit(f"Unknown anim '{anim}'")
+                art.append({"id": f"art{i}_{k}", "prop": name, "x": float(it.get("x", row[k])),
+                            "y": float(it.get("y", GROUND_Y)), "s": float(it.get("s", 1.2)),
+                            "flip": bool(it.get("flip", False)), "anim": anim, "loop": it.get("loop"),
+                            "start": round(card_start + 0.15 + float(it.get("at", 0.25 * k)), 3), "end": card_end,
+                            "dur": 0.8 if anim == "draw" else 0.3, "stagger": 0.12 if anim == "draw" else 0.03,
+                            "cy": lineart.CENTER_Y.get(name, -150), "phase": round(k * 1.3, 2),
+                            "accent": ACCENTS.get(it.get("accent"))})
         for k, name in enumerate((sc.get("icons") or [])[:4]):
             x, y = slots[k]
             if sc.get("stat") and k < 2:
@@ -482,7 +566,8 @@ def build(spec, timing, photos=None):
                      "words": [{"id": f"sub{j}_{k}", "text": clean(w["text"]), "start": sh(w["start"]),
                                 "end": sh(w["end"])} for k, w in enumerate(ch["words"])]})
     return {"cams": cams, "pins": pins, "arcs": arcs, "cards": cards, "icons": icons, "subs": subs,
-            "shots": shots,
+            "shots": shots, "art": art, "style": style,
+            "ground": {"start": 0.1, "end": round(outro_start, 3)} if style == "lineart" else None,
             "outro": {"start": round(outro_start, 3), "handle": CFG["handle"]},
             "total": round(total, 3), "starts": starts, "needed": needed}
 
@@ -513,7 +598,7 @@ def page_html(spec, tl, photos=None):
            f"<g id='cam'>{paths}</g></svg>")
     cards = []
     for c in tl["cards"]:
-        inner = ""
+        inner = f"<div class='pill'>{esc(c['pill'])}</div>" if c.get("pill") else ""
         if c.get("title"):
             inner += f"<div class='t'>{rich(c['title'])}</div>"
         if c.get("statraw") is not None:
@@ -526,6 +611,14 @@ def page_html(spec, tl, photos=None):
                     f"{icon_svg(e['name'], e['size'])}</div>" for e in tl["icons"])
     shots = "".join(f"<div class='photo' id='{e['id']}'><img src='{photos[int(e['id'][2:])]}'>"
                     f"<div class='ai'>صورة توضيحية</div></div>" for e in tl["shots"])
+    accent = ACCENTS.get(spec.get("accent"), THEME["orange"])
+    art = ""
+    if tl.get("style") == "lineart":
+        art = (f"<svg id='art' width='{W}' height='{H}'><path id='groundline' d='M70,{GROUND_Y} L1010,{GROUND_Y}' "
+               f"pathLength='1' fill='none' stroke='{LINE}' stroke-width='6' stroke-linecap='round' opacity='.55' "
+               "stroke-dasharray='1 1' stroke-dashoffset='1'/>" +
+               "".join(f"<g id='{a['id']}' opacity='0'>{lineart.prop_svg(a['prop'], LINE, a['accent'] or accent, a['id'])}</g>"
+                       for a in tl["art"]) + "</svg>")
     pins = "".join(f"<div class='pin' id='{p['id']}'><div class='ring'></div><div class='dot'></div>"
                    f"<div class='lbl'>{esc(p['name'])}</div></div>" for p in tl["pins"])
     subs = "".join(f"<div class='sub' id='{s['id']}'><div class='in'>" +
@@ -545,9 +638,11 @@ def page_html(spec, tl, photos=None):
                                           ensure_ascii=False))
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
     return ("<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>"
-            f"<style>{font_css()}\n{CSS}</style></head><body><div id='stage'>{svg}<div class='grain'></div>{shots}"
+            f"<style>{font_css()}\n{CSS}\n{CSS2}</style></head><body class='{tl.get('style', 'map')}' "
+            f"style='--acc:{accent}'><div id='stage'>{svg}<div class='grain'></div>{shots}{art}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
-            f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div></div>"
+            f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div>"
+            f"<div id='prog'><div id='progfill'></div></div></div>"
             f"{outro}</div><script>{js}</script></body></html>")
 
 
