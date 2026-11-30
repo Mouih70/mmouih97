@@ -35,6 +35,29 @@ jobs:
           sudo apt-get update -qq
           sudo apt-get install -y -qq ffmpeg > /dev/null
 
+      - name: Check where the keys are (true/false only, never the values)
+        env:
+          S_GEMINI: ${{ secrets.GEMINI_API_KEY != '' }}
+          V_GEMINI: ${{ vars.GEMINI_API_KEY != '' }}
+          S_GOOGLE: ${{ secrets.GOOGLE_API_KEY != '' }}
+          V_GOOGLE: ${{ vars.GOOGLE_API_KEY != '' }}
+          S_AZ_KEY: ${{ secrets.AZURE_SPEECH_KEY != '' }}
+          S_AZ_REGION: ${{ secrets.AZURE_SPEECH_REGION != '' }}
+          V_AZ_KEY: ${{ vars.AZURE_SPEECH_KEY != '' }}
+          V_AZ_REGION: ${{ vars.AZURE_SPEECH_REGION != '' }}
+        run: |
+          python3 - <<'EOF'
+          import json, os
+          names = {"secrets.GEMINI_API_KEY": "S_GEMINI", "vars.GEMINI_API_KEY": "V_GEMINI",
+                   "secrets.GOOGLE_API_KEY": "S_GOOGLE", "vars.GOOGLE_API_KEY": "V_GOOGLE",
+                   "secrets.AZURE_SPEECH_KEY": "S_AZ_KEY", "secrets.AZURE_SPEECH_REGION": "S_AZ_REGION",
+                   "vars.AZURE_SPEECH_KEY": "V_AZ_KEY", "vars.AZURE_SPEECH_REGION": "V_AZ_REGION"}
+          out = {name: os.environ.get(env) == "true" for name, env in names.items()}
+          with open("agent/voice/lab/diagnostic.json", "w") as f:
+              json.dump(out, f, indent=1)
+          print(out)
+          EOF
+
       - name: Synthesize (Gemini)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -58,6 +81,7 @@ jobs:
         with:
           name: voice-lab
           path: |
+            agent/voice/lab/diagnostic.json
             agent/voice/lab/*/result.json
             agent/voice/lab/*/sample.mp3
           if-no-files-found: ignore
