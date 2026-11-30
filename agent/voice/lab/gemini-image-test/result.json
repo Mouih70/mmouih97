@@ -1,0 +1,6 @@
+{
+ "ok": false,
+ "source_sha": "e58fc28f4138c91a8bf536c2571a56b630aac17df3f891dd92e29a9888f42df1",
+ "model": "gemini-nano-banana-2.1",
+ "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 input tokens per minute on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+}
