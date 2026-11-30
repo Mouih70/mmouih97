@@ -1,0 +1,10 @@
+{
+ "ok": false,
+ "source_sha": "95c5c76711a18e987f53b6ee03b398f46cb5df3880eeee833f2c43279a43e1f9",
+ "files": {},
+ "errors": {
+  "scene-01": "HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+ },
+ "model": "gemini-nano-banana-2.1",
+ "error": "HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-nano-banana-2.1 (limit: 0 requests per day on Free Tier). Please upgrade your tier at https://ai.dev/rate-limit.\",\"code\":\"too_many_requests\"}}"
+}
