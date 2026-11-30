@@ -49,7 +49,7 @@ def pending():
             spec = json.loads(rq.read_text("utf-8"))
         except ValueError:
             continue
-        if spec.get("engine") != "gemini":
+        if spec.get("engine") not in ("gemini", "gemini-image"):
             continue
         h = sha(rq)
         res = rq.parent / "result.json"
@@ -164,6 +164,43 @@ def to_wav(data: bytes, mime: str) -> bytes:
     return buf.getvalue()
 
 
+def image_test(folder: pathlib.Path, h: str, spec: dict):
+    """One image through the Interactions API (image models are paid-only on the Gemini API)."""
+    body = {"model": spec.get("model", "gemini-nano-banana-2.1"),
+            "input": [{"type": "text", "text": spec["prompt"]}],
+            "response_format": {"type": "image", "mime_type": "image/jpeg",
+                                "aspect_ratio": spec.get("aspect_ratio", "9:16"),
+                                "image_size": spec.get("image_size", "1K")}}
+    code, resp = post(f"{BASE}/interactions", body)
+    if code != 200 or not isinstance(resp, dict):
+        write_result(folder, {"ok": False, "source_sha": h, "model": body["model"],
+                              "error": f"HTTP {code}: {resp if isinstance(resp, str) else json.dumps(resp)[:300]}"})
+        return
+    imgs = []
+
+    def walk(o):
+        if isinstance(o, dict):
+            if o.get("type") == "image" and isinstance(o.get("data"), str):
+                imgs.append((base64.b64decode(o["data"]), str(o.get("mime_type") or o.get("mimeType") or "")))
+                return
+            for value in o.values():
+                walk(value)
+        elif isinstance(o, list):
+            for value in o:
+                walk(value)
+
+    walk(resp)
+    if not imgs:
+        write_result(folder, {"ok": False, "source_sha": h, "model": body["model"],
+                              "error": "200 sans image: " + clean(json.dumps(resp)[:400])})
+        return
+    data, mime = imgs[-1]
+    ext = "png" if data[:4] == b"\x89PNG" else "jpg"
+    (folder / f"sample.{ext}").write_bytes(data)
+    write_result(folder, {"ok": True, "source_sha": h, "model": body["model"], "mime": mime,
+                          "bytes": len(data), "file": f"sample.{ext}"})
+
+
 def write_result(folder: pathlib.Path, res: dict):
     (folder / "result.json").write_text(json.dumps(res, ensure_ascii=False, indent=1) + "\n", "utf-8")
     print(json.dumps(res, ensure_ascii=False))
@@ -183,6 +220,9 @@ def main() -> int:
             write_result(folder, {"ok": False, "source_sha": h,
                                   "error": "GEMINI_API_KEY manquant : ajouter le secret du repo "
                                            "(Settings > Secrets and variables > Actions)"})
+            continue
+        if spec.get("engine") == "gemini-image":
+            image_test(folder, h, spec)
             continue
         try:
             (data, mime), api, model, tried = synthesize(spec)

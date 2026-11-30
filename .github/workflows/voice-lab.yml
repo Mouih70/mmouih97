@@ -84,6 +84,8 @@ jobs:
             agent/voice/lab/diagnostic.json
             agent/voice/lab/*/result.json
             agent/voice/lab/*/sample.mp3
+            agent/voice/lab/*/sample.jpg
+            agent/voice/lab/*/sample.png
           if-no-files-found: ignore
 
   commit:

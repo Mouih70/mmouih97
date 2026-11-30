@@ -1,0 +1,8 @@
+{
+ "engine": "gemini-image",
+ "model": "gemini-nano-banana-2.1",
+ "aspect_ratio": "9:16",
+ "image_size": "1K",
+ "prompt": "Vertical 9:16 stylized 3D illustration, vibrant and cinematic: a football (soccer ball) resting on the centre spot of a green pitch in a night stadium under bright floodlights, red and green confetti falling, shallow depth of field. No people, no faces, no text, no letters, no numbers, no logos, no flags, no maps.",
+ "nonce": 1
+}
