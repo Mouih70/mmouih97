@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "source_sha": "55e09080e037cbd54e89b727ce78da9f0b8cbe60d07851f48d074ffa809b42e0",
+ "error": "AZURE_SPEECH_KEY / AZURE_SPEECH_REGION manquants : ajouter les secrets du repo (Settings > Secrets and variables > Actions)"
+}
