@@ -1,5 +1,5 @@
 {
- "secrets.GEMINI_API_KEY": false,
+ "secrets.GEMINI_API_KEY": true,
  "vars.GEMINI_API_KEY": false,
  "secrets.GOOGLE_API_KEY": false,
  "vars.GOOGLE_API_KEY": false,

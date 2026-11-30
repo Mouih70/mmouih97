@@ -1,5 +1,10 @@
 {
- "ok": false,
- "source_sha": "6bea6e4912b86c556203647adb8db9b9b452952b9321c35b859c6b4c89441798",
- "error": "GEMINI_API_KEY manquant : ajouter le secret du repo (Settings > Secrets and variables > Actions)"
+ "ok": true,
+ "source_sha": "f84ef43ae0ca4d99ac11e2a086a69d918a0ab56eed74b2112d3823edfc3c6d3b",
+ "api": "interactions",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "mime": "audio/wav",
+ "seconds": 13.85,
+ "failed_attempts": []
 }
