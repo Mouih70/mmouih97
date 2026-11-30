@@ -1,0 +1,8 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "text": "السلام عليكم، مرحبا بيكم ف شنو واقع! <short pause> واش أشبال الأطلس غادي يدوزو الشيلي اليوم؟ <short pause> المنتخب ديال أقل من سبعطاش عام كيلعب دور تنين وتلاتين ف قطر. <short pause> المغرب تأهل تاني ف مجموعتو بربعة د النقط. <short pause> تابعونا باش تكونو أول واحدين يعرفو!",
+ "nonce": 1
+}
