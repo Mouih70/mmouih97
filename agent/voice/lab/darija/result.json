@@ -1,0 +1,36 @@
+{
+ "ok": true,
+ "source_sha": "98c9ebedbe4700a6162433f3191c219631a88c9df50c5d0bd3691d8c865d0207",
+ "engine": "chatterbox-multilingual",
+ "sr": 24000,
+ "seconds": 25.52,
+ "model_load_s": 22.7,
+ "synth_s": 227.2,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.52,
+   "synth_s": 50.8
+  },
+  {
+   "start": 4.77,
+   "end": 7.97,
+   "synth_s": 31.2
+  },
+  {
+   "start": 8.22,
+   "end": 13.82,
+   "synth_s": 48.7
+  },
+  {
+   "start": 14.07,
+   "end": 18.23,
+   "synth_s": 37.8
+  },
+  {
+   "start": 18.48,
+   "end": 25.52,
+   "synth_s": 58.7
+  }
+ ]
+}
