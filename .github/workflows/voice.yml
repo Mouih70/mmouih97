@@ -1,0 +1,57 @@
+# Voice-over of the Instagram reels (Azure AI Speech, Moroccan voices).
+# Runs only on the marketmall-media branch, when the agent pushes a voice.json.
+# Secrets needed: AZURE_SPEECH_KEY, AZURE_SPEECH_REGION.
+name: voice
+
+on:
+  push:
+    branches: [marketmall-media]
+    paths:
+      - "posts/**/voice.json"
+      - "agent/voice/samples/**/voice.json"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: voice
+  cancel-in-progress: false
+
+jobs:
+  tts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: marketmall-media
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Azure Speech SDK
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq libasound2t64 ca-certificates > /dev/null
+          pip install -q azure-cognitiveservices-speech==1.53.1
+
+      - name: Synthesize
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: python agent/voice/azure_tts.py
+
+      - name: Commit audio or error report
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A posts agent/voice/samples
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "voice: audio Azure [skip ci]"
+          for i in 1 2 3; do
+            git pull -q --rebase origin marketmall-media && git push -q origin HEAD:marketmall-media && exit 0
+            sleep 5
+          done
+          exit 1
