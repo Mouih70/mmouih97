@@ -1,0 +1,10 @@
+{
+ "secrets.GEMINI_API_KEY": false,
+ "vars.GEMINI_API_KEY": false,
+ "secrets.GOOGLE_API_KEY": false,
+ "vars.GOOGLE_API_KEY": false,
+ "secrets.AZURE_SPEECH_KEY": false,
+ "secrets.AZURE_SPEECH_REGION": false,
+ "vars.AZURE_SPEECH_KEY": false,
+ "vars.AZURE_SPEECH_REGION": false
+}
