@@ -276,7 +276,7 @@
     {
       "date": "2026-11-30",
       "step": "voice",
-      "detail": "Exécution du soir : nouveau test de la voix (échantillons jamal + mouna, nonce 4), même réponse de GitHub Actions « AZURE_SPEECH_KEY / AZURE_SPEECH_REGION manquants » (4e échec du jour) ; pas de 2e alerte aujourd'hui (une par jour au plus)"
+      "detail": "Exécution du soir : 2 nouveaux tests de la voix (échantillons jamal + mouna, nonces 4 et 5, le 2e à la demande de Mohammed vers 18:17 UTC), même réponse de GitHub Actions « AZURE_SPEECH_KEY / AZURE_SPEECH_REGION manquants » (5e échec du jour) ; pas de 2e alerte aujourd'hui (une par jour au plus)"
     }
   ],
   "learnings": [
