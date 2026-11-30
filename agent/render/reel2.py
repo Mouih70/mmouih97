@@ -216,8 +216,17 @@ def rich(text):
 def subtitle_chunks(words, segments):
     """Groups of up to 4 words (never across scenes), each with its display window."""
     chunks = []
+    by_seg = [[] for _ in segments]
+    for w in words:  # each word in exactly one scene: the last one that has started
+        if not clean(w["text"]):
+            continue
+        si = 0
+        for k, seg in enumerate(segments):
+            if w["start"] >= seg["start"] - 0.05:
+                si = k
+        by_seg[si].append(w)
     for si, seg in enumerate(segments):
-        ws = [w for w in words if seg["start"] - 0.05 <= w["start"] < seg["end"] + 0.05 and clean(w["text"])]
+        ws = by_seg[si]
         group = []
         for w in ws:
             group.append(w)
