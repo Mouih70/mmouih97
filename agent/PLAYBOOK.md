@@ -40,7 +40,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 - `log.posts` est vide → publier le carrousel de lancement `posts/2026-11-launch/` : le re-rendre depuis son `spec.json` (pour le @handle à jour), remplacer `{handle}` dans `caption.txt`, publier (2.6), puis passer à 2.7.
 - Sinon chercher un trend (2.3) et publier si un sujet obtient au moins 7/10.
 - À partir du vendredi, si la semaine compte moins de 3 posts, publier le meilleur sujet sûr même à 5 ou 6/10.
-- Format : alterner avec le dernier post (carrousel ↔ reel). Un sujet chiffré ou complexe va en carrousel. Un reel a toujours une voix off : si la voix ne marche pas ce jour-là (2.9), publier un carrousel à la place, jamais un reel muet.
+- Format : un reel animé en style line-art avec voix off Gemini pour chaque trend (demande de Mohammed du 30/11/2026 : « les trends de demain, avec la même idée »), les chiffres en cartes `stat`. Un reel a toujours une voix off : si la voix ne marche pas ce jour-là (2.9), publier un carrousel sur le même sujet à la place, jamais un reel muet.
 
 ### 2.3 Radar de tendances
 
