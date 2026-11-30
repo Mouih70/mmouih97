@@ -1,0 +1,92 @@
+# Voice lab: tries an open-source TTS engine (Chatterbox multilingual, MIT) on test sentences.
+# Not used for publishing. Runs only on the marketmall-media branch, when a lab request.json is pushed.
+# The synthesis job has read-only access; a separate job commits the results.
+name: voice-lab
+
+on:
+  push:
+    branches: [marketmall-media]
+    paths:
+      - "agent/voice/lab/**/request.json"
+
+concurrency:
+  group: voice-lab
+  cancel-in-progress: false
+
+jobs:
+  synth:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: marketmall-media
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Chatterbox (CPU)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts==0.1.7
+
+      - name: Synthesize
+        run: python agent/voice/lab/chatterbox_lab.py
+
+      - name: Report failure
+        if: failure()
+        run: python agent/voice/lab/chatterbox_lab.py --fail
+
+      - name: Encode MP3
+        if: always()
+        run: |
+          for w in agent/voice/lab/*/sample.wav; do
+            [ -f "$w" ] || continue
+            ffmpeg -loglevel error -y -i "$w" -af loudnorm=I=-16:TP=-1.5 -ar 48000 -b:a 128k "${w%.wav}.mp3"
+            rm "$w"
+          done
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: voice-lab
+          path: |
+            agent/voice/lab/*/result.json
+            agent/voice/lab/*/sample.mp3
+          if-no-files-found: ignore
+
+  commit:
+    needs: synth
+    if: always()
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: marketmall-media
+
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          name: voice-lab
+          path: agent/voice/lab
+
+      - name: Commit results
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A agent/voice/lab
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -q -m "voice-lab: résultat [skip ci]"
+          for i in 1 2 3; do
+            git pull -q --rebase origin marketmall-media && git push -q origin HEAD:marketmall-media && exit 0
+            sleep 5
+          done
+          exit 1
