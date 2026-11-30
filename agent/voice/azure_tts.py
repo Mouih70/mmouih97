@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Voice-over of the reels with Azure AI Speech (runs in GitHub Actions).
+"""Voice-over of the reels (runs in GitHub Actions): Azure AI Speech or Gemini TTS.
+
+voice.json with "engine": "gemini" goes to agent/voice/gemini_tts.py (Gemini voices, key
+GEMINI_API_KEY); any other voice.json is read by Azure as below.
 
 The agent's sandbox cannot reach Azure, so the workflow .github/workflows/voice.yml
 runs this script on GitHub when a voice.json is pushed to the marketmall-media branch.
@@ -29,7 +32,7 @@ import re
 import sys
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
-ROOTS = ["posts", "agent/voice/samples"]
+ROOTS = ["posts", "agent/voice/samples", "agent/voice/lab"]
 VOICES = {"ar-MA-JamalNeural", "ar-MA-MounaNeural"}
 MAX_SEGMENTS = 14
 MAX_CHARS = 1500
@@ -145,7 +148,11 @@ def main() -> int:
         rel = folder.relative_to(REPO).as_posix()
         try:
             spec = json.loads(vj.read_text("utf-8"))
-            info = synthesize(spec, out_mp3)
+            if spec.get("engine") == "gemini":
+                from gemini_tts import synthesize as synthesize_gemini
+                info = synthesize_gemini(spec, out_mp3)
+            else:
+                info = synthesize(spec, out_mp3)
             if not out_mp3.exists() or out_mp3.stat().st_size < 1000:
                 raise RuntimeError("fichier audio vide")
             info["source_sha"] = h

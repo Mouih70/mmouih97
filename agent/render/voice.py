@@ -1,89 +1,148 @@
 #!/usr/bin/env python3
-"""Ask GitHub Actions for a reel's voice-over (Azure, Moroccan voices) and wait for it.
+"""Ask GitHub Actions for a reel's voice-over (and its AI scene images) and wait for them.
 
 Usage (inside the repo, on the marketmall-media branch):
-  python3 agent/render/voice.py send FOLDER        write FOLDER/voice.json from FOLDER/spec.json,
-                                                   commit it and push (this starts the workflow)
-  python3 agent/render/voice.py wait FOLDER [SEC]  pull until FOLDER/voice.mp3 + voice_timing.json
-                                                   arrive (default 480 s); exit 2 on an Azure error,
-                                                   exit 3 on timeout
+  python3 agent/render/voice.py send FOLDER        write FOLDER/voice.json (+ FOLDER/images.json when scenes
+                                                   have an "image" prompt) from FOLDER/spec.json, commit, push
+                                                   (this starts the workflow)
+  python3 agent/render/voice.py wait FOLDER [SEC]  pull until FOLDER/voice.mp3 + voice_timing.json arrive
+                                                   (and images_status.json when images were asked; default
+                                                   480 s); exit 2 on a voice error, exit 3 on timeout.
+                                                   An image error does not fail the wait: the reel then
+                                                   shows the map for those scenes.
 
-spec.json (reel v2) gives the text: "voice": "jamal" (man) or "mouna" (woman), optional "rate"
-(e.g. "+5%"), and one "say" per scene. The workflow .github/workflows/voice.yml runs
-agent/voice/azure_tts.py with the repo secrets AZURE_SPEECH_KEY / AZURE_SPEECH_REGION.
+spec.json (reel v2) gives the text: "voice" is one of VOICES below, optional "style" (Gemini, how to
+speak), optional "rate" (Azure, e.g. "+5%"), and one "say" per scene. The workflow
+.github/workflows/voice.yml runs agent/voice/azure_tts.py (Azure or Gemini TTS) and
+agent/voice/gemini_images.py with the repo secrets (GEMINI_API_KEY, AZURE_SPEECH_KEY/REGION).
 """
 import hashlib
 import json
 import pathlib
-import subprocess
 import sys
 import time
 
 from common import REPO_ROOT
 
-VOICES = {"jamal": "ar-MA-JamalNeural", "mouna": "ar-MA-MounaNeural"}
+VOICES = {  # name in spec.json -> (engine, voice id)
+    "puck": ("gemini", "Puck"), "fenrir": ("gemini", "Fenrir"),            # men
+    "zephyr": ("gemini", "Zephyr"), "laomedeia": ("gemini", "Laomedeia"),  # women
+    "jamal": ("azure", "ar-MA-JamalNeural"), "mouna": ("azure", "ar-MA-MounaNeural"),
+}
+GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
+GEMINI_STYLE = ("energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter "
+                "speaking Moroccan Darija")
+IMAGE_MODEL = "gemini-nano-banana-2.1"
 
 
 def git(*args, check=True):
+    import subprocess
     return subprocess.run(["git", *args], cwd=REPO_ROOT, capture_output=True, text=True, check=check)
 
 
 def voice_request(spec: dict) -> dict:
-    name = str(spec.get("voice", "jamal")).lower()
+    name = str(spec.get("voice", "puck")).lower()
     if name not in VOICES:
         sys.exit(f'"voice" must be one of {sorted(VOICES)}')
     segs = [str(s.get("say", "")).strip() for s in spec.get("scenes") or []]
     if not segs or not all(segs):
         sys.exit('Every scene needs a "say" text for the voice-over.')
-    return {"voice": VOICES[name], "rate": spec.get("rate", "+0%"), "pause_ms": spec.get("pause_ms", 250),
+    engine, voice = VOICES[name]
+    if engine == "gemini":
+        return {"engine": "gemini", "model": spec.get("tts_model", GEMINI_TTS_MODEL), "voice": voice,
+                "style": spec.get("style", GEMINI_STYLE), "segments": segs, "nonce": int(time.time())}
+    return {"voice": voice, "rate": spec.get("rate", "+0%"), "pause_ms": spec.get("pause_ms", 250),
             "segments": segs, "nonce": int(time.time())}
+
+
+def images_request(spec: dict):
+    items = []
+    for i, sc in enumerate(spec.get("scenes") or []):
+        prompt = sc.get("image")
+        if isinstance(prompt, dict):
+            prompt = prompt.get("prompt")
+        if prompt and str(prompt).strip():
+            items.append({"file": f"scene-{i + 1:02d}", "prompt": str(prompt).strip()})
+    if not items:
+        return None
+    return {"engine": "gemini", "model": spec.get("image_model", IMAGE_MODEL), "aspect_ratio": "9:16",
+            "image_size": "1K", "images": items, "nonce": int(time.time())}
 
 
 def send(folder: pathlib.Path):
     spec = json.loads((folder / "spec.json").read_text("utf-8"))
+    rel = folder.resolve().relative_to(REPO_ROOT).as_posix()
     req = voice_request(spec)
     (folder / "voice.json").write_text(json.dumps(req, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    rel = folder.resolve().relative_to(REPO_ROOT).as_posix()
-    git("add", f"{rel}/voice.json")
-    git("commit", "-q", "-m", f"voice: demande {folder.name}", "--", f"{rel}/voice.json")
+    files = [f"{rel}/voice.json"]
+    img = images_request(spec)
+    if img:
+        (folder / "images.json").write_text(json.dumps(img, ensure_ascii=False, indent=1) + "\n", "utf-8")
+        files.append(f"{rel}/images.json")
+    git("add", *files)
+    git("commit", "-q", "-m", f"voice: demande {folder.name}", "--", *files)
     branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
     push = git("push", "-q", "origin", branch, check=False)
     if push.returncode != 0:
         sys.exit("git push failed: " + push.stderr.strip())
-    print(json.dumps({"sent": f"{rel}/voice.json", "voice": req["voice"], "segments": len(req["segments"])},
-                     ensure_ascii=False))
+    print(json.dumps({"sent": files, "voice": req["voice"], "segments": len(req["segments"]),
+                      "images": len(img["images"]) if img else 0}, ensure_ascii=False))
+
+
+def _remote_json(branch: str, path: str):
+    shown = git("show", f"origin/{branch}:{path}", check=False)
+    if shown.returncode != 0:
+        return None
+    try:
+        return json.loads(shown.stdout)
+    except ValueError:
+        return None
 
 
 def wait(folder: pathlib.Path, timeout: float):
     folder = folder.resolve()
     rel = folder.relative_to(REPO_ROOT).as_posix()
-    want = hashlib.sha256((folder / "voice.json").read_bytes()).hexdigest()
+    want_voice = hashlib.sha256((folder / "voice.json").read_bytes()).hexdigest()
+    want_img = (hashlib.sha256((folder / "images.json").read_bytes()).hexdigest()
+                if (folder / "images.json").exists() else None)
     branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
     deadline = time.time() + timeout
+    voice_res, img_res = None, None
     while True:
         git("fetch", "-q", "origin", branch, check=False)
-        for name in ("voice_timing.json", "voice_status.json"):
-            shown = git("show", f"origin/{branch}:{rel}/{name}", check=False)
-            if shown.returncode != 0:
-                continue
-            try:
-                info = json.loads(shown.stdout)
-            except ValueError:
-                continue
-            if info.get("source_sha") != want:
-                continue
-            pull = git("pull", "-q", "--rebase", "--autostash", "origin", branch, check=False)
-            if pull.returncode != 0:
-                sys.exit("git pull failed: " + pull.stderr.strip())
-            if name == "voice_timing.json":
-                print(json.dumps({"ok": True, "duration": info.get("duration"), "words": len(info.get("words", []))}))
-                return 0
-            print(json.dumps({"ok": False, "error": info.get("error")}, ensure_ascii=False))
-            return 2
+        if voice_res is None:
+            for name in ("voice_timing.json", "voice_status.json"):
+                info = _remote_json(branch, f"{rel}/{name}")
+                if info and info.get("source_sha") == want_voice:
+                    voice_res = (name, info)
+                    break
+        if want_img and img_res is None:
+            info = _remote_json(branch, f"{rel}/images_status.json")
+            if info and info.get("source_sha") == want_img:
+                img_res = info
+        if voice_res is not None and (not want_img or img_res is not None):
+            break
         if time.time() > deadline:
+            if voice_res is not None:  # the voice is there, the images are late: go on without them
+                img_res = {"ok": False, "error": f"images: timeout after {int(timeout)} s"}
+                break
             print(json.dumps({"ok": False, "error": f"timeout after {int(timeout)} s"}))
             return 3
         time.sleep(15)
+    pull = git("pull", "-q", "--rebase", "--autostash", "origin", branch, check=False)
+    if pull.returncode != 0:
+        sys.exit("git pull failed: " + pull.stderr.strip())
+    name, info = voice_res
+    out = {"ok": name == "voice_timing.json"}
+    if out["ok"]:
+        out.update(duration=info.get("duration"), words=len(info.get("words", [])), voice=info.get("voice"))
+    else:
+        out["error"] = info.get("error")
+    if want_img:
+        out["images"] = {"ok": bool(img_res.get("ok")), "files": sorted((img_res.get("files") or {}).values()),
+                         "error": img_res.get("error")}
+    print(json.dumps(out, ensure_ascii=False))
+    return 0 if out["ok"] else 2
 
 
 def main():

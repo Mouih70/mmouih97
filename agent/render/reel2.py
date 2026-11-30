@@ -21,6 +21,9 @@ Spec (spec.json):
      "title": "short headline, *orange words*",
      "stat": {"value": "32", "label": "..."},          (optional big number)
      "icons": ["soccer-ball", "flag-ma"],              (0-4, names in assets/icons.json)
+     "image": "what the scene shows (English prompt)",  (optional) AI illustration behind the scene,
+                                                       made by voice.py send/wait as FOLDER/scene-0N.jpg;
+                                                       missing file -> the map is shown
      "map": {"view": "morocco"}                         whole Morocco (default)
           | {"view": "place", "place": "rabat"}        zoom on a place, with a pin
             (a place is an id of PLACES below or {"name": "...", "lat": .., "lon": ..})
@@ -32,6 +35,7 @@ Spec (spec.json):
 }
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 """
+import base64
 import json
 import math
 import pathlib
@@ -268,6 +272,11 @@ body{{font-family:'Cairo',sans-serif;-webkit-font-smoothing:antialiased;color:#f
   font-weight:900;font-size:40px;background:#fff;color:#14212C;border-radius:16px;padding:2px 20px;
   box-shadow:0 10px 24px rgba(0,0,0,.35)}}
 #arcs{{position:absolute;inset:0}}
+.photo{{position:absolute;inset:0;overflow:hidden;opacity:0;background:#0A1622}}
+.photo img{{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 45%}}
+.photo:after{{content:'';position:absolute;inset:0;background:rgba(6,12,20,.16)}}
+.photo .ai{{position:absolute;left:40px;top:212px;z-index:2;font-weight:800;font-size:28px;color:#fff;
+  background:rgba(8,18,28,.66);border-radius:999px;padding:2px 20px;unicode-bidi:plaintext}}
 .sub{{position:absolute;left:60px;right:60px;top:1300px;display:flex;justify-content:center;opacity:0}}
 .sub .in{{background:rgba(10,16,24,.88);border-right:10px solid {T['orange']};border-radius:20px;
   padding:10px 30px 16px;font-weight:900;font-size:60px;line-height:1.35;text-align:center;direction:rtl}}
@@ -344,6 +353,15 @@ function seek(t) {
     const ring = el.querySelector('.ring'); const ph = ((t - e.start) % 1.3) / 1.3;
     ring.style.transform = `scale(${.3 + ph*1.1})`; ring.style.opacity = 1 - ph;
   }
+  for (const e of TL.shots) {
+    const el = document.getElementById(e.id);
+    if (t < e.start || t > e.end + .3) { el.style.opacity = 0; continue; }
+    const a = clamp((t - e.start)/.35, 0, 1), b = clamp((e.end + .3 - t)/.3, 0, 1);
+    el.style.opacity = Math.min(a, b);
+    const p = clamp((t - e.start)/Math.max(1, e.end - e.start), 0, 1);
+    el.querySelector('img').style.transform =
+      `translate(${(e.dir ? 1 : -1)*26*p}px, ${-16*p}px) scale(${1.05 + .11*easeIO(p)})`;
+  }
   const svg = document.getElementById('arcs'); let html = '';
   for (const e of TL.arcs) {
     if (t < e.start || t > e.end) continue;
@@ -385,7 +403,8 @@ window.seek = seek;
 """
 
 
-def build(spec, timing):
+def build(spec, timing, photos=None):
+    photos = photos or {}
     scenes = spec["scenes"]
     segs, words = timing["segments"], timing["words"]
     sh = lambda x: round(x + LEAD, 3)
@@ -396,23 +415,25 @@ def build(spec, timing):
 
     # camera keyframes (intro zoom from far away, then one move per scene)
     cams, prev, starts = [], None, []
-    pins, arcs, cards, icons, needed = [], [], [], [], []
+    pins, arcs, cards, icons, needed, shots = [], [], [], [], [], []
     slots = [(205, 770), (875, 740), (180, 1135), (900, 1110)]
     for i, sc in enumerate(scenes):
         view = sc.get("map") or ({"view": "morocco"} if i == 0 else None)
         start = 0.0 if i == 0 else sh(segs[i]["start"]) - 0.15
         end = sh(segs[i]["end"]) if i + 1 < len(scenes) else outro_start
         starts.append(max(0.0, start))
+        if i in photos:
+            shots.append({"id": f"ph{i}", "start": max(0.0, start), "end": end, "dir": i % 2})
         if view:
             c = camera_for(view)
             frm = prev if prev else {"cx": c["cx"], "cy": c["cy"], "s": c["s"] * 0.22}
             cams.append({"t": start, "d": 1.1 if i == 0 else 0.9, "from": frm, **c})
             prev = c
             needed.append(c)
-            pin_ids = list(view.get("pins") or [])
-            if view.get("view") == "place":
+            pin_ids = [] if i in photos else list(view.get("pins") or [])
+            if view.get("view") == "place" and i not in photos:
                 pin_ids.insert(0, view["place"])
-            if view.get("view") == "route":
+            if view.get("view") == "route" and i not in photos:
                 a, b = place(view["from"]), place(view["to"])
                 arcs.append({"x1": a["x"], "y1": a["y"], "x2": b["x"], "y2": b["y"],
                              "start": start + 0.6, "draw": 1.2, "end": end})
@@ -452,6 +473,7 @@ def build(spec, timing):
                      "words": [{"id": f"sub{j}_{k}", "text": clean(w["text"]), "start": sh(w["start"]),
                                 "end": sh(w["end"])} for k, w in enumerate(ch["words"])]})
     return {"cams": cams, "pins": pins, "arcs": arcs, "cards": cards, "icons": icons, "subs": subs,
+            "shots": shots,
             "outro": {"start": round(outro_start, 3), "handle": CFG["handle"]},
             "total": round(total, 3), "starts": starts, "needed": needed}
 
@@ -472,7 +494,8 @@ def visible_countries(needed):
     return out
 
 
-def page_html(spec, tl):
+def page_html(spec, tl, photos=None):
+    photos = photos or {}
     countries = visible_countries(tl["needed"])
     paths = "".join(f"<path class='{'mar' if c['id'] == 'MAR' else 'land'}' d='{c['d']}'/>" for c in countries)
     svg = (f"<svg id='map' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>"
@@ -492,6 +515,8 @@ def page_html(spec, tl):
         cards.append(f"<div class='card' id='{c['id']}'><div class='in'>{inner}</div></div>")
     icons = "".join(f"<div class='ico' id='{e['id']}' style='left:0;top:0;width:{e['size']}px;height:{e['size']}px'>"
                     f"{icon_svg(e['name'], e['size'])}</div>" for e in tl["icons"])
+    shots = "".join(f"<div class='photo' id='{e['id']}'><img src='{photos[int(e['id'][2:])]}'>"
+                    f"<div class='ai'>صورة توضيحية</div></div>" for e in tl["shots"])
     pins = "".join(f"<div class='pin' id='{p['id']}'><div class='ring'></div><div class='dot'></div>"
                    f"<div class='lbl'>{esc(p['name'])}</div></div>" for p in tl["pins"])
     subs = "".join(f"<div class='sub' id='{s['id']}'><div class='in'>" +
@@ -511,7 +536,7 @@ def page_html(spec, tl):
                                           ensure_ascii=False))
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
     return ("<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>"
-            f"<style>{font_css()}\n{CSS}</style></head><body><div id='stage'>{svg}<div class='grain'></div>"
+            f"<style>{font_css()}\n{CSS}</style></head><body><div id='stage'>{svg}<div class='grain'></div>{shots}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
             f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div></div>"
             f"{outro}</div><script>{js}</script></body></html>")
@@ -568,6 +593,22 @@ def make_audio(tl, timing, voice_path, seed, out_wav):
                         "-filter_complex", fc, "-map", "[a]", "-ar", "44100", str(out_wav)], check=True)
 
 
+def scene_images(folder, scenes):
+    """{scene index: data URI} for the scenes whose "image" arrived as FOLDER/scene-0N.jpg|png|webp."""
+    out = {}
+    for i, sc in enumerate(scenes):
+        if not sc.get("image"):
+            continue
+        for ext, mime in (("jpg", "image/jpeg"), ("jpeg", "image/jpeg"), ("png", "image/png"), ("webp", "image/webp")):
+            f = folder / f"scene-{i + 1:02d}.{ext}"
+            if f.exists():
+                out[i] = f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode("ascii")
+                break
+        else:
+            print(f"warning: no image for scene {i + 1}: the map is shown instead", file=sys.stderr)
+    return out
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     preview = "--preview" in sys.argv
@@ -580,8 +621,9 @@ def main():
     if not 2 <= len(scenes) <= 10:
         sys.exit("A reel v2 needs 2 to 10 scenes.")
     timing, voice_path = load_timing(out, scenes, preview)
-    tl = build(spec, timing)
-    html = page_html(spec, tl)
+    photos = scene_images(out, scenes)
+    tl = build(spec, timing, photos)
+    html = page_html(spec, tl, photos)
     with tempfile.TemporaryDirectory() as tmp:
         wav = pathlib.Path(tmp) / "mix.wav"
         make_audio(tl, timing, voice_path, spec.get("seed"), wav)
@@ -589,7 +631,8 @@ def main():
         cover_t = float(spec.get("cover_ms", 1600)) / 1000
         render_video(html, tl["total"], out / name, wav, cover_t, out / "cover.jpg")
     print(json.dumps({"video": str(out / name), "cover": str(out / "cover.jpg"), "seconds": tl["total"],
-                      "voice": voice_path is not None, "subtitles": len(tl["subs"])}, ensure_ascii=False))
+                      "voice": voice_path is not None, "subtitles": len(tl["subs"]),
+                      "images": len(photos)}, ensure_ascii=False))
 
 
 if __name__ == "__main__":

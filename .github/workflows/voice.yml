@@ -1,6 +1,6 @@
-# Voice-over of the Instagram reels (Azure AI Speech, Moroccan voices).
-# Runs only on the marketmall-media branch, when the agent pushes a voice.json.
-# Secrets needed: AZURE_SPEECH_KEY, AZURE_SPEECH_REGION.
+# Voice-over (Gemini TTS or Azure AI Speech) and AI scene images (Gemini) of the Instagram reels.
+# Runs only on the marketmall-media branch, when the agent pushes a voice.json or an images.json.
+# Secrets: GEMINI_API_KEY (Gemini voices and images), AZURE_SPEECH_KEY + AZURE_SPEECH_REGION (Azure voices).
 name: voice
 
 on:
@@ -8,7 +8,10 @@ on:
     branches: [marketmall-media]
     paths:
       - "posts/**/voice.json"
+      - "posts/**/images.json"
       - "agent/voice/samples/**/voice.json"
+      - "agent/voice/lab/**/voice.json"
+      - "agent/voice/lab/**/images.json"
 
 permissions:
   contents: write
@@ -20,7 +23,7 @@ concurrency:
 jobs:
   tts:
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
         with:
@@ -30,24 +33,31 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install Azure Speech SDK
+      - name: Install ffmpeg and the Azure Speech SDK
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq libasound2t64 ca-certificates > /dev/null
+          sudo apt-get install -y -qq libasound2t64 ca-certificates ffmpeg > /dev/null
           pip install -q azure-cognitiveservices-speech==1.53.1
 
       - name: Synthesize
         env:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python agent/voice/azure_tts.py
+
+      - name: Scene images
+        if: always()
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python agent/voice/gemini_images.py
 
       - name: Commit audio or error report
         if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A posts agent/voice/samples
+          git add -A posts agent/voice/samples agent/voice/lab
           if git diff --cached --quiet; then exit 0; fi
           git commit -q -m "voice: audio Azure [skip ci]"
           for i in 1 2 3; do
