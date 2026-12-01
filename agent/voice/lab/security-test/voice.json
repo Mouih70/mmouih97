@@ -1,0 +1,10 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "تجربة صغيرة باش نتأكدو من الحماية ديال الصوت."
+ ],
+ "nonce": 1796146907
+}
