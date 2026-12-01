@@ -19,7 +19,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -44,7 +44,7 @@
         "shares": 0,
         "likes": 1,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -69,7 +69,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -94,7 +94,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -121,7 +121,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -149,7 +149,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -176,7 +176,7 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -196,13 +196,13 @@
         "7news"
       ],
       "stats": {
-        "views": 6,
-        "reach": 4,
+        "views": 7,
+        "reach": 6,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "checked": "2026-11-30"
+        "checked": "2026-12-01"
       }
     },
     {
@@ -221,6 +221,38 @@
         "لو360"
       ],
       "stats": {
+        "views": 171,
+        "reach": 155,
+        "saves": 0,
+        "shares": 0,
+        "likes": null,
+        "comments": null,
+        "checked": "2026-12-01"
+      },
+      "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
+      "tiktok": {
+        "id": "7714066103714057493",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7714066103714057493"
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "topic": "Mondial U17 2026 (Qatar) : le Maroc bat le Chili 4-1 en seizièmes (lundi 30/11, Aspire Zone, Doha) après avoir été mené (but chilien à la 8e) ; huitièmes contre le Brésil le jeudi 3/12 ; le Brésil a battu le Mozambique 5-0 ; le Brésil avait éliminé le Maroc en quarts en 2025 (2-1)",
+      "category": "sport",
+      "format": "reel",
+      "trial": true,
+      "folder": "posts/2026-12-01-u17-maroc-bresil",
+      "media_id": "18114143471087804",
+      "permalink": "https://www.instagram.com/reel/DgZnAchKfZv/",
+      "voice": "zephyr",
+      "hook": "الأشبال قلبو الطاولة على الشيلي وربحوه بربعة لواحد",
+      "sources": [
+        "لو360",
+        "يابلادي",
+        "ماروك إيبدو",
+        "أجونس أفريك"
+      ],
+      "stats": {
         "views": null,
         "reach": null,
         "saves": null,
@@ -229,11 +261,7 @@
         "comments": null,
         "checked": null
       },
-      "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
-      "tiktok": {
-        "id": "7714066103714057493",
-        "url": "https://www.tiktok.com/@mohammed1983mm/video/7714066103714057493"
-      }
+      "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)"
     }
   ],
   "comments": [],
@@ -312,10 +340,16 @@
       "date": "2026-11-30",
       "step": "tiktok",
       "detail": "1er essai TikTok refusé (« The account type does not allow the specified privacy options: PUBLIC_TO_EVERYONE ») : compte TikTok privé ; Mohammed l'a passé en public, 2e essai publié"
+    },
+    {
+      "date": "2026-12-01",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (Le360, Yabiladi, Maroc Hebdo, Agence Afrique, Africa Top Sports, baromètre L'ODJ du 30/11) ; CAF Awards écartés (dates contradictoires : 2 ou 7 décembre)"
     }
   ],
   "learnings": [
     "Rendu : dans une phrase arabe, « 6-0 » ou « 90+9 » s'affichent inversés (bidi) ; écrire les scores en mots (« بـ6 لصفر ») et la minute en un seul nombre (« الدقيقة 99 »).",
-    "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne."
+    "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne.",
+    "Rendu : un groupe de sous-titres de 5 mots (environ 28 lettres) passe sur 2 lignes et touche le @handle ; le dernier mot seul d'une scène est collé au groupe d'avant, donc garder la fin de chaque « say » en groupes de 4 mots de moins de 25 lettres."
   ]
 }
