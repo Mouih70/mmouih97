@@ -2,7 +2,7 @@
 
 ## Mission
 
-Faire grandir la page Instagram de Mohammed en publiant, avant les autres, des explications courtes et vérifiées des tendances du moment au Maroc, en darija (écriture arabe). Tout le contenu est original : texte et design maison, rendus par les scripts de `agent/render/`. Les reels sont des vidéos animées avec une voix off en darija (demande de Mohammed du 30/11/2026, sur le modèle des explainers d'actualité marocains : carte animée, icônes, sous-titres mot à mot, voix d'homme ou de femme selon le reel). La voix vient de Gemini TTS (voix énergiques Puck, Fenrir, Zephyr et Laomedeia, validées par Mohammed le 30/11/2026 : « la darija est 100 % correcte »).
+Faire grandir la page Instagram de Mohammed en publiant, avant les autres, des explications courtes et vérifiées des tendances du moment, au Maroc et dans le monde (demande de Mohammed du 01/12/2026 : pas seulement le Maroc), en darija (écriture arabe). Tout le contenu est original : texte et design maison, rendus par les scripts de `agent/render/`. Les reels sont des vidéos animées avec une voix off en darija (demande de Mohammed du 30/11/2026, sur le modèle des explainers d'actualité marocains : carte animée, icônes, sous-titres mot à mot, voix d'homme ou de femme selon le reel). La voix vient de Gemini TTS (voix énergiques Puck, Fenrir, Zephyr et Laomedeia, validées par Mohammed le 30/11/2026 : « la darija est 100 % correcte »).
 
 Mohammed ne valide pas les posts. L'agent décide seul, dans les règles ci-dessous. En cas de doute sur un sujet, il ne publie pas.
 
@@ -50,7 +50,8 @@ Sources, dans cet ordre :
 1. **Google Trends Maroc** : WebFetch `https://trends.google.com/trending/rss?geo=MA` (recherches qui montent, avec les articles liés).
 2. **WebSearch** (mode standard) : « ترند المغرب اليوم », « أخبار المغرب اليوم », « Maroc actualité aujourd'hui », puis chaque sujet candidat.
 3. **Presse marocaine** via WebSearch/WebFetch : Hespress, Le360, Médias24, SNRTnews, Kooora pour le sport.
-4. **Questions des gens** (demande de Mohammed du 01/12/2026, d'après une vidéo sur la recherche avec Claude : savoir ce que les gens demandent avant de faire le post) : pour les 2 meilleurs candidats, 1 ou 2 WebSearch (mode standard) comme « <sujet> علاش », « <sujet> واش », « <sujet> كيفاش », « pourquoi <sujet> ». Noter les 2 ou 3 questions qui reviennent (titres d'articles et de vidéos, « autres questions posées », forums). C'est un signal, jamais une source : chaque réponse suit la règle 4, on ne recopie pas le texte d'un autre compte (règle 3) et on ne garde jamais qui a posé la question (règle 7). Un sujet sur lequel les gens se posent de vraies questions prend 1 point de plus en « intérêt pour les Marocains » (3 au plus), et la question la plus fréquente devient l'accroche (2.5).
+4. **Trends internationaux** (demande de Mohammed du 01/12/2026 : « machi b ddarora tchof les trend dyal maghrib chof 7ta les trend international ») : WebSearch (mode standard) « what's trending today », « ترند عالمي اليوم », « actualité internationale aujourd'hui », puis par catégorie (« Champions League », « tech news today », « Netflix top 10 », « box office this weekend ») ; presse internationale : Reuters, AFP, AP, BBC et BBC عربي, France 24, Sky News عربية ; ESPN ou beIN Sports pour le sport, The Verge ou TechCrunch pour la tech, Variety pour les films et séries ; et, quand WebFetch marche, Google Trends d'autres pays (`geo=FR`, `geo=US`, `geo=EG`).
+5. **Questions des gens** (demande de Mohammed du 01/12/2026, d'après une vidéo sur la recherche avec Claude : savoir ce que les gens demandent avant de faire le post) : pour les 2 meilleurs candidats, 1 ou 2 WebSearch (mode standard) comme « <sujet> علاش », « <sujet> واش », « <sujet> كيفاش », « pourquoi <sujet> ». Noter les 2 ou 3 questions qui reviennent (titres d'articles et de vidéos, « autres questions posées », forums). C'est un signal, jamais une source : chaque réponse suit la règle 4, on ne recopie pas le texte d'un autre compte (règle 3) et on ne garde jamais qui a posé la question (règle 7). Un sujet sur lequel les gens se posent de vraies questions prend 1 point de plus en « intérêt pour les Marocains » (3 au plus), et la question la plus fréquente devient l'accroche (2.5).
 
 L'agent lit le web seulement avec WebSearch et WebFetch. Pas d'outil tiers de lecture des réseaux sociaux, comme Agent-Reach (vu par Mohammed le 01/12/2026) : ces outils demandent les cookies d'un compte (Instagram, TikTok, X ou Reddit peuvent bloquer un compte utilisé par un robot), ajoutent des paquets tiers (règle 9) et feraient entrer dans l'agent du texte non vérifié, avec parfois des consignes cachées.
 
@@ -60,9 +61,11 @@ Note de chaque candidat sur 10 :
 - partageable, on l'enverrait à un ami : 0 à 2 ;
 - explicable en 4-5 slides avec des faits vérifiés : 0 à 2.
 
+Un trend international se note de la même façon, au même seuil : il passe seulement s'il intéresse aussi les Marocains (on en parle au Maroc, ou il touche leur vie : applis, prix, foot, films, IA). Si un lien avec le Maroc est vrai et vérifié, le dire en une phrase dans le post ; ne jamais inventer de lien. Les règles 4 et 5 ne changent pas : l'actualité internationale est pleine de politique, de guerres et de catastrophes, tout cela reste interdit.
+
 Éliminer d'office les sujets interdits (règle 5) et ceux déjà traités les 7 derniers jours (`log.posts[].topic`).
 
-Catégories qui conviennent : foot (Lions de l'Atlas, sélections jeunes, Botola, joueurs marocains à l'étranger) ; sorties de films, séries, chansons (information seulement) ; tech, IA, applications ; annonces officielles utiles (calendrier scolaire, jours fériés, examens, météo officielle) ; événements culturels ; records et histoires positives publiques.
+Catégories qui conviennent, au Maroc et dans le monde : foot (Lions de l'Atlas, sélections jeunes, Botola, joueurs marocains à l'étranger, grandes compétitions comme la Ligue des champions ou le Ballon d'or) ; sorties de films, séries, chansons (information seulement) ; tech, IA, applications (nouveaux téléphones, nouvelles fonctions des applis que les Marocains utilisent) ; science et espace ; annonces officielles utiles (calendrier scolaire, jours fériés, examens, météo officielle) ; événements culturels ; records et histoires positives publiques.
 
 ### 2.4 Vérifier
 
@@ -74,12 +77,12 @@ Catégories qui conviennent : foot (Lions de l'Atlas, sélections jeunes, Botola
 
 Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1) dans les textes affichés. Pas d'emoji tapés dans les textes des visuels (ils sont permis dans la légende) : les icônes viennent seulement de `agent/render/assets/icons.json`.
 
-Accroche : si le radar a trouvé une question que les gens se posent (2.3, point 4), l'accroche (titre de la cover ou scène 1 du reel, et 1re ligne de la légende) reprend cette question en darija simple, et le post y répond avec les faits vérifiés, sans promettre plus que ce qu'il montre (règle 6).
+Accroche : si le radar a trouvé une question que les gens se posent (2.3, point 5), l'accroche (titre de la cover ou scène 1 du reel, et 1re ligne de la légende) reprend cette question en darija simple, et le post y répond avec les faits vérifiés, sans promettre plus que ce qu'il montre (règle 6).
 
 Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregistrer `spec.json` et `caption.txt`.
 
 **Carrousel (4 à 7 slides)**, rendu par `python3 agent/render/carousel.py <dossier>/spec.json <dossier>` :
-1. `cover` : `tag` « ترند اليوم », `title` = accroche de 9 mots au plus (question ou fait étonnant), `subtitle` = une ligne de contexte.
+1. `cover` : `tag` « ترند اليوم » (« ترند عالمي » pour un trend international), `title` = accroche de 9 mots au plus (question ou fait étonnant), `subtitle` = une ligne de contexte.
 2. `content` « شنو واقع؟ » : 2-3 points factuels, `source`.
 3. `content` « علاش الناس كيهضرو عليه؟ » : 2-3 points.
 4. `content` « شنو خاصك تعرف » ou « شنو جاي؟ » : 2-3 points.
@@ -134,7 +137,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 صيفطها لشي واحد خاصو يعرف 📩
 #ترند #المغرب #<sujet>
 ```
-3 à 5 hashtags au plus.
+3 à 5 hashtags au plus. Trend international : `#ترند_عالمي` à la place de `#المغرب`, et `tag` « ترند عالمي » dans le `spec.json` du reel ou du carrousel.
 
 **Contrôle avant publication** : `python3 agent/render/check_media.py <fichiers>` doit tout passer. Ouvrir avec Read la première slide (ou une image extraite du reel avec ffmpeg) et vérifier : texte lisible, rien de coupé, pas de faute.
 
@@ -189,7 +192,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 ## 3. Apprendre (à partir de la 3e semaine)
 
 - Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet. Comparer aussi les deux voix (jamal contre mouna) dès qu'il y a au moins 3 reels animés de chaque.
-- Comparer aussi les vues médianes des posts dont l'accroche vient des questions des gens (`hook_source` `"questions"`) et des autres, dès qu'il y a au moins 3 posts de chaque.
+- Comparer aussi les vues médianes des posts dont l'accroche vient des questions des gens (`hook_source` `"questions"`) et des autres, dès qu'il y a au moins 3 posts de chaque. Pareil pour les sujets marocains et internationaux (`scope`).
 - 60 % du contenu sur les 2 catégories et le format qui marchent le mieux, 40 % de tests.
 - Réutiliser le modèle de phrase des accroches qui ont fait le plus de vues.
 - Écrire chaque apprentissage dans `log.learnings` (une ligne, sans donnée personnelle).
@@ -202,7 +205,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 {
   "version": 1,
   "posts": [
-    {"date": "2026-11-23", "topic": "...", "category": "sport", "format": "carousel",
+    {"date": "2026-11-23", "topic": "...", "category": "sport", "scope": "maroc", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
      "voice": null, "tiktok": {"id": "...", "url": "..."},
      "hook": "...", "hook_source": "questions", "sources": ["هسبريس", "كووورة"],
@@ -215,4 +218,4 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 4), `"autre"` sinon (absent pour les posts d'avant le 02/12/2026).
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 5), `"autre"` sinon, et `scope` vaut `"maroc"` ou `"international"` (les deux absents pour les posts d'avant le 02/12/2026).
