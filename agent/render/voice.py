@@ -81,6 +81,10 @@ def send(folder: pathlib.Path):
         files.append(f"{rel}/images.json")
     git("add", *files)
     git("commit", "-q", "-m", f"voice: demande {folder.name}", "--", *files)
+    import subprocess
+    check = subprocess.run([sys.executable, str(REPO_ROOT / "agent" / "security" / "check_secrets.py")], cwd=REPO_ROOT)
+    if check.returncode != 0:  # security (Mohammed, 01/12/2026): nothing secret leaves for the public repo
+        sys.exit("check_secrets.py a bloqué le push : rien n'est parti sur GitHub (voir ci-dessus).")
     branch = git("rev-parse", "--abbrev-ref", "HEAD").stdout.strip()
     push = git("push", "-q", "origin", branch, check=False)
     if push.returncode != 0:

@@ -8,6 +8,7 @@ Cette branche (séparée du reste du repo) contient les médias publics et les o
 - `agent/voice/` et `.github/workflows/voice.yml` : la voix off des reels (Gemini TTS : voix Puck, Fenrir, Zephyr et Laomedeia ; Azure AI Speech possible) et les illustrations de scène (Gemini, seulement si `ai_images` vaut `true` dans `agent/config.json`), faites par GitHub Actions. Secret du repo : `GEMINI_API_KEY` (et `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` pour les voix Azure).
 - `agent/voice/lab/` et `.github/workflows/voice-lab.yml` : essais de voix et d'images, jamais publiés.
 - `agent/state/log.json` : journal des posts et des actions (IDs et chiffres agrégés seulement, aucune donnée personnelle).
+- Sécurité (le repo est public) : les clés API sont seulement dans les secrets GitHub, jamais dans les fichiers. `agent/security/check_secrets.py` et `.gitignore` bloquent clés, tokens, fichiers `.env` et données personnelles avant chaque push. Dans `voice.yml`, le job qui utilise les clés n'a pas le droit d'écrire dans le repo, et le job qui écrit n'a aucune clé et ne commite que les fichiers de voix et d'images attendus.
 - `posts/` : les visuels publiés. Instagram les télécharge depuis ce repo public.
 
 Mettre l'agent en pause : désactiver la tâche planifiée « Agent Instagram Trends » dans Claude.

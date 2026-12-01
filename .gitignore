@@ -2,3 +2,20 @@ __pycache__/
 *.pyc
 .DS_Store
 preview.mp4
+
+# Secrets: never in this public repo. API keys live only in GitHub > Settings > Secrets and variables > Actions.
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+id_rsa*
+id_ed25519*
+id_ecdsa*
+credentials*.json
+service-account*.json
+service_account*.json
+secrets/
+secret/

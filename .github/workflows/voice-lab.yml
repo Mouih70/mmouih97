@@ -1,7 +1,8 @@
 # Voice lab: tries the Gemini text-to-speech API (Google AI Studio key) on test sentences.
 # Not used for publishing. Runs only on the marketmall-media branch, when a lab request.json is pushed.
 # Secret needed: GEMINI_API_KEY. The synthesis job has read-only repo access (standard-library script,
-# no third-party packages); a separate job commits the results.
+# no third-party packages); a separate job commits the results. Actions pinned to commit SHAs,
+# no permission by default (security, asked by Mohammed on 01/12/2026).
 name: voice-lab
 
 on:
@@ -9,6 +10,8 @@ on:
     branches: [marketmall-media]
     paths:
       - "agent/voice/lab/**/request.json"
+
+permissions: {}
 
 concurrency:
   group: voice-lab
@@ -21,12 +24,12 @@ jobs:
     permissions:
       contents: read
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: marketmall-media
           persist-credentials: false
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065 # v5.6.0
         with:
           python-version: "3.12"
 
@@ -76,7 +79,7 @@ jobs:
             rm "$w"
           done
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         if: always()
         with:
           name: voice-lab
@@ -95,11 +98,11 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
         with:
           ref: marketmall-media
 
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
         continue-on-error: true
         with:
           name: voice-lab

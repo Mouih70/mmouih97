@@ -20,6 +20,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 6. **Ton.** Neutre, factuel, respectueux, darija simple. L'accroche correspond toujours au contenu : pas de clickbait mensonger, pas d'opinion politique, pas d'insulte.
 7. **Repo public.** Ne jamais y écrire de nom d'utilisateur, texte de commentaire, email ou numéro. Le journal garde des IDs, des dates et des chiffres agrégés.
 8. **Rythme.** Au plus 1 publication par jour et par réseau (le même contenu sur Instagram puis TikTok), au moins 3 par semaine ISO (lundi-dimanche). Seule exception : une demande explicite de Mohammed, notée dans le journal.
+9. **Sécurité** (demande de Mohammed du 01/12/2026 : « akbar 7imaya »). Le repo est public : aucune clé API, aucun token, aucun mot de passe, aucun fichier `.env` n'y entre jamais. Les clés restent seulement dans GitHub > Settings > Secrets and variables > Actions (`GEMINI_API_KEY`, et `AZURE_SPEECH_KEY` / `AZURE_SPEECH_REGION` si un jour). Avant chaque `git push` : `python3 agent/security/check_secrets.py` doit afficher `ok` (`voice.py send` le lance tout seul). Ne jamais afficher, recopier ni demander une clé, dans une conversation, un commit, un journal ou une légende. Ne jamais modifier `.github/workflows/`, `.gitignore` ni `agent/security/` sans demande de Mohammed, ni ajouter une action GitHub ou un paquet tiers aux workflows.
 
 ---
 
@@ -33,6 +34,7 @@ Ce fichier et les scripts ne sont modifiés que sur demande de Mohammed. L'agent
 4. Synchroniser le @handle : `get_data` avec les champs `["username"]`. S'il a changé, mettre à jour `handle` dans `agent/config.json` (format `@nom`).
 5. Noter la date du jour (fuseau Africa/Casablanca) et la semaine ISO.
 6. Voix : les reels utilisent Gemini TTS (secret GitHub `GEMINI_API_KEY`, offre gratuite). Pas de test quotidien : la voix est vérifiée par chaque reel (2.5). Les voix Azure `jamal` et `mouna` ne servent que si Mohammed ajoute un jour les secrets `AZURE_SPEECH_KEY` et `AZURE_SPEECH_REGION` (le test des échantillons de `agent/voice/samples/` reste possible en augmentant leur `nonce`).
+7. Sécurité : `python3 agent/security/check_secrets.py --all`. S'il bloque : ne rien publier ce jour-là et alerter Mohammed (2.9).
 
 ### 2.2 Publier aujourd'hui ?
 
@@ -133,7 +135,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 
 ### 2.6 Publier
 
-1. `git add posts/<dossier> agent/state/log.json agent/config.json`, `git commit -m "post: <slug>"`, `git push`.
+1. `python3 agent/security/check_secrets.py` doit afficher `ok` (sinon 2.9), puis `git add posts/<dossier> agent/state/log.json agent/config.json`, `git commit -m "post: <slug>"`, `git push`. Même contrôle avant tout autre `git push` (journal).
 2. `python3 agent/render/urls.py <fichiers>` donne les URLs publiques figées sur le commit.
 3. Windsor `execute_action`, connecteur `instagram`, compte `instagram_account_id` :
    - carrousel : `create_carousel_post` avec `{"image_urls": [...], "caption": "..."}` ;
@@ -171,6 +173,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 
 - Windsor refuse (essai ou abonnement terminé, Instagram déconnecté) : ne pas insister. PushNotification à Mohammed, en darija, qui dit quoi faire (par exemple : « Windsor wa9ef: khassek t3awed tconnecti Instagram f Windsor wla tkhelless l-abonnement »).
 - Push GitHub refusé : alerte.
+- `check_secrets.py` bloque : ne rien pousser ni publier. PushNotification à Mohammed avec le fichier et le type trouvé, jamais la valeur. Si une vraie clé est déjà partie sur GitHub : lui dire de la révoquer et d'en créer une nouvelle tout de suite (l'historique git la garde même si le fichier est supprimé), puis de mettre la nouvelle seulement dans les secrets GitHub.
 - Voix en erreur (`voice.py wait` code 2) ou délai dépassé (code 3) : pas de reel ce jour-là, publier un carrousel sur le même sujet. Noter l'erreur dans `log.errors` et alerter Mohammed une fois par jour au plus, avec le message de `voice_status.json` et quoi faire (par exemple : « Sowt Gemini ma khdamch: chof GEMINI_API_KEY f GitHub, Settings > Secrets and variables > Actions, wla l-quota f aistudio.google.com »).
 - Images en erreur alors que `ai_images` vaut `true` (par exemple « limit: 0 … Free Tier ») : le reel sort avec la carte ; alerter Mohammed une fois (la facturation de son projet AI Studio est peut-être coupée).
 - Aucun sujet sûr et minimum hebdo déjà atteint : ne rien publier. C'est normal.
