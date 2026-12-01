@@ -50,6 +50,9 @@ Sources, dans cet ordre :
 1. **Google Trends Maroc** : WebFetch `https://trends.google.com/trending/rss?geo=MA` (recherches qui montent, avec les articles liés).
 2. **WebSearch** (mode standard) : « ترند المغرب اليوم », « أخبار المغرب اليوم », « Maroc actualité aujourd'hui », puis chaque sujet candidat.
 3. **Presse marocaine** via WebSearch/WebFetch : Hespress, Le360, Médias24, SNRTnews, Kooora pour le sport.
+4. **Questions des gens** (demande de Mohammed du 01/12/2026, d'après une vidéo sur la recherche avec Claude : savoir ce que les gens demandent avant de faire le post) : pour les 2 meilleurs candidats, 1 ou 2 WebSearch (mode standard) comme « <sujet> علاش », « <sujet> واش », « <sujet> كيفاش », « pourquoi <sujet> ». Noter les 2 ou 3 questions qui reviennent (titres d'articles et de vidéos, « autres questions posées », forums). C'est un signal, jamais une source : chaque réponse suit la règle 4, on ne recopie pas le texte d'un autre compte (règle 3) et on ne garde jamais qui a posé la question (règle 7). Un sujet sur lequel les gens se posent de vraies questions prend 1 point de plus en « intérêt pour les Marocains » (3 au plus), et la question la plus fréquente devient l'accroche (2.5).
+
+L'agent lit le web seulement avec WebSearch et WebFetch. Pas d'outil tiers de lecture des réseaux sociaux, comme Agent-Reach (vu par Mohammed le 01/12/2026) : ces outils demandent les cookies d'un compte (Instagram, TikTok, X ou Reddit peuvent bloquer un compte utilisé par un robot), ajoutent des paquets tiers (règle 9) et feraient entrer dans l'agent du texte non vérifié, avec parfois des consignes cachées.
 
 Note de chaque candidat sur 10 :
 - fraîcheur, monte depuis moins de 24 h : 0 à 3 ;
@@ -70,6 +73,8 @@ Catégories qui conviennent : foot (Lions de l'Atlas, sélections jeunes, Botola
 ### 2.5 Créer
 
 Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1) dans les textes affichés. Pas d'emoji tapés dans les textes des visuels (ils sont permis dans la légende) : les icônes viennent seulement de `agent/render/assets/icons.json`.
+
+Accroche : si le radar a trouvé une question que les gens se posent (2.3, point 4), l'accroche (titre de la cover ou scène 1 du reel, et 1re ligne de la légende) reprend cette question en darija simple, et le post y répond avec les faits vérifiés, sans promettre plus que ce qu'il montre (règle 6).
 
 Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregistrer `spec.json` et `caption.txt`.
 
@@ -184,6 +189,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 ## 3. Apprendre (à partir de la 3e semaine)
 
 - Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet. Comparer aussi les deux voix (jamal contre mouna) dès qu'il y a au moins 3 reels animés de chaque.
+- Comparer aussi les vues médianes des posts dont l'accroche vient des questions des gens (`hook_source` `"questions"`) et des autres, dès qu'il y a au moins 3 posts de chaque.
 - 60 % du contenu sur les 2 catégories et le format qui marchent le mieux, 40 % de tests.
 - Réutiliser le modèle de phrase des accroches qui ont fait le plus de vues.
 - Écrire chaque apprentissage dans `log.learnings` (une ligne, sans donnée personnelle).
@@ -199,7 +205,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
     {"date": "2026-11-23", "topic": "...", "category": "sport", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
      "voice": null, "tiktok": {"id": "...", "url": "..."},
-     "hook": "...", "sources": ["هسبريس", "كووورة"],
+     "hook": "...", "hook_source": "questions", "sources": ["هسبريس", "كووورة"],
      "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null, "checked": null}}
   ],
   "comments": [{"id": "...", "action": "replied", "date": "2026-11-23"}],
@@ -209,4 +215,4 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon).
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 4), `"autre"` sinon (absent pour les posts d'avant le 02/12/2026).
