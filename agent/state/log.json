@@ -271,7 +271,7 @@
       "date": "2026-12-02",
       "topic": "CAF Awards 2026 le mercredi 2/12 à Lagos (Nigeria), cérémonie avancée du 7 au 2/12 : 3 Marocains parmi les 5 finalistes du meilleur joueur africain (Hakimi, vainqueur 2025, Brahim Díaz, Ismael Saibari ; avec Sadio Mané et Pape Gueye) ; le Maroc finaliste dans les 7 catégories hommes (Bounou, Ouahbi, Bouaddi, Hrimat, sélection, AS FAR) ; chez les femmes Hanane Aït El Haj et la sélection féminine",
       "category": "sport",
-      "scope": "international",
+      "scope": "maroc",
       "format": "reel",
       "trial": true,
       "folder": "posts/2026-12-02-caf-awards",
@@ -297,7 +297,11 @@
         "comments": null,
         "checked": null
       },
-      "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok"
+      "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
+      "tiktok": {
+        "id": "7714631436766022964",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7714631436766022964"
+      }
     }
   ],
   "comments": [],
