@@ -51,7 +51,7 @@ Sources, dans cet ordre :
 2. **WebSearch** (mode standard) : « ترند المغرب اليوم », « أخبار المغرب اليوم », « Maroc actualité aujourd'hui », puis chaque sujet candidat.
 3. **Presse marocaine** via WebSearch/WebFetch : Hespress, Le360, Médias24, SNRTnews, Kooora pour le sport.
 4. **Trends internationaux** (demande de Mohammed du 01/12/2026 : « machi b ddarora tchof les trend dyal maghrib chof 7ta les trend international ») : WebSearch (mode standard) « what's trending today », « ترند عالمي اليوم », « actualité internationale aujourd'hui », puis par catégorie (« Champions League », « tech news today », « Netflix top 10 », « box office this weekend ») ; presse internationale : Reuters, AFP, AP, BBC et BBC عربي, France 24, Sky News عربية ; ESPN ou beIN Sports pour le sport, The Verge ou TechCrunch pour la tech, Variety pour les films et séries ; et, quand WebFetch marche, Google Trends d'autres pays (`geo=FR`, `geo=US`, `geo=EG`).
-5. **Questions des gens** (demande de Mohammed du 01/12/2026, d'après une vidéo sur la recherche avec Claude : savoir ce que les gens demandent avant de faire le post) : pour les 2 meilleurs candidats, 1 ou 2 WebSearch (mode standard) comme « <sujet> علاش », « <sujet> واش », « <sujet> كيفاش », « pourquoi <sujet> ». Noter les 2 ou 3 questions qui reviennent (titres d'articles et de vidéos, « autres questions posées », forums). C'est un signal, jamais une source : chaque réponse suit la règle 4, on ne recopie pas le texte d'un autre compte (règle 3) et on ne garde jamais qui a posé la question (règle 7). Un sujet sur lequel les gens se posent de vraies questions prend 1 point de plus en « intérêt pour les Marocains » (3 au plus), et la question la plus fréquente devient l'accroche (2.5).
+5. **Questions des gens** (demande de Mohammed du 01/12/2026, d'après une vidéo sur la recherche avec Claude : savoir ce que les gens demandent avant de faire le post) : pour les 2 meilleurs candidats, 1 ou 2 WebSearch (mode standard) comme « <sujet> علاش », « <sujet> واش », « <sujet> كيفاش », « pourquoi <sujet> ». Noter les 2 ou 3 questions qui reviennent (titres d'articles et de vidéos, « autres questions posées », forums). C'est un signal, jamais une source : chaque réponse suit la règle 4, on ne recopie pas le texte d'un autre compte (règle 3) et on ne garde jamais qui a posé la question (règle 7). Un sujet sur lequel les gens se posent de vraies questions prend 1 point de plus en « intérêt pour les Marocains » (3 au plus), et la question la plus fréquente guide l'accroche (2.5).
 
 L'agent lit le web seulement avec WebSearch et WebFetch. Pas d'outil tiers de lecture des réseaux sociaux, comme Agent-Reach (vu par Mohammed le 01/12/2026) : ces outils demandent les cookies d'un compte (Instagram, TikTok, X ou Reddit peuvent bloquer un compte utilisé par un robot), ajoutent des paquets tiers (règle 9) et feraient entrer dans l'agent du texte non vérifié, avec parfois des consignes cachées.
 
@@ -77,7 +77,7 @@ Catégories qui conviennent, au Maroc et dans le monde : foot (Lions de l'Atlas,
 
 Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1) dans les textes affichés. Pas d'emoji tapés dans les textes des visuels (ils sont permis dans la légende) : les icônes viennent seulement de `agent/render/assets/icons.json`.
 
-Accroche : si le radar a trouvé une question que les gens se posent (2.3, point 5), l'accroche (titre de la cover ou scène 1 du reel, et 1re ligne de la légende) reprend cette question en darija simple, et le post y répond avec les faits vérifiés, sans promettre plus que ce qu'il montre (règle 6).
+Accroche (demande de Mohammed du 02/12/2026, d'après un guide de création vidéo et les chiffres d'Instagram : sur les reels avec voix, 40 à 59 % des vues partent dans les 3 premières secondes) : les 3 premières secondes (scène 1 du reel, titre de la cover, 1re ligne de la légende) donnent tout de suite le fait le plus fort ou ce que ça change pour celui qui regarde : prix, date, score, résultat, nouveauté. Exemple : « الغازوال وليصانص غادي يرخاصو ابتداء من الثلاثاء », le reel qui a perdu le moins de monde (40 %). Une question que les gens se posent (2.3, point 5) peut servir d'accroche seulement si le reel y répond tout de suite, au plus tard à la scène 2. Jamais d'accroche dont la réponse n'est pas dans le post (« الجواب الليلة » : le reel des CAF Awards du 02/12 a perdu 59 % des vues dans les 3 premières secondes, 7,7 s regardées sur 38). Le post ne promet jamais plus que ce qu'il montre (règle 6).
 
 Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregistrer `spec.json` et `caption.txt`.
 
@@ -99,7 +99,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 
 **Reel animé avec voix off (20 à 40 s)**, rendu par `agent/render/reel2.py` (l'ancien `reel.py`, muet, ne sert plus pour publier). Style des explainers d'actualité marocains : carte sombre animée (le Maroc entier, orange), mouvements de caméra, pins et arcs entre villes, icônes qui apparaissent, carte-titre par scène, sous-titres mot à mot synchronisés sur la voix, beat original sous la voix, carte « تابعنا » à la fin.
 
-- 5 à 7 scènes. Scène 1 = l'accroche (question ou fait étonnant, la même idée que la 1re ligne de la légende). Dernière scène = ce qui vient ensuite ou pourquoi c'est important.
+- 5 à 7 scènes. Scène 1 = l'accroche (voir « Accroche » plus haut, la même idée que la 1re ligne de la légende) ; `reel2.py` l'affiche en entier dès la première image (titre, dessins, icônes), sans écran vide au début (demande de Mohammed du 02/12/2026). Dernière scène = ce qui vient ensuite ou pourquoi c'est important.
 - `style` : `"lineart"` par défaut (demande de Mohammed du 30/11/2026, sur le modèle des explainers en dessin au trait) : pas de carte, des dessins au trait blancs qui se dessinent à l'écran sur une ligne de sol (`agent/render/lineart.py`, dessins originaux), le titre au-dessus avec les mots `*entre étoiles*` dans la couleur d'accent, une barre de progression. Par scène : `pill` facultative (étiquette de 4 mots au plus au-dessus du titre) et `art`, 1 à 4 dessins : en général un personnage (`person`, `person-walk`, `person-run`, `person-cheer`, `person-point`, `person-think`, `person-phone`, `person-sad`, `person-sit`, `crowd`) et 1 à 3 objets du sujet (liste complète : `python3 agent/render/lineart.py catalog fichier.html`), avec `anim` (`draw` par défaut, `pop`, `fall`, `slide`), `loop` pour un petit objet qui flotte (`bob`, `pulse`, `spin`, `swing`, `shake`), `x`/`y`/`s` seulement pour placer un objet en l'air (par exemple une flèche ou un point d'interrogation). `accent` du reel : `orange` (défaut), `yellow`, `pink` ou `teal`. Le style `"map"` (carte animée, champs `map` et `icons` ci-dessous) reste pour les sujets où le lieu compte (trajet entre deux villes, ville précise).
   Exemple de scène line-art : `{"say": "...", "pill": "من الثلاثاء", "title": "*الغازوال* غادي يرخاص", "art": ["person-cheer", "gas-pump", {"prop": "arrow-down", "x": 925, "y": 1050, "s": 0.65, "anim": "pop", "loop": "bob"}]}`
 - `say` (ce que la voix lit) : darija en écriture arabe, 1 ou 2 phrases courtes et naturelles par scène, 45 à 90 mots en tout (les voix Gemini parlent vite : environ 3 mots par seconde). Les nombres s'écrivent en lettres comme on les dit en darija (« سبعطاش », « تنين وتلاتين », « بستة لصفر »), sans chiffres, sans mots en lettres latines (écrire « أسباير زون »), sans emoji. Chaque fait dit à voix haute suit la règle 4 (vérifié).
@@ -125,7 +125,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 2. `python3 agent/render/voice.py send posts/<dossier>` : écrit `voice.json` (et `images.json` si des scènes ont `image`), commit et push. GitHub Actions (`.github/workflows/voice.yml`, branche `marketmall-media` seulement) fabrique la voix (Gemini, ou Azure pour jamal/mouna) et les images, et renvoie `voice.mp3`, `voice_timing.json` et `scene-0N.jpg` par un commit. Gemini ne donne pas le minutage des mots : `agent/voice/gemini_tts.py` le mesure sur l'audio (pauses entre les scènes et après les virgules).
 3. `python3 agent/render/voice.py wait posts/<dossier>` (8 min au plus) : code 2 = erreur de voix (le message est dans `voice_status.json`), code 3 = délai dépassé. Dans les deux cas : pas de reel aujourd'hui, voir 2.9. La ligne JSON affichée donne aussi `images` (`ok`, fichiers, erreur) : une erreur d'image ne bloque pas le reel ; la noter dans `log.errors`.
 4. `python3 agent/render/reel2.py posts/<dossier>/spec.json posts/<dossier>` : écrit `reel.mp4` et `cover.jpg` (environ 2 à 3 minutes de rendu). `--preview` fait une version sans voix pour vérifier les visuels : elle ne se publie jamais.
-5. Contrôle (voir plus bas) sur `reel.mp4` et au moins 6 images extraites à des moments différents (accroche, chaque changement de carte, fin) : texte lisible, rien de coupé, sous-titres identiques au texte dit, bon lieu sur la carte, son présent (`ffprobe` montre une piste audio) et durée = voix + environ 4 s.
+5. Contrôle (voir plus bas) sur `reel.mp4` et au moins 6 images extraites à des moments différents (la toute première image, chaque changement de carte, fin) : la 1re image montre déjà le titre de la scène 1 et ses dessins ou icônes, texte lisible, rien de coupé, sous-titres identiques au texte dit, bon lieu sur la carte, son présent (`ffprobe` montre une piste audio) et durée = voix + environ 4 s.
 
 **Légende** (2 200 caractères au plus) :
 
@@ -149,7 +149,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
    - carrousel : `create_carousel_post` avec `{"image_urls": [...], "caption": "..."}` ;
    - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "thumb_offset": 1600, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}` (Trial Reel : montré d'abord aux non-abonnés, partagé aux abonnés s'il marche ; la couverture est l'image à 1,6 s, avec la carte-titre).
 4. Erreur liée à l'URL ou au fichier : réessayer une fois avec `fallback_url`. Nouvelle erreur : pas de publication aujourd'hui, noter l'erreur et alerter (2.9).
-5. Ajouter le post à `log.posts` (media_id et permalink renvoyés), commit, push.
+5. Ajouter le post à `log.posts` (media_id et permalink renvoyés, `duration_s` pour un reel), commit, push.
 6. **TikTok**, juste après un post Instagram réussi, avec Metricool `createScheduledPost` :
    - `blogId` = `metricool_brand_id` ; `date` = maintenant + 3 minutes, en ISO avec le décalage (par exemple `2026-12-01T08:45:00+00:00`) ; `publicationDate` = la même heure en `Africa/Casablanca` (vérifier le décalage avec `TZ=Africa/Casablanca date`).
    - `info` : `autoPublish` true, `draft` false, `providers` `[{"network": "tiktok"}]`, `media` = l'URL jsDelivr du reel (carrousel : les URLs des slides dans l'ordre), `text` = la légende Instagram où la ligne « تابع @... » devient « تابعنا باش تكون أول واحد يعرف الترند 🔔 », avec `#شنو_واقع` en plus des hashtags, et `tiktokData` = `{"privacyOption": "PUBLIC_TO_EVERYONE", "title": "<l'accroche, 90 caractères au plus>", "autoAddMusic": false, "disableComment": false, "disableDuet": false, "disableStitch": false, "commercialContentThirdParty": false, "commercialContentOwnBrand": false, "photoCoverIndex": 0, "isAigc": <true pour un reel (voix générée par IA), false pour un carrousel>}`.
@@ -171,9 +171,9 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 
 ### 2.8 Rapport hebdo (le dimanche)
 
-- `get_data` sur `last_7d` : totaux du compte (`views`, `accounts_engaged`, `total_interactions`, `likes`, `comments`, `saves`, `shares`), chaque post de la semaine (`media_id`, `media_type`, `media_views`, `media_reach`, `media_saved`, `media_shares`, `media_total_like_count`, `media_total_comments_count`) et `followers_count`.
+- `get_data` sur `last_7d` : totaux du compte (`views`, `accounts_engaged`, `total_interactions`, `likes`, `comments`, `saves`, `shares`), chaque post de la semaine (`media_id`, `media_type`, `media_views`, `media_reach`, `media_saved`, `media_shares`, `media_total_like_count`, `media_total_comments_count`, et pour les reels `media_reel_skip_rate` et `media_reel_avg_watch_time`) et `followers_count`.
 - Comparer à la semaine précédente (`log.weekly`).
-- Message final court en darija, écriture latine (comme Mohammed écrit) : abonnés (+/-), vues, meilleur post et pourquoi, format qui marche, plan de la semaine, corrections reçues, erreurs.
+- Message final court en darija, écriture latine (comme Mohammed écrit) : abonnés (+/-), vues, meilleur post et pourquoi, rétention des reels (part partie dans les 3 premières secondes, part regardée), format qui marche, plan de la semaine, corrections reçues, erreurs.
 - Ajouter l'entrée à `log.weekly` (chiffres agrégés seulement), commit, push.
 - Envoyer aussi le résumé avec l'outil PushNotification s'il est disponible.
 
@@ -191,6 +191,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 
 ## 3. Apprendre (à partir de la 3e semaine)
 
+- Dès maintenant, sans attendre la 3e semaine (demande de Mohammed du 02/12/2026) : pour chaque reel, regarder `skip_rate` (part des vues parties dans les 3 premières secondes) et la part regardée (`avg_watch_s` / `duration_s`), et les comparer selon l'accroche (fait direct ou question), la voix et le style. Réutiliser les modèles d'accroche au `skip_rate` le plus bas, et écrire chaque constat dans `log.learnings`.
 - Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet. Comparer aussi les deux voix (jamal contre mouna) dès qu'il y a au moins 3 reels animés de chaque.
 - Comparer aussi les vues médianes des posts dont l'accroche vient des questions des gens (`hook_source` `"questions"`) et des autres, dès qu'il y a au moins 3 posts de chaque. Pareil pour les sujets marocains et internationaux (`scope`).
 - 60 % du contenu sur les 2 catégories et le format qui marchent le mieux, 40 % de tests.
@@ -207,9 +208,10 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
   "posts": [
     {"date": "2026-11-23", "topic": "...", "category": "sport", "scope": "maroc", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
-     "voice": null, "tiktok": {"id": "...", "url": "..."},
+     "voice": null, "duration_s": null, "tiktok": {"id": "...", "url": "..."},
      "hook": "...", "hook_source": "questions", "sources": ["هسبريس", "كووورة"],
-     "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null, "checked": null}}
+     "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null,
+               "skip_rate": null, "avg_watch_s": null, "checked": null}}
   ],
   "comments": [{"id": "...", "action": "replied", "date": "2026-11-23"}],
   "weekly": [{"week": "2026-W48", "followers": 5360, "views": 0, "posts": 0}],
@@ -218,4 +220,4 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data`). `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 5), `"autre"` sinon, et `scope` vaut `"maroc"` ou `"international"` (les deux absents pour les posts d'avant le 02/12/2026).
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data` ; pour les reels, aussi `skip_rate` = `media_reel_skip_rate`, entre 0 et 1, et `avg_watch_s` = `media_reel_avg_watch_time` / 1000, arrondi à 0,1 s ; `null` pour un carrousel). `duration_s` vaut la durée du reel en secondes (`ffprobe`, notée à la publication), `null` pour un carrousel. `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 5), `"autre"` sinon, et `scope` vaut `"maroc"` ou `"international"` (les deux absents pour les posts d'avant le 02/12/2026).

@@ -10,6 +10,7 @@
       "folder": "posts/2026-11-launch",
       "media_id": "18111563564364060",
       "permalink": "https://www.instagram.com/p/DgD3DqODCkx/",
+      "duration_s": null,
       "hook": "كل ترند فالمغرب، مشروح ليك بالدارجة",
       "sources": [],
       "stats": {
@@ -19,6 +20,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": null,
+        "avg_watch_s": null,
         "checked": "2026-12-02"
       }
     },
@@ -31,6 +34,7 @@
       "folder": "posts/2026-11-23-mondial-amputes",
       "media_id": "18148144753592960",
       "permalink": "https://www.instagram.com/reel/DgFbZF9NiTV/",
+      "duration_s": 14.0,
       "hook": "المغرب وصيف بطل العالم ف الكورة ديال مبتوري الأطراف",
       "sources": [
         "هسبريس",
@@ -44,6 +48,8 @@
         "shares": 0,
         "likes": 1,
         "comments": 0,
+        "skip_rate": 0.773,
+        "avg_watch_s": 3.5,
         "checked": "2026-12-02"
       }
     },
@@ -56,6 +62,7 @@
       "folder": "posts/2026-11-25-u17-maroc-espagne",
       "media_id": "18118915061003865",
       "permalink": "https://www.instagram.com/p/DgKk0ejjbLL/",
+      "duration_s": null,
       "hook": "المغرب ضد إسبانيا: شكون غادي ياخد الصدارة؟",
       "sources": [
         "هسبريس",
@@ -69,6 +76,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": null,
+        "avg_watch_s": null,
         "checked": "2026-12-02"
       }
     },
@@ -81,6 +90,7 @@
       "folder": "posts/2026-11-26-essaouira-unesco",
       "media_id": "18143163502714610",
       "permalink": "https://www.instagram.com/reel/DgNJstclIer/",
+      "duration_s": 13.9,
       "hook": "علاش وفود من 123 مدينة ف العالم جات للصويرة؟",
       "sources": [
         "ليبيراسيون",
@@ -94,6 +104,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": 0.857,
+        "avg_watch_s": 5.7,
         "checked": "2026-12-02"
       }
     },
@@ -106,6 +118,7 @@
       "folder": "posts/2026-11-27-caf-clubs-marocains",
       "media_id": "18104302529418995",
       "permalink": "https://www.instagram.com/p/DgPu264iHwR/",
+      "duration_s": null,
       "hook": "واش عارف شكون غادي يواجه فريقك ف إفريقيا؟",
       "sources": [
         "هسبريس",
@@ -121,6 +134,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": null,
+        "avg_watch_s": null,
         "checked": "2026-12-02"
       }
     },
@@ -133,6 +148,7 @@
       "folder": "posts/2026-11-28-fifm-cloture",
       "media_id": "18135284758775276",
       "permalink": "https://www.instagram.com/reel/DgSTO1jhm06/",
+      "duration_s": 13.8,
       "hook": "شكون غادي ياخد النجمة الذهبية ف مراكش الليلة؟",
       "sources": [
         "لو360",
@@ -149,6 +165,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": 1.0,
+        "avg_watch_s": 0.6,
         "checked": "2026-12-02"
       }
     },
@@ -161,6 +179,7 @@
       "folder": "posts/2026-11-29-mondial-petite-taille",
       "media_id": "18035444564682176",
       "permalink": "https://www.instagram.com/p/DgU34S9iNC6/",
+      "duration_s": null,
       "hook": "المغرب كيلعب الليلة فينال كاس العالم لقصار القامة",
       "sources": [
         "برلمان.كوم",
@@ -176,6 +195,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": null,
+        "avg_watch_s": null,
         "checked": "2026-12-02"
       }
     },
@@ -188,6 +209,7 @@
       "folder": "posts/2026-11-30-u17-maroc-chili",
       "media_id": "18132414206491546",
       "permalink": "https://www.instagram.com/reel/DgW1aifB1k1/",
+      "duration_s": 13.6,
       "hook": "واش أشبال الأطلس غادي يدوزو الشيلي اليوم؟",
       "sources": [
         "لوماتان",
@@ -202,6 +224,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": 1.0,
+        "avg_watch_s": 8.6,
         "checked": "2026-12-02"
       }
     },
@@ -215,6 +239,7 @@
       "media_id": "18037747961854482",
       "permalink": "https://www.instagram.com/reel/DgYOly4MtOr/",
       "voice": "puck",
+      "duration_s": 22.2,
       "hook": "الغازوال وليصانص غادي يرخاصو ابتداء من الثلاثاء فاتح دجنبر",
       "sources": [
         "لوماتان",
@@ -227,6 +252,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": 0.397,
+        "avg_watch_s": 9.3,
         "checked": "2026-12-02"
       },
       "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
@@ -245,6 +272,7 @@
       "media_id": "18114143471087804",
       "permalink": "https://www.instagram.com/reel/DgZnAchKfZv/",
       "voice": "zephyr",
+      "duration_s": 32.9,
       "hook": "الأشبال قلبو الطاولة على الشيلي وربحوه بربعة لواحد",
       "sources": [
         "لو360",
@@ -259,6 +287,8 @@
         "shares": 0,
         "likes": 2,
         "comments": 0,
+        "skip_rate": 0.586,
+        "avg_watch_s": 21.4,
         "checked": "2026-12-02"
       },
       "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)",
@@ -278,6 +308,7 @@
       "media_id": "18193343920406729",
       "permalink": "https://www.instagram.com/reel/DgcL0jkROLr/",
       "voice": "fenrir",
+      "duration_s": 37.7,
       "hook": "شكون غادي يكون أحسن لاعب ف إفريقيا؟ الجواب الليلة ف لاغوس",
       "hook_source": "questions",
       "sources": [
@@ -295,6 +326,8 @@
         "shares": 0,
         "likes": 0,
         "comments": 0,
+        "skip_rate": 0.592,
+        "avg_watch_s": 7.7,
         "checked": "2026-12-02"
       },
       "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
@@ -396,6 +429,7 @@
     "Rendu : dans une phrase arabe, « 6-0 » ou « 90+9 » s'affichent inversés (bidi) ; écrire les scores en mots (« بـ6 لصفر ») et la minute en un seul nombre (« الدقيقة 99 »).",
     "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne.",
     "Rendu : un groupe de sous-titres de 5 mots (environ 28 lettres) passe sur 2 lignes et touche le @handle ; le dernier mot seul d'une scène est collé au groupe d'avant, donc garder la fin de chaque « say » en groupes de 4 mots de moins de 25 lettres.",
-    "Voix : Fenrir parle à environ 2,2 mots/s (81 mots = 37 s de voix, reel de 41 s, voix refaite) ; avec Fenrir, viser 70 à 78 mots pour rester sous 40 s."
+    "Voix : Fenrir parle à environ 2,2 mots/s (81 mots = 37 s de voix, reel de 41 s, voix refaite) ; avec Fenrir, viser 70 à 78 mots pour rester sous 40 s.",
+    "Rétention (chiffres Instagram du 02/12) : reels avec voix, 40 à 59 % des vues parties dans les 3 premières secondes ; reels muets, 77 à 100 %. Meilleure part regardée : U17 Maroc-Brésil (21,4 s sur 32,9, line-art). Accroche « fait utile direct » (carburants, 40 %) meilleure qu'une question dont la réponse n'est pas dans le reel (CAF Awards, 59 %, 7,7 s sur 37,7). La 1re image des reels était vide jusqu'au 02/12 (corrigé dans reel2.py)."
   ]
 }

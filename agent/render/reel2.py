@@ -57,6 +57,8 @@ import lineart
 
 W, H, FPS = 1080, 1920, 30
 LEAD = 0.35            # animation before the voice starts (s)
+HOOK_PRE = 3.0         # scene 1 (the hook) is already whole on the first frame: title, drawings, icons, image
+                       # (Mohammed, 02/12/2026: no empty screen in the first 3 seconds)
 FOCUS = (540, 1000)    # where the camera target lands on screen
 ASSETS = pathlib.Path(__file__).resolve().parent / "assets"
 CFG = load_config()
@@ -499,7 +501,8 @@ def build(spec, timing, photos=None):
         end = sh(segs[i]["end"]) if i + 1 < len(scenes) else outro_start
         starts.append(max(0.0, start))
         if i in photos:
-            shots.append({"id": f"ph{i}", "start": max(0.0, start), "end": end, "dir": i % 2})
+            shots.append({"id": f"ph{i}", "start": -HOOK_PRE if i == 0 else max(0.0, start), "end": end,
+                          "dir": i % 2})
         if view:
             c = camera_for(view)
             frm = prev if prev else {"cx": c["cx"], "cy": c["cy"], "s": c["s"] * 0.22}
@@ -523,7 +526,7 @@ def build(spec, timing, photos=None):
                 pins.append({"id": f"pin{i}_{k}", "x": p["x"], "y": p["y"], "name": p["name"],
                              "start": start + 0.7 + 0.25 * k + (1.0 if view.get("view") == "route" and pid is view.get("to") else 0),
                              "end": end})
-        card_start = (0.15 if i == 0 else sh(segs[i]["start"]) - 0.05)
+        card_start = (-HOOK_PRE if i == 0 else sh(segs[i]["start"]) - 0.05)
         card_end = (sh(segs[i + 1]["start"]) - 0.05) if i + 1 < len(scenes) else sh(segs[i]["end"]) + 0.35
         if sc.get("title") or sc.get("stat"):
             st = None
@@ -567,7 +570,7 @@ def build(spec, timing, photos=None):
                                 "end": sh(w["end"])} for k, w in enumerate(ch["words"])]})
     return {"cams": cams, "pins": pins, "arcs": arcs, "cards": cards, "icons": icons, "subs": subs,
             "shots": shots, "art": art, "style": style,
-            "ground": {"start": 0.1, "end": round(outro_start, 3)} if style == "lineart" else None,
+            "ground": {"start": -HOOK_PRE, "end": round(outro_start, 3)} if style == "lineart" else None,
             "outro": {"start": round(outro_start, 3), "handle": CFG["handle"]},
             "total": round(total, 3), "starts": starts, "needed": needed}
 
