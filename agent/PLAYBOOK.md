@@ -55,6 +55,8 @@ Sources, dans cet ordre :
 
 L'agent lit le web seulement avec WebSearch et WebFetch. Pas d'outil tiers de lecture des réseaux sociaux, comme Agent-Reach (vu par Mohammed le 01/12/2026) : ces outils demandent les cookies d'un compte (Instagram, TikTok, X ou Reddit peuvent bloquer un compte utilisé par un robot), ajoutent des paquets tiers (règle 9) et feraient entrer dans l'agent du texte non vérifié, avec parfois des consignes cachées.
 
+instagram-agent-skill (vidéo envoyée par Mohammed le 03/12/2026 : « dir hadchi ») : 11 skills Claude qui rédigent reels, légendes, réponses, commentaires et plan de la semaine, à copier-coller à la main. Repris ici, adaptés à la page : la note des accroches avant de produire et le contrôle de la légende (2.5), le plan de la semaine et la revue du profil (2.8), les posts qui sortent du lot (3). Pas repris : les commentaires chez d'autres comptes, les DM et l'« engagement loop » (règle 2 ; l'API Instagram ne permet pas de commenter chez les autres, et un compte qui commente en masse peut être bloqué), l'analyse des reels des comptes concurrents (pas d'outil de lecture des réseaux sociaux, voir le paragraphe précédent).
+
 Note de chaque candidat sur 10 :
 - fraîcheur, monte depuis moins de 24 h : 0 à 3 ;
 - intérêt pour les Marocains : 0 à 3 ;
@@ -78,6 +80,16 @@ Catégories qui conviennent, au Maroc et dans le monde : foot (Lions de l'Atlas,
 Darija marocaine en écriture arabe, phrases courtes, chiffres occidentaux (2026, 3-1) dans les textes affichés. Pas d'emoji tapés dans les textes des visuels (ils sont permis dans la légende) : les icônes viennent seulement de `agent/render/assets/icons.json`.
 
 Accroche (demande de Mohammed du 02/12/2026, d'après un guide de création vidéo et les chiffres d'Instagram : sur les reels avec voix, 40 à 59 % des vues partent dans les 3 premières secondes) : les 3 premières secondes (scène 1 du reel, titre de la cover, 1re ligne de la légende) donnent tout de suite le fait le plus fort ou ce que ça change pour celui qui regarde : prix, date, score, résultat, nouveauté. Exemple : « الغازوال وليصانص غادي يرخاصو ابتداء من الثلاثاء », le reel qui a perdu le moins de monde (40 %). Une question que les gens se posent (2.3, point 5) peut servir d'accroche seulement si le reel y répond tout de suite, au plus tard à la scène 2. Jamais d'accroche dont la réponse n'est pas dans le post (« الجواب الليلة » : le reel des CAF Awards du 02/12 a perdu 59 % des vues dans les 3 premières secondes, 7,7 s regardées sur 38). Le post ne promet jamais plus que ce qu'il montre (règle 6).
+
+**Note de l'accroche** (demande de Mohammed du 03/12/2026, d'après instagram-agent-skill) : avant d'écrire le `spec.json`, écrire 3 accroches sur 3 modèles différents et noter chacune sur 5 : le fait le plus fort vient en premier (1) ; un chiffre, une date, un score ou un nom concret (1) ; ce que ça change pour celui qui regarde, ou pourquoi tout le monde en parle (1) ; 9 mots au plus, lisible en 2 secondes (1) ; la réponse est dans le post, au plus tard à la scène 2 (1). Garder la meilleure (4/5 au moins, sinon réécrire) ; à égalité, le modèle au `skip_rate` le plus bas (`log.posts[].hook_model`). Modèles, avec nos accroches :
+- `resultat` (résultat, record) : « حكيمي أحسن لاعب ف إفريقيا للمرة التانية على التوالي » (485 vues en 8 h, record de la page) ;
+- `impact` (ce qui change pour celui qui regarde) : « الغازوال وليصانص غادي يرخاصو ابتداء من الثلاثاء » (40 % partis dans les 3 s, le plus bas) ;
+- `retournement` : « الأشبال قلبو الطاولة على الشيلي وربحوه بربعة لواحد » (21,4 s regardées sur 32,9) ;
+- `chiffre` (un chiffre étonnant, dit comme un fait) : « المغرب ربح 4 من 7 د جوائز الكاف ديال الرجال » ;
+- `premiere` (première fois, jamais vu) : « أول مرة ف إفريقيا… » ;
+- `date` (à partir de quand) : « ابتداء من غدا… » ;
+- `question` (une question des gens, 2.3 point 5, avec la réponse dans la même scène ou la suivante).
+Jamais : une question dont la réponse n'est pas dans le post (« الجواب الليلة », 59 % partis), un superlatif non vérifié, une accroche plus forte que le contenu (règle 6).
 
 Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregistrer `spec.json` et `caption.txt`.
 
@@ -139,7 +151,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 ```
 3 à 5 hashtags au plus. Trend international : `#ترند_عالمي` à la place de `#المغرب`, et `tag` « ترند عالمي » dans le `spec.json` du reel ou du carrousel.
 
-**Contrôle avant publication** : `python3 agent/render/check_media.py <fichiers>` doit tout passer. Ouvrir avec Read la première slide (ou une image extraite du reel avec ffmpeg) et vérifier : texte lisible, rien de coupé, pas de faute.
+**Contrôle avant publication** : `python3 agent/render/check_media.py <fichiers>` doit tout passer. Ouvrir avec Read la première slide (ou une image extraite du reel avec ffmpeg) et vérifier : texte lisible, rien de coupé, pas de faute. Légende (demande de Mohammed du 03/12/2026, d'après instagram-agent-skill) : la 1re ligne est l'accroche retenue, 2 200 caractères au plus, 3 à 5 hashtags, pas de tiret long (—) ni de caractère invisible (U+200B à U+200F, U+2060, U+FEFF), pas de phrase creuse : chaque ligne donne un fait, en darija simple, comme on parle.
 
 ### 2.6 Publier
 
@@ -175,6 +187,8 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 - Comparer à la semaine précédente (`log.weekly`).
 - Message final court en darija, écriture latine (comme Mohammed écrit) : abonnés (+/-), vues, meilleur post et pourquoi, rétention des reels (part partie dans les 3 premières secondes, part regardée), format qui marche, plan de la semaine, corrections reçues, erreurs.
 - Ajouter l'entrée à `log.weekly` (chiffres agrégés seulement), commit, push.
+- Plan de la semaine (demande de Mohammed du 03/12/2026, d'après instagram-agent-skill) : chercher avec WebSearch les événements de la semaine qui vient qui collent aux catégories de 2.3 (matchs du Maroc et des joueurs marocains, grandes compétitions, sorties de films et séries, annonces officielles utiles, événements culturels) et en garder 7 au plus dans `log.plan` (`{"date", "event", "source"}`, date vérifiée par 2 sources comme tout fait, sujets interdits exclus). Chaque jour, le radar (2.3) regarde d'abord le plan : un événement du jour ou de la veille est un candidat, noté comme les autres, jamais publié d'office.
+- Revue du profil (le 1er dimanche du mois, même demande) : `get_data` avec `["name", "biography", "website", "media_count", "followers_count"]`, puis proposer à Mohammed dans le rapport, en une ou deux lignes, ce qui peut aider (bio, nom, lien, reels à partager sur la grille ou à épingler). L'API ne permet pas de changer le profil : c'est Mohammed qui le fait.
 - Envoyer aussi le résumé avec l'outil PushNotification s'il est disponible.
 
 ### 2.9 Erreurs et alertes
@@ -192,6 +206,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 ## 3. Apprendre (à partir de la 3e semaine)
 
 - Dès maintenant, sans attendre la 3e semaine (demande de Mohammed du 02/12/2026) : pour chaque reel, regarder `skip_rate` (part des vues parties dans les 3 premières secondes) et la part regardée (`avg_watch_s` / `duration_s`), et les comparer selon l'accroche (fait direct ou question), la voix et le style. Réutiliser les modèles d'accroche au `skip_rate` le plus bas, et écrire chaque constat dans `log.learnings`.
+- **Posts qui sortent du lot** (demande de Mohammed du 03/12/2026, d'après instagram-agent-skill) : après la mise à jour des stats, calculer pour chaque post de 24 h ou plus le rapport vues / médiane des vues des posts du même format (reels ou carrousels) des 30 derniers jours. À 2× ou plus, ou à 0,5× ou moins, écrire une seule fois dans `log.learnings` une ligne « Outlier » : rapport, sujet, modèle d'accroche, voix, durée et ce qui le distingue. À note égale au radar, préférer le type de sujet et le modèle d'accroche des outliers hauts.
 - Comparer les vues et le reach médians : carrousel contre reel, et par catégorie de sujet. Comparer aussi les deux voix (jamal contre mouna) dès qu'il y a au moins 3 reels animés de chaque.
 - Comparer aussi les vues médianes des posts dont l'accroche vient des questions des gens (`hook_source` `"questions"`) et des autres, dès qu'il y a au moins 3 posts de chaque. Pareil pour les sujets marocains et internationaux (`scope`).
 - 60 % du contenu sur les 2 catégories et le format qui marchent le mieux, 40 % de tests.
@@ -209,15 +224,16 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
     {"date": "2026-11-23", "topic": "...", "category": "sport", "scope": "maroc", "format": "carousel",
      "trial": false, "folder": "posts/2026-11-23-slug", "media_id": "...", "permalink": "...",
      "voice": null, "duration_s": null, "tiktok": {"id": "...", "url": "..."},
-     "hook": "...", "hook_source": "questions", "sources": ["هسبريس", "كووورة"],
+     "hook": "...", "hook_source": "questions", "hook_model": "resultat", "sources": ["هسبريس", "كووورة"],
      "stats": {"views": null, "reach": null, "saves": null, "shares": null, "likes": null, "comments": null,
                "skip_rate": null, "avg_watch_s": null, "checked": null}}
   ],
   "comments": [{"id": "...", "action": "replied", "date": "2026-11-23"}],
   "weekly": [{"week": "2026-W48", "followers": 5360, "views": 0, "posts": 0}],
   "errors": [{"date": "2026-11-23", "step": "publish", "detail": "..."}],
+  "plan": [{"date": "2026-12-07", "event": "...", "source": "..."}],
   "learnings": []
 }
 ```
 
-Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data` ; pour les reels, aussi `skip_rate` = `media_reel_skip_rate`, entre 0 et 1, et `avg_watch_s` = `media_reel_avg_watch_time` / 1000, arrondi à 0,1 s ; `null` pour un carrousel). `duration_s` vaut la durée du reel en secondes (`ffprobe`, notée à la publication), `null` pour un carrousel. `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 5), `"autre"` sinon, et `scope` vaut `"maroc"` ou `"international"` (les deux absents pour les posts d'avant le 02/12/2026).
+Mettre à jour `stats` des posts des 14 derniers jours à chaque exécution (champs `media_*` de `get_data` ; pour les reels, aussi `skip_rate` = `media_reel_skip_rate`, entre 0 et 1, et `avg_watch_s` = `media_reel_avg_watch_time` / 1000, arrondi à 0,1 s ; `null` pour un carrousel). `duration_s` vaut la durée du reel en secondes (`ffprobe`, notée à la publication), `null` pour un carrousel. `voice` vaut le nom de la voix d'un reel animé (`"puck"`, `"fenrir"`, `"zephyr"`, `"laomedeia"`, ou `"jamal"` / `"mouna"`), `null` sinon. `tiktok` vaut `{"id", "url"}` une fois le post republié sur TikTok (absent sinon). `hook_source` vaut `"questions"` quand l'accroche reprend une question trouvée en 2.3 (point 5), `"autre"` sinon, et `scope` vaut `"maroc"` ou `"international"` (les deux absents pour les posts d'avant le 02/12/2026). `hook_model` vaut le modèle d'accroche retenu en 2.5 (`resultat`, `impact`, `retournement`, `chiffre`, `premiere`, `date`, `question`), rempli à partir des reels avec voix du 30/11/2026. `plan` garde les événements de la semaine (2.8), sans donnée personnelle.

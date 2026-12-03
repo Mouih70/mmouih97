@@ -260,7 +260,8 @@
       "tiktok": {
         "id": "7714066103714057493",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7714066103714057493"
-      }
+      },
+      "hook_model": "impact"
     },
     {
       "date": "2026-12-01",
@@ -295,7 +296,8 @@
       "tiktok": {
         "id": "7714260174243892501",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7714260174243892501"
-      }
+      },
+      "hook_model": "retournement"
     },
     {
       "date": "2026-12-02",
@@ -311,6 +313,7 @@
       "duration_s": 37.7,
       "hook": "شكون غادي يكون أحسن لاعب ف إفريقيا؟ الجواب الليلة ف لاغوس",
       "hook_source": "questions",
+      "hook_model": "question",
       "sources": [
         "الكاف (الموقع الرسمي)",
         "هسبريس",
@@ -350,6 +353,7 @@
       "duration_s": 34.7,
       "hook": "حكيمي أحسن لاعب ف إفريقيا للمرة التانية على التوالي",
       "hook_source": "autre",
+      "hook_model": "resultat",
       "sources": [
         "الكاف (الموقع الرسمي)",
         "بي إن سبورتس",
@@ -472,6 +476,7 @@
       "detail": "Id TikTok noté le matin (7715002253211518982, statut AWAITING_CONFIRMATION) différent de l'id final de la vidéo publiée (7715002446891846933, publicUrl de Metricool) ; lien corrigé dans le journal à l'exécution du soir et lien juste envoyé à Mohammed"
     }
   ],
+  "plan": [],
   "learnings": [
     "Rendu : dans une phrase arabe, « 6-0 » ou « 90+9 » s'affichent inversés (bidi) ; écrire les scores en mots (« بـ6 لصفر ») et la minute en un seul nombre (« الدقيقة 99 »).",
     "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne.",
@@ -480,6 +485,11 @@
     "Rétention (chiffres Instagram du 02/12) : reels avec voix, 40 à 59 % des vues parties dans les 3 premières secondes ; reels muets, 77 à 100 %. Meilleure part regardée : U17 Maroc-Brésil (21,4 s sur 32,9, line-art). Accroche « fait utile direct » (carburants, 40 %) meilleure qu'une question dont la réponse n'est pas dans le reel (CAF Awards, 59 %, 7,7 s sur 37,7). La 1re image des reels était vide jusqu'au 02/12 (corrigé dans reel2.py).",
     "Rendu : un groupe de sous-titres de 4 mots et 24 lettres (« والمنتخب المغربي أحسن منتخب ») passe encore sur 2 lignes et touche le @handle (22 lettres tiennent sur une ligne) ; simuler subtitle_chunks de reel2.py avant voice.py send et rester à 22 lettres au plus par groupe.",
     "Rétention (chiffres du 03/12 au soir, 8 h après la publication, provisoires) : reel CAF Awards Hakimi (accroche fait direct, voix laomedeia, line-art, 34,7 s) : 485 vues, 413 comptes touchés et 8 likes, record de la page, mais 67 % des vues parties dans les 3 premières secondes et 8,1 s regardées ; le sujet (un joueur star, résultat de la veille) a amené les vues, l'accroche n'a pas retenu mieux que les autres (carburants 40 %, U17 Maroc-Brésil 59 %, CAF Awards 59 %).",
-    "TikTok : l'id renvoyé par Metricool pendant AWAITING_CONFIRMATION (« Published:... ») peut différer de l'id final de la vidéo ; noter tiktok et envoyer le lien seulement avec le publicUrl d'un statut PUBLISHED (constaté le 03/12)."
+    "TikTok : l'id renvoyé par Metricool pendant AWAITING_CONFIRMATION (« Published:... ») peut différer de l'id final de la vidéo ; noter tiktok et envoyer le lien seulement avec le publicUrl d'un statut PUBLISHED (constaté le 03/12).",
+    "Outlier haut (03/12) : reel carburants (30/11), 173 vues = 2,9× la médiane des reels (59) : modèle impact (prix qui baissent dès le lendemain), voix puck, 22,2 s, tendance n°1 de Google Trends Maroc ce jour-là.",
+    "Outlier haut (03/12) : reel U17 Maroc-Brésil (01/12), 130 vues = 2,2× la médiane des reels : modèle retournement (résultat de la veille), voix zephyr, line-art, 32,9 s, meilleure part regardée (21,4 s).",
+    "Outliers bas (03/12) : reels muets Essaouira (8 vues), FIFM (5) et U17 Maroc-Chili (7), environ 0,1× la médiane des reels : accroche question, sans voix ; carrousel U17 Maroc-Espagne (5 vues, 0,45× la médiane des carrousels, 11) : aperçu avant match.",
+    "Résultat le lendemain > aperçu la veille (à confirmer) : U17 Chili 7 vues (aperçu, reel muet) puis 130 (résultat, voix) ; CAF Awards 59 (aperçu) puis 485 en 8 h (résultat).",
+    "Profil (03/12) : media_count = 4, seuls les 4 carrousels sont sur la grille ; les 8 reels (tous en Trial Reel, SS_PERFORMANCE) n'y sont pas et aucun n'a été partagé aux abonnés : un visiteur qui vient d'un reel trouve une grille presque vide. Signalé à Mohammed (partager les meilleurs reels avec les abonnés depuis l'app, ou publier sans essai : sa décision)."
   ]
 }
