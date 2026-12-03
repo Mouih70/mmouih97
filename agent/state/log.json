@@ -22,7 +22,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -50,7 +50,7 @@
         "comments": 0,
         "skip_rate": 0.773,
         "avg_watch_s": 3.5,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -78,7 +78,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -106,7 +106,7 @@
         "comments": 0,
         "skip_rate": 0.857,
         "avg_watch_s": 5.7,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -136,7 +136,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -167,7 +167,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 0.6,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -197,7 +197,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -226,7 +226,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 8.6,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       }
     },
     {
@@ -254,7 +254,7 @@
         "comments": 0,
         "skip_rate": 0.397,
         "avg_watch_s": 9.3,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
       "tiktok": {
@@ -289,7 +289,7 @@
         "comments": 0,
         "skip_rate": 0.586,
         "avg_watch_s": 21.4,
-        "checked": "2026-12-02"
+        "checked": "2026-12-03"
       },
       "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)",
       "tiktok": {
@@ -320,15 +320,15 @@
         "NotJustOk"
       ],
       "stats": {
-        "views": 55,
-        "reach": 50,
+        "views": 59,
+        "reach": 55,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "skip_rate": 0.592,
-        "avg_watch_s": 7.7,
-        "checked": "2026-12-02"
+        "skip_rate": 0.585,
+        "avg_watch_s": 7.8,
+        "checked": "2026-12-03"
       },
       "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
       "tiktok": {
@@ -423,6 +423,11 @@
       "date": "2026-12-02",
       "step": "radar",
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (site officiel de la CAF, Hespress, Radio Mars, Youm7, Pulse Ghana, NotJustOk, Foot-Africa, Al Jazeera)"
+    },
+    {
+      "date": "2026-12-03",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (site officiel de la CAF, beIN Sports, Africa Top Sports, WithinNigeria)"
     }
   ],
   "learnings": [
@@ -430,6 +435,7 @@
     "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne.",
     "Rendu : un groupe de sous-titres de 5 mots (environ 28 lettres) passe sur 2 lignes et touche le @handle ; le dernier mot seul d'une scène est collé au groupe d'avant, donc garder la fin de chaque « say » en groupes de 4 mots de moins de 25 lettres.",
     "Voix : Fenrir parle à environ 2,2 mots/s (81 mots = 37 s de voix, reel de 41 s, voix refaite) ; avec Fenrir, viser 70 à 78 mots pour rester sous 40 s.",
-    "Rétention (chiffres Instagram du 02/12) : reels avec voix, 40 à 59 % des vues parties dans les 3 premières secondes ; reels muets, 77 à 100 %. Meilleure part regardée : U17 Maroc-Brésil (21,4 s sur 32,9, line-art). Accroche « fait utile direct » (carburants, 40 %) meilleure qu'une question dont la réponse n'est pas dans le reel (CAF Awards, 59 %, 7,7 s sur 37,7). La 1re image des reels était vide jusqu'au 02/12 (corrigé dans reel2.py)."
+    "Rétention (chiffres Instagram du 02/12) : reels avec voix, 40 à 59 % des vues parties dans les 3 premières secondes ; reels muets, 77 à 100 %. Meilleure part regardée : U17 Maroc-Brésil (21,4 s sur 32,9, line-art). Accroche « fait utile direct » (carburants, 40 %) meilleure qu'une question dont la réponse n'est pas dans le reel (CAF Awards, 59 %, 7,7 s sur 37,7). La 1re image des reels était vide jusqu'au 02/12 (corrigé dans reel2.py).",
+    "Rendu : un groupe de sous-titres de 4 mots et 24 lettres (« والمنتخب المغربي أحسن منتخب ») passe encore sur 2 lignes et touche le @handle (22 lettres tiennent sur une ligne) ; simuler subtitle_chunks de reel2.py avant voice.py send et rester à 22 lettres au plus par groupe."
   ]
 }
