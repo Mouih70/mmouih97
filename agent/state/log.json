@@ -357,20 +357,20 @@
         "WithinNigeria"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 485,
+        "reach": 413,
+        "saves": 0,
+        "shares": 0,
+        "likes": 8,
+        "comments": 0,
+        "skip_rate": 0.667,
+        "avg_watch_s": 8.1,
+        "checked": "2026-12-03"
       },
-      "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC",
+      "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC ; le soir, Metricool (getScheduledPosts) donne PUBLISHED avec l'id final 7715002446891846933 : l'id noté le matin n'était pas celui de la vidéo publiée, id et lien corrigés",
       "tiktok": {
-        "id": "7715002253211518982",
-        "url": "https://www.tiktok.com/@mohammed1983mm/video/7715002253211518982"
+        "id": "7715002446891846933",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7715002446891846933"
       }
     }
   ],
@@ -465,6 +465,11 @@
       "date": "2026-12-03",
       "step": "radar",
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (site officiel de la CAF, beIN Sports, Africa Top Sports, WithinNigeria)"
+    },
+    {
+      "date": "2026-12-03",
+      "step": "tiktok",
+      "detail": "Id TikTok noté le matin (7715002253211518982, statut AWAITING_CONFIRMATION) différent de l'id final de la vidéo publiée (7715002446891846933, publicUrl de Metricool) ; lien corrigé dans le journal à l'exécution du soir et lien juste envoyé à Mohammed"
     }
   ],
   "learnings": [
@@ -473,6 +478,8 @@
     "Rendu : un groupe de sous-titres de 5 mots (environ 28 lettres) passe sur 2 lignes et touche le @handle ; le dernier mot seul d'une scène est collé au groupe d'avant, donc garder la fin de chaque « say » en groupes de 4 mots de moins de 25 lettres.",
     "Voix : Fenrir parle à environ 2,2 mots/s (81 mots = 37 s de voix, reel de 41 s, voix refaite) ; avec Fenrir, viser 70 à 78 mots pour rester sous 40 s.",
     "Rétention (chiffres Instagram du 02/12) : reels avec voix, 40 à 59 % des vues parties dans les 3 premières secondes ; reels muets, 77 à 100 %. Meilleure part regardée : U17 Maroc-Brésil (21,4 s sur 32,9, line-art). Accroche « fait utile direct » (carburants, 40 %) meilleure qu'une question dont la réponse n'est pas dans le reel (CAF Awards, 59 %, 7,7 s sur 37,7). La 1re image des reels était vide jusqu'au 02/12 (corrigé dans reel2.py).",
-    "Rendu : un groupe de sous-titres de 4 mots et 24 lettres (« والمنتخب المغربي أحسن منتخب ») passe encore sur 2 lignes et touche le @handle (22 lettres tiennent sur une ligne) ; simuler subtitle_chunks de reel2.py avant voice.py send et rester à 22 lettres au plus par groupe."
+    "Rendu : un groupe de sous-titres de 4 mots et 24 lettres (« والمنتخب المغربي أحسن منتخب ») passe encore sur 2 lignes et touche le @handle (22 lettres tiennent sur une ligne) ; simuler subtitle_chunks de reel2.py avant voice.py send et rester à 22 lettres au plus par groupe.",
+    "Rétention (chiffres du 03/12 au soir, 8 h après la publication, provisoires) : reel CAF Awards Hakimi (accroche fait direct, voix laomedeia, line-art, 34,7 s) : 485 vues, 413 comptes touchés et 8 likes, record de la page, mais 67 % des vues parties dans les 3 premières secondes et 8,1 s regardées ; le sujet (un joueur star, résultat de la veille) a amené les vues, l'accroche n'a pas retenu mieux que les autres (carburants 40 %, U17 Maroc-Brésil 59 %, CAF Awards 59 %).",
+    "TikTok : l'id renvoyé par Metricool pendant AWAITING_CONFIRMATION (« Published:... ») peut différer de l'id final de la vidéo ; noter tiktok et envoyer le lien seulement avec le publicUrl d'un statut PUBLISHED (constaté le 03/12)."
   ]
 }
