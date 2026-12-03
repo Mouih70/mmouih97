@@ -367,7 +367,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
+      "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC",
+      "tiktok": {
+        "id": "7715002253211518982",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7715002253211518982"
+      }
     }
   ],
   "comments": [],
