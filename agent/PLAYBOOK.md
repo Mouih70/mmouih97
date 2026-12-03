@@ -159,7 +159,7 @@ Dossier de sortie : `posts/AAAA-MM-JJ-<slug>/` (slug court en ASCII). Y enregist
 2. `python3 agent/render/urls.py <fichiers>` donne les URLs publiques figées sur le commit.
 3. Windsor `execute_action`, connecteur `instagram`, compte `instagram_account_id` :
    - carrousel : `create_carousel_post` avec `{"image_urls": [...], "caption": "..."}` ;
-   - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "thumb_offset": 1600, "trial_params": {"graduation_strategy": "SS_PERFORMANCE"}}` (Trial Reel : montré d'abord aux non-abonnés, partagé aux abonnés s'il marche ; la couverture est l'image à 1,6 s, avec la carte-titre).
+   - reel : `create_video_post` avec `{"video_url": "...", "caption": "...", "share_to_feed": true, "thumb_offset": 1600, "is_ai_generated": true}` (la couverture est l'image à 1,6 s, avec la carte-titre ; `is_ai_generated` pour la voix Gemini, comme `isAigc` sur TikTok). Reel normal, jamais de `trial_params` (demande de Mohammed du 03/12/2026) : il va sur la grille du profil et chez les abonnés. Les Trial Reels publiés jusqu'au 03/12 ne montaient pas sur la grille : le profil n'affichait que les 4 carrousels.
 4. Erreur liée à l'URL ou au fichier : réessayer une fois avec `fallback_url`. Nouvelle erreur : pas de publication aujourd'hui, noter l'erreur et alerter (2.9).
 5. Ajouter le post à `log.posts` (media_id et permalink renvoyés, `duration_s` pour un reel), commit, push.
 6. **TikTok**, juste après un post Instagram réussi, avec Metricool `createScheduledPost` :
