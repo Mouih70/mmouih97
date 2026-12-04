@@ -361,13 +361,13 @@
         "WithinNigeria"
       ],
       "stats": {
-        "views": 489,
-        "reach": 418,
+        "views": 490,
+        "reach": 419,
         "saves": 0,
         "shares": 0,
         "likes": 8,
         "comments": 0,
-        "skip_rate": 0.666,
+        "skip_rate": 0.664,
         "avg_watch_s": 8.0,
         "checked": "2026-12-04"
       },
@@ -400,15 +400,15 @@
         "مباشر"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 88,
+        "reach": 66,
+        "saves": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "skip_rate": 0.553,
+        "avg_watch_s": 6.7,
+        "checked": "2026-12-04"
       },
       "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:13 UTC avec l'id final (l'id « Published:... » vu pendant AWAITING_CONFIRMATION était différent, comme le 03/12)",
       "tiktok": {
@@ -537,6 +537,7 @@
     "Profil (03/12) : media_count = 4, seuls les 4 carrousels sont sur la grille ; les 8 reels (tous en Trial Reel, SS_PERFORMANCE) n'y sont pas et aucun n'a été partagé aux abonnés : un visiteur qui vient d'un reel trouve une grille presque vide. Décision de Mohammed le 03/12 : reels normaux, sans essai, à partir du 04/12 (playbook 2.6) ; les anciens reels d'essai, c'est lui qui peut les partager avec les abonnés depuis l'app.",
     "Radar (04/12) : la page Google Trends Maroc lue par WebFetch peut être une copie périmée (le 04/12, elle montrait le Clásico et la présidentielle brésilienne du 25/10) ; toujours recouper la date d'un trend avec la presse avant de le noter.",
     "Rendu : un titre de 5 mots qui finit par un nombre (« صفر لصفر حتى الدقيقة 74 ») renvoie le nombre seul à la ligne ; mettre le nombre dans une carte stat (« 74 », label « جا الهدف الأول ») et garder le titre sans chiffre.",
-    "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention."
+    "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention.",
+    "Rétention (04/12 au soir, 8 h après la publication, provisoire) : reel U17 éliminés par le Brésil (modèle resultat, voix puck, line-art, 28,1 s) : 88 vues, 55 % partis dans les 3 premières secondes, 6,7 s regardées (24 %) ; skip_rate des reels avec voix : carburants 40 % (impact, puck) < U17 éliminés 55 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : les 2 reels en voix puck ont les skip_rate les plus bas (à confirmer, 2 reels seulement, sujets différents)."
   ]
 }
