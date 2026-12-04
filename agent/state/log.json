@@ -22,7 +22,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -50,7 +50,7 @@
         "comments": 0,
         "skip_rate": 0.773,
         "avg_watch_s": 3.5,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -78,7 +78,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -106,7 +106,7 @@
         "comments": 0,
         "skip_rate": 0.857,
         "avg_watch_s": 5.7,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -136,7 +136,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -167,7 +167,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 0.6,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -197,7 +197,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -226,7 +226,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 8.6,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       }
     },
     {
@@ -254,7 +254,7 @@
         "comments": 0,
         "skip_rate": 0.397,
         "avg_watch_s": 9.3,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
       "tiktok": {
@@ -290,7 +290,7 @@
         "comments": 0,
         "skip_rate": 0.586,
         "avg_watch_s": 21.4,
-        "checked": "2026-12-03"
+        "checked": "2026-12-04"
       },
       "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)",
       "tiktok": {
@@ -323,15 +323,15 @@
         "NotJustOk"
       ],
       "stats": {
-        "views": 59,
-        "reach": 55,
+        "views": 60,
+        "reach": 56,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "skip_rate": 0.585,
-        "avg_watch_s": 7.8,
-        "checked": "2026-12-03"
+        "skip_rate": 0.593,
+        "avg_watch_s": 7.7,
+        "checked": "2026-12-04"
       },
       "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
       "tiktok": {
@@ -361,21 +361,56 @@
         "WithinNigeria"
       ],
       "stats": {
-        "views": 485,
-        "reach": 413,
+        "views": 489,
+        "reach": 418,
         "saves": 0,
         "shares": 0,
         "likes": 8,
         "comments": 0,
-        "skip_rate": 0.667,
-        "avg_watch_s": 8.1,
-        "checked": "2026-12-03"
+        "skip_rate": 0.666,
+        "avg_watch_s": 8.0,
+        "checked": "2026-12-04"
       },
       "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC ; le soir, Metricool (getScheduledPosts) donne PUBLISHED avec l'id final 7715002446891846933 : l'id noté le matin n'était pas celui de la vidéo publiée, id et lien corrigés",
       "tiktok": {
         "id": "7715002446891846933",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7715002446891846933"
       }
+    },
+    {
+      "date": "2026-12-04",
+      "topic": "Mondial U17 2026 (Qatar) : le Maroc éliminé par le Brésil 2-0 en huitièmes (jeudi 3/12, Doha), buts brésiliens à la 74e et à la 89e ; 2e élimination de suite par le Brésil (quarts 2025, 2-1) ; parcours 2026 : 2e du groupe H (4 points), 4-1 contre le Chili en seizièmes ; le Brésil jouera l'Italie en quarts",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-04-u17-elimination",
+      "media_id": "18134745160830787",
+      "permalink": "https://www.instagram.com/reel/DghViKetjLm/",
+      "voice": "puck",
+      "duration_s": 28.1,
+      "hook": "البرازيل خرجات الأشبال من كاس العالم بجوج لصفر",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "هسبريس",
+        "سياسي",
+        "مدار",
+        "مغربنا 24",
+        "مباشر"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
     }
   ],
   "comments": [],
@@ -474,6 +509,11 @@
       "date": "2026-12-03",
       "step": "tiktok",
       "detail": "Id TikTok noté le matin (7715002253211518982, statut AWAITING_CONFIRMATION) différent de l'id final de la vidéo publiée (7715002446891846933, publicUrl de Metricool) ; lien corrigé dans le journal à l'exécution du soir et lien juste envoyé à Mohammed"
+    },
+    {
+      "date": "2026-12-04",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; la page trends.google.com/trending?geo=MA a répondu mais avec des données périmées (Clásico et 2e tour de la présidentielle brésilienne du 25/10), écartées ; radar fait avec WebSearch et la presse (Hespress, Siyassi, Madar, Mobachir, Beloud)"
     }
   ],
   "plan": [],
@@ -490,6 +530,9 @@
     "Outlier haut (03/12) : reel U17 Maroc-Brésil (01/12), 130 vues = 2,2× la médiane des reels : modèle retournement (résultat de la veille), voix zephyr, line-art, 32,9 s, meilleure part regardée (21,4 s).",
     "Outliers bas (03/12) : reels muets Essaouira (8 vues), FIFM (5) et U17 Maroc-Chili (7), environ 0,1× la médiane des reels : accroche question, sans voix ; carrousel U17 Maroc-Espagne (5 vues, 0,45× la médiane des carrousels, 11) : aperçu avant match.",
     "Résultat le lendemain > aperçu la veille (à confirmer) : U17 Chili 7 vues (aperçu, reel muet) puis 130 (résultat, voix) ; CAF Awards 59 (aperçu) puis 485 en 8 h (résultat).",
-    "Profil (03/12) : media_count = 4, seuls les 4 carrousels sont sur la grille ; les 8 reels (tous en Trial Reel, SS_PERFORMANCE) n'y sont pas et aucun n'a été partagé aux abonnés : un visiteur qui vient d'un reel trouve une grille presque vide. Décision de Mohammed le 03/12 : reels normaux, sans essai, à partir du 04/12 (playbook 2.6) ; les anciens reels d'essai, c'est lui qui peut les partager avec les abonnés depuis l'app."
+    "Profil (03/12) : media_count = 4, seuls les 4 carrousels sont sur la grille ; les 8 reels (tous en Trial Reel, SS_PERFORMANCE) n'y sont pas et aucun n'a été partagé aux abonnés : un visiteur qui vient d'un reel trouve une grille presque vide. Décision de Mohammed le 03/12 : reels normaux, sans essai, à partir du 04/12 (playbook 2.6) ; les anciens reels d'essai, c'est lui qui peut les partager avec les abonnés depuis l'app.",
+    "Radar (04/12) : la page Google Trends Maroc lue par WebFetch peut être une copie périmée (le 04/12, elle montrait le Clásico et la présidentielle brésilienne du 25/10) ; toujours recouper la date d'un trend avec la presse avant de le noter.",
+    "Rendu : un titre de 5 mots qui finit par un nombre (« صفر لصفر حتى الدقيقة 74 ») renvoie le nombre seul à la ligne ; mettre le nombre dans une carte stat (« 74 », label « جا الهدف الأول ») et garder le titre sans chiffre.",
+    "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention."
   ]
 }
