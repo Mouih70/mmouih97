@@ -410,7 +410,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
+      "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:13 UTC avec l'id final (l'id « Published:... » vu pendant AWAITING_CONFIRMATION était différent, comme le 03/12)",
+      "tiktok": {
+        "id": "7715373479784205620",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7715373479784205620"
+      }
     }
   ],
   "comments": [],
