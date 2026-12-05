@@ -22,7 +22,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -50,7 +50,7 @@
         "comments": 0,
         "skip_rate": 0.773,
         "avg_watch_s": 3.5,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -78,7 +78,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -106,7 +106,7 @@
         "comments": 0,
         "skip_rate": 0.857,
         "avg_watch_s": 5.7,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -136,7 +136,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -167,7 +167,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 0.6,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -197,7 +197,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -226,7 +226,7 @@
         "comments": 0,
         "skip_rate": 1.0,
         "avg_watch_s": 8.6,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       }
     },
     {
@@ -254,7 +254,7 @@
         "comments": 0,
         "skip_rate": 0.397,
         "avg_watch_s": 9.3,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
       "tiktok": {
@@ -290,7 +290,7 @@
         "comments": 0,
         "skip_rate": 0.586,
         "avg_watch_s": 21.4,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)",
       "tiktok": {
@@ -331,7 +331,7 @@
         "comments": 0,
         "skip_rate": 0.593,
         "avg_watch_s": 7.7,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
       "tiktok": {
@@ -361,15 +361,15 @@
         "WithinNigeria"
       ],
       "stats": {
-        "views": 490,
-        "reach": 419,
+        "views": 492,
+        "reach": 421,
         "saves": 0,
         "shares": 0,
         "likes": 8,
         "comments": 0,
-        "skip_rate": 0.664,
+        "skip_rate": 0.663,
         "avg_watch_s": 8.0,
-        "checked": "2026-12-04"
+        "checked": "2026-12-05"
       },
       "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC ; le soir, Metricool (getScheduledPosts) donne PUBLISHED avec l'id final 7715002446891846933 : l'id noté le matin n'était pas celui de la vidéo publiée, id et lien corrigés",
       "tiktok": {
@@ -400,21 +400,54 @@
         "مباشر"
       ],
       "stats": {
-        "views": 88,
-        "reach": 66,
+        "views": 97,
+        "reach": 73,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "skip_rate": 0.553,
-        "avg_watch_s": 6.7,
-        "checked": "2026-12-04"
+        "skip_rate": 0.542,
+        "avg_watch_s": 6.9,
+        "checked": "2026-12-05"
       },
       "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:13 UTC avec l'id final (l'id « Published:... » vu pendant AWAITING_CONFIRMATION était différent, comme le 03/12)",
       "tiktok": {
         "id": "7715373479784205620",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7715373479784205620"
       }
+    },
+    {
+      "date": "2026-12-05",
+      "topic": "Spotify Wrapped 2026 (sorti le mercredi 2/12) : au Maroc, ElGrandeToto artiste le plus écouté pour la 7e année de suite, devant Stormy, Shaw, Draganov et Inkonnu (puis Manal, LFERDA, Dizzy DROS, Najm et Drake, 10e et seul étranger du top 10) ; Stormy a les 3 premiers titres (KILOWAT, MOON, PER LA VITA) et 5 des 10 plus écoutés, album n°1 DESPERADO ; retour de Dizzy DROS avec AFLAM, 13 ans après son 1er album",
+      "category": "musique",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-05-spotify-wrapped-maroc",
+      "media_id": "17901859533476803",
+      "permalink": "https://www.instagram.com/reel/Dgj6QxrI5iw/",
+      "voice": "zephyr",
+      "duration_s": 34.7,
+      "hook": "طوطو الأول ف سبوتيفاي المغرب للعام السابع على التوالي",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "هسبريس",
+        "لو360",
+        "يابلادي"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 1 : Wrapped sorti le 02/12 au soir, encore repris par Hespress le 04/12 ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats à 6/10 : record d'Hamdallah en Saudi Pro League, visite FIFA du Mondial 2030 à Casablanca, 2e journée CAF des clubs marocains (aperçu), CAN de beach soccer ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat 5/5 (retenue), chiffre 4/5 (moins lisible), question 4/5 ; vérifié aussi par L'ODJ, Aujourd'hui le Maroc et la newsroom Spotify (date de sortie) ; 1er reel en accent pink ; 3 titres refaits après la prévisualisation (mot ou nombre seul à la ligne), avec des cartes stat ; voix Zephyr 30,6 s pour 74 mots ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
     }
   ],
   "comments": [],
@@ -518,6 +551,11 @@
       "date": "2026-12-04",
       "step": "radar",
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; la page trends.google.com/trending?geo=MA a répondu mais avec des données périmées (Clásico et 2e tour de la présidentielle brésilienne du 25/10), écartées ; radar fait avec WebSearch et la presse (Hespress, Siyassi, Madar, Mobachir, Beloud)"
+    },
+    {
+      "date": "2026-12-05",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (Hespress, Le360, Yabiladi, L'ODJ, site de la CAF, newsroom Spotify)"
     }
   ],
   "plan": [],
@@ -538,6 +576,7 @@
     "Radar (04/12) : la page Google Trends Maroc lue par WebFetch peut être une copie périmée (le 04/12, elle montrait le Clásico et la présidentielle brésilienne du 25/10) ; toujours recouper la date d'un trend avec la presse avant de le noter.",
     "Rendu : un titre de 5 mots qui finit par un nombre (« صفر لصفر حتى الدقيقة 74 ») renvoie le nombre seul à la ligne ; mettre le nombre dans une carte stat (« 74 », label « جا الهدف الأول ») et garder le titre sans chiffre.",
     "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention.",
-    "Rétention (04/12 au soir, 8 h après la publication, provisoire) : reel U17 éliminés par le Brésil (modèle resultat, voix puck, line-art, 28,1 s) : 88 vues, 55 % partis dans les 3 premières secondes, 6,7 s regardées (24 %) ; skip_rate des reels avec voix : carburants 40 % (impact, puck) < U17 éliminés 55 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : les 2 reels en voix puck ont les skip_rate les plus bas (à confirmer, 2 reels seulement, sujets différents)."
+    "Rétention (04/12 au soir, 8 h après la publication, provisoire) : reel U17 éliminés par le Brésil (modèle resultat, voix puck, line-art, 28,1 s) : 88 vues, 55 % partis dans les 3 premières secondes, 6,7 s regardées (24 %) ; skip_rate des reels avec voix : carburants 40 % (impact, puck) < U17 éliminés 55 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : les 2 reels en voix puck ont les skip_rate les plus bas (à confirmer, 2 reels seulement, sujets différents).",
+    "Rendu (05/12) : un titre line-art tient environ 16 lettres par ligne ; à 4 mots ou plus, le dernier mot (« تالت », « أغاني », « عام ») part seul à la ligne : garder 3 mots courts et mettre le nombre dans une carte stat (« ستورمي ف الصدارة » + 3), et vérifier avec reel2.py --preview avant voice.py send."
   ]
 }
