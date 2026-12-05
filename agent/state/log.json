@@ -400,14 +400,14 @@
         "مباشر"
       ],
       "stats": {
-        "views": 97,
-        "reach": 73,
+        "views": 98,
+        "reach": 74,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "skip_rate": 0.542,
-        "avg_watch_s": 6.9,
+        "skip_rate": 0.536,
+        "avg_watch_s": 7.0,
         "checked": "2026-12-05"
       },
       "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:13 UTC avec l'id final (l'id « Published:... » vu pendant AWAITING_CONFIRMATION était différent, comme le 03/12)",
@@ -437,15 +437,15 @@
         "يابلادي"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 141,
+        "reach": 122,
+        "saves": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.528,
+        "avg_watch_s": 9.3,
+        "checked": "2026-12-05"
       },
       "note": "Radar 8/10 (fraîcheur 1 : Wrapped sorti le 02/12 au soir, encore repris par Hespress le 04/12 ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats à 6/10 : record d'Hamdallah en Saudi Pro League, visite FIFA du Mondial 2030 à Casablanca, 2e journée CAF des clubs marocains (aperçu), CAN de beach soccer ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat 5/5 (retenue), chiffre 4/5 (moins lisible), question 4/5 ; vérifié aussi par L'ODJ, Aujourd'hui le Maroc et la newsroom Spotify (date de sortie) ; 1er reel en accent pink ; 3 titres refaits après la prévisualisation (mot ou nombre seul à la ligne), avec des cartes stat ; voix Zephyr 30,6 s pour 74 mots ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "tiktok": {
@@ -560,6 +560,11 @@
       "date": "2026-12-05",
       "step": "radar",
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (Hespress, Le360, Yabiladi, L'ODJ, site de la CAF, newsroom Spotify)"
+    },
+    {
+      "date": "2026-12-05",
+      "step": "comments",
+      "detail": "Exécution du soir : commentaires lus sur une copie en cache de Windsor (environ 9 h, d'avant le post du jour) ; l'offre Windsor actuelle ne rafraîchit pas à la demande (force_refresh refusé) ; media_comments_count = 0 sur les 14 posts, aucun commentaire à traiter"
     }
   ],
   "plan": [],
@@ -581,6 +586,7 @@
     "Rendu : un titre de 5 mots qui finit par un nombre (« صفر لصفر حتى الدقيقة 74 ») renvoie le nombre seul à la ligne ; mettre le nombre dans une carte stat (« 74 », label « جا الهدف الأول ») et garder le titre sans chiffre.",
     "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention.",
     "Rétention (04/12 au soir, 8 h après la publication, provisoire) : reel U17 éliminés par le Brésil (modèle resultat, voix puck, line-art, 28,1 s) : 88 vues, 55 % partis dans les 3 premières secondes, 6,7 s regardées (24 %) ; skip_rate des reels avec voix : carburants 40 % (impact, puck) < U17 éliminés 55 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : les 2 reels en voix puck ont les skip_rate les plus bas (à confirmer, 2 reels seulement, sujets différents).",
-    "Rendu (05/12) : un titre line-art tient environ 16 lettres par ligne ; à 4 mots ou plus, le dernier mot (« تالت », « أغاني », « عام ») part seul à la ligne : garder 3 mots courts et mettre le nombre dans une carte stat (« ستورمي ف الصدارة » + 3), et vérifier avec reel2.py --preview avant voice.py send."
+    "Rendu (05/12) : un titre line-art tient environ 16 lettres par ligne ; à 4 mots ou plus, le dernier mot (« تالت », « أغاني », « عام ») part seul à la ligne : garder 3 mots courts et mettre le nombre dans une carte stat (« ستورمي ف الصدارة » + 3), et vérifier avec reel2.py --preview avant voice.py send.",
+    "Rétention (05/12 au soir, environ 8 h 40 après la publication, provisoire) : reel Spotify Wrapped Maroc (1er sujet musique, modèle resultat, voix zephyr, line-art, 34,7 s) : 141 vues, 122 comptes touchés, 2 likes, 53 % partis dans les 3 premières secondes, 9,3 s regardées (27 %) ; plus que le reel U17 éliminés au même moment (88) mais loin de Hakimi (485 en 8 h). skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % (resultat, zephyr) < U17 éliminés 54 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : l'avance de la voix puck n'est plus nette, le modèle impact reste le seul sous 50 %."
   ]
 }
