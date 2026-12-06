@@ -474,7 +474,7 @@
         "لو360",
         "كونسونيوز"
       ],
-      "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)",
+      "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "stats": {
         "views": null,
         "reach": null,
@@ -485,6 +485,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
+      },
+      "tiktok": {
+        "id": "7716115666813586740",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7716115666813586740"
       }
     }
   ],
@@ -512,6 +516,22 @@
       "reels_views": 94,
       "carousels_views": 9,
       "note": "vues du compte du 23 au 29/11 (29/11 partiel) ; posts de la semaine : 3 reels d'essai (82+7+5 vues) et 3 carrousels (4+5 vues, celui du 29/11 pas encore mesuré) ; 0 commentaire"
+    },
+    {
+      "week": "2026-W49",
+      "followers": 5355,
+      "views": 1098,
+      "posts": 8,
+      "accounts_engaged": 13,
+      "interactions": 11,
+      "likes": 12,
+      "comments": 0,
+      "saves": -1,
+      "shares": 0,
+      "best_post": "18121324841049942",
+      "reels_views": 1101,
+      "carousels_views": 0,
+      "note": "vues du compte du 30/11 au 06/12 (06/12 partiel, 0 vue lue vers 09:00 UTC) ; 8 posts, tous des reels (7 avec voix Gemini, 1 reel d'essai muet), le post du 06/12 pas encore mesuré ; W48 complète relue le 06/12 : 126 vues ; saves -1 : un enregistrement retiré (chiffre Instagram du 30/11) ; skip_rate médian des reels avec voix 56 %, part regardée médiane 26 % ; 0 commentaire, 0 correction ; revue du profil du 1er dimanche du mois faite (media_count 6 avant le post du jour)"
     }
   ],
   "errors": [
@@ -611,7 +631,28 @@
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (Le Matin, H24info, Le360, Consonews, Hespress FR)"
     }
   ],
-  "plan": [],
+  "plan": [
+    {
+      "date": "2026-12-06",
+      "event": "Finale de la CAN de beach soccer 2026 à Saly (Sénégal) : Maroc-Sénégal le dimanche 6/12 (18h30 GMT selon Afrik-Foot) ; résultat à vérifier pour le radar du 07/12",
+      "source": "Hespress FR, Afrik-Foot"
+    },
+    {
+      "date": "2026-12-08",
+      "event": "Ligue des champions UEFA 2026-27, 6e journée de la phase de ligue (mardi 8 et mercredi 9/12)",
+      "source": "Paramount+, Sport-Flash"
+    },
+    {
+      "date": "2026-12-09",
+      "event": "Ligue des champions UEFA, 6e journée : Arsenal-Real Madrid et PSV-Atlético de Madrid à 20h GMT, Real Betis-Côme à 17h45 GMT",
+      "source": "Paramount+, Sport-Flash"
+    },
+    {
+      "date": "2026-12-10",
+      "event": "The Game Awards 2026 au Peacock Theater de Los Angeles (jeudi 10/12)",
+      "source": "Nintendo Life, GamingBolt, PSU"
+    }
+  ],
   "learnings": [
     "Rendu : dans une phrase arabe, « 6-0 » ou « 90+9 » s'affichent inversés (bidi) ; écrire les scores en mots (« بـ6 لصفر ») et la minute en un seul nombre (« الدقيقة 99 »).",
     "Rendu : un nombre en fin de point (« ف 2025 », « يناير 2027 ») passe seul à la ligne si le point est trop long ; raccourcir le point d'un ou deux mots pour le garder sur la même ligne.",
@@ -631,6 +672,8 @@
     "Outlier haut (04/12) : reel CAF Awards Hakimi (03/12), 489 vues = 6,9× la médiane des reels des 30 derniers jours (71) : modèle resultat (résultat de la veille, joueur star), voix laomedeia, line-art, 34,7 s ; 67 % partis dans les 3 premières secondes et 8,0 s regardées : le sujet a fait les vues, pas la rétention.",
     "Rétention (04/12 au soir, 8 h après la publication, provisoire) : reel U17 éliminés par le Brésil (modèle resultat, voix puck, line-art, 28,1 s) : 88 vues, 55 % partis dans les 3 premières secondes, 6,7 s regardées (24 %) ; skip_rate des reels avec voix : carburants 40 % (impact, puck) < U17 éliminés 55 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : les 2 reels en voix puck ont les skip_rate les plus bas (à confirmer, 2 reels seulement, sujets différents).",
     "Rendu (05/12) : un titre line-art tient environ 16 lettres par ligne ; à 4 mots ou plus, le dernier mot (« تالت », « أغاني », « عام ») part seul à la ligne : garder 3 mots courts et mettre le nombre dans une carte stat (« ستورمي ف الصدارة » + 3), et vérifier avec reel2.py --preview avant voice.py send.",
-    "Rétention (05/12 au soir, environ 8 h 40 après la publication, provisoire) : reel Spotify Wrapped Maroc (1er sujet musique, modèle resultat, voix zephyr, line-art, 34,7 s) : 141 vues, 122 comptes touchés, 2 likes, 53 % partis dans les 3 premières secondes, 9,3 s regardées (27 %) ; plus que le reel U17 éliminés au même moment (88) mais loin de Hakimi (485 en 8 h). skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % (resultat, zephyr) < U17 éliminés 54 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : l'avance de la voix puck n'est plus nette, le modèle impact reste le seul sous 50 %."
+    "Rétention (05/12 au soir, environ 8 h 40 après la publication, provisoire) : reel Spotify Wrapped Maroc (1er sujet musique, modèle resultat, voix zephyr, line-art, 34,7 s) : 141 vues, 122 comptes touchés, 2 likes, 53 % partis dans les 3 premières secondes, 9,3 s regardées (27 %) ; plus que le reel U17 éliminés au même moment (88) mais loin de Hakimi (485 en 8 h). skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % (resultat, zephyr) < U17 éliminés 54 % (resultat, puck) < U17 Maroc-Brésil 59 % (retournement, zephyr) = CAF Awards 59 % (question, fenrir) < Hakimi 66 % (resultat, laomedeia) : l'avance de la voix puck n'est plus nette, le modèle impact reste le seul sous 50 %.",
+    "Rendu (06/12) : accent yellow lisible sur le fond sombre ; titres de 2 ou 3 mots courts + carte stat et groupes de sous-titres simulés (21 lettres au plus) : aucune reprise après la prévisualisation ni après la voix.",
+    "Hebdo W49 : 1098 vues du compte (W48 : 126), 13 comptes engagés (W48 : 1), 0 commentaire ; les 7 reels avec voix font 1101 vues, Hakimi seul 492 ; skip_rate médian des reels avec voix 56 %, part regardée médiane 26 % : les vues viennent des sujets « star » et « ce qui change pour toi », la rétention reste le point faible."
   ]
 }
