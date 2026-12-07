@@ -512,7 +512,7 @@
         "أفريك فوت",
         "أدوم أونلاين"
       ],
-      "note": "Radar 8/10 (fraîcheur 3 : finale la veille au soir ; intérêt 2 : sélection nationale, 1re finale et 1re Coupe du monde ; partage 1 ; faits 2) ; événement du plan (finale du 06/12) ; autres candidats écartés : alerte météo (seule alerte trouvée datée de février 2026), 6e journée de la Ligue des champions UEFA (mardi 8 et mercredi 9/12, au plan), Botola (pas de trend net) ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : premiere 5/5 (retenue, 1er essai du modèle), resultat « السنغال ربحات المغرب ف فينال الكرة الشاطئية بسبعة لخمسة » 4/5 (ne dit pas ce que ça change), retournement « المغرب خسر الفينال ولكن تأهل لكاس العالم لأول مرة » 4/5 (le fait le plus fort en 2e) ; vérifié aussi par BellaNaija (score, buteurs, qualification), Morocco World News (titre) et Senego (demi-finale) ; aucun joueur nommé ; finale de la CAN 2025 volontairement laissée de côté ; 1er reel en accent teal ; en prévisualisation, la carte stat « 2027 » s'affichait « 2,027 » : retirée de la scène 1, l'année mise dans la pill ; voix Laomedeia 25,5 s pour 56 mots (2,2 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)",
+      "note": "Radar 8/10 (fraîcheur 3 : finale la veille au soir ; intérêt 2 : sélection nationale, 1re finale et 1re Coupe du monde ; partage 1 ; faits 2) ; événement du plan (finale du 06/12) ; autres candidats écartés : alerte météo (seule alerte trouvée datée de février 2026), 6e journée de la Ligue des champions UEFA (mardi 8 et mercredi 9/12, au plan), Botola (pas de trend net) ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : premiere 5/5 (retenue, 1er essai du modèle), resultat « السنغال ربحات المغرب ف فينال الكرة الشاطئية بسبعة لخمسة » 4/5 (ne dit pas ce que ça change), retournement « المغرب خسر الفينال ولكن تأهل لكاس العالم لأول مرة » 4/5 (le fait le plus fort en 2e) ; vérifié aussi par BellaNaija (score, buteurs, qualification), Morocco World News (titre) et Senego (demi-finale) ; aucun joueur nommé ; finale de la CAN 2025 volontairement laissée de côté ; 1er reel en accent teal ; en prévisualisation, la carte stat « 2027 » s'affichait « 2,027 » : retirée de la scène 1, l'année mise dans la pill ; voix Laomedeia 25,5 s pour 56 mots (2,2 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED vers 09:10 UTC (Metricool, publicUrl), programmé à 09:03",
       "stats": {
         "views": null,
         "reach": null,
@@ -523,6 +523,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
+      },
+      "tiktok": {
+        "id": "7716486286462291220",
+        "url": "https://www.tiktok.com/@mohammed1983mm/video/7716486286462291220"
       }
     }
   ],
