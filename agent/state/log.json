@@ -528,6 +528,40 @@
         "id": "7716486286462291220",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7716486286462291220"
       }
+    },
+    {
+      "date": "2026-12-08",
+      "topic": "Bulletin d'alerte de la DGM mis à jour le lundi 07/12 : temps froid du mardi 8 au jeudi 10 décembre, de -6 à 0 °C, dans 9 provinces (Ifrane, Boulemane, Midelt, Jerada, Figuig, Azilal, Al Haouz, Ouarzazate, Tinghir) ; le bulletin du dimanche 06/12 en comptait 5 jusqu'au mercredi",
+      "category": "météo",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-08-temps-froid",
+      "media_id": "18173398702464707",
+      "permalink": "https://www.instagram.com/reel/Dgroeg3JOiX/",
+      "voice": "puck",
+      "duration_s": 32.1,
+      "hook": "البرد حتى لناقص 6 من اليوم حتى الخميس",
+      "hook_source": "questions",
+      "hook_model": "impact",
+      "sources": [
+        "المديرية العامة للأرصاد الجوية",
+        "لو360 (لاماب)",
+        "هسبريس",
+        "العمق"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 2 : bulletin DGM mis à jour le 07/12, froid à partir du jour même ; intérêt 2 : 9 provinces, pendant les vacances scolaires ; partage 2 ; faits 2) ; autres candidats : barrages à 65,9 % contre 31 % en 2025 (6/10, chiffre stable depuis fin novembre), 6e journée de la Ligue des champions (aperçu du soir, 5/10), fusion Tesla-SpaceX ratée (4/10, peu d'intérêt au Maroc) ; questions des gens : « حتى لإيمتا » et « فين » (titres de presse sur les vagues de froid), l'accroche et la scène 2 y répondent ; accroches notées : impact 5/5 (retenue), question « فين غادي يوصل البرد لناقص 6 هاد الأيام؟ » 4/5 (le fait le plus fort en 2e), chiffre « 9 أقاليم غادي توصل لناقص 6 حتى الخميس » 4/5 (deux chiffres, moins lisible) ; 1re catégorie météo (alerte officielle permise, playbook règle 5 et 2.3) ; bulletin du 07/12 vérifié par Le360 (avec la MAP) et Hespress English, bulletin du 06/12 par Hespress et Al3omk ; pluie de Tétouan et M'diq-Fnideq (jusqu'au mardi 10 h) laissée de côté, finie à la publication ; couleur de vigilance du froid non écrite (les sources ne la donnent pas clairement) ; 1re catégorie météo en accent teal ; voix Puck 28,0 s pour 56 mots (2,0 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) : aucune reprise ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
     }
   ],
   "comments": [],
