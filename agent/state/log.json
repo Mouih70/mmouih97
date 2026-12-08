@@ -400,13 +400,13 @@
         "مباشر"
       ],
       "stats": {
-        "views": 98,
-        "reach": 74,
+        "views": 100,
+        "reach": 75,
         "saves": 0,
         "shares": 0,
         "likes": 0,
         "comments": 0,
-        "skip_rate": 0.536,
+        "skip_rate": 0.529,
         "avg_watch_s": 7.0,
         "checked": "2026-12-08"
       },
@@ -437,14 +437,14 @@
         "يابلادي"
       ],
       "stats": {
-        "views": 141,
-        "reach": 122,
+        "views": 143,
+        "reach": 123,
         "saves": 0,
         "shares": 0,
         "likes": 2,
         "comments": 0,
-        "skip_rate": 0.528,
-        "avg_watch_s": 9.3,
+        "skip_rate": 0.531,
+        "avg_watch_s": 9.2,
         "checked": "2026-12-08"
       },
       "note": "Radar 8/10 (fraîcheur 1 : Wrapped sorti le 02/12 au soir, encore repris par Hespress le 04/12 ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats à 6/10 : record d'Hamdallah en Saudi Pro League, visite FIFA du Mondial 2030 à Casablanca, 2e journée CAF des clubs marocains (aperçu), CAN de beach soccer ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat 5/5 (retenue), chiffre 4/5 (moins lisible), question 4/5 ; vérifié aussi par L'ODJ, Aujourd'hui le Maroc et la newsroom Spotify (date de sortie) ; 1er reel en accent pink ; 3 titres refaits après la prévisualisation (mot ou nombre seul à la ligne), avec des cartes stat ; voix Zephyr 30,6 s pour 74 mots ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
@@ -476,14 +476,14 @@
       ],
       "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "stats": {
-        "views": 187,
-        "reach": 130,
+        "views": 194,
+        "reach": 134,
         "saves": 0,
         "shares": 3,
         "likes": 3,
         "comments": 0,
-        "skip_rate": 0.564,
-        "avg_watch_s": 12.2,
+        "skip_rate": 0.559,
+        "avg_watch_s": 12.1,
         "checked": "2026-12-08"
       },
       "tiktok": {
@@ -514,14 +514,14 @@
       ],
       "note": "Radar 8/10 (fraîcheur 3 : finale la veille au soir ; intérêt 2 : sélection nationale, 1re finale et 1re Coupe du monde ; partage 1 ; faits 2) ; événement du plan (finale du 06/12) ; autres candidats écartés : alerte météo (seule alerte trouvée datée de février 2026), 6e journée de la Ligue des champions UEFA (mardi 8 et mercredi 9/12, au plan), Botola (pas de trend net) ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : premiere 5/5 (retenue, 1er essai du modèle), resultat « السنغال ربحات المغرب ف فينال الكرة الشاطئية بسبعة لخمسة » 4/5 (ne dit pas ce que ça change), retournement « المغرب خسر الفينال ولكن تأهل لكاس العالم لأول مرة » 4/5 (le fait le plus fort en 2e) ; vérifié aussi par BellaNaija (score, buteurs, qualification), Morocco World News (titre) et Senego (demi-finale) ; aucun joueur nommé ; finale de la CAN 2025 volontairement laissée de côté ; 1er reel en accent teal ; en prévisualisation, la carte stat « 2027 » s'affichait « 2,027 » : retirée de la scène 1, l'année mise dans la pill ; voix Laomedeia 25,5 s pour 56 mots (2,2 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED vers 09:10 UTC (Metricool, publicUrl), programmé à 09:03",
       "stats": {
-        "views": 120,
-        "reach": 94,
+        "views": 121,
+        "reach": 95,
         "saves": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
-        "skip_rate": 0.57,
-        "avg_watch_s": 6.1,
+        "skip_rate": 0.574,
+        "avg_watch_s": 6.0,
         "checked": "2026-12-08"
       },
       "tiktok": {
@@ -551,15 +551,15 @@
         "العمق"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 146,
+        "reach": 113,
+        "saves": 0,
+        "shares": 1,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.453,
+        "avg_watch_s": 12.3,
+        "checked": "2026-12-08"
       },
       "note": "Radar 8/10 (fraîcheur 2 : bulletin DGM mis à jour le 07/12, froid à partir du jour même ; intérêt 2 : 9 provinces, pendant les vacances scolaires ; partage 2 ; faits 2) ; autres candidats : barrages à 65,9 % contre 31 % en 2025 (6/10, chiffre stable depuis fin novembre), 6e journée de la Ligue des champions (aperçu du soir, 5/10), fusion Tesla-SpaceX ratée (4/10, peu d'intérêt au Maroc) ; questions des gens : « حتى لإيمتا » et « فين » (titres de presse sur les vagues de froid), l'accroche et la scène 2 y répondent ; accroches notées : impact 5/5 (retenue), question « فين غادي يوصل البرد لناقص 6 هاد الأيام؟ » 4/5 (le fait le plus fort en 2e), chiffre « 9 أقاليم غادي توصل لناقص 6 حتى الخميس » 4/5 (deux chiffres, moins lisible) ; 1re catégorie météo (alerte officielle permise, playbook règle 5 et 2.3) ; bulletin du 07/12 vérifié par Le360 (avec la MAP) et Hespress English, bulletin du 06/12 par Hespress et Al3omk ; pluie de Tétouan et M'diq-Fnideq (jusqu'au mardi 10 h) laissée de côté, finie à la publication ; couleur de vigilance du froid non écrite (les sources ne la donnent pas clairement) ; 1re catégorie météo en accent teal ; voix Puck 28,0 s pour 56 mots (2,0 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) : aucune reprise ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED vers 09:08 UTC (Metricool, publicUrl), programmé à 09:05",
       "tiktok": {
@@ -730,6 +730,11 @@
       "date": "2026-12-08",
       "step": "stats",
       "detail": "Windsor renvoie 0 like et 0 commentaire pour tous les posts (media_total_like_count, media_comments_count), alors que des likes étaient comptés les jours d'avant : likes et commentaires précédents gardés, vues, reach, partages et rétention mis à jour ; commentaires lus sur une copie en cache d'environ 15 h (aucun commentaire)"
+    },
+    {
+      "date": "2026-12-08",
+      "step": "stats",
+      "detail": "Exécution du soir : media_total_like_count et media_total_comments_count renvoient null pour tous les posts ; likes relus avec media_like_count (mêmes valeurs que les jours d'avant, 2 sur le reel du jour) et commentaires avec media_comments_count (0 partout) ; table des commentaires en cache d'environ 8 h 45 (force_refresh refusé par l'offre Windsor), aucun commentaire à traiter"
     }
   ],
   "plan": [
@@ -779,6 +784,8 @@
     "Rétention (06/12 au soir, environ 8 h 45 après la publication, provisoire) : reel vacances de décembre (1er sujet éducation, modèle impact, voix fenrir, line-art accent yellow, 27,2 s) : 166 vues, 119 comptes touchés, 3 likes et 3 partages (les premiers partages de la page), 58 % partis dans les 3 premières secondes, 9,9 s regardées (36 %) ; au même âge : Hakimi 485, Spotify 141, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % < U17 éliminés 54 % < vacances 58 % (impact, fenrir) < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Hakimi 66 % : le modèle impact ne suffit pas pour un skip_rate bas ; les 2 reels impact ont les 2e et 3e meilleures parts regardées (carburants 42 %, vacances 36 %, après U17 Maroc-Brésil 65 %) et l'info pratique pour les familles est le seul post partagé.",
     "Rendu (07/12) : une carte stat avec une année (« 2027 ») s'affiche « 2,027 » (le compteur de reel2.py formate les nombres en en-US) ; mettre une année dans la pill ou le titre, jamais dans stat.",
     "Rétention (07/12 au soir, environ 8 h 40 après la publication, provisoire) : reel CAN de beach soccer (1er essai du modèle premiere, voix laomedeia, line-art accent teal, 29,6 s) : 120 vues, 94 comptes touchés, 1 like, 57 % partis dans les 3 premières secondes, 6,1 s regardées (21 %) ; au même âge : Hakimi 485, vacances 166, Spotify 141, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % < U17 éliminés 54 % < vacances 56 % (impact, fenrir) < beach soccer 57 % (premiere, laomedeia) < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Hakimi 66 % : le modèle premiere reste à la médiane (57 %), sans gain sur la rétention ; parts regardées les plus basses : CAF Awards 20 %, beach soccer 21 %, Hakimi 23 % (médiane 26 %) : les 2 reels en voix laomedeia sont sous la médiane (à confirmer, 2 reels seulement, sujets différents). Vacances relu à 32 h : 176 vues, 12,2 s regardées (45 %, 2e meilleure part après U17 Maroc-Brésil 65 %), 1,8× la médiane des reels de 24 h ou plus (98) : pas un outlier.",
-    "Voix (08/12) : Puck parle à environ 2,0 mots/s (56 mots = 28,0 s de voix, reel de 32,1 s) ; avec Puck, viser 60 à 75 mots pour un reel de 30 à 40 s."
+    "Voix (08/12) : Puck parle à environ 2,0 mots/s (56 mots = 28,0 s de voix, reel de 32,1 s) ; avec Puck, viser 60 à 75 mots pour un reel de 30 à 40 s.",
+    "Rétention (08/12 au soir, environ 8 h 45 après la publication, provisoire) : reel temps froid (1er sujet météo, bulletin d'alerte de la DGM, modèle impact, voix puck, line-art accent teal, 32,1 s) : 146 vues, 113 comptes touchés, 2 likes, 1 partage, 45 % partis dans les 3 premières secondes, 12,3 s regardées (38 %) ; au même âge : Hakimi 485, vacances 166, Spotify 141, beach soccer 120, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < temps froid 45 % (impact, puck) < U17 éliminés 53 % (resultat, puck) = Spotify 53 % < vacances 56 % (impact, fenrir) < beach soccer 57 % < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Hakimi 66 % (médiane 56 %) : les 2 seuls reels sous 50 % associent le modèle impact et la voix puck (à confirmer, 2 reels seulement ; puck avec resultat : 53 %) ; les 3 reels impact sont dans les 4 meilleures parts regardées (U17 Maroc-Brésil 65 %, vacances 45 %, carburants 42 %, temps froid 38 % ; médiane 27 %) et les 2 seuls posts partagés sont des infos pratiques officielles (vacances 3, temps froid 1). Beach soccer relu à 33 h : 121 vues, 6,0 s regardées (20 %), 1,1× la médiane des reels de 24 h ou plus (110,5) : pas un outlier.",
+    "Stats (08/12) : media_total_like_count et media_total_comments_count peuvent revenir null (ou 0 depuis une copie en cache) ; lire aussi media_like_count et media_comments_count, qui ont redonné les likes des jours d'avant, et ne jamais remplacer des likes déjà comptés par un 0 ou un null."
   ]
 }
