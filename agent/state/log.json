@@ -437,14 +437,14 @@
         "يابلادي"
       ],
       "stats": {
-        "views": 144,
-        "reach": 125,
+        "views": 145,
+        "reach": 126,
         "saves": 0,
         "shares": 0,
         "likes": 2,
         "comments": 0,
-        "skip_rate": 0.527,
-        "avg_watch_s": 9.3,
+        "skip_rate": 0.531,
+        "avg_watch_s": 9.2,
         "checked": "2026-12-09"
       },
       "note": "Radar 8/10 (fraîcheur 1 : Wrapped sorti le 02/12 au soir, encore repris par Hespress le 04/12 ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats à 6/10 : record d'Hamdallah en Saudi Pro League, visite FIFA du Mondial 2030 à Casablanca, 2e journée CAF des clubs marocains (aperçu), CAN de beach soccer ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat 5/5 (retenue), chiffre 4/5 (moins lisible), question 4/5 ; vérifié aussi par L'ODJ, Aujourd'hui le Maroc et la newsroom Spotify (date de sortie) ; 1er reel en accent pink ; 3 titres refaits après la prévisualisation (mot ou nombre seul à la ligne), avec des cartes stat ; voix Zephyr 30,6 s pour 74 mots ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
@@ -477,7 +477,7 @@
       "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "stats": {
         "views": 201,
-        "reach": 140,
+        "reach": 141,
         "saves": 0,
         "shares": 3,
         "likes": 3,
@@ -558,7 +558,7 @@
         "likes": 3,
         "comments": 0,
         "skip_rate": 0.46,
-        "avg_watch_s": 11.9,
+        "avg_watch_s": 12.1,
         "checked": "2026-12-09"
       },
       "note": "Radar 8/10 (fraîcheur 2 : bulletin DGM mis à jour le 07/12, froid à partir du jour même ; intérêt 2 : 9 provinces, pendant les vacances scolaires ; partage 2 ; faits 2) ; autres candidats : barrages à 65,9 % contre 31 % en 2025 (6/10, chiffre stable depuis fin novembre), 6e journée de la Ligue des champions (aperçu du soir, 5/10), fusion Tesla-SpaceX ratée (4/10, peu d'intérêt au Maroc) ; questions des gens : « حتى لإيمتا » et « فين » (titres de presse sur les vagues de froid), l'accroche et la scène 2 y répondent ; accroches notées : impact 5/5 (retenue), question « فين غادي يوصل البرد لناقص 6 هاد الأيام؟ » 4/5 (le fait le plus fort en 2e), chiffre « 9 أقاليم غادي توصل لناقص 6 حتى الخميس » 4/5 (deux chiffres, moins lisible) ; 1re catégorie météo (alerte officielle permise, playbook règle 5 et 2.3) ; bulletin du 07/12 vérifié par Le360 (avec la MAP) et Hespress English, bulletin du 06/12 par Hespress et Al3omk ; pluie de Tétouan et M'diq-Fnideq (jusqu'au mardi 10 h) laissée de côté, finie à la publication ; couleur de vigilance du froid non écrite (les sources ne la donnent pas clairement) ; 1re catégorie météo en accent teal ; voix Puck 28,0 s pour 56 mots (2,0 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) : aucune reprise ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED vers 09:08 UTC (Metricool, publicUrl), programmé à 09:05",
@@ -590,15 +590,15 @@
         "لاليغا (صفحة المباراة)"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 134,
+        "reach": 111,
+        "saves": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "skip_rate": 0.632,
+        "avg_watch_s": 7.5,
+        "checked": "2026-12-09"
       },
       "note": "Radar 7/10 (fraîcheur 0 : annonce de LaLiga le vendredi 04/12, pas encore traitée par la page ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats : 6e journée de la Ligue des champions du mardi 08/12 (Barça 2-1 Manchester City, Aston Villa 1-1 PSG, Hakimi sans but ni passe ; 8/10 sur la grille mais sans Marocain décisif, et même sujet que les matchs du mercredi 09/12 avec Brahim Díaz, Saibari, Ezzalzouli et El Khannouss, gardés pour le 10/12), tirage du Mondial féminin 2027 (vendredi 11/12, Maroc dans le chapeau 4 ; aperçu 6/10, mis au plan), prix de World Athletics à Nawal El Moutawakel (29/11, trop ancien) ; Google Trends : RSS non lu (permission non accordée), page trending = copie du 26/10 écartée ; questions des gens : seulement des spéculations de transfert (rumeurs, interdit), hook_source autre ; accroches notées : resultat 5/5 (retenue), chiffre « 4 أهداف ف نونبر دارو الزابيري أحسن لاعب ف الليغا » 4/5 (9 mots, moins lisible), « مغربي عندو 21 عام سبق يامال وبيلينغهام » 3/5 (le fait le plus fort pas en premier, ambigu) ; vérifié par Le Matin (05/12), Hespress FR (04/12), AfricaSoccer et YSScores (04/12) ; « 4 buts en 4 matchs » pas repris (Hespress n'en nomme que 3) ; 12 buts : pas de but le 05/12 contre le Deportivo (1-2, page du match de LaLiga) ; classement des buteurs pas repris (chiffres contradictoires) ; prévisualisation : titre de la scène 1 sur 2 lignes (« الليغا » seul) raccourci en « الزابيري أحسن لاعب » avec la pill « جائزة الليغا ف نونبر » ; 1re voix : frontière des scènes 3 et 4 posée sur la pause de la virgule de la scène 3 (sous-titres en avance d'une phrase), virgule retirée et voix refaite ; voix Zephyr 26,8 s pour 62 mots (2,3 mots/s) ; groupes de sous-titres simulés (21 lettres au plus) ; 1er reel sur un Marocain en Liga ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED au contrôle de 09:17 UTC (Metricool, publicUrl), programmé à 09:13",
       "tiktok": {
@@ -789,6 +789,11 @@
       "date": "2026-12-09",
       "step": "voice",
       "detail": "1re voix du reel Zabiri : gemini_tts a placé la frontière des scènes 3 et 4 sur la pause d'une virgule de la scène 3 (sous-titres et titre de la scène 4 en avance d'une phrase) ; virgule retirée, voix refaite (2e demande), frontières vérifiées avec silencedetect"
+    },
+    {
+      "date": "2026-12-09",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 9 h (force_refresh refusé par l'offre Windsor) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count"
     }
   ],
   "plan": [
@@ -848,6 +853,7 @@
     "Stats (08/12) : media_total_like_count et media_total_comments_count peuvent revenir null (ou 0 depuis une copie en cache) ; lire aussi media_like_count et media_comments_count, qui ont redonné les likes des jours d'avant, et ne jamais remplacer des likes déjà comptés par un 0 ou un null.",
     "Voix (09/12) : une virgule au milieu d'une scène fait une pause (0,2 à 0,3 s) que gemini_tts peut prendre pour la frontière de scène quand elle tombe près de l'endroit attendu (il coupe à la pause la plus proche de la position prévue par la longueur du texte) : sur le reel Zabiri, le titre et les sous-titres de la scène 4 partaient une phrase trop tôt. Après chaque voix, lister les pauses avec ffmpeg silencedetect (frontières de scène 0,4 à 0,9 s) et les comparer à voice_timing.json ; si une frontière tombe sur une virgule, retirer la virgule et refaire la voix.",
     "Voix (09/12) : Zephyr parle à environ 2,3 mots/s (62 mots = 26,8 s de voix, reel de 30,9 s) ; avec Zephyr, viser 65 à 80 mots pour un reel de 30 à 40 s.",
-    "Outlier bas (09/12) : reel CAF Awards (02/12), 60 vues = 0,49× la médiane des reels de 24 h ou plus (122) : modèle question (« الجواب الليلة », réponse absente du reel), voix fenrir, line-art, 37,7 s ; 59 % partis dans les 3 premières secondes, 7,7 s regardées (20 %) ; même sujet le lendemain avec le résultat (Hakimi) : 492 vues. Temps froid (08/12) à 24 h : 156 vues = 1,3× la médiane, pas un outlier."
+    "Outlier bas (09/12) : reel CAF Awards (02/12), 60 vues = 0,49× la médiane des reels de 24 h ou plus (122) : modèle question (« الجواب الليلة », réponse absente du reel), voix fenrir, line-art, 37,7 s ; 59 % partis dans les 3 premières secondes, 7,7 s regardées (20 %) ; même sujet le lendemain avec le résultat (Hakimi) : 492 vues. Temps froid (08/12) à 24 h : 156 vues = 1,3× la médiane, pas un outlier.",
+    "Rétention (09/12 au soir, environ 8 h 35 après la publication, provisoire) : reel Zabiri joueur du mois en Liga (modèle resultat, voix zephyr, line-art, 30,9 s) : 134 vues, 111 comptes touchés, 1 like, 63 % partis dans les 3 premières secondes, 7,5 s regardées (24 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Spotify 141, beach soccer 120, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < temps froid 46 % (impact, puck) < Spotify 53 % < U17 éliminés 54 % < vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Zabiri 63 % (resultat, zephyr) < Hakimi 66 % (resultat, laomedeia) (médiane 57 %) : les 2 reels sur un joueur marocain primé (Hakimi, Zabiri) ont les 2 skip_rate les plus hauts, et le modèle resultat (4 reels, 53 à 66 %) reste au-dessus du modèle impact (3 reels, 40 à 56 %) (à confirmer, sujets différents)."
   ]
 }
