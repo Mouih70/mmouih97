@@ -566,6 +566,41 @@
         "id": "7716856995747433780",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7716856995747433780"
       }
+    },
+    {
+      "date": "2026-12-09",
+      "topic": "Yassir Zabiri (21 ans, attaquant marocain du Racing Santander, prêté par Rennes) élu joueur du mois de novembre 2026 en Liga (annonce de LaLiga le vendredi 04/12), devant Lamine Yamal, Jude Bellingham, Julián Álvarez et Ángel Fortuño ; 4 buts en novembre (1 contre Málaga, 2 contre la Real Sociedad, 1 contre Levante, 3 victoires du Racing) ; 12 buts en Liga cette saison ; joueur U23 du mois en septembre ; champion du monde U20 en 2025",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-09-zabiri-liga",
+      "media_id": "17916279624592911",
+      "permalink": "https://www.instagram.com/reel/DguOChihRX0/",
+      "voice": "zephyr",
+      "duration_s": 30.9,
+      "hook": "الزابيري أحسن لاعب ف الليغا ف شهر نونبر",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "هسبريس",
+        "لوماتان",
+        "أفريكا سوكر",
+        "واي إس سكورز",
+        "لاليغا (صفحة المباراة)"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 7/10 (fraîcheur 0 : annonce de LaLiga le vendredi 04/12, pas encore traitée par la page ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats : 6e journée de la Ligue des champions du mardi 08/12 (Barça 2-1 Manchester City, Aston Villa 1-1 PSG, Hakimi sans but ni passe ; 8/10 sur la grille mais sans Marocain décisif, et même sujet que les matchs du mercredi 09/12 avec Brahim Díaz, Saibari, Ezzalzouli et El Khannouss, gardés pour le 10/12), tirage du Mondial féminin 2027 (vendredi 11/12, Maroc dans le chapeau 4 ; aperçu 6/10, mis au plan), prix de World Athletics à Nawal El Moutawakel (29/11, trop ancien) ; Google Trends : RSS non lu (permission non accordée), page trending = copie du 26/10 écartée ; questions des gens : seulement des spéculations de transfert (rumeurs, interdit), hook_source autre ; accroches notées : resultat 5/5 (retenue), chiffre « 4 أهداف ف نونبر دارو الزابيري أحسن لاعب ف الليغا » 4/5 (9 mots, moins lisible), « مغربي عندو 21 عام سبق يامال وبيلينغهام » 3/5 (le fait le plus fort pas en premier, ambigu) ; vérifié par Le Matin (05/12), Hespress FR (04/12), AfricaSoccer et YSScores (04/12) ; « 4 buts en 4 matchs » pas repris (Hespress n'en nomme que 3) ; 12 buts : pas de but le 05/12 contre le Deportivo (1-2, page du match de LaLiga) ; classement des buteurs pas repris (chiffres contradictoires) ; prévisualisation : titre de la scène 1 sur 2 lignes (« الليغا » seul) raccourci en « الزابيري أحسن لاعب » avec la pill « جائزة الليغا ف نونبر » ; 1re voix : frontière des scènes 3 et 4 posée sur la pause de la virgule de la scène 3 (sous-titres en avance d'une phrase), virgule retirée et voix refaite ; voix Zephyr 26,8 s pour 62 mots (2,3 mots/s) ; groupes de sous-titres simulés (21 lettres au plus) ; 1er reel sur un Marocain en Liga ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini)"
     }
   ],
   "comments": [],
@@ -735,6 +770,21 @@
       "date": "2026-12-08",
       "step": "stats",
       "detail": "Exécution du soir : media_total_like_count et media_total_comments_count renvoient null pour tous les posts ; likes relus avec media_like_count (mêmes valeurs que les jours d'avant, 2 sur le reel du jour) et commentaires avec media_comments_count (0 partout) ; table des commentaires en cache d'environ 8 h 45 (force_refresh refusé par l'offre Windsor), aucun commentaire à traiter"
+    },
+    {
+      "date": "2026-12-09",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents de la session ; le repo était déjà attaché et cloné (branche main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée"
+    },
+    {
+      "date": "2026-12-09",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; la page trends.google.com/trending?geo=MA lue par WebFetch est une copie du 26/10, écartée ; radar fait avec WebSearch et la presse (Hespress, Le360 Sport, Le Matin, Hespress FR, LaLiga, FIFA, Al Jazeera)"
+    },
+    {
+      "date": "2026-12-09",
+      "step": "voice",
+      "detail": "1re voix du reel Zabiri : gemini_tts a placé la frontière des scènes 3 et 4 sur la pause d'une virgule de la scène 3 (sous-titres et titre de la scène 4 en avance d'une phrase) ; virgule retirée, voix refaite (2e demande), frontières vérifiées avec silencedetect"
     }
   ],
   "plan": [
@@ -757,6 +807,11 @@
       "date": "2026-12-10",
       "event": "The Game Awards 2026 au Peacock Theater de Los Angeles (jeudi 10/12)",
       "source": "Nintendo Life, GamingBolt, PSU"
+    },
+    {
+      "date": "2026-12-11",
+      "event": "Tirage au sort du Mondial féminin 2027 (Brésil) au Musée d'art moderne de Rio, 13h30 heure locale (16h30 GMT) ; le Maroc, qualifié, dans le chapeau 4 ; candidat le 12/12 (groupe du Maroc)",
+      "source": "FIFA, Al Jazeera, Hespress"
     }
   ],
   "learnings": [
@@ -786,6 +841,9 @@
     "Rétention (07/12 au soir, environ 8 h 40 après la publication, provisoire) : reel CAN de beach soccer (1er essai du modèle premiere, voix laomedeia, line-art accent teal, 29,6 s) : 120 vues, 94 comptes touchés, 1 like, 57 % partis dans les 3 premières secondes, 6,1 s regardées (21 %) ; au même âge : Hakimi 485, vacances 166, Spotify 141, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < Spotify 53 % < U17 éliminés 54 % < vacances 56 % (impact, fenrir) < beach soccer 57 % (premiere, laomedeia) < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Hakimi 66 % : le modèle premiere reste à la médiane (57 %), sans gain sur la rétention ; parts regardées les plus basses : CAF Awards 20 %, beach soccer 21 %, Hakimi 23 % (médiane 26 %) : les 2 reels en voix laomedeia sont sous la médiane (à confirmer, 2 reels seulement, sujets différents). Vacances relu à 32 h : 176 vues, 12,2 s regardées (45 %, 2e meilleure part après U17 Maroc-Brésil 65 %), 1,8× la médiane des reels de 24 h ou plus (98) : pas un outlier.",
     "Voix (08/12) : Puck parle à environ 2,0 mots/s (56 mots = 28,0 s de voix, reel de 32,1 s) ; avec Puck, viser 60 à 75 mots pour un reel de 30 à 40 s.",
     "Rétention (08/12 au soir, environ 8 h 45 après la publication, provisoire) : reel temps froid (1er sujet météo, bulletin d'alerte de la DGM, modèle impact, voix puck, line-art accent teal, 32,1 s) : 146 vues, 113 comptes touchés, 2 likes, 1 partage, 45 % partis dans les 3 premières secondes, 12,3 s regardées (38 %) ; au même âge : Hakimi 485, vacances 166, Spotify 141, beach soccer 120, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < temps froid 45 % (impact, puck) < U17 éliminés 53 % (resultat, puck) = Spotify 53 % < vacances 56 % (impact, fenrir) < beach soccer 57 % < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Hakimi 66 % (médiane 56 %) : les 2 seuls reels sous 50 % associent le modèle impact et la voix puck (à confirmer, 2 reels seulement ; puck avec resultat : 53 %) ; les 3 reels impact sont dans les 4 meilleures parts regardées (U17 Maroc-Brésil 65 %, vacances 45 %, carburants 42 %, temps froid 38 % ; médiane 27 %) et les 2 seuls posts partagés sont des infos pratiques officielles (vacances 3, temps froid 1). Beach soccer relu à 33 h : 121 vues, 6,0 s regardées (20 %), 1,1× la médiane des reels de 24 h ou plus (110,5) : pas un outlier.",
-    "Stats (08/12) : media_total_like_count et media_total_comments_count peuvent revenir null (ou 0 depuis une copie en cache) ; lire aussi media_like_count et media_comments_count, qui ont redonné les likes des jours d'avant, et ne jamais remplacer des likes déjà comptés par un 0 ou un null."
+    "Stats (08/12) : media_total_like_count et media_total_comments_count peuvent revenir null (ou 0 depuis une copie en cache) ; lire aussi media_like_count et media_comments_count, qui ont redonné les likes des jours d'avant, et ne jamais remplacer des likes déjà comptés par un 0 ou un null.",
+    "Voix (09/12) : une virgule au milieu d'une scène fait une pause (0,2 à 0,3 s) que gemini_tts peut prendre pour la frontière de scène quand elle tombe près de l'endroit attendu (il coupe à la pause la plus proche de la position prévue par la longueur du texte) : sur le reel Zabiri, le titre et les sous-titres de la scène 4 partaient une phrase trop tôt. Après chaque voix, lister les pauses avec ffmpeg silencedetect (frontières de scène 0,4 à 0,9 s) et les comparer à voice_timing.json ; si une frontière tombe sur une virgule, retirer la virgule et refaire la voix.",
+    "Voix (09/12) : Zephyr parle à environ 2,3 mots/s (62 mots = 26,8 s de voix, reel de 30,9 s) ; avec Zephyr, viser 65 à 80 mots pour un reel de 30 à 40 s.",
+    "Outlier bas (09/12) : reel CAF Awards (02/12), 60 vues = 0,49× la médiane des reels de 24 h ou plus (122) : modèle question (« الجواب الليلة », réponse absente du reel), voix fenrir, line-art, 37,7 s ; 59 % partis dans les 3 premières secondes, 7,7 s regardées (20 %) ; même sujet le lendemain avec le résultat (Hakimi) : 492 vues. Temps froid (08/12) à 24 h : 156 vues = 1,3× la médiane, pas un outlier."
   ]
 }
