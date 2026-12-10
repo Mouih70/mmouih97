@@ -477,7 +477,7 @@
       "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "stats": {
         "views": 203,
-        "reach": 142,
+        "reach": 143,
         "saves": 0,
         "shares": 3,
         "likes": 3,
@@ -632,15 +632,15 @@
         "فلاش سكور"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 143,
+        "reach": 122,
+        "saves": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.537,
+        "avg_watch_s": 11.3,
+        "checked": "2026-12-10"
       }
     }
   ],
@@ -841,6 +841,11 @@
       "date": "2026-12-10",
       "step": "radar",
       "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; la page trends.google.com/trending?geo=MA lue par WebFetch est une copie du 26/10, écartée ; la page Year in Search 2026 du Maroc (trends.withgoogle.com) non lue pour la même raison ; radar fait avec WebSearch et la presse (Hespress FR, Le360 Sport, TelQuel, Médias24, NBC Sports, Flashscore)"
+    },
+    {
+      "date": "2026-12-10",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 8 h 30 (force_refresh refusé par l'offre Windsor) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal)"
     }
   ],
   "plan": [
@@ -902,6 +907,8 @@
     "Voix (09/12) : Zephyr parle à environ 2,3 mots/s (62 mots = 26,8 s de voix, reel de 30,9 s) ; avec Zephyr, viser 65 à 80 mots pour un reel de 30 à 40 s.",
     "Outlier bas (09/12) : reel CAF Awards (02/12), 60 vues = 0,49× la médiane des reels de 24 h ou plus (122) : modèle question (« الجواب الليلة », réponse absente du reel), voix fenrir, line-art, 37,7 s ; 59 % partis dans les 3 premières secondes, 7,7 s regardées (20 %) ; même sujet le lendemain avec le résultat (Hakimi) : 492 vues. Temps froid (08/12) à 24 h : 156 vues = 1,3× la médiane, pas un outlier.",
     "Rétention (09/12 au soir, environ 8 h 35 après la publication, provisoire) : reel Zabiri joueur du mois en Liga (modèle resultat, voix zephyr, line-art, 30,9 s) : 134 vues, 111 comptes touchés, 1 like, 63 % partis dans les 3 premières secondes, 7,5 s regardées (24 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Spotify 141, beach soccer 120, U17 éliminés 88. skip_rate des reels avec voix : carburants 40 % (impact, puck) < temps froid 46 % (impact, puck) < Spotify 53 % < U17 éliminés 54 % < vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Zabiri 63 % (resultat, zephyr) < Hakimi 66 % (resultat, laomedeia) (médiane 57 %) : les 2 reels sur un joueur marocain primé (Hakimi, Zabiri) ont les 2 skip_rate les plus hauts, et le modèle resultat (4 reels, 53 à 66 %) reste au-dessus du modèle impact (3 reels, 40 à 56 %) (à confirmer, sujets différents).",
-    "Radar (10/12) : Google a publié le mercredi 09/12 son bilan Year in Search 2026 (Hespress FR, 10/12 à 00:41 : Mondial des Lions de l'Atlas avec des pics pour Canada et France, Hakimi et Brahim Díaz, Massar, Gemini et Claude) ; une seule source le 10/12 au matin et la page Maroc de trends.withgoogle.com non lisible par WebFetch : sujet écarté ce jour-là, à revoir quand une 2e source donne les classements."
+    "Radar (10/12) : Google a publié le mercredi 09/12 son bilan Year in Search 2026 (Hespress FR, 10/12 à 00:41 : Mondial des Lions de l'Atlas avec des pics pour Canada et France, Hakimi et Brahim Díaz, Massar, Gemini et Claude) ; une seule source le 10/12 au matin et la page Maroc de trends.withgoogle.com non lisible par WebFetch : sujet écarté ce jour-là, à revoir quand une 2e source donne les classements.",
+    "Rétention (10/12 au soir, environ 8 h 35 après la publication, provisoire) : reel Real Madrid-Arsenal (1er trend international, 1er essai du modèle chiffre, voix fenrir, line-art accent yellow, 32,5 s) : 143 vues, 122 comptes touchés, 2 likes, 0 partage, 54 % partis dans les 3 premières secondes, 11,3 s regardées (35 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Spotify 141, Zabiri 134, beach soccer 120, U17 éliminés 88 (médiane 141) : le 1er sujet international fait comme les sujets marocains. skip_rate des reels avec voix : carburants 40 % (impact, puck) < temps froid 46 % (impact, puck) < U17 éliminés 54 % = Real-Arsenal 54 % (chiffre, fenrir) = Spotify 54 % < vacances 57 % = beach soccer 57 % < U17 Maroc-Brésil 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 57 %) ; part regardée 5e sur 11 (après U17 Maroc-Brésil 65 %, vacances 44 %, carburants 42 %, temps froid 37 % ; médiane 26 %), au-dessus des 4 reels en modèle resultat (Spotify 26 %, U17 éliminés 25 %, Zabiri 24 %, Hakimi 23 %). Zabiri relu à 32 h : 137 vues, 7,5 s regardées (24 %), 1,1× la médiane des reels de 24 h ou plus (126) : pas un outlier.",
+    "Comparaisons (10/12, à confirmer, sujets différents) : accroche venue des questions des gens (3 reels de 24 h ou plus : CAF Awards 60, temps froid 159, vacances 203 ; médiane 159 vues, skip_rate 57 %, part regardée 37 %) contre autre (5 reels de 24 h ou plus : U17 éliminés 101, beach soccer 122, Zabiri 137, Spotify 147, Hakimi 492 ; médiane 137 vues, skip_rate 57 %, part regardée 24 %) : même départ, les reels « questions » sont mieux regardés, mais 2 des 3 sont des infos pratiques en modèle impact (vacances, temps froid). Voix (3 reels pour puck, zephyr et fenrir) : puck (carburants, U17 éliminés, temps froid) skip_rate médian 46 %, part regardée 37 %, vues 159 ; fenrir (CAF Awards, vacances, Real-Arsenal à 8 h 35) 57 %, 35 %, 143 ; zephyr (U17 Maroc-Brésil, Spotify, Zabiri) 59 %, 26 %, 137 ; laomedeia (2 reels : Hakimi, beach soccer) 62 %, 22 %, 307 : puck garde le départ le plus retenu, mais 2 de ses 3 reels sont des infos pratiques en modèle impact. Sujets marocains contre internationaux : 1 seul post international, comparaison à partir de 3."
   ]
 }
