@@ -639,7 +639,7 @@
         "likes": 2,
         "comments": 0,
         "skip_rate": 0.532,
-        "avg_watch_s": 11.1,
+        "avg_watch_s": 11.0,
         "checked": "2026-12-11"
       }
     },
@@ -669,15 +669,15 @@
         "تيك تو"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 124,
+        "reach": 100,
+        "saves": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "skip_rate": 0.59,
+        "avg_watch_s": 8.2,
+        "checked": "2026-12-11"
       }
     }
   ],
@@ -898,6 +898,11 @@
       "date": "2026-12-11",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count"
+    },
+    {
+      "date": "2026-12-11",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 9 h (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
     }
   ],
   "plan": [
@@ -964,6 +969,7 @@
     "Comparaisons (10/12, à confirmer, sujets différents) : accroche venue des questions des gens (3 reels de 24 h ou plus : CAF Awards 60, temps froid 159, vacances 203 ; médiane 159 vues, skip_rate 57 %, part regardée 37 %) contre autre (5 reels de 24 h ou plus : U17 éliminés 101, beach soccer 122, Zabiri 137, Spotify 147, Hakimi 492 ; médiane 137 vues, skip_rate 57 %, part regardée 24 %) : même départ, les reels « questions » sont mieux regardés, mais 2 des 3 sont des infos pratiques en modèle impact (vacances, temps froid). Voix (3 reels pour puck, zephyr et fenrir) : puck (carburants, U17 éliminés, temps froid) skip_rate médian 46 %, part regardée 37 %, vues 159 ; fenrir (CAF Awards, vacances, Real-Arsenal à 8 h 35) 57 %, 35 %, 143 ; zephyr (U17 Maroc-Brésil, Spotify, Zabiri) 59 %, 26 %, 137 ; laomedeia (2 reels : Hakimi, beach soccer) 62 %, 22 %, 307 : puck garde le départ le plus retenu, mais 2 de ses 3 reels sont des infos pratiques en modèle impact. Sujets marocains contre internationaux : 1 seul post international, comparaison à partir de 3.",
     "Vérification (11/12) : les titres de presse donnaient 5, 7, 8 ou 10 prix à GTA 6 aux Game Awards (KPBS texte 5, DualShockers 7, Variety 10) ; total gardé : 8, compté sur les listes complètes de NPR et de VGC et confirmé par True Gaming (7 prix du jury + Players' Voice). Pour un palmarès, compter soi-même les gagnants sur 2 listes complètes avant d'écrire un total.",
     "Voix (11/12) : Laomedeia a lu 71 mots en 28,0 s (2,5 mots/s), plus vite que le 03/12 et le 07/12 (2,1 à 2,2 mots/s) ; reel de 32,1 s ; avec Laomedeia, viser 65 à 80 mots pour 30 à 40 s.",
-    "Rendu (11/12) : 1er essai de l'accent pink, lisible sur le fond sombre ; « GTA 6 » en lettres latines dans le titre line-art s'affiche bien (bidi correct, titre de 4 mots sur une ligne) ; une carte stat décimale (« 3.79 ») s'affiche telle quelle, sans compteur."
+    "Rendu (11/12) : 1er essai de l'accent pink, lisible sur le fond sombre ; « GTA 6 » en lettres latines dans le titre line-art s'affiche bien (bidi correct, titre de 4 mots sur une ligne) ; une carte stat décimale (« 3.79 ») s'affiche telle quelle, sans compteur.",
+    "Rétention (11/12 au soir, environ 8 h 40 après la publication, provisoire) : reel GTA 6 aux Game Awards (1er sujet jeux vidéo, 2e trend international, 2e essai du modèle chiffre, voix laomedeia, line-art accent pink, 32,1 s) : 124 vues, 100 comptes touchés, 1 like, 0 partage, 59 % partis dans les 3 premières secondes, 8,2 s regardées (26 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, beach soccer 120, U17 éliminés 88 (médiane 141 avec GTA 6) : un peu sous la médiane, le 2e sujet international fait comme les sujets marocains. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < vacances 57 % = beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 57 %) ; part regardée 7e sur 12 (médiane 26 %). Modèle chiffre (2 reels) : Real-Arsenal 53 % et 34 % regardés, GTA 6 59 % et 26 %, entre le modèle impact (40 à 57 %, 37 à 44 % regardés) et le modèle resultat (54 à 66 %, 23 à 26 % regardés). Voix, 3 reels chacune : puck skip_rate médian 46 %, part regardée médiane 37 %, vues médianes 159 ; fenrir 57 %, 34 %, 146 ; zephyr 59 %, 26 %, 137 ; laomedeia 59 %, 23 %, 124 (GTA 6 à 8 h 40) : laomedeia a la part regardée médiane la plus basse des 4 voix (Hakimi 23 %, beach soccer 21 %, GTA 6 26 %) et puck reste devant, mais 2 des 3 reels de puck sont des infos pratiques en modèle impact (à confirmer, sujets différents). Real-Arsenal relu à 32 h : 146 vues, 11,0 s regardées (34 %), 1,1× la médiane des reels de 24 h ou plus (130) : pas un outlier."
   ]
 }
