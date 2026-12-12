@@ -679,6 +679,45 @@
         "avg_watch_s": 8.1,
         "checked": "2026-12-12"
       }
+    },
+    {
+      "date": "2026-12-12",
+      "topic": "Tirage au sort du Mondial féminin 2027 (vendredi 11/12, Musée d'art moderne de Rio de Janeiro) : le Maroc dans le groupe B avec l'Angleterre (championne d'Europe : finale de l'Euro 2025 gagnée contre l'Espagne aux tirs au but), la Colombie et le Danemark ; tournoi au Brésil du 24 juin au 25 juillet 2027, 32 équipes en 8 groupes de 4, les 2 premiers de chaque groupe en huitièmes ; 2e participation de suite pour le Maroc après 2023 (1re participation : victoire 1-0 contre la Colombie, huitièmes de finale)",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-12-mondial-feminin-tirage",
+      "media_id": "18106814660632011",
+      "permalink": "https://www.instagram.com/reel/Dg171PBxPHW/",
+      "voice": "puck",
+      "duration_s": 29.9,
+      "hook": "اللبؤات مع إنجلترا وكولومبيا والدنمارك ف المونديال",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "لو360",
+        "ميديا24",
+        "إتش24 أنفو",
+        "لوبريف",
+        "بولس غانا",
+        "ذا غلوب أند ميل",
+        "لو ديسك",
+        "الجزيرة",
+        "إن بي سي نيوز"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3 : tirage le vendredi 11/12 vers 16h30 GMT, articles entre 18h et 19h30 GMT ; intérêt 2 ; partage 2 ; faits 2), candidat noté au plan le 09/12 ; autres candidats : finale de la Coupe intercontinentale du PSG au Qatar (semaine prochaine, date à vérifier), rien d'autre de frais et sûr dans la presse marocaine du matin ; Google Trends : RSS non lu (permission non accordée) ; questions des gens : aucune question qui revient sur le tirage (hook_source autre) ; accroches notées : resultat « اللبؤات مع إنجلترا وكولومبيا والدنمارك ف المونديال » 5/5 (retenue), retournement « كولومبيا اللي ربحها المغرب ف 2023 غادي يعاودو يتلاقاو » 4/5 (le fait le plus fort pas en premier), question « شكون غادي تلاقي اللبؤات ف المونديال؟ » 4/5 ; groupe vérifié par Le360 Sport (11/12, 18h03), Médias24 (11/12, 19:11), LeBrief (11/12), H24info (11/12, 19:25) et Pulse Ghana (12/12, les 8 groupes) ; 2023 vérifié par The Globe and Mail et Le Desk (Maroc 1-0 Colombie, but d'Anissa Lahmari, qualification pour les huitièmes) et Médias24 (2e participation de suite) ; Euro 2025 vérifié par NBC News et Al Jazeera (Angleterre-Espagne 1-1, 3-1 aux tirs au but, titre conservé) ; dates des matchs du Maroc pas reprises (H24info : 25/06 contre l'Angleterre, 30/06 contre le Danemark, 05/07 contre la Colombie, mais Hespress FR du 20/08 dit que la phase de groupes finit le 04/07 à Brasília : contradictoire) ; prévisualisation : titre de la scène 7 sur 2 lignes (« مجموعة » seul) raccourci en « الأولين جوج كيدوزو » ; dessin du stade de la scène 7 pas fini avant l'outro (scène de 2,1 s) : passé en anim pop ; voix Puck 25,8 s pour 73 mots (2,8 mots/s), frontières des 7 scènes sur les silences (silencedetect) ; 1er reel sur la sélection féminine ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) à 09:02 UTC"
     }
   ],
   "comments": [],
