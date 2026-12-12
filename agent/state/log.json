@@ -167,7 +167,7 @@
         "comments": 0,
         "skip_rate": 1,
         "avg_watch_s": 0.6,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       }
     },
     {
@@ -197,7 +197,7 @@
         "comments": 0,
         "skip_rate": null,
         "avg_watch_s": null,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       }
     },
     {
@@ -226,7 +226,7 @@
         "comments": 0,
         "skip_rate": 1,
         "avg_watch_s": 8.6,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       }
     },
     {
@@ -254,7 +254,7 @@
         "comments": 0,
         "skip_rate": 0.397,
         "avg_watch_s": 9.3,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "2e post du 30/11, publié à la demande explicite de Mohammed (exception à la règle d'un post par jour) ; premier reel avec la voix Gemini ; tendance n°1 de Google Trends Maroc (« prix gasoil maroc », 1000+)",
       "tiktok": {
@@ -290,7 +290,7 @@
         "comments": 0,
         "skip_rate": 0.586,
         "avg_watch_s": 21.4,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "1er reel en style line-art publié ; voix Gemini refaite une fois (sous-titre de la scène 4 sur 2 lignes, collé au @handle)",
       "tiktok": {
@@ -331,7 +331,7 @@
         "comments": 0,
         "skip_rate": 0.593,
         "avg_watch_s": 7.7,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "Voix Fenrir refaite une fois (1re version 37 s, reel de 41 s : scène 5 raccourcie) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini), comme isAigc sur TikTok",
       "tiktok": {
@@ -369,7 +369,7 @@
         "comments": 0,
         "skip_rate": 0.663,
         "avg_watch_s": 8.0,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "Suite (résultats) de l'aperçu du 02/12, comme U17 Chili 30/11 puis 01/12 ; accroche fait direct (la réponse promise la veille) ; 1er reel avec la voix Laomedeia ; voix refaite une fois (groupe de sous-titres de 24 lettres sur 2 lignes, collé au @handle : scène 4 réécrite) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : id renvoyé par Metricool (« Published:7715002253211518982 »), statut encore AWAITING_CONFIRMATION à 09:20 UTC ; le soir, Metricool (getScheduledPosts) donne PUBLISHED avec l'id final 7715002446891846933 : l'id noté le matin n'était pas celui de la vidéo publiée, id et lien corrigés",
       "tiktok": {
@@ -408,7 +408,7 @@
         "comments": 0,
         "skip_rate": 0.535,
         "avg_watch_s": 7.0,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "Suite (résultat) de l'aperçu du 01/12, comme CAF Awards 02/12 puis 03/12 ; radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « للعام التاني » 5/5, question 4/5 ; aucun joueur nommé (mineurs) ; 1er reel normal (sans Trial) après la décision du 03/12 ; titre de la scène 2 refait avant publication (« 74 » seul à la ligne) avec une carte stat ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:13 UTC avec l'id final (l'id « Published:... » vu pendant AWAITING_CONFIRMATION était différent, comme le 03/12)",
       "tiktok": {
@@ -445,7 +445,7 @@
         "comments": 0,
         "skip_rate": 0.538,
         "avg_watch_s": 9.1,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "Radar 8/10 (fraîcheur 1 : Wrapped sorti le 02/12 au soir, encore repris par Hespress le 04/12 ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats à 6/10 : record d'Hamdallah en Saudi Pro League, visite FIFA du Mondial 2030 à Casablanca, 2e journée CAF des clubs marocains (aperçu), CAN de beach soccer ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat 5/5 (retenue), chiffre 4/5 (moins lisible), question 4/5 ; vérifié aussi par L'ODJ, Aujourd'hui le Maroc et la newsroom Spotify (date de sortie) ; 1er reel en accent pink ; 3 titres refaits après la prévisualisation (mot ou nombre seul à la ligne), avec des cartes stat ; voix Zephyr 30,6 s pour 74 mots ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "tiktok": {
@@ -484,7 +484,7 @@
         "comments": 0,
         "skip_rate": 0.566,
         "avg_watch_s": 11.9,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "tiktok": {
         "id": "7716115666813586740",
@@ -522,7 +522,7 @@
         "comments": 0,
         "skip_rate": 0.569,
         "avg_watch_s": 6.1,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "tiktok": {
         "id": "7716486286462291220",
@@ -551,15 +551,15 @@
         "العمق"
       ],
       "stats": {
-        "views": 159,
-        "reach": 124,
+        "views": 160,
+        "reach": 125,
         "saves": 0,
         "shares": 1,
         "likes": 3,
         "comments": 0,
-        "skip_rate": 0.465,
-        "avg_watch_s": 11.9,
-        "checked": "2026-12-11"
+        "skip_rate": 0.462,
+        "avg_watch_s": 11.8,
+        "checked": "2026-12-12"
       },
       "note": "Radar 8/10 (fraîcheur 2 : bulletin DGM mis à jour le 07/12, froid à partir du jour même ; intérêt 2 : 9 provinces, pendant les vacances scolaires ; partage 2 ; faits 2) ; autres candidats : barrages à 65,9 % contre 31 % en 2025 (6/10, chiffre stable depuis fin novembre), 6e journée de la Ligue des champions (aperçu du soir, 5/10), fusion Tesla-SpaceX ratée (4/10, peu d'intérêt au Maroc) ; questions des gens : « حتى لإيمتا » et « فين » (titres de presse sur les vagues de froid), l'accroche et la scène 2 y répondent ; accroches notées : impact 5/5 (retenue), question « فين غادي يوصل البرد لناقص 6 هاد الأيام؟ » 4/5 (le fait le plus fort en 2e), chiffre « 9 أقاليم غادي توصل لناقص 6 حتى الخميس » 4/5 (deux chiffres, moins lisible) ; 1re catégorie météo (alerte officielle permise, playbook règle 5 et 2.3) ; bulletin du 07/12 vérifié par Le360 (avec la MAP) et Hespress English, bulletin du 06/12 par Hespress et Al3omk ; pluie de Tétouan et M'diq-Fnideq (jusqu'au mardi 10 h) laissée de côté, finie à la publication ; couleur de vigilance du froid non écrite (les sources ne la donnent pas clairement) ; 1re catégorie météo en accent teal ; voix Puck 28,0 s pour 56 mots (2,0 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) : aucune reprise ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED vers 09:08 UTC (Metricool, publicUrl), programmé à 09:05",
       "tiktok": {
@@ -598,7 +598,7 @@
         "comments": 0,
         "skip_rate": 0.63,
         "avg_watch_s": 7.5,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       },
       "note": "Radar 7/10 (fraîcheur 0 : annonce de LaLiga le vendredi 04/12, pas encore traitée par la page ; intérêt 3 ; partage 2 ; faits 2) ; autres candidats : 6e journée de la Ligue des champions du mardi 08/12 (Barça 2-1 Manchester City, Aston Villa 1-1 PSG, Hakimi sans but ni passe ; 8/10 sur la grille mais sans Marocain décisif, et même sujet que les matchs du mercredi 09/12 avec Brahim Díaz, Saibari, Ezzalzouli et El Khannouss, gardés pour le 10/12), tirage du Mondial féminin 2027 (vendredi 11/12, Maroc dans le chapeau 4 ; aperçu 6/10, mis au plan), prix de World Athletics à Nawal El Moutawakel (29/11, trop ancien) ; Google Trends : RSS non lu (permission non accordée), page trending = copie du 26/10 écartée ; questions des gens : seulement des spéculations de transfert (rumeurs, interdit), hook_source autre ; accroches notées : resultat 5/5 (retenue), chiffre « 4 أهداف ف نونبر دارو الزابيري أحسن لاعب ف الليغا » 4/5 (9 mots, moins lisible), « مغربي عندو 21 عام سبق يامال وبيلينغهام » 3/5 (le fait le plus fort pas en premier, ambigu) ; vérifié par Le Matin (05/12), Hespress FR (04/12), AfricaSoccer et YSScores (04/12) ; « 4 buts en 4 matchs » pas repris (Hespress n'en nomme que 3) ; 12 buts : pas de but le 05/12 contre le Deportivo (1-2, page du match de LaLiga) ; classement des buteurs pas repris (chiffres contradictoires) ; prévisualisation : titre de la scène 1 sur 2 lignes (« الليغا » seul) raccourci en « الزابيري أحسن لاعب » avec la pill « جائزة الليغا ف نونبر » ; 1re voix : frontière des scènes 3 et 4 posée sur la pause de la virgule de la scène 3 (sous-titres en avance d'une phrase), virgule retirée et voix refaite ; voix Zephyr 26,8 s pour 62 mots (2,3 mots/s) ; groupes de sous-titres simulés (21 lettres au plus) ; 1er reel sur un Marocain en Liga ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED au contrôle de 09:17 UTC (Metricool, publicUrl), programmé à 09:13",
       "tiktok": {
@@ -640,7 +640,7 @@
         "comments": 0,
         "skip_rate": 0.532,
         "avg_watch_s": 11.0,
-        "checked": "2026-12-11"
+        "checked": "2026-12-12"
       }
     },
     {
@@ -669,15 +669,15 @@
         "تيك تو"
       ],
       "stats": {
-        "views": 124,
-        "reach": 100,
+        "views": 126,
+        "reach": 102,
         "saves": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
-        "skip_rate": 0.59,
-        "avg_watch_s": 8.2,
-        "checked": "2026-12-11"
+        "skip_rate": 0.589,
+        "avg_watch_s": 8.1,
+        "checked": "2026-12-12"
       }
     }
   ],
