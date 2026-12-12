@@ -476,13 +476,13 @@
       ],
       "note": "Radar 9/10 (fraîcheur 2 : vacances qui commencent le jour même, calendrier connu depuis juillet ; intérêt 3 ; partage 2 ; faits 2) ; autre candidat : 2e journée CAF des clubs marocains (RS Berkane chez Orlando Pirates le 05/12, MAS-Al Hilal), résultats pas encore trouvés dans la presse au moment du radar ; questions des gens : quand et combien de jours (« فوقاش العطلة »), l'accroche y répond ; accroches notées : impact 5/5 (retenue, modèle au skip_rate le plus bas), date « العطلة بدات اليوم وكتسالي الأحد 13 دجنبر » 5/5, question 4/5 ; 1re catégorie éducation (calendrier scolaire officiel, playbook 2.3) ; date de reprise non écrite (aucune source ne la donne) : on dit seulement que la pause finit le dimanche 13 ; dates vérifiées par Le Matin (08/07), H24info (09/07), Le360 et Consonews ; 1er reel en accent yellow ; voix Fenrir 23,1 s pour 53 mots (2,3 mots/s) ; groupes de sous-titres simulés avant voice.py send (21 lettres au plus) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) ; TikTok : PUBLISHED à 09:11 UTC (Metricool, publicUrl)",
       "stats": {
-        "views": 203,
-        "reach": 143,
+        "views": 204,
+        "reach": 144,
         "saves": 0,
         "shares": 3,
         "likes": 3,
         "comments": 0,
-        "skip_rate": 0.566,
+        "skip_rate": 0.562,
         "avg_watch_s": 11.9,
         "checked": "2026-12-12"
       },
@@ -590,13 +590,13 @@
         "لاليغا (صفحة المباراة)"
       ],
       "stats": {
-        "views": 137,
-        "reach": 113,
+        "views": 138,
+        "reach": 114,
         "saves": 0,
         "shares": 0,
         "likes": 1,
         "comments": 0,
-        "skip_rate": 0.63,
+        "skip_rate": 0.633,
         "avg_watch_s": 7.5,
         "checked": "2026-12-12"
       },
@@ -707,15 +707,15 @@
         "إن بي سي نيوز"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 121,
+        "reach": 96,
+        "saves": 0,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "skip_rate": 0.549,
+        "avg_watch_s": 8.5,
+        "checked": "2026-12-12"
       },
       "note": "Radar 9/10 (fraîcheur 3 : tirage le vendredi 11/12 vers 16h30 GMT, articles entre 18h et 19h30 GMT ; intérêt 2 ; partage 2 ; faits 2), candidat noté au plan le 09/12 ; autres candidats : finale de la Coupe intercontinentale du PSG au Qatar (semaine prochaine, date à vérifier), rien d'autre de frais et sûr dans la presse marocaine du matin ; Google Trends : RSS non lu (permission non accordée) ; questions des gens : aucune question qui revient sur le tirage (hook_source autre) ; accroches notées : resultat « اللبؤات مع إنجلترا وكولومبيا والدنمارك ف المونديال » 5/5 (retenue), retournement « كولومبيا اللي ربحها المغرب ف 2023 غادي يعاودو يتلاقاو » 4/5 (le fait le plus fort pas en premier), question « شكون غادي تلاقي اللبؤات ف المونديال؟ » 4/5 ; groupe vérifié par Le360 Sport (11/12, 18h03), Médias24 (11/12, 19:11), LeBrief (11/12), H24info (11/12, 19:25) et Pulse Ghana (12/12, les 8 groupes) ; 2023 vérifié par The Globe and Mail et Le Desk (Maroc 1-0 Colombie, but d'Anissa Lahmari, qualification pour les huitièmes) et Médias24 (2e participation de suite) ; Euro 2025 vérifié par NBC News et Al Jazeera (Angleterre-Espagne 1-1, 3-1 aux tirs au but, titre conservé) ; dates des matchs du Maroc pas reprises (H24info : 25/06 contre l'Angleterre, 30/06 contre le Danemark, 05/07 contre la Colombie, mais Hespress FR du 20/08 dit que la phase de groupes finit le 04/07 à Brasília : contradictoire) ; prévisualisation : titre de la scène 7 sur 2 lignes (« مجموعة » seul) raccourci en « الأولين جوج كيدوزو » ; dessin du stade de la scène 7 pas fini avant l'outro (scène de 2,1 s) : passé en anim pop ; voix Puck 25,8 s pour 73 mots (2,8 mots/s), frontières des 7 scènes sur les silences (silencedetect) ; 1er reel sur la sélection féminine ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) à 09:02 UTC ; TikTok : PUBLISHED au contrôle de 09:11 UTC (Metricool, publicUrl), programmé à 09:07",
       "tiktok": {
@@ -961,6 +961,11 @@
       "date": "2026-12-12",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache à 08:45 UTC : 0 commentaire sur tous les posts, rien à traiter"
+    },
+    {
+      "date": "2026-12-12",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 8 h 40 (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
     }
   ],
   "plan": [
@@ -1031,6 +1036,7 @@
     "Rétention (11/12 au soir, environ 8 h 40 après la publication, provisoire) : reel GTA 6 aux Game Awards (1er sujet jeux vidéo, 2e trend international, 2e essai du modèle chiffre, voix laomedeia, line-art accent pink, 32,1 s) : 124 vues, 100 comptes touchés, 1 like, 0 partage, 59 % partis dans les 3 premières secondes, 8,2 s regardées (26 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, beach soccer 120, U17 éliminés 88 (médiane 141 avec GTA 6) : un peu sous la médiane, le 2e sujet international fait comme les sujets marocains. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < vacances 57 % = beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 57 %) ; part regardée 7e sur 12 (médiane 26 %). Modèle chiffre (2 reels) : Real-Arsenal 53 % et 34 % regardés, GTA 6 59 % et 26 %, entre le modèle impact (40 à 57 %, 37 à 44 % regardés) et le modèle resultat (54 à 66 %, 23 à 26 % regardés). Voix, 3 reels chacune : puck skip_rate médian 46 %, part regardée médiane 37 %, vues médianes 159 ; fenrir 57 %, 34 %, 146 ; zephyr 59 %, 26 %, 137 ; laomedeia 59 %, 23 %, 124 (GTA 6 à 8 h 40) : laomedeia a la part regardée médiane la plus basse des 4 voix (Hakimi 23 %, beach soccer 21 %, GTA 6 26 %) et puck reste devant, mais 2 des 3 reels de puck sont des infos pratiques en modèle impact (à confirmer, sujets différents). Real-Arsenal relu à 32 h : 146 vues, 11,0 s regardées (34 %), 1,1× la médiane des reels de 24 h ou plus (130) : pas un outlier.",
     "Voix (12/12) : Puck a lu 73 mots en 25,8 s (2,8 mots/s), plus vite que Zephyr et Laomedeia (2,3 à 2,5 mots/s) ; reel de 29,9 s ; avec Puck, viser 75 à 90 mots pour 30 à 40 s.",
     "Rendu (12/12) : dans une scène très courte (2,1 s, la dernière avant l'outro), un grand dessin en anim draw (stadium) n'a pas le temps de se finir : pour les gros objets des scènes courtes, utiliser anim pop.",
-    "Outliers (12/12) : GTA 6 (11/12) relu à environ 24 h : 126 vues = 0,97× la médiane des reels de 24 h ou plus (130) : pas un outlier."
+    "Outliers (12/12) : GTA 6 (11/12) relu à environ 24 h : 126 vues = 0,97× la médiane des reels de 24 h ou plus (130) : pas un outlier.",
+    "Rétention (12/12 au soir, environ 8 h 40 après la publication, provisoire) : reel tirage du Mondial féminin 2027 (1er reel sur la sélection féminine, modèle resultat, voix puck, line-art, 29,9 s) : 121 vues, 96 comptes touchés, 0 like, 0 partage, 55 % partis dans les 3 premières secondes, 8,5 s regardées (28 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, GTA 6 124, beach soccer 120, U17 éliminés 88 (médiane 137,5 avec ce reel) : 8e sur 10, un peu sous la médiane. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < Mondial féminin 55 % < vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 56 %) ; part regardée 6e sur 13 (médiane 26 %). Modèle resultat (5 reels) : skip_rate 54 à 66 %, part regardée 23 à 28 %, ce reel a la meilleure part regardée du modèle mais reste sous le modèle impact (40 à 56 %, 37 à 44 % regardés). Voix : puck (4 reels) skip_rate médian 50 %, part regardée médiane 33 %, vues médianes 140,5 (provisoire) ; fenrir 56 %, 34 %, 146 ; zephyr 59 %, 26 %, 138 ; laomedeia 59 %, 23 %, 126 : avec un 2e reel en modèle resultat, puck garde le départ le plus retenu (à confirmer, 2 de ses 4 reels sont des infos pratiques en modèle impact). Aucun nouvel outlier : GTA 6 relu à environ 33 h, 126 vues = 0,98× la médiane des reels de 24 h ou plus (128)."
   ]
 }
