@@ -722,6 +722,41 @@
         "id": "7718341605752671509",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7718341605752671509"
       }
+    },
+    {
+      "date": "2026-12-13",
+      "topic": "Bilan Google Year in Search 2026 du Maroc (publié le mercredi 09/12 par Google) : la Coupe du monde 2026 en 1re place des recherches qui ont le plus monté ; dans le top 5 aussi la CAN et les assistants IA Claude et Gemini ; dans le top 10 Massar Moutamadris, Achraf Hakimi et Brahim Díaz ; matchs : Canada-Maroc 1er, France-Maroc 2e ; classement par hausse de l'intérêt par rapport à 2025 (1er janvier-23 novembre), pas par volume",
+      "category": "tech",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-13-google-year-in-search",
+      "media_id": "18112873967349114",
+      "permalink": "https://www.instagram.com/reel/Dg4gNZLBrvC/",
+      "voice": "zephyr",
+      "duration_s": 31.2,
+      "hook": "كاس العالم ترند رقم 1 ف غوغل ف المغرب",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "غوغل",
+        "سنرت نيوز",
+        "هسبريس",
+        "فينانس نيوز",
+        "PPC Land"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 1 : bilan publié par Google le mercredi 09/12, encore repris le 10/12 par FNH et Hespress FR ; intérêt 3 ; partage 2 ; faits 2), sujet écarté le 10/12 faute de 2e source et repris comme prévu ; autres candidats : finale de la Coupe intercontinentale PSG-vainqueur de la Challenger Cup (mercredi 16/12, Doha, 19h locales) notée 5/10 (aperçu 3 jours avant, mise au plan), Botola 10e journée (pas de résultat daté du week-end trouvé), CAF (2e journée jouée le 05/12, rien ce week-end) ; alerte météo trouvée par la recherche : celle de Hespress datait du 28/12/2025, écartée ; Google Trends : RSS non lu (permission non accordée) ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat « كاس العالم ترند رقم 1 ف غوغل ف المغرب » 5/5 (retenue), question « شنو قلبو عليه المغاربة ف غوغل ف 2026؟ » 4/5 (pas de fait en premier), resultat long « كاس العالم ف الرتبة الأولى ف ترندات غوغل ديال المغرب » 4/5 (10 mots) ; classements vérifiés sur la page officielle de Google MENA (09/12, top 10 et top 10 des matchs) et par PPC Land (09/12, mêmes listes et méthode : hausse d'au moins 10 fois sur un mois par rapport à 2025, pas le volume), SNRTnews (09/12), FNH (10/12 : Claude 4e, Gemini 5e) et Hespress FR (10/12) ; laissés de côté : 2e place (SIR TV, plateforme que les sources n'expliquent pas), vague de chaleur (6e) et guerre en Iran (7e, sujet interdit) : le reel ne présente pas de classement complet ; les assistants IA cités de façon neutre avec Gemini, sans être l'accroche ; prévisualisation : titres sur une ligne, groupes de sous-titres simulés (21 lettres au plus) ; voix Zephyr 27,2 s pour 74 mots (2,7 mots/s), frontières des 6 scènes sur les silences (silencedetect) ; check_media : reel ok (cover.jpg 9:16 hors règles des images du fil, pas publiée comme image) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) à 08:58 UTC ; TikTok programmé à 09:03"
     }
   ],
   "comments": [],
@@ -966,6 +1001,16 @@
       "date": "2026-12-12",
       "step": "comments",
       "detail": "Exécution du soir : table des commentaires en cache d'environ 8 h 40 (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
+    },
+    {
+      "date": "2026-12-13",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents de la session ; le repo était déjà attaché et cloné (branche main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée"
+    },
+    {
+      "date": "2026-12-13",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; radar fait avec WebSearch et la presse (page Google MENA, SNRTnews, Hespress FR, FNH, PPC Land, Le Matin, FIFA, Sport-Flash)"
     }
   ],
   "plan": [
