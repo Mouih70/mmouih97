@@ -746,15 +746,15 @@
         "PPC Land"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 167,
+        "reach": 134,
+        "saves": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.559,
+        "avg_watch_s": 8.2,
+        "checked": "2026-12-13"
       },
       "note": "Radar 8/10 (fraîcheur 1 : bilan publié par Google le mercredi 09/12, encore repris le 10/12 par FNH et Hespress FR ; intérêt 3 ; partage 2 ; faits 2), sujet écarté le 10/12 faute de 2e source et repris comme prévu ; autres candidats : finale de la Coupe intercontinentale PSG-vainqueur de la Challenger Cup (mercredi 16/12, Doha, 19h locales) notée 5/10 (aperçu 3 jours avant, mise au plan), Botola 10e journée (pas de résultat daté du week-end trouvé), CAF (2e journée jouée le 05/12, rien ce week-end) ; alerte météo trouvée par la recherche : celle de Hespress datait du 28/12/2025, écartée ; Google Trends : RSS non lu (permission non accordée) ; questions des gens : aucune question qui revient (hook_source autre) ; accroches notées : resultat « كاس العالم ترند رقم 1 ف غوغل ف المغرب » 5/5 (retenue), question « شنو قلبو عليه المغاربة ف غوغل ف 2026؟ » 4/5 (pas de fait en premier), resultat long « كاس العالم ف الرتبة الأولى ف ترندات غوغل ديال المغرب » 4/5 (10 mots) ; classements vérifiés sur la page officielle de Google MENA (09/12, top 10 et top 10 des matchs) et par PPC Land (09/12, mêmes listes et méthode : hausse d'au moins 10 fois sur un mois par rapport à 2025, pas le volume), SNRTnews (09/12), FNH (10/12 : Claude 4e, Gemini 5e) et Hespress FR (10/12) ; laissés de côté : 2e place (SIR TV, plateforme que les sources n'expliquent pas), vague de chaleur (6e) et guerre en Iran (7e, sujet interdit) : le reel ne présente pas de classement complet ; les assistants IA cités de façon neutre avec Gemini, sans être l'accroche ; prévisualisation : titres sur une ligne, groupes de sous-titres simulés (21 lettres au plus) ; voix Zephyr 27,2 s pour 74 mots (2,7 mots/s), frontières des 6 scènes sur les silences (silencedetect) ; check_media : reel ok (cover.jpg 9:16 hors règles des images du fil, pas publiée comme image) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) à 08:58 UTC ; TikTok : PUBLISHED au contrôle de 09:09 UTC (Metricool, publicUrl ; id provisoire différent pendant AWAITING_CONFIRMATION à 09:07), programmé à 09:03",
       "tiktok": {
@@ -807,18 +807,18 @@
     {
       "week": "2026-W50",
       "followers": 5354,
-      "views": 855,
+      "views": 1020,
       "posts": 7,
-      "accounts_engaged": 9,
-      "interactions": 9,
-      "likes": 8,
+      "accounts_engaged": 11,
+      "interactions": 11,
+      "likes": 10,
       "comments": 0,
       "saves": 0,
       "shares": 1,
-      "best_post": "18173398702464707",
-      "reels_views": 814,
+      "best_post": "18112873967349114",
+      "reels_views": 981,
       "carousels_views": 0,
-      "note": "vues du compte du 07 au 13/12, lues le 13/12 vers 09:00 UTC (13/12 pas encore compté) ; W49 complète relue le 13/12 : 1267 vues, 16 comptes engagés, 17 interactions, 15 likes, 3 partages ; 7 posts, tous des reels avec voix Gemini (6 mesurés : 814 vues, 122 à 160 chacun, aucun outlier ; le 7e publié le 13/12 à 08:58 UTC) ; meilleur post : temps froid (08/12, modèle impact, voix puck, 160 vues, 1 partage, skip_rate 46 %, 37 % regardés) ; skip_rate médian des 6 reels 56 %, part regardée médiane 27 % ; 0 commentaire, 0 correction ; abonnés 5354 (W49 : 5357)"
+      "note": "vues du compte du 07 au 13/12, relues le 13/12 vers 17:40 UTC (13/12 encore partiel : 165 vues) ; lecture du matin vers 09:00 UTC : 855 vues du 07 au 12/12, 9 comptes engagés, 9 interactions, 8 likes, 1 partage, 5354 abonnés ; vues par jour : 135, 189, 143, 141, 124, 123, 165 ; W49 complète relue le 13/12 : 1267 vues (791 sans le 03/12, jour du reel Hakimi : 476), 16 comptes engagés, 17 interactions, 15 likes, 3 partages ; 7 posts, tous des reels avec voix Gemini : 981 vues (122 à 167 chacun ; aucun outlier parmi les 6 de 24 h ou plus) ; meilleur post en vues : Google Year in Search (13/12, modèle resultat, voix zephyr, 167 vues en 8 h 40, 56 % partis dans les 3 premières secondes, 26 % regardés) ; meilleure rétention et seul partage : temps froid (08/12, impact, puck, 160 vues, 46 %, 37 %) ; skip_rate médian des 7 reels 56 %, part regardée médiane 26 % ; 0 commentaire, 0 correction ; abonnés 5354 (W49 : 5357)"
     }
   ],
   "errors": [
@@ -1036,6 +1036,11 @@
       "date": "2026-12-13",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache à 08:40 UTC : 0 commentaire sur tous les posts, rien à traiter"
+    },
+    {
+      "date": "2026-12-13",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 8 h 40 (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; hebdo W50 relu le soir (13/12 partiel) ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
     }
   ],
   "plan": [
@@ -1095,6 +1100,7 @@
     "Rétention (12/12 au soir, environ 8 h 40 après la publication, provisoire) : reel tirage du Mondial féminin 2027 (1er reel sur la sélection féminine, modèle resultat, voix puck, line-art, 29,9 s) : 121 vues, 96 comptes touchés, 0 like, 0 partage, 55 % partis dans les 3 premières secondes, 8,5 s regardées (28 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, GTA 6 124, beach soccer 120, U17 éliminés 88 (médiane 137,5 avec ce reel) : 8e sur 10, un peu sous la médiane. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < Mondial féminin 55 % < vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 56 %) ; part regardée 6e sur 13 (médiane 26 %). Modèle resultat (5 reels) : skip_rate 54 à 66 %, part regardée 23 à 28 %, ce reel a la meilleure part regardée du modèle mais reste sous le modèle impact (40 à 56 %, 37 à 44 % regardés). Voix : puck (4 reels) skip_rate médian 50 %, part regardée médiane 33 %, vues médianes 140,5 (provisoire) ; fenrir 56 %, 34 %, 146 ; zephyr 59 %, 26 %, 138 ; laomedeia 59 %, 23 %, 126 : avec un 2e reel en modèle resultat, puck garde le départ le plus retenu (à confirmer, 2 de ses 4 reels sont des infos pratiques en modèle impact). Aucun nouvel outlier : GTA 6 relu à environ 33 h, 126 vues = 0,98× la médiane des reels de 24 h ou plus (128).",
     "Voix (13/12) : Zephyr a lu 74 mots en 27,2 s (2,7 mots/s), plus vite que le 09/12 (2,3 mots/s) ; reel de 31,2 s ; avec Zephyr, viser 75 à 90 mots pour 30 à 40 s.",
     "Rendu (13/12) : titres line-art « *كاس العالم* هو اللول » (4 mots, 16 lettres) et « حتى *الذكاء الاصطناعي* » (3 mots, 19 lettres) tiennent sur une ligne ; groupes de sous-titres construits à 21 lettres au plus en plaçant « زوج د الذكاء الاصطناعي » seul dans un groupe : aucune reprise après la prévisualisation.",
-    "Hebdo W50 : 855 vues du compte du 07 au 12/12 (W49 complète : 1267, dont 476 le 03/12 avec Hakimi), 9 comptes engagés (W49 : 16), 0 commentaire, abonnés 5354 (-3) ; 6 reels mesurés entre 122 et 160 vues (médiane des reels des 30 derniers jours : 126), aucun outlier ; skip_rate médian 56 % et part regardée médiane 27 % (W49 : 56 % et 26 %) ; meilleur départ et meilleure part regardée : temps froid (impact, puck, 46 %, 37 %) puis Real-Arsenal (chiffre, fenrir, 53 %, 34 %) ; plus bas : Zabiri (resultat, zephyr, 63 %) et beach soccer (premiere, laomedeia, 21 % regardés) : sans sujet « star », un reel fait 120 à 160 vues ; les infos pratiques officielles restent les seules partagées."
+    "Hebdo W50 : 855 vues du compte du 07 au 12/12 (W49 complète : 1267, dont 476 le 03/12 avec Hakimi), 9 comptes engagés (W49 : 16), 0 commentaire, abonnés 5354 (-3) ; 6 reels mesurés entre 122 et 160 vues (médiane des reels des 30 derniers jours : 126), aucun outlier ; skip_rate médian 56 % et part regardée médiane 27 % (W49 : 56 % et 26 %) ; meilleur départ et meilleure part regardée : temps froid (impact, puck, 46 %, 37 %) puis Real-Arsenal (chiffre, fenrir, 53 %, 34 %) ; plus bas : Zabiri (resultat, zephyr, 63 %) et beach soccer (premiere, laomedeia, 21 % regardés) : sans sujet « star », un reel fait 120 à 160 vues ; les infos pratiques officielles restent les seules partagées.",
+    "Rétention (13/12 au soir, environ 8 h 40 après la publication, provisoire) : reel Google Year in Search 2026 du Maroc (1er sujet « ce que les Marocains ont cherché », modèle resultat, voix zephyr, line-art, 31,2 s) : 167 vues, 134 comptes touchés, 2 likes, 0 partage, 56 % partis dans les 3 premières secondes, 8,2 s regardées (26 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, GTA 6 124, Mondial féminin 121, beach soccer 120, U17 éliminés 88 (médiane 141 avec ce reel) : 2e sur 11, à égalité avec vacances, meilleur départ en vues depuis le 06/12. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < Mondial féminin 55 % < Google 56 % = vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 56 %) ; part regardée 7e sur 14 (médiane 26 %). Modèle resultat (6 reels) : skip_rate 54 à 66 %, part regardée 23 à 28 % ; zephyr (4 reels) : skip_rate médian 57 %, part regardée médiane 26 % : le sujet a amené plus de vues que la médiane, la rétention reste dans la moyenne (à confirmer à 24 h)."
   ]
 }
