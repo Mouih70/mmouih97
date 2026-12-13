@@ -173,13 +173,41 @@ PROPS = {
                ("M-50,-160 L-90,-90 L-50,-110 M50,-160 L90,-90 L50,-110", L), ("M-24,-90 L0,-30 L24,-90", A)],
     "battery": [(rrect(-130, -140, 110, -30, 14), L), ("M110,-104 L128,-104 L128,-66 L110,-66", L),
                 ("M-110,-120 L-110,-50 M-80,-120 L-80,-50 M-50,-120 L-50,-50", A)],
-    "ground": [("M-460,0 L460,0", L)],
+    # ------------------------------------------------------------ more props (13/12/2026)
+    "search": [(circle(-24, -176, 74), L), ("M30,-122 L112,-40", L), ("M-74,-196 Q-66,-232 -30,-240", A)],
+    "bolt": [(poly([(36, -300), (-62, -140), (0, -140), (-36, 0), (78, -176), (14, -176), (64, -300)]), A)],
+    "fire": [("M0,0 C-92,-8 -104,-118 -44,-188 C-36,-130 -14,-118 -2,-122 C-14,-182 18,-252 62,-292 "
+              "C60,-220 112,-170 102,-90 C96,-30 60,0 0,0 Z", L),
+             ("M2,-22 C-40,-30 -42,-84 -10,-112 C0,-82 32,-72 32,-42 C32,-28 22,-22 2,-22 Z", A)],
+    "crown": [("M-124,-40 L-136,-206 L-62,-128 L0,-236 L62,-128 L136,-206 L124,-40 Z", L), ("M-124,-74 L124,-74", L),
+              (circle(0, -150, 14), A), (circle(-136, -218, 10), A), (circle(136, -218, 10), A)],
+    "gamepad": [("M-96,-176 L96,-176 Q156,-176 160,-110 Q164,-30 112,-34 Q84,-36 66,-78 L-66,-78 Q-84,-36 -112,-34 "
+                 "Q-164,-30 -160,-110 Q-156,-176 -96,-176 Z", L), ("M-112,-128 L-64,-128 M-88,-152 L-88,-104", L),
+                (circle(70, -140, 11), A), (circle(104, -116, 11), A)],
+    "ticket": [("M-150,-190 L150,-190 L150,-150 Q126,-128 150,-106 L150,-66 L-150,-66 L-150,-106 Q-126,-128 -150,-150 Z", L),
+               ("M-70,-178 L-70,-160 M-70,-138 L-70,-120 M-70,-98 L-70,-80", A), (star(42, -128, 34, 15), A)],
+    "camera": [(rrect(-134, -196, 134, -30, 20), L), ("M-62,-196 L-42,-234 L42,-234 L62,-196", L),
+               (circle(0, -112, 54), L), (circle(0, -112, 26), A), (circle(96, -166, 8), A)],
+    "headphones": [("M-104,-60 L-104,-150 A104,104 0 0,1 104,-150 L104,-60", L), (rrect(-128, -132, -76, -30, 16), A),
+                   (rrect(76, -132, 128, -30, 16), A)],
+    "speech": [("M-150,-250 L60,-250 Q80,-250 80,-230 L80,-140 Q80,-120 60,-120 L-60,-120 L-100,-80 L-94,-120 "
+                "L-150,-120 Q-170,-120 -170,-140 L-170,-230 Q-170,-250 -150,-250 Z", L),
+               ("M-20,-196 L150,-196 Q170,-196 170,-176 L170,-86 Q170,-66 150,-66 L110,-66 L120,-28 L76,-66 "
+                "L-20,-66 Q-40,-66 -40,-86", A)],
 }
+
+# a second pose for a 2-step walk cycle when the item has "move": {part index: other path}
+GAIT = {
+    "person-walk": {2: "M0,-250 L-38,-186 M0,-250 L46,-182", 3: "M0,-150 L-22,-74 L-44,-8 M0,-150 L42,0"},
+    "person-run": {2: "M0,-250 L50,-212 L32,-170 M0,-250 L-48,-276", 3: "M0,-150 L-4,0 M0,-150 L40,-82 L20,-24"},
+}
+GAIT_STEP = {"person-walk": 0.2, "person-run": 0.13}
 
 # vertical centre of each prop (for spins and pulses), from its drawing height
 CENTER_Y = {name: -150 for name in PROPS}
 CENTER_Y.update({"coin": -60, "clock": -120, "ball": -92, "sun": -140, "snowflake": -130, "globe": -130,
-                 "star": -120, "medal": -110, "ground": 0, "heart": -110, "check": -130, "cross": -122})
+                 "star": -120, "medal": -110, "ground": 0, "heart": -110, "check": -130, "cross": -122,
+                 "search": -150, "crown": -130, "gamepad": -110, "ticket": -128, "camera": -120, "headphones": -110})
 
 
 def prop_svg(name: str, line: str, accent: str, uid: str) -> str:
@@ -188,9 +216,11 @@ def prop_svg(name: str, line: str, accent: str, uid: str) -> str:
     if parts is None:
         raise KeyError(name)
     out = []
-    for d, kind in parts:
+    alt = GAIT.get(name, {})
+    for k, (d, kind) in enumerate(parts):
         col = accent if kind == A else line
-        out.append(f"<path class='ln' d='{d}' pathLength='1' fill='none' stroke='{col}' stroke-width='7' "
+        extra = f" data-d='{d}' data-alt='{alt[k]}'" if k in alt else ""
+        out.append(f"<path class='ln' d='{d}'{extra} pathLength='1' fill='none' stroke='{col}' stroke-width='7' "
                    f"stroke-linecap='round' stroke-linejoin='round' stroke-dasharray='1 1' stroke-dashoffset='1'/>")
     return "".join(out)
 

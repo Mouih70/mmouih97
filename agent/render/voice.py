@@ -11,8 +11,9 @@ Usage (inside the repo, on the marketmall-media branch):
                                                    An image error does not fail the wait: the reel then
                                                    shows the map for those scenes.
 
-spec.json (reel v2) gives the text: "voice" is one of VOICES below, optional "style" (Gemini, how to
-speak), optional "rate" (Azure, e.g. "+5%"), and one "say" per scene. The workflow
+spec.json (reel v2) gives the text: "voice" is one of VOICES below, optional "voice_style" (Gemini, how to
+speak; "style" is the visual style of reel2.py, used here only when it is not "map" or "lineart"),
+optional "rate" (Azure, e.g. "+5%"), and one "say" per scene. The workflow
 .github/workflows/voice.yml runs agent/voice/azure_tts.py (Azure or Gemini TTS) and
 agent/voice/gemini_images.py with the repo secrets (GEMINI_API_KEY, AZURE_SPEECH_KEY/REGION).
 """
@@ -33,6 +34,13 @@ GEMINI_TTS_MODEL = "gemini-3.8-flash-tts"
 GEMINI_STYLE = ("energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter "
                 "speaking Moroccan Darija")
 IMAGE_MODEL = "gemini-nano-banana-2.1"
+VISUAL_STYLES = ("map", "lineart")   # values of "style" that are reel2.py's visual style, not a way to speak
+
+
+def speaking_style(spec: dict) -> str:
+    """How Gemini should speak. Until 13/12/2026 the line-art reels sent "lineart" here by mistake."""
+    st = spec.get("voice_style") or spec.get("style")
+    return GEMINI_STYLE if not st or str(st) in VISUAL_STYLES else str(st)
 
 
 def git(*args, check=True):
@@ -50,7 +58,7 @@ def voice_request(spec: dict) -> dict:
     engine, voice = VOICES[name]
     if engine == "gemini":
         return {"engine": "gemini", "model": spec.get("tts_model", GEMINI_TTS_MODEL), "voice": voice,
-                "style": spec.get("style", GEMINI_STYLE), "segments": segs, "nonce": int(time.time())}
+                "style": speaking_style(spec), "segments": segs, "nonce": int(time.time())}
     return {"voice": voice, "rate": spec.get("rate", "+0%"), "pause_ms": spec.get("pause_ms", 250),
             "segments": segs, "nonce": int(time.time())}
 

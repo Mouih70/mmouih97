@@ -40,12 +40,24 @@ words in *stars* in the accent colour. Per scene: "pill" (small tag above the ti
                            "anim": "draw" | "pop" | "fall" | "slide", "loop": "bob" | "pulse" | "spin" |
                            "swing" | "shake", "flip": false, "accent": "pink"}]
 (1 to 5 props; x/y default to a row on the ground line at y=1230, s to 1.2).
+Looks of the line-art style (Mohammed, 13/12/2026: the reels all looked the same and became boring):
+  "look": "night" (dark, clean white lines, the first look) | "paper" (paper texture, pencil lines that
+  "boil" like hand-drawn animation, yellow marker under *words*) | "chalk" (green board, chalk lines).
+With a "look", "camera" is "pan" by default: each scene has its own place on one long ground line and the
+camera travels from scene to scene (whip pan on the whoosh, slow push-in or pull-out during the scene,
+faint background moving slower: parallax), titles come in word by word; "camera": "still" keeps the old
+fades. Per scene: "zoom" (0.8 to 1.4, default 1; 1.25 = close-up) and "focus": [x, y] (the point the
+camera looks at, default [540, 1000]). Per art item: "move" (pixels to travel during the scene, negative
+= to the left; person-walk and person-run then also move their legs). Keep the art between y=420 and
+y=1440 (outside, the paper and chalk lines are cut).
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 """
 import base64
+import io
 import json
 import math
 import pathlib
+import random
 import re
 import subprocess
 import sys
@@ -105,6 +117,18 @@ LINE = "#EEF0F6"
 GROUND_Y = 1230
 ROWS = {1: [540], 2: [330, 750], 3: [210, 540, 870], 4: [170, 410, 670, 910], 5: [140, 340, 540, 740, 940]}
 K = MAP["k"]
+# looks of the line-art style: line colour, accent colours, background texture, faint far background
+LOOKS = {
+    "night": {"line": LINE, "accents": ACCENTS, "texture": None, "far": "city", "far_opacity": 0.13},
+    "paper": {"line": "#262422", "accents": {"orange": "#E0601A", "yellow": "#C99400", "pink": "#D93E73",
+                                              "teal": "#0F8574"}, "texture": "paper", "far": "hills", "far_opacity": 0.2},
+    "chalk": {"line": "#F3F1EA", "accents": {"orange": "#FFB36E", "yellow": "#FFE48A", "pink": "#FFA6BF",
+                                              "teal": "#97E9D8"}, "texture": "chalk", "far": "doodles", "far_opacity": 0.2},
+}
+STEP = 1250            # world distance between two scenes when the camera pans
+CAM_Y = 1000           # screen y of the camera focus (line-art)
+PARALLAX = 0.35        # the far background moves at this fraction of the camera
+TEX_Y0, TEX_Y1 = 420, 1440   # band where the paper / chalk filter draws the art
 
 
 # ---------------------------------------------------------------- geometry
@@ -227,6 +251,131 @@ def rich(text):
     return "".join(out)
 
 
+ARABIC = re.compile(r"[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]")
+
+
+def rich_words(text):
+    """Like rich(), one span per word (titles that come in word by word); *words* get the marker.
+    Words without Arabic letters that follow each other ("GTA 6") stay in one span, to keep their order."""
+    out = []
+    for p in re.split(r"(\*[^*]+\*)", text or ""):
+        if p.startswith("*") and p.endswith("*") and len(p) > 2:
+            out.append(f"<span class='tw hl'><span class='hm'>{esc(p[1:-1])}</span></span>")
+            continue
+        toks = [t for t in re.split(r"(\s+)", p) if t]
+        k = 0
+        while k < len(toks):
+            tok = toks[k]
+            if not tok.strip():
+                out.append(" ")
+                k += 1
+                continue
+            run = [tok]
+            while (not ARABIC.search(run[-1]) and k + 2 < len(toks) and not toks[k + 1].strip()
+                   and not ARABIC.search(toks[k + 2]) and not ARABIC.search(tok)):
+                run += [" ", toks[k + 2]]
+                k += 2
+            out.append(f"<span class='tw'>{esc(''.join(run))}</span>")
+            k += 1
+    return "".join(out)
+
+
+def texture_uri(kind, seed=7):
+    """Full-screen background texture (paper or chalk board) as a JPEG data URI, made here (no artwork)."""
+    import numpy as np
+    from PIL import Image
+
+    rng = np.random.default_rng(seed)
+
+    def smooth(scale, amp):
+        small = rng.standard_normal((H // scale + 3, W // scale + 3)).astype("float32")
+        big = Image.fromarray(small, "F").resize(((W // scale + 3) * scale, (H // scale + 3) * scale), Image.BICUBIC)
+        return np.asarray(big)[scale:scale + H, scale:scale + W] * amp
+
+    yy, xx = np.mgrid[0:H, 0:W].astype("float32")
+    r = np.sqrt(((xx - W / 2) / (W * 0.78)) ** 2 + ((yy - H * 0.46) / (H * 0.72)) ** 2)
+    fine = rng.standard_normal((H, W)).astype("float32")
+    if kind == "paper":
+        base = np.array([245, 241, 231], "float32")
+        lum = smooth(170, 3.6) + smooth(26, 1.8) + fine * 3.0 - np.clip(r - 0.55, 0, None) * 24
+        rgb = base + lum[..., None] * np.array([1.0, 0.98, 0.9], "float32")
+    else:
+        base = np.array([33, 59, 49], "float32")
+        speck = (rng.random((H, W)) > 0.996).astype("float32") * rng.uniform(15, 60, (H, W)).astype("float32")
+        lum = (np.clip(smooth(230, 1.0), 0, None) * 10 + np.clip(smooth(70, 1.0), 0, None) * 4 + speck
+               + fine * 1.8 - np.clip(r - 0.5, 0, None) * 30)
+        rgb = base + lum[..., None] * np.array([0.92, 1.0, 0.95], "float32")
+    buf = io.BytesIO()
+    Image.fromarray(np.clip(rgb, 0, 255).astype("uint8"), "RGB").save(buf, "JPEG", quality=88)
+    return "data:image/jpeg;base64," + base64.b64encode(buf.getvalue()).decode("ascii")
+
+
+def tex_filter(kind):
+    """SVG filter for hand-drawn lines: wobble (its seed changes 8 times a second: line boil) + grain."""
+    disp, grain_f, alpha = {"paper": (3.4, 0.85, "-1.5 1.42"), "chalk": (4.2, 0.62, "-2.5 1.72")}[kind]
+    return (f"<filter id='tex' filterUnits='userSpaceOnUse' x='0' y='{TEX_Y0}' width='{W}' height='{TEX_Y1 - TEX_Y0}' "
+            "color-interpolation-filters='sRGB'>"
+            "<feTurbulence id='boil' type='fractalNoise' baseFrequency='0.022' numOctaves='2' seed='1' result='w'/>"
+            f"<feDisplacementMap in='SourceGraphic' in2='w' scale='{disp}' xChannelSelector='R' yChannelSelector='G' "
+            "result='d'/>"
+            f"<feTurbulence type='fractalNoise' baseFrequency='{grain_f}' numOctaves='1' seed='5' result='g'/>"
+            f"<feColorMatrix in='g' type='matrix' values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 {alpha}' result='ga'/>"
+            "<feComposite in='d' in2='ga' operator='in'/></filter>")
+
+
+def far_layer(kind, x_left, accent):
+    """Faint far background (original doodles) for the parallax, from x=1300 down to x_left."""
+    rnd = random.Random(11)
+    line, acc = [], []
+    x = 1300.0
+    if kind == "city":
+        while x > x_left:
+            w, h = rnd.randint(80, 160), rnd.randint(120, 320)
+            line.append(f"M{x:.0f},{GROUND_Y} L{x:.0f},{GROUND_Y - h} L{x - w:.0f},{GROUND_Y - h} L{x - w:.0f},{GROUND_Y}")
+            for wy in range(GROUND_Y - h + 34, GROUND_Y - 30, 48):
+                for wx in range(int(x - w + 20), int(x - 30), 36):
+                    if rnd.random() < 0.3:
+                        line.append(f"M{wx},{wy} L{wx + 12},{wy}")
+            if rnd.random() < 0.25:
+                sx, sy = x - w / 2 + rnd.randint(-60, 60), rnd.randint(640, 760)
+                acc.append(f"M{sx - 9:.0f},{sy} L{sx + 9:.0f},{sy} M{sx:.0f},{sy - 9} L{sx:.0f},{sy + 9}")
+            x -= w + rnd.randint(14, 70)
+    elif kind == "hills":
+        pts = []
+        while x > x_left - 400:
+            pts.append((x, GROUND_Y - rnd.randint(40, 150)))
+            x -= rnd.randint(260, 420)
+        d = f"M{pts[0][0]:.0f},{GROUND_Y}"
+        for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+            d += f" Q{x0:.0f},{y0} {(x0 + x1) / 2:.0f},{(y0 + y1) / 2:.0f}"
+        line.append(d)
+        x = 1250.0
+        while x > x_left:
+            cy = rnd.randint(690, 790)
+            line.append(f"M{x:.0f},{cy} q0,-36 36,-36 q14,-34 54,-24 q40,-12 50,30 q30,4 22,30 Z")
+            if rnd.random() < 0.6:
+                bx, by = x - rnd.randint(160, 300), cy - rnd.randint(-20, 50)
+                line.append(f"M{bx:.0f},{by} q14,-14 26,0 q12,-14 26,0")
+            x -= rnd.randint(520, 760)
+    else:  # chalk doodles
+        while x > x_left:
+            cy = rnd.randint(680, 800)
+            kind2 = rnd.random()
+            if kind2 < 0.45:
+                line.append(f"M{x:.0f},{cy} q0,-32 32,-32 q12,-30 48,-22 q36,-10 44,26 q26,4 20,28 Z")
+            elif kind2 < 0.75:
+                acc.append(f"M{x - 14:.0f},{cy} L{x + 14:.0f},{cy} M{x:.0f},{cy - 14} L{x:.0f},{cy + 14} "
+                           f"M{x - 9:.0f},{cy - 9} L{x + 9:.0f},{cy + 9} M{x + 9:.0f},{cy - 9} L{x - 9:.0f},{cy + 9}")
+            else:
+                line.append(f"M{x:.0f},{cy} a26,26 0 1,1 -1,0 M{x - 50:.0f},{cy + 26} L{x - 74:.0f},{cy + 26} "
+                            f"M{x + 48:.0f},{cy + 26} L{x + 72:.0f},{cy + 26}")
+            x -= rnd.randint(380, 620)
+    out = "".join(f"<path d='{d}' fill='none' stroke='currentColor' stroke-width='5' stroke-linecap='round' "
+                  "stroke-linejoin='round'/>" for d in line)
+    out += "".join(f"<path d='{d}' fill='none' stroke='{accent}' stroke-width='5' stroke-linecap='round'/>" for d in acc)
+    return out
+
+
 def subtitle_chunks(words, segments):
     """Groups of up to 4 words (never across scenes), each with its display window."""
     chunks = []
@@ -345,7 +494,41 @@ function cam(t) {
 const bounceOut = t => { const n = 7.5625, d = 2.75;
   if (t < 1/d) return n*t*t; if (t < 2/d) return n*(t -= 1.5/d)*t + .75;
   if (t < 2.5/d) return n*(t -= 2.25/d)*t + .9375; return n*(t -= 2.625/d)*t + .984375; };
+function lcamAt(t) {
+  // line-art camera: one place per scene on a long ground line; whip pan between scenes, drift inside
+  const L = TL.lcam, S = L.scenes, n = S.length;
+  let i = 0;
+  for (let k = 1; k < n; k++) if (t >= S[k].t - .3) i = k;
+  const state = (k, tt) => {
+    const a = k === 0 ? 0 : S[k].t + .4, b = k + 1 < n ? S[k + 1].t - .3 : L.end;
+    const q = easeIO(clamp((tt - a) / Math.max(.5, b - a), 0, 1)), odd = k % 2;
+    return {cx: S[k].cx + (odd ? -16 : 16)*q, cy: S[k].cy, s: S[k].s*(odd ? 1.05 - .05*q : 1 + .05*q)};
+  };
+  if (i > 0 && t < S[i].t + .4) {
+    const u = clamp((t - S[i].t + .3)/.7, 0, 1), p = easeIO(u);
+    const A = state(i - 1, S[i].t - .3), B = state(i, S[i].t + .4);
+    const s = Math.exp(Math.log(A.s) + (Math.log(B.s) - Math.log(A.s))*p)*(1 - .1*Math.sin(Math.PI*p));
+    const dp = (u < .5 ? 12*u*u : 12*(1 - u)*(1 - u))/.7;          // d(easeIO)/dt
+    return {cx: A.cx + (B.cx - A.cx)*p, cy: A.cy + (B.cy - A.cy)*p, s: s, i: i, v: Math.abs(B.cx - A.cx)*dp*s};
+  }
+  const c = state(i, t); c.i = i; c.v = 0; return c;
+}
 function drawArt(t) {
+  let cur = -1;
+  if (TL.lcam) {
+    const c = lcamAt(t), fy = TL.lcam.fy; cur = c.i;
+    document.getElementById('world').setAttribute('transform',
+      `translate(540,${fy}) scale(${c.s.toFixed(4)}) translate(${(-c.cx).toFixed(2)},${(-c.cy).toFixed(2)})`);
+    const far = document.getElementById('far');
+    if (far) far.setAttribute('transform', `translate(540,${fy}) scale(${(1 + (c.s - 1)*.3).toFixed(4)}) ` +
+      `translate(${(-540 + (540 - c.cx)*TL.lcam.par).toFixed(2)},${-fy})`);
+    // horizontal motion blur during the whip pan (half of the distance travelled in one frame)
+    const mb = document.getElementById('mbg'), blur = Math.min(28, c.v/30*.5);
+    if (blur > 2) { document.getElementById('mbx').setAttribute('stdDeviation', `${blur.toFixed(1)} 0`);
+      mb.setAttribute('filter', 'url(#mb)'); } else mb.removeAttribute('filter');
+  }
+  const boil = document.getElementById('boil');
+  if (boil) boil.setAttribute('seed', 1 + Math.floor(Math.max(0, t)*8) % 6);
   if (TL.ground) {
     const gl = document.getElementById('groundline');
     gl.setAttribute('stroke-dashoffset', (1 - easeOut(clamp((t - TL.ground.start)/.8, 0, 1))).toFixed(4));
@@ -353,10 +536,16 @@ function drawArt(t) {
   }
   for (const a of TL.art) {
     const g = document.getElementById(a.id);
-    if (t < a.start || t > a.end + .35) { g.setAttribute('opacity', 0); continue; }
+    if (t < a.start || t > a.end + .35 || (cur >= 0 && Math.abs(a.scene - cur) > 1)) { g.setAttribute('opacity', 0); continue; }
     g.setAttribute('opacity', clamp((a.end + .35 - t)/.35, 0, 1));
     const lt = t - a.start;
     let tx = a.x, ty = a.y, sc = a.s, rot = 0;
+    if (a.move) tx += a.move*easeIO(clamp((lt - .5)/Math.max(.5, a.mend - a.start - .5), 0, 1));
+    if (a.gait) {
+      const walking = lt > .5 && t < a.mend, ph = walking ? Math.floor(lt/a.gait) % 2 : 0;
+      g.querySelectorAll('[data-alt]').forEach(p => p.setAttribute('d', ph ? p.dataset.alt : p.dataset.d));
+      if (walking) ty -= Math.abs(Math.sin(lt*Math.PI/a.gait))*7;
+    }
     if (a.anim === 'pop') sc *= backOut(clamp(lt/.45, 0, 1));
     if (a.anim === 'fall') ty -= 720*(1 - bounceOut(clamp(lt/.8, 0, 1)));
     if (a.anim === 'slide') tx += (a.flip ? 1 : -1)*760*(1 - easeOut(clamp(lt/.6, 0, 1)));
@@ -381,8 +570,21 @@ function seek(t) {
     const el = document.getElementById(e.id);
     if (t < e.start || t > e.end) { el.style.opacity = 0; continue; }
     const a = easeOut(clamp((t - e.start)/.35, 0, 1)), b = clamp((e.end - t)/.25, 0, 1);
-    el.style.opacity = Math.min(a, b);
-    el.style.transform = `translateY(${(1 - a)*60 - (1 - b)*20}px) scale(${.94 + .06*a})`;
+    if (e.kin) {
+      // title word by word, then the marker sweeps under the *words* (right to left)
+      el.style.opacity = b; el.style.transform = `translateY(${-(1 - b)*24}px)`;
+      const ws = el.querySelectorAll('.tw');
+      ws.forEach((w, k) => { const p = clamp((t - e.start - .04 - .07*k)/.3, 0, 1);
+        w.style.opacity = Math.min(1, p*1.6);
+        w.style.transform = `translateY(${((1 - easeOut(p))*36).toFixed(1)}px) scale(${(.82 + .18*backOut(p)).toFixed(3)})`; });
+      const q = easeOut(clamp((t - e.start - .2 - .07*ws.length)/.4, 0, 1));
+      el.querySelectorAll('.hm').forEach(h => h.style.setProperty('--hp', (q*100).toFixed(1) + '%'));
+      const pl = el.querySelector('.pill');
+      if (pl) { const pp = clamp((t - e.start)/.3, 0, 1); pl.style.opacity = pp; pl.style.transform = `scale(${backOut(pp).toFixed(3)})`; }
+    } else {
+      el.style.opacity = Math.min(a, b);
+      el.style.transform = `translateY(${(1 - a)*60 - (1 - b)*20}px) scale(${.94 + .06*a})`;
+    }
     if (e.stat) {
       const n = document.getElementById(e.id + '-n'); const p = clamp((t - e.start - .15)/.7, 0, 1);
       n.textContent = e.stat.prefix + Math.round(e.stat.value*easeOut(p)).toLocaleString('en-US') + e.stat.suffix;
@@ -477,6 +679,45 @@ CSS2 = """
 .lineart .sub .in{border-right-color:var(--acc);background:rgba(14,16,24,.80)}
 """
 
+# looks of the line-art style (only with "look" in the spec): titles word by word, marker under *words*
+CSS3 = """
+.lineart .card .t.kin{direction:rtl;unicode-bidi:isolate}
+.lineart .tw{display:inline-block;unicode-bidi:isolate}
+.lineart .hm{background-image:linear-gradient(var(--mark),var(--mark));background-repeat:no-repeat;
+  background-position:100% var(--mpos);background-size:var(--hp,0%) var(--mh);padding:0 .1em;border-radius:.14em;
+  -webkit-box-decoration-break:clone;box-decoration-break:clone}
+.look-night,.look-chalk{--mark:var(--acc);--mh:.1em;--mpos:96%}
+.look-paper{--mark:#FFE15A;--mh:62%;--mpos:78%}
+.look-paper,.look-paper #outro{color:#1F1D1B}
+.look-paper #stage{background-color:#F5F1E7}
+.look-paper .card .t,.look-paper .card .lab,.look-paper .hl{color:#1F1D1B}
+.look-paper .card .stat{color:var(--acc)}
+.look-paper .pill,.look-chalk .pill{background:none;border:4px solid currentColor;border-radius:16px;padding:0 20px}
+.look-paper .pill{color:#1F1D1B}
+.look-paper .tag{background:#FFE15A;color:#1F1D1B}
+.look-paper .brand{color:#1F1D1B}
+.look-paper .vign{background:radial-gradient(ellipse at 50% 46%,rgba(0,0,0,0) 62%,rgba(80,56,20,.13) 100%)}
+.look-paper .sub .in{background:#FFFDF7;color:#1F1D1B;border:4px solid #1F1D1B;border-radius:20px;
+  box-shadow:9px 9px 0 rgba(31,29,27,.16)}
+.look-paper .sub .w{padding:0 6px;border-radius:10px}
+.look-paper .sub .w.on{color:#1F1D1B;background:#FFE15A}
+.look-paper .handle{color:#1F1D1B;opacity:.55}
+.look-paper #prog{background:rgba(31,29,27,.14)}
+.look-paper #outro{background-color:#F5F1E7}
+.look-paper #outro .b{background:#FFE15A;color:#1F1D1B}
+.look-paper #outro .search{border:4px solid #1F1D1B;box-shadow:9px 9px 0 rgba(31,29,27,.16)}
+.look-paper #outro .search .caret{background:#1F1D1B}
+.look-chalk #stage{background-color:#213B31}
+.look-chalk .card .t{color:#F3F1EA}
+.look-chalk .pill{color:#F3F1EA}
+.look-chalk .tag{background:var(--acc);color:#16291F}
+.look-chalk .vign{background:radial-gradient(ellipse at 50% 46%,rgba(0,0,0,0) 58%,rgba(4,12,9,.42) 100%)}
+.look-chalk .sub .in{background:rgba(14,28,22,.84);color:#F3F1EA}
+.look-chalk #prog{background:rgba(243,241,234,.16)}
+.look-chalk #outro{background-color:#213B31}
+.look-chalk #outro .b{background:var(--acc);color:#16291F}
+"""
+
 
 def build(spec, timing, photos=None):
     photos = photos or {}
@@ -494,6 +735,14 @@ def build(spec, timing, photos=None):
     style = spec.get("style", "map")
     if style not in ("map", "lineart"):
         sys.exit('"style" must be "map" or "lineart"')
+    look = spec.get("look", "night")
+    if look not in LOOKS:
+        sys.exit(f'"look" must be one of {", ".join(LOOKS)}')
+    camera = spec.get("camera", "pan" if "look" in spec else "still")
+    if camera not in ("pan", "still"):
+        sys.exit('"camera" must be "pan" or "still"')
+    pan = style == "lineart" and camera == "pan"
+    palette = LOOKS[look]["accents"]
     slots = [(205, 770), (875, 740), (180, 1135), (900, 1110)]
     for i, sc in enumerate(scenes):
         view = sc.get("map") or ({"view": "morocco"} if i == 0 else None)
@@ -537,10 +786,12 @@ def build(spec, timing, photos=None):
                     st = {"prefix": m.group(1), "value": int(m.group(2).replace(",", "")), "suffix": m.group(3)}
             cards.append({"id": f"card{i}", "start": card_start, "end": card_end, "stat": st,
                           "title": sc.get("title"), "statraw": (sc.get("stat") or {}).get("value"),
-                          "label": (sc.get("stat") or {}).get("label"), "pill": sc.get("pill")})
+                          "label": (sc.get("stat") or {}).get("label"), "pill": sc.get("pill"),
+                          "kin": style == "lineart" and "look" in spec})
         if style == "lineart":
             items = [a if isinstance(a, dict) else {"prop": a} for a in (sc.get("art") or [])][:5]
             row = ROWS.get(len(items), [])
+            ox = -i * STEP if pan else 0
             for k, it in enumerate(items):
                 name = str(it.get("prop", ""))
                 if name not in lineart.PROPS:
@@ -548,13 +799,16 @@ def build(spec, timing, photos=None):
                 anim = it.get("anim", "draw")
                 if anim not in ("draw", "pop", "fall", "slide"):
                     sys.exit(f"Unknown anim '{anim}'")
-                art.append({"id": f"art{i}_{k}", "prop": name, "x": float(it.get("x", row[k])),
+                move = float(it.get("move", 0))
+                art.append({"id": f"art{i}_{k}", "prop": name, "x": float(it.get("x", row[k])) + ox,
                             "y": float(it.get("y", GROUND_Y)), "s": float(it.get("s", 1.2)),
                             "flip": bool(it.get("flip", False)), "anim": anim, "loop": it.get("loop"),
-                            "start": round(card_start + 0.15 + float(it.get("at", 0.25 * k)), 3), "end": card_end,
+                            "start": round(card_start + 0.15 + float(it.get("at", 0.25 * k)), 3),
+                            "end": round(outro_start, 3) if pan else card_end, "mend": card_end,
                             "dur": 0.8 if anim == "draw" else 0.3, "stagger": 0.12 if anim == "draw" else 0.03,
                             "cy": lineart.CENTER_Y.get(name, -150), "phase": round(k * 1.3, 2),
-                            "accent": ACCENTS.get(it.get("accent"))})
+                            "accent": palette.get(it.get("accent")), "scene": i, "move": move,
+                            "gait": lineart.GAIT_STEP.get(name, 0) if move else 0})
         for k, name in enumerate((sc.get("icons") or [])[:4]):
             x, y = slots[k]
             if sc.get("stat") and k < 2:
@@ -568,9 +822,22 @@ def build(spec, timing, photos=None):
         subs.append({"id": f"sub{j}", "start": sh(ch["start"]), "end": sh(ch["end"]),
                      "words": [{"id": f"sub{j}_{k}", "text": clean(w["text"]), "start": sh(w["start"]),
                                 "end": sh(w["end"])} for k, w in enumerate(ch["words"])]})
+    lcam = None
+    if pan:
+        shots_cam = []
+        for i, sc in enumerate(scenes):
+            zoom = float(sc.get("zoom", 1.0))
+            if not 0.8 <= zoom <= 1.4:
+                sys.exit('"zoom" must be between 0.8 and 1.4')
+            focus = sc.get("focus") or [540, CAM_Y]
+            if not (isinstance(focus, list) and len(focus) == 2):
+                sys.exit('"focus" must be [x, y]')
+            shots_cam.append({"t": starts[i], "cx": float(focus[0]) - i * STEP, "cy": float(focus[1]), "s": zoom})
+        lcam = {"scenes": shots_cam, "end": round(outro_start, 3), "fy": CAM_Y, "par": PARALLAX}
     return {"cams": cams, "pins": pins, "arcs": arcs, "cards": cards, "icons": icons, "subs": subs,
-            "shots": shots, "art": art, "style": style,
-            "ground": {"start": -HOOK_PRE, "end": round(outro_start, 3)} if style == "lineart" else None,
+            "shots": shots, "art": art, "style": style, "look": look, "lcam": lcam,
+            "ground": {"start": -HOOK_PRE, "end": round(outro_start, 3),
+                       "x0": 1080 + 400, "x1": -(len(scenes) - 1) * STEP - 400 if pan else 0} if style == "lineart" else None,
             "outro": {"start": round(outro_start, 3), "handle": CFG["handle"]},
             "total": round(total, 3), "starts": starts, "needed": needed}
 
@@ -603,7 +870,8 @@ def page_html(spec, tl, photos=None):
     for c in tl["cards"]:
         inner = f"<div class='pill'>{esc(c['pill'])}</div>" if c.get("pill") else ""
         if c.get("title"):
-            inner += f"<div class='t'>{rich(c['title'])}</div>"
+            inner += (f"<div class='t kin'>{rich_words(c['title'])}</div>" if c.get("kin")
+                      else f"<div class='t'>{rich(c['title'])}</div>")
         if c.get("statraw") is not None:
             num = esc(c["statraw"]) if not c.get("stat") else ""
             inner += f"<div class='stat' id='{c['id']}-n'>{num}</div>"
@@ -614,14 +882,36 @@ def page_html(spec, tl, photos=None):
                     f"{icon_svg(e['name'], e['size'])}</div>" for e in tl["icons"])
     shots = "".join(f"<div class='photo' id='{e['id']}'><img src='{photos[int(e['id'][2:])]}'>"
                     f"<div class='ai'>صورة توضيحية</div></div>" for e in tl["shots"])
-    accent = ACCENTS.get(spec.get("accent"), THEME["orange"])
-    art = ""
-    if tl.get("style") == "lineart":
-        art = (f"<svg id='art' width='{W}' height='{H}'><path id='groundline' d='M70,{GROUND_Y} L1010,{GROUND_Y}' "
-               f"pathLength='1' fill='none' stroke='{LINE}' stroke-width='6' stroke-linecap='round' opacity='.55' "
-               "stroke-dasharray='1 1' stroke-dashoffset='1'/>" +
-               "".join(f"<g id='{a['id']}' opacity='0'>{lineart.prop_svg(a['prop'], LINE, a['accent'] or accent, a['id'])}</g>"
-                       for a in tl["art"]) + "</svg>")
+    look = LOOKS[tl.get("look", "night")]
+    lineart_style = tl.get("style") == "lineart"
+    palette = look["accents"] if lineart_style else ACCENTS
+    accent = palette.get(spec.get("accent"), palette["orange"])
+    art, tex = "", None
+    if lineart_style:
+        line = look["line"]
+        gx0, gx1 = (tl["ground"]["x0"], tl["ground"]["x1"]) if tl.get("lcam") else (70, 1010)
+        ground = (f"<path id='groundline' d='M{gx0},{GROUND_Y} L{gx1},{GROUND_Y}' pathLength='1' fill='none' "
+                  f"stroke='{line}' stroke-width='6' stroke-linecap='round' opacity='.55' "
+                  "stroke-dasharray='1 1' stroke-dashoffset='1'/>")
+        items = "".join(f"<g id='{a['id']}' opacity='0'>{lineart.prop_svg(a['prop'], line, a['accent'] or accent, a['id'])}</g>"
+                        for a in tl["art"])
+        far = ""
+        if tl.get("lcam"):
+            left = -len(spec["scenes"]) * STEP * PARALLAX - 400
+            far = (f"<g id='far' opacity='{look['far_opacity']}' style='color:{line}'>"
+                   f"{far_layer(look['far'], left, accent)}</g>")
+        defs = tex_filter(look["texture"]) if look["texture"] else ""
+        if tl.get("lcam"):
+            defs += (f"<filter id='mb' filterUnits='userSpaceOnUse' x='-40' y='{TEX_Y0}' width='{W + 80}' "
+                     f"height='{TEX_Y1 - TEX_Y0}'><feGaussianBlur id='mbx' stdDeviation='0 0'/></filter>")
+        defs = f"<defs>{defs}</defs>" if defs else ""
+        filt = " filter='url(#tex)'" if look["texture"] else ""
+        art = (f"<svg id='art' width='{W}' height='{H}'>{defs}<g id='mbg'><g{filt}>{far}<g id='world'>{ground}{items}"
+               "</g></g></g></svg>")
+        if look["texture"]:
+            tex = texture_uri(look["texture"])
+    bg = f" style=\"background-image:url('{tex}');background-size:cover\"" if tex else ""
+    body_cls = tl.get("style", "map") + (f" look-{tl['look']}" if lineart_style and "look" in spec else "")
     pins = "".join(f"<div class='pin' id='{p['id']}'><div class='ring'></div><div class='dot'></div>"
                    f"<div class='lbl'>{esc(p['name'])}</div></div>" for p in tl["pins"])
     subs = "".join(f"<div class='sub' id='{s['id']}'><div class='in'>" +
@@ -630,7 +920,7 @@ def page_html(spec, tl, photos=None):
     o = spec.get("outro") or {}
     pts = "".join(f"<li class='pop'><i></i><span>{esc(p)}</span></li>"
                   for p in (o.get("points") or ["ترند جديد كل نهار", "معلومة مأكدة"]))
-    outro = (f"<div id='outro'><div class='b pop'>{esc(CFG['brand'])}</div>"
+    outro = (f"<div id='outro'{bg}><div class='b pop'>{esc(CFG['brand'])}</div>"
              f"<div class='tt pop'>{esc(o.get('title', 'تابعنا'))}</div>"
              f"<div class='search pop'>{icon_svg('magnifying-glass-tilted-left', 64)}<span class='q' id='q'></span>"
              f"<span class='caret' id='caret'></span></div><ul>{pts}</ul>"
@@ -641,8 +931,8 @@ def page_html(spec, tl, photos=None):
                                           ensure_ascii=False))
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
     return ("<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>"
-            f"<style>{font_css()}\n{CSS}\n{CSS2}</style></head><body class='{tl.get('style', 'map')}' "
-            f"style='--acc:{accent}'><div id='stage'>{svg}<div class='grain'></div>{shots}{art}"
+            f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}</style></head><body class='{body_cls}' "
+            f"style='--acc:{accent}'><div id='stage'{bg}>{svg}<div class='grain'></div>{shots}{art}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
             f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div>"
             f"<div id='prog'><div id='progfill'></div></div></div>"
