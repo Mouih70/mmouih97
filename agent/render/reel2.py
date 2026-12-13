@@ -50,6 +50,13 @@ fades. Per scene: "zoom" (0.8 to 1.4, default 1; 1.25 = close-up) and "focus": [
 camera looks at, default [540, 1000]). Per art item: "move" (pixels to travel during the scene, negative
 = to the left; person-walk and person-run then also move their legs). Keep the art between y=420 and
 y=1440 (outside, the paper and chalk lines are cut).
+Real-life cues without photos or logos (Mohammed, 13/12/2026: show the famous thing the reel talks about):
+  {"icon": "trophy", "x": 780, "s": 1.2}        a licensed colour icon of assets/icons.json on the ground (or "y")
+  {"search": "كاس العالم", "y": 745, "w": 740, "results": 3}   a search bar without any brand: the words are
+                                                typed letter by letter, then 0 to 4 result lines come in
+  "label": "حكيمي", "flag": "ma", "num": "2", "kit": "red"   on any art item: a name tag above it with the
+                                                country's circle flag, and for "player", "player-cheer",
+                                                "player-run" the shirt colour and number (verified facts only)
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 """
 import base64
@@ -125,6 +132,16 @@ LOOKS = {
     "chalk": {"line": "#F3F1EA", "accents": {"orange": "#FFB36E", "yellow": "#FFE48A", "pink": "#FFA6BF",
                                               "teal": "#97E9D8"}, "texture": "chalk", "far": "doodles", "far_opacity": 0.2},
 }
+KITS = {"red": "#C8102E", "green": "#00843D", "white": "#F2F2F2", "blue": "#1F4FB4", "sky": "#6CB4EE",
+        "yellow": "#F2C200", "black": "#1E1E1E", "orange": "#F07D1A"}
+ICON_PX = 190          # size of an icon art item at s=1
+# name tags above the drawings: (fill, border, text) per look
+TAGS = {"night": ("#FFFFFF", "#FFFFFF", "#14161F"), "paper": ("#FFE15A", "#1F1D1B", "#1F1D1B"),
+        "chalk": ("#F3F1EA", "#F3F1EA", "#1B3128")}
+# search bar: (box fill, box border, text and magnifier, result title, result line)
+SEARCH = {"night": ("#FFFFFF", "#FFFFFF", "#202124", None, "rgba(255,255,255,.35)"),
+          "paper": ("#FFFDF7", "#1F1D1B", "#1F1D1B", None, "rgba(31,29,27,.28)"),
+          "chalk": ("rgba(243,241,234,.10)", "#F3F1EA", "#F3F1EA", None, "rgba(243,241,234,.38)")}
 STEP = 1250            # world distance between two scenes when the camera pans
 CAM_Y = 1000           # screen y of the camera focus (line-art)
 PARALLAX = 0.35        # the far background moves at this fraction of the camera
@@ -376,6 +393,61 @@ def far_layer(kind, x_left, accent):
     return out
 
 
+def search_svg(a, look_name, accent):
+    """A search bar drawn for the reel (no brand, no logo): box, magnifier, typed query, result lines."""
+    fill, border, ink, _, line = SEARCH[look_name]
+    w, h = a["w"], 100
+    out = []
+    if look_name != "chalk":
+        shade = "rgba(31,29,27,.16)" if look_name == "paper" else "rgba(0,0,0,.35)"
+        out.append(f"<rect x='{-w / 2 + 9:.0f}' y='{-h / 2 + 9:.0f}' width='{w:.0f}' height='{h}' rx='{h / 2:.0f}' fill='{shade}'/>")
+    out.append(f"<rect x='{-w / 2:.0f}' y='{-h / 2:.0f}' width='{w:.0f}' height='{h}' rx='{h / 2:.0f}' fill='{fill}' "
+               f"stroke='{border}' stroke-width='5'/>")
+    mx = w / 2 - 58
+    out.append(f"<circle cx='{mx + 4:.0f}' cy='-7' r='17' fill='none' stroke='{ink}' stroke-width='6'/>"
+               f"<path d='M{mx - 8:.0f},5 L{mx - 22:.0f},19' stroke='{ink}' stroke-width='7' stroke-linecap='round'/>")
+    out.append(f"<text class='sq' x='{a['qx']:.0f}' y='16' font-family='Cairo' font-weight='800' font-size='46' "
+               f"fill='{ink}' direction='rtl' text-anchor='start'></text>"
+               f"<rect class='sc' x='0' y='-29' width='5' height='58' rx='2' fill='{accent}'/>")
+    for k in range(a["results"]):
+        y = h / 2 + 46 + k * 92
+        tw, sw = w * (0.6 - 0.09 * k), w * (0.86 - 0.06 * k)
+        out.append(f"<g class='sr' opacity='0'><rect x='{w / 2 - 36 - tw:.0f}' y='{y:.0f}' width='{tw:.0f}' height='20' "
+                   f"rx='10' fill='{accent}'/><rect x='{w / 2 - 36 - sw:.0f}' y='{y + 36:.0f}' width='{sw:.0f}' "
+                   f"height='13' rx='6.5' fill='{line}'/></g>")
+    return "".join(out)
+
+
+def label_svg(a, look_name):
+    """Name tag (with the country's flag) above a drawing, and the number on a player's shirt; crisp text."""
+    fill, border, ink = TAGS[look_name]
+    u = 1 / a["s"]                     # group units per screen pixel at zoom 1
+    out = [f"<g id='{a['id']}-lab' opacity='0'>"]
+    if a.get("label") or a.get("flag"):
+        th, bottom = 66 * u, a["top"] - 26 * u
+        cy = bottom - th / 2
+        out.append(f"<g class='ntag' data-u='{u:.4f}'>"
+                   f"<path d='M{-11 * u:.1f},{bottom - 2 * u:.1f} L0,{bottom + 13 * u:.1f} L{11 * u:.1f},{bottom - 2 * u:.1f} Z' "
+                   f"fill='{fill}'/>"
+                   f"<rect class='ntr' x='{-60 * u:.1f}' y='{bottom - th:.1f}' width='{120 * u:.1f}' height='{th:.1f}' "
+                   f"rx='{th / 2:.1f}' fill='{fill}' stroke='{border}' stroke-width='{4 * u:.2f}'/>")
+        if a.get("flag"):
+            ic = ICONS[f"flag-{a['flag']}"]
+            fw = 46 * u
+            out.append(f"<svg class='ntf' x='0' y='{cy - fw / 2:.1f}' width='{fw:.1f}' height='{fw:.1f}' "
+                       f"viewBox='0 0 {ic['w']} {ic['h']}'>{ic['body']}</svg>")
+        out.append(f"<text class='ntt' x='0' y='{cy + 15 * u:.1f}' font-family='Cairo' font-weight='800' "
+                   f"font-size='{42 * u:.1f}' fill='{ink}' text-anchor='middle' direction='rtl'>{esc(a.get('label') or '')}</text></g>")
+    if a.get("num") and a["prop"].startswith("player"):
+        kit = (a.get("kit") or "#C8102E").lstrip("#")
+        r, g, b = (int(kit[i:i + 2], 16) for i in (0, 2, 4))
+        col = "#1F1D1B" if 0.299 * r + 0.587 * g + 0.114 * b > 160 else "#FFFFFF"
+        out.append(f"<text x='0' y='{lineart.SHIRT_NUM_Y}' font-family='Cairo' font-weight='900' font-size='60' "
+                   f"fill='{col}' text-anchor='middle' direction='ltr'>{esc(a['num'])}</text>")
+    out.append("</g>")
+    return "".join(out)
+
+
 def subtitle_chunks(words, segments):
     """Groups of up to 4 words (never across scenes), each with its display window."""
     chunks = []
@@ -513,12 +585,25 @@ function lcamAt(t) {
   }
   const c = state(i, t); c.i = i; c.v = 0; return c;
 }
+let tagsSized = false;
+function sizeTags() {   // fit each name tag to its text (fonts are loaded before the first frame)
+  document.querySelectorAll('.ntag').forEach(tg => {
+    const tx = tg.querySelector('.ntt'), r = tg.querySelector('.ntr'), fl = tg.querySelector('.ntf');
+    const u = parseFloat(tg.dataset.u), tw = tx.textContent ? tx.getComputedTextLength() : 0;
+    const pad = 24*u, fw = fl ? 46*u : 0, gap = (fl && tw) ? 12*u : 0, w = tw + 2*pad + fw + gap;
+    r.setAttribute('x', (-w/2).toFixed(1)); r.setAttribute('width', w.toFixed(1));
+    if (fl) fl.setAttribute('x', (w/2 - pad - fw).toFixed(1));
+    tx.setAttribute('x', (-w/2 + pad + tw/2).toFixed(1));
+  });
+  tagsSized = true;
+}
 function drawArt(t) {
   let cur = -1;
   if (TL.lcam) {
     const c = lcamAt(t), fy = TL.lcam.fy; cur = c.i;
-    document.getElementById('world').setAttribute('transform',
-      `translate(540,${fy}) scale(${c.s.toFixed(4)}) translate(${(-c.cx).toFixed(2)},${(-c.cy).toFixed(2)})`);
+    const wt = `translate(540,${fy}) scale(${c.s.toFixed(4)}) translate(${(-c.cx).toFixed(2)},${(-c.cy).toFixed(2)})`;
+    document.getElementById('world').setAttribute('transform', wt);
+    document.getElementById('worldc').setAttribute('transform', wt);
     const far = document.getElementById('far');
     if (far) far.setAttribute('transform', `translate(540,${fy}) scale(${(1 + (c.s - 1)*.3).toFixed(4)}) ` +
       `translate(${(-540 + (540 - c.cx)*TL.lcam.par).toFixed(2)},${-fy})`);
@@ -534,9 +619,11 @@ function drawArt(t) {
     gl.setAttribute('stroke-dashoffset', (1 - easeOut(clamp((t - TL.ground.start)/.8, 0, 1))).toFixed(4));
     gl.style.opacity = t > TL.ground.end ? 0 : .55;
   }
+  if (!tagsSized) sizeTags();
   for (const a of TL.art) {
-    const g = document.getElementById(a.id);
-    if (t < a.start || t > a.end + .35 || (cur >= 0 && Math.abs(a.scene - cur) > 1)) { g.setAttribute('opacity', 0); continue; }
+    const g = document.getElementById(a.id), lab = a.lab ? document.getElementById(a.id + '-lab') : null;
+    if (t < a.start || t > a.end + .35 || (cur >= 0 && Math.abs(a.scene - cur) > 1)) {
+      g.setAttribute('opacity', 0); if (lab) lab.setAttribute('opacity', 0); continue; }
     g.setAttribute('opacity', clamp((a.end + .35 - t)/.35, 0, 1));
     const lt = t - a.start;
     let tx = a.x, ty = a.y, sc = a.s, rot = 0;
@@ -558,6 +645,23 @@ function drawArt(t) {
     g.querySelectorAll('.ln').forEach((p, i) => {
       p.setAttribute('stroke-dashoffset', (1 - easeOut(clamp((lt - i*a.stagger)/a.dur, 0, 1))).toFixed(4));
     });
+    g.querySelectorAll('.fl').forEach(p => p.setAttribute('opacity', clamp((lt - a.dur*.55)/.3, 0, 1).toFixed(3)));
+    if (a.kind === 'search') {   // the query is typed letter by letter, then the results come in
+      const q = g.querySelector('.sq'), car = g.querySelector('.sc');
+      const n = clamp(Math.floor((lt - .35)/.075) + 1, 0, a.q.length);
+      if (q.textContent.length !== n) q.textContent = a.q.slice(0, n);
+      const len = n ? q.getComputedTextLength() : 0;
+      car.setAttribute('x', (a.qx - len - 12).toFixed(1));
+      car.setAttribute('opacity', (n < a.q.length || Math.floor(t*2.5) % 2 === 0) ? 1 : 0);
+      const done = .35 + a.q.length*.075 + .2;
+      g.querySelectorAll('.sr').forEach((r, k) => { const p = clamp((lt - done - .18*k)/.3, 0, 1);
+        r.setAttribute('opacity', p.toFixed(3)); r.setAttribute('transform', `translate(0,${((1 - easeOut(p))*26).toFixed(1)})`); });
+    }
+    if (lab) {   // name tag and shirt number: crisp text that follows the drawing, never mirrored
+      const lp = clamp((lt - a.labat)/.3, 0, 1);
+      lab.setAttribute('opacity', (lp*clamp((a.end + .35 - t)/.35, 0, 1)).toFixed(3));
+      lab.setAttribute('transform', `translate(${tx.toFixed(1)},${(ty + (1 - easeOut(lp))*14).toFixed(1)}) scale(${sc.toFixed(4)})`);
+    }
   }
   const pf = document.getElementById('progfill');
   if (pf) pf.style.width = (100*clamp(t/TL.outro.start, 0, 1)).toFixed(2) + '%';
@@ -793,22 +897,54 @@ def build(spec, timing, photos=None):
             row = ROWS.get(len(items), [])
             ox = -i * STEP if pan else 0
             for k, it in enumerate(items):
-                name = str(it.get("prop", ""))
-                if name not in lineart.PROPS:
-                    sys.exit(f"Unknown line-art prop '{name}' (see agent/render/lineart.py)")
-                anim = it.get("anim", "draw")
+                if "icon" in it:            # a licensed colour icon of assets/icons.json, sitting on its bottom
+                    kind, name = "icon", str(it["icon"])
+                    if name not in ICONS:
+                        sys.exit(f"Unknown icon '{name}' (see agent/render/assets/icons.json)")
+                elif "search" in it:        # a search bar (no brand, no logo): the query is typed, results appear
+                    kind, name = "search", "search-bar"
+                    if not str(it["search"]).strip():
+                        sys.exit('"search" needs the words that are typed')
+                else:
+                    kind, name = "prop", str(it.get("prop", ""))
+                    if name not in lineart.PROPS:
+                        sys.exit(f"Unknown line-art prop '{name}' (see agent/render/lineart.py)")
+                anim = it.get("anim", "draw" if kind == "prop" else "pop")
                 if anim not in ("draw", "pop", "fall", "slide"):
                     sys.exit(f"Unknown anim '{anim}'")
                 move = float(it.get("move", 0))
-                art.append({"id": f"art{i}_{k}", "prop": name, "x": float(it.get("x", row[k])) + ox,
-                            "y": float(it.get("y", GROUND_Y)), "s": float(it.get("s", 1.2)),
-                            "flip": bool(it.get("flip", False)), "anim": anim, "loop": it.get("loop"),
-                            "start": round(card_start + 0.15 + float(it.get("at", 0.25 * k)), 3),
-                            "end": round(outro_start, 3) if pan else card_end, "mend": card_end,
-                            "dur": 0.8 if anim == "draw" else 0.3, "stagger": 0.12 if anim == "draw" else 0.03,
-                            "cy": lineart.CENTER_Y.get(name, -150), "phase": round(k * 1.3, 2),
-                            "accent": palette.get(it.get("accent")), "scene": i, "move": move,
-                            "gait": lineart.GAIT_STEP.get(name, 0) if move else 0})
+                s = float(it.get("s", 1.2 if kind == "prop" else 1.0))
+                entry = {"id": f"art{i}_{k}", "kind": kind, "prop": name, "x": float(it.get("x", row[k])) + ox,
+                         "y": float(it.get("y", GROUND_Y if kind != "search" else 760)), "s": s,
+                         "flip": bool(it.get("flip", False)) and kind == "prop", "anim": anim, "loop": it.get("loop"),
+                         "start": round(card_start + 0.15 + float(it.get("at", 0.25 * k)), 3),
+                         "end": round(outro_start, 3) if pan else card_end, "mend": card_end,
+                         "dur": 0.8 if anim == "draw" else 0.3, "stagger": 0.12 if anim == "draw" else 0.03,
+                         "cy": (lineart.CENTER_Y.get(name, -150) if kind == "prop" else -ICON_PX / 2 if kind == "icon" else 0),
+                         "phase": round(k * 1.3, 2),
+                         "accent": palette.get(it.get("accent")), "scene": i, "move": move,
+                         "gait": lineart.GAIT_STEP.get(name, 0) if move else 0}
+                if kind == "search":
+                    w_bar = float(it.get("w", 720))
+                    entry.update({"q": str(it["search"]).strip(), "w": w_bar, "qx": w_bar / 2 - 104,
+                                  "results": max(0, min(4, int(it.get("results", 3))))})
+                kit = it.get("kit")
+                if kit is not None:
+                    kit = KITS.get(kit, kit)
+                    if not re.fullmatch(r"#[0-9A-Fa-f]{6}", str(kit)):
+                        sys.exit(f'"kit" must be one of {", ".join(KITS)} or a colour like "#C8102E"')
+                entry["kit"] = kit
+                flag = it.get("flag")
+                if flag and f"flag-{flag}" not in ICONS:
+                    sys.exit(f"Unknown flag '{flag}' (flag-{flag} is not in assets/icons.json)")
+                label, num = str(it.get("label") or "").strip(), str(it.get("num") or "").strip()
+                if len(label) > 18 or len(num) > 3:
+                    sys.exit('"label" is 18 letters at most, "num" 3 characters at most')
+                if label or num or flag:
+                    entry.update({"lab": True, "label": label, "num": num, "flag": flag,
+                                  "top": (lineart.top_y(name) if kind == "prop" else -ICON_PX if kind == "icon" else -60),
+                                  "labat": 0.85 if anim == "draw" else 0.35})
+                art.append(entry)
         for k, name in enumerate((sc.get("icons") or [])[:4]):
             x, y = slots[k]
             if sc.get("stat") and k < 2:
@@ -893,8 +1029,21 @@ def page_html(spec, tl, photos=None):
         ground = (f"<path id='groundline' d='M{gx0},{GROUND_Y} L{gx1},{GROUND_Y}' pathLength='1' fill='none' "
                   f"stroke='{line}' stroke-width='6' stroke-linecap='round' opacity='.55' "
                   "stroke-dasharray='1 1' stroke-dashoffset='1'/>")
-        items = "".join(f"<g id='{a['id']}' opacity='0'>{lineart.prop_svg(a['prop'], line, a['accent'] or accent, a['id'])}</g>"
-                        for a in tl["art"])
+        items, crisp, labels = [], [], []
+        for a in tl["art"]:
+            if a["kind"] == "prop":
+                items.append(f"<g id='{a['id']}' opacity='0'>"
+                             f"{lineart.prop_svg(a['prop'], line, a['accent'] or accent, a['id'], fill=a.get('kit'))}</g>")
+            elif a["kind"] == "icon":
+                ic = ICONS[a["prop"]]
+                crisp.append(f"<g id='{a['id']}' opacity='0'><svg x='{-ICON_PX // 2}' y='{-ICON_PX}' width='{ICON_PX}' "
+                             f"height='{ICON_PX}' viewBox='0 0 {ic['w']} {ic['h']}' overflow='visible'>{ic['body']}</svg></g>")
+            else:
+                crisp.append(f"<g id='{a['id']}' opacity='0'>{search_svg(a, tl['look'], a['accent'] or accent)}</g>")
+            if a.get("lab"):
+                labels.append(label_svg(a, tl["look"]))
+        items = "".join(items)
+        crisp = "".join(crisp) + "".join(labels)
         far = ""
         if tl.get("lcam"):
             left = -len(spec["scenes"]) * STEP * PARALLAX - 400
@@ -907,7 +1056,7 @@ def page_html(spec, tl, photos=None):
         defs = f"<defs>{defs}</defs>" if defs else ""
         filt = " filter='url(#tex)'" if look["texture"] else ""
         art = (f"<svg id='art' width='{W}' height='{H}'>{defs}<g id='mbg'><g{filt}>{far}<g id='world'>{ground}{items}"
-               "</g></g></g></svg>")
+               f"</g></g><g id='worldc'>{crisp}</g></g></svg>")
         if look["texture"]:
             tex = texture_uri(look["texture"])
     bg = f" style=\"background-image:url('{tex}');background-size:cover\"" if tex else ""

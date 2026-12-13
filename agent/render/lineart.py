@@ -48,7 +48,7 @@ def rays(cx, cy, r0, r1, n, start=0.0):
     return " ".join(out)
 
 
-L, A = "line", "accent"
+L, A, F = "line", "accent", "fill"   # F: a filled shape (shirt colour), fades in after the strokes
 
 # ---------------------------------------------------------------- stick figures
 HEAD = circle(0, -318, 34)
@@ -58,6 +58,18 @@ LEGS = "M0,-150 L-36,0 M0,-150 L36,0"
 
 def person(arms, legs=LEGS, extra=()):
     return [(HEAD, L), (BODY, L), (arms, L), (legs, L), *extra]
+
+
+# footballer: the same stick figure in a plain shirt (colour from the art item's "kit", number written on it
+# by reel2.py); no crest, no sponsor, no real kit design
+SHIRT = ("M-24,-286 Q0,-274 24,-286 L62,-262 L50,-222 L34,-230 L34,-158 L-34,-158 L-34,-230 L-50,-222 "
+         "L-62,-262 Z")
+PLAYER_LEGS = "M-14,-158 L-34,0 M14,-158 L34,0"
+SHIRT_NUM_Y = -196      # baseline of the number on the shirt
+
+
+def player(arms, legs=PLAYER_LEGS):
+    return [(SHIRT, F), (HEAD, L), (SHIRT, L), (arms, L), (legs, L)]
 
 
 PROPS = {
@@ -77,6 +89,10 @@ PROPS = {
               (circle(0, -280, 30), L), ("M0,-250 L0,-130 M0,-225 L-46,-300 M0,-225 L46,-300", L),
               (circle(120, -250, 26), L), ("M120,-224 L120,-120 M120,-200 L80,-150 M120,-200 L160,-150", L),
               ("M-150,-120 L150,-120", A)],
+    "player": player("M-56,-246 L-84,-176 M56,-246 L84,-176"),
+    "player-cheer": player("M-56,-246 L-92,-322 M56,-246 L92,-322"),
+    "player-run": player("M-56,-246 L-88,-210 L-70,-170 M56,-246 L98,-282",
+                         "M-14,-158 L-58,-42 L-86,-52 M14,-158 L50,-72 L80,-8"),
     # ------------------------------------------------------------ money, prices, fuel
     "gas-pump": [(rrect(-70, -280, 70, 0, 16), L), (rrect(-44, -246, 44, -186, 6), A),
                  ("M70,-206 C126,-206 126,-128 108,-96 L108,-44", L), (rrect(92, -46, 124, -10, 5), L),
@@ -200,8 +216,16 @@ PROPS = {
 GAIT = {
     "person-walk": {2: "M0,-250 L-38,-186 M0,-250 L46,-182", 3: "M0,-150 L-22,-74 L-44,-8 M0,-150 L42,0"},
     "person-run": {2: "M0,-250 L50,-212 L32,-170 M0,-250 L-48,-276", 3: "M0,-150 L-4,0 M0,-150 L40,-82 L20,-24"},
+    "player-run": {4: "M-14,-158 L-10,0 M14,-158 L54,-88 L32,-28"},
 }
-GAIT_STEP = {"person-walk": 0.2, "person-run": 0.13}
+GAIT_STEP = {"person-walk": 0.2, "person-run": 0.13, "player-run": 0.13}
+
+
+def top_y(name: str) -> float:
+    """Top of a prop (for the name tag above it): the head of the figures, else from its height."""
+    if name.startswith(("person", "player")) and name != "person-sit":
+        return -352
+    return 2 * CENTER_Y.get(name, -150) if name in CENTER_Y else -300
 
 # vertical centre of each prop (for spins and pulses), from its drawing height
 CENTER_Y = {name: -150 for name in PROPS}
@@ -210,7 +234,7 @@ CENTER_Y.update({"coin": -60, "clock": -120, "ball": -92, "sun": -140, "snowflak
                  "search": -150, "crown": -130, "gamepad": -110, "ticket": -128, "camera": -120, "headphones": -110})
 
 
-def prop_svg(name: str, line: str, accent: str, uid: str) -> str:
+def prop_svg(name: str, line: str, accent: str, uid: str, fill: str = None) -> str:
     """The prop's strokes, each normalised to pathLength 1 for the draw-on animation."""
     parts = PROPS.get(name)
     if parts is None:
@@ -218,6 +242,9 @@ def prop_svg(name: str, line: str, accent: str, uid: str) -> str:
     out = []
     alt = GAIT.get(name, {})
     for k, (d, kind) in enumerate(parts):
+        if kind == F:
+            out.append(f"<path class='fl' d='{d}' fill='{fill or accent}' stroke='none' opacity='0'/>")
+            continue
         col = accent if kind == A else line
         extra = f" data-d='{d}' data-alt='{alt[k]}'" if k in alt else ""
         out.append(f"<path class='ln' d='{d}'{extra} pathLength='1' fill='none' stroke='{col}' stroke-width='7' "
@@ -229,6 +256,7 @@ def catalog_html() -> str:
     cells = []
     for name in PROPS:
         inner = "".join(
+            f"<path d='{d}' fill='#C8102E' stroke='none'/>" if k == F else
             f"<path d='{d}' fill='none' stroke='{'#F07D1A' if k == A else '#EEF0F6'}' stroke-width='7' "
             f"stroke-linecap='round' stroke-linejoin='round'/>" for d, k in PROPS[name])
         cells.append(f"<div class='c'><svg viewBox='-260 -380 520 420' width='260' height='210'>{inner}</svg>"
