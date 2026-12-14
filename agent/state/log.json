@@ -761,6 +761,43 @@
         "id": "7718712589777210630",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7718712589777210630"
       }
+    },
+    {
+      "date": "2026-12-14",
+      "topic": "Liga 2026-27, 16e journée (dimanche 13/12, Santiago Bernabéu) : Real Madrid 5-0 Osasuna, 1-0 à la mi-temps (penalty de Mbappé, 23e), puis Bernardo Silva (51e), Arda Güler (69e), Vinícius (77e) et Carlos Espí (87e), 5 buteurs différents ; classement : Barcelone 1er avec 48 points, Real Madrid 2e avec 40 (8 points d'écart) ; ensuite : 16es de finale de la Coupe du Roi contre le Real Ávila (15 au 17/12)",
+      "category": "sport",
+      "scope": "international",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-14-real-madrid-osasuna",
+      "media_id": "17967815547256988",
+      "permalink": "https://www.instagram.com/reel/Dg7GEGehfZX/",
+      "voice": "fenrir",
+      "look": "paper",
+      "duration_s": 28.6,
+      "hook": "الريال دار خمسة ف أوساسونا وباقي تاني بتمن نقط",
+      "hook_source": "questions",
+      "hook_model": "resultat",
+      "sources": [
+        "إي إس بي إن",
+        "فلاش سكور",
+        "موقع ريال مدريد",
+        "فوزبوبولي",
+        "101 Great Goals",
+        "VAVEL"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3 : match du dimanche soir, tendance n°1 de Google Trends Maroc, 50K+ depuis 13 h ; intérêt 3 : aussi « الريال ضد أوساسونا » 20K+, « classement real madrid – osasuna » 10K+, « real madrid vs osasuna standings » 10K+, « ترتيبات ريال مدريد – أوساسونا » 5K+ ; partage 1 ; faits 2) ; Google Trends lu sur la page trends.google.com/trending?geo=MA trouvée par WebSearch (le flux RSS reste refusé) ; autres candidats : finale de la Coupe intercontinentale PSG-Mamelodi Sundowns (mercredi 16/12 ; Sundowns vainqueur de Palmeiras aux tirs au but le samedi 12/12, 1er club africain en finale) notée 7/10 et gardée pour le résultat le 17/12 ; alerte météo : aucune pour le 13 au 16/12 sur Hespress FR (« météo » 20K+ = prévisions du lundi) ; Wydad-MAS (Botola, 5K+) ; huile d'olive (articles d'octobre 2026 et de janvier 2026, pas frais) ; écartés d'office : sujets politiques et sécuritaires de la liste ; questions des gens : le classement après le match (25K+ recherches, hook_source questions) ; accroches notées : resultat « الريال دار خمسة ف أوساسونا وباقي تاني بتمن نقط » 5/5 (retenue, répond au classement), chiffre « خمسة أهداف بخمسة لاعبين مختلفين للريال » 4/5, question « الريال ربح بخمسة، واش قرب من البارصا؟ » 4/5 ; vérifié par ESPN (score, buteurs et minutes, classement 48/40), Flashscore (match et compte rendu : 16e journée, 8 points d'écart), 101 Great Goals (buteurs, 2e place), VAVEL (1-0 à la mi-temps, 16e journée, Real Ávila en Coupe), site du Real Madrid (calendrier de décembre : Coupe du Roi le 16 ou 17/12) et Vozpópuli (tirage : Ávila-Real Madrid, du 15 au 17/12) ; laissés de côté : Brahim Díaz (Flashscore le montre sur le terrain dès la 1re minute, VAVEL le donne remplaçant non entré à la mi-temps : contradictoire), nombre de matchs joués (16 ou 17 selon les sources, un match en retard joué le 02/12) ; 1er reel en look paper et en accent teal, caméra pan ; repères réels : joueurs en maillot uni blanc (Real) et rouge (Osasuna) avec étiquettes, drapeaux fr, pt, tr et br, icônes ballon, graphique, cage, trophée et calendrier, barre de recherche « ترتيب الليغا » ; après la prévisualisation, 2 rendus refaits : scène 2 (barre de recherche coupée à gauche sans x, ligne de résultat sur le personnage : x 540 et 0 résultat), scène 5 (étiquettes collées : joueur du milieu plus grand), scène 6 (titre sur 2 lignes, devenu « *كاس الملك* ضد *أبيلا* ») ; voix Fenrir 24,5 s pour 71 mots (2,9 mots/s, 1re voix avec la consigne énergique corrigée le 13/12), reel de 28,6 s ; check_media : reel ok (cover.jpg 9:16 hors règles des images du fil, pas publiée comme image) ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) à 09:08 UTC ; TikTok : programmé à 09:12 (Metricool)"
     }
   ],
   "comments": [],
@@ -1041,6 +1078,21 @@
       "date": "2026-12-13",
       "step": "comments",
       "detail": "Exécution du soir : table des commentaires en cache d'environ 8 h 40 (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur tous les posts, rien à traiter ; media_total_like_count et media_total_comments_count toujours null, likes lus avec media_like_count ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; hebdo W50 relu le soir (13/12 partiel) ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
+    },
+    {
+      "date": "2026-12-14",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents de la session ; le repo était déjà attaché et cloné (branche main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée"
+    },
+    {
+      "date": "2026-12-14",
+      "step": "radar",
+      "detail": "Google Trends RSS non lu (permission WebFetch non accordée pendant l'exécution planifiée) ; page Google Trends Maroc (trending?geo=MA, trouvée par WebSearch) lue à la place ; page sports.orange.fr refusée (robots)"
+    },
+    {
+      "date": "2026-12-14",
+      "step": "comments",
+      "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache à 08:45 UTC : 0 commentaire sur tous les posts, rien à traiter"
     }
   ],
   "plan": [
@@ -1104,6 +1156,9 @@
     "Rétention (13/12 au soir, environ 8 h 40 après la publication, provisoire) : reel Google Year in Search 2026 du Maroc (1er sujet « ce que les Marocains ont cherché », modèle resultat, voix zephyr, line-art, 31,2 s) : 167 vues, 134 comptes touchés, 2 likes, 0 partage, 56 % partis dans les 3 premières secondes, 8,2 s regardées (26 %) ; au même âge : Hakimi 485, vacances 166, temps froid 146, Real-Arsenal 143, Spotify 141, Zabiri 134, GTA 6 124, Mondial féminin 121, beach soccer 120, U17 éliminés 88 (médiane 141 avec ce reel) : 2e sur 11, à égalité avec vacances, meilleur départ en vues depuis le 06/12. skip_rate des reels avec voix : carburants 40 % < temps froid 46 % < Real-Arsenal 53 % < U17 éliminés 54 % = Spotify 54 % < Mondial féminin 55 % < Google 56 % = vacances 56 % < beach soccer 57 % < U17 Maroc-Brésil 59 % = GTA 6 59 % = CAF Awards 59 % < Zabiri 63 % < Hakimi 66 % (médiane 56 %) ; part regardée 7e sur 14 (médiane 26 %). Modèle resultat (6 reels) : skip_rate 54 à 66 %, part regardée 23 à 28 % ; zephyr (4 reels) : skip_rate médian 57 %, part regardée médiane 26 % : le sujet a amené plus de vues que la médiane, la rétention reste dans la moyenne (à confirmer à 24 h).",
     "Looks (13/12 au soir) : après une vidéo sur l'outil Stickman Video Director envoyée par Mohammed (« nta kadirhom kamlin b nafs style wllaw tayjibo lmalal »), reel2.py a 3 looks (paper : papier, crayon qui vibre, surligneur jaune ; chalk : tableau vert, craie ; night : l'ancien fond sombre avec une ville au loin), une caméra qui voyage de scène en scène (panoramique avec flou de mouvement sur le whoosh, léger zoom, décor lointain plus lent), des titres mot par mot, des personnages qui marchent (move) et 9 dessins de plus ; démos faites sur le reel du 13/12 ; Mohammed a choisi « Les 3 b dour » : rotation paper → chalk → night à partir du 14/12, look noté dans log.posts[].look. L'outil lui-même n'est pas utilisé (pas d'arabe, images IA payantes, code tiers interdit par la règle 9). Les anciens spec.json donnent les mêmes images qu'avant (comparé pixel par pixel sur 3 reels).",
     "Voix (13/12 au soir) : voice.py envoyait le champ « style » du spec comme consigne de diction à Gemini TTS ; depuis le passage au line-art (01/12), c'était donc « lineart » au lieu de « energetic, upbeat and fast-paced… » pour les 13 reels du 01/12 au 13/12 ; seul le reel carburants (30/11, style map) a eu la consigne énergique, et c'est le skip_rate le plus bas (40 %), à confirmer (accroche impact aussi). Corrigé : champ voice_style, et « map » ou « lineart » ne partent plus vers la voix ; comparer skip_rate et part regardée avant et après le 14/12.",
-    "Repères réels (13/12 au soir) : Mohammed demande de montrer la chose connue dont parle le reel (« jib ssora dyalha » : Google, Hakimi, Coupe du monde) ; photos, logos et trophée officiel restent interdits (règle 3) ; à la place, reel2.py a des icônes en couleur sous licence posées dans la scène, une barre de recherche sans marque où la requête s'écrit, des étiquettes nom + drapeau et des joueurs avec maillot uni et numéro ; démo sur le reel du 13/12 (look paper) validée par Mohammed (« Ah, zidha ») ; à appliquer dès le reel du 14/12."
+    "Repères réels (13/12 au soir) : Mohammed demande de montrer la chose connue dont parle le reel (« jib ssora dyalha » : Google, Hakimi, Coupe du monde) ; photos, logos et trophée officiel restent interdits (règle 3) ; à la place, reel2.py a des icônes en couleur sous licence posées dans la scène, une barre de recherche sans marque où la requête s'écrit, des étiquettes nom + drapeau et des joueurs avec maillot uni et numéro ; démo sur le reel du 13/12 (look paper) validée par Mohammed (« Ah, zidha ») ; à appliquer dès le reel du 14/12.",
+    "Voix (14/12) : Fenrir a lu 71 mots en 24,5 s (2,9 mots/s) avec la consigne énergique (champ voice_style corrigé le 13/12), contre environ 2,2 mots/s avant ; reel de 28,6 s ; avec Fenrir, viser 80 à 95 mots pour 30 à 40 s.",
+    "Rendu (14/12, look paper) : une barre de recherche sans x prend la place de la rangée par défaut et sort à gauche : toujours lui donner x 540 ; ses lignes de résultat sont alignées à droite jusqu'à x 870 environ : rien de haut à droite juste sous la barre, sinon 0 résultat ; 3 étiquettes avec drapeau sur une rangée (x 270, 530, 790) se touchent : décaler en hauteur (personnage du milieu s 1.15, côtés s 0.9) ; titre de 4 mots et 19 lettres sur 2 lignes, de 4 mots et 15 lettres sur une ligne.",
+    "Radar (14/12) : la page trends.google.com/trending?geo=MA, trouvée par WebSearch, se lit avec WebFetch (25 tendances sur 88, volumes et âge) alors que le flux RSS reste refusé pendant l'exécution planifiée : la lire en premier."
   ]
 }
