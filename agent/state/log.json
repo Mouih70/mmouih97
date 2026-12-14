@@ -1097,6 +1097,16 @@
       "date": "2026-12-14",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache à 08:45 UTC : 0 commentaire sur tous les posts, rien à traiter"
+    },
+    {
+      "date": "2026-12-14",
+      "step": "stats",
+      "detail": "Exécution du soir : Windsor renvoie pour le reel du jour (real-madrid-osasuna) la lecture faite quelques minutes après sa publication du matin (11 vues, 8 comptes touchés, 0 like, 0 commentaire), aussi avec d'autres champs ou d'autres dates, et 11 vues pour le compte le 14/12 ; force_refresh refusé (offre Windsor Trial : pas de rafraîchissement à la demande) ; rétention du soir pas mesurée, stats du reel laissées vides, à relire demain matin ; les autres posts gardent les chiffres du matin (mêmes valeurs) ; aucun nouvel outlier (Google Year in Search : 171 vues = 1,34× la médiane des reels de 24 h ou plus, 128)"
+    },
+    {
+      "date": "2026-12-14",
+      "step": "comments",
+      "detail": "Exécution du soir : table des commentaires en cache d'environ 9 h (aucun commentaire) ; media_comments_count = 0 sur tous les posts (copie du matin), rien à traiter ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
     }
   ],
   "plan": [
@@ -1163,6 +1173,7 @@
     "Repères réels (13/12 au soir) : Mohammed demande de montrer la chose connue dont parle le reel (« jib ssora dyalha » : Google, Hakimi, Coupe du monde) ; photos, logos et trophée officiel restent interdits (règle 3) ; à la place, reel2.py a des icônes en couleur sous licence posées dans la scène, une barre de recherche sans marque où la requête s'écrit, des étiquettes nom + drapeau et des joueurs avec maillot uni et numéro ; démo sur le reel du 13/12 (look paper) validée par Mohammed (« Ah, zidha ») ; à appliquer dès le reel du 14/12.",
     "Voix (14/12) : Fenrir a lu 71 mots en 24,5 s (2,9 mots/s) avec la consigne énergique (champ voice_style corrigé le 13/12), contre environ 2,2 mots/s avant ; reel de 28,6 s ; avec Fenrir, viser 80 à 95 mots pour 30 à 40 s.",
     "Rendu (14/12, look paper) : une barre de recherche sans x prend la place de la rangée par défaut et sort à gauche : toujours lui donner x 540 ; ses lignes de résultat sont alignées à droite jusqu'à x 870 environ : rien de haut à droite juste sous la barre, sinon 0 résultat ; 3 étiquettes avec drapeau sur une rangée (x 270, 530, 790) se touchent : décaler en hauteur (personnage du milieu s 1.15, côtés s 0.9) ; titre de 4 mots et 19 lettres sur 2 lignes, de 4 mots et 15 lettres sur une ligne.",
-    "Radar (14/12) : la page trends.google.com/trending?geo=MA, trouvée par WebSearch, se lit avec WebFetch (25 tendances sur 88, volumes et âge) alors que le flux RSS reste refusé pendant l'exécution planifiée : la lire en premier."
+    "Radar (14/12) : la page trends.google.com/trending?geo=MA, trouvée par WebSearch, se lit avec WebFetch (25 tendances sur 88, volumes et âge) alors que le flux RSS reste refusé pendant l'exécution planifiée : la lire en premier.",
+    "Stats (14/12 au soir) : le reel du jour est resté figé à la lecture faite juste après sa publication (11 vues), alors que les soirs d'avant il arrivait frais (121 vues le 12/12, 167 le 13/12, vers 8 h 40 après la publication) ; avec l'offre Windsor Trial, force_refresh est refusé : le matin, lire les stats et les commentaires avant de publier, puis ne plus relire les vues ni la rétention du reel du jour avant le soir (à confirmer le 15/12 au soir)."
   ]
 }
