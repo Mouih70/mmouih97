@@ -802,6 +802,43 @@
         "id": "7719085039002111233",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7719085039002111233"
       }
+    },
+    {
+      "date": "2026-12-15",
+      "topic": "Plaques d'immatriculation : la NARSA rappelle (communiqué du vendredi 11/12) que les véhicules de série normale utilisés dans la circulation internationale, dont les plaques portent des caractères latins et le signe « MA » séparé de la plaque, doivent passer au nouveau modèle unifié (caractères latins et « MA » à l'intérieur de la plaque) avant le 31 décembre 2026 ; les plaques de série normale sans caractères latins restent valables jusqu'au premier transfert de propriété (revente par exemple) ; le nouveau modèle est donné aux véhicules neufs et importés",
+      "category": "transport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-15-plaques-immatriculation",
+      "media_id": "18100757135679952",
+      "permalink": "https://www.instagram.com/reel/Dg9qCS-q6vw/",
+      "voice": "laomedeia",
+      "look": "chalk",
+      "duration_s": 21.2,
+      "hook": "البلاكة ديال السير الدولي خاصها تتبدل قبل 31 دجنبر",
+      "hook_source": "questions",
+      "hook_model": "impact",
+      "question": "واش البلاكة ديالك معنية؟",
+      "sources": [
+        "سنرت نيوز",
+        "هسبريس",
+        "لوماتان",
+        "لو360",
+        "لا في إيكو"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 1 : communiqué de la NARSA du vendredi 11/12, articles jusqu'au 13/12, échéance dans 16 jours ; intérêt 3 : conducteurs et MRE avant les vacances de fin d'année, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; Google Trends Maroc inutilisable (copie stockée du 26/10, voir errors) ; autres candidats : prix des carburants du 16/12 (pas encore annoncés le matin du 15, à regarder demain), finale de la Coupe intercontinentale PSG-Mamelodi Sundowns (16/12, gardée pour le 17/12), aucune nouvelle alerte météo trouvée pour le 15 au 17/12 ; questions des gens : « qui doit changer sa plaque et quand ? », « toutes les plaques ? », « combien ? » (titres de Le Matin, Le360, La Vie Eco, TelQuel, Hespress), hook_source questions ; accroches notées : impact « البلاكة ديال السير الدولي خاصها تتبدل قبل 31 دجنبر » 5/5 (retenue : modèle au skip_rate médian le plus bas, 46 %), retournement « ماشي كاع البلايك خاصهم يتبدلو قبل 31 دجنبر » 5/5, question « واش خاصك تبدل البلاكة ديالك قبل 31 دجنبر؟ » 4/5 ; vérifié par SNRTnews (11/12), Hespress FR (12/12), Le360 (12/12), Le Matin (13/12), La Vie Eco (04/09) et Le360 English (22/08) ; laissés de côté : date de l'arrêté 640.26 (3 août ou 26 mars 2026 selon les sources), prix des plaques (150 à 200 DH, une seule source), nouvelles règles des motos au 1er janvier 2027 (une seule source) ; 1er reel en look chalk, accent yellow, caméra pan ; repères : voiture avec étiquette « السير الدولي » et drapeau ma, étiquette « MA » au-dessus de la voiture (signe séparé), grand « MA » en carte stat (signe dans la plaque), icônes calendrier, attention, validé et clé (changement de propriétaire) ; après la prévisualisation, scène 2 refaite (l'étiquette MA touchait la 2e ligne du titre : zoom 1.1 au lieu de 1.15, voiture s 1.45 au lieu de 1.6, point d'exclamation remplacé par l'icône attention) ; voix Laomedeia 18,1 s pour 50 mots (2,8 mots/s), reel de 21,2 s (1er reel dans la cible 15-25 s) ; check_media ok ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) vers 09:00 UTC"
     }
   ],
   "comments": [],
@@ -1107,6 +1144,21 @@
       "date": "2026-12-14",
       "step": "comments",
       "detail": "Exécution du soir : table des commentaires en cache d'environ 9 h (aucun commentaire) ; media_comments_count = 0 sur tous les posts (copie du matin), rien à traiter ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
+    },
+    {
+      "date": "2026-12-15",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents de la session ; le repo était déjà attaché et cloné (branche main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée"
+    },
+    {
+      "date": "2026-12-15",
+      "step": "radar",
+      "detail": "Flux RSS Google Trends refusé (permission non accordée pendant l'exécution planifiée) ; la page trends.google.com/trending?geo=MA trouvée par WebSearch n'a renvoyé qu'une copie stockée du 26/10/2026 (clasico, élection au Brésil) : pas utilisée ; radar fait avec WebSearch et la presse marocaine"
+    },
+    {
+      "date": "2026-12-15",
+      "step": "comments",
+      "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache vers 08:45 UTC : 0 commentaire sur tous les posts, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5355 abonnés"
     }
   ],
   "plan": [
@@ -1175,6 +1227,9 @@
     "Rendu (14/12, look paper) : une barre de recherche sans x prend la place de la rangée par défaut et sort à gauche : toujours lui donner x 540 ; ses lignes de résultat sont alignées à droite jusqu'à x 870 environ : rien de haut à droite juste sous la barre, sinon 0 résultat ; 3 étiquettes avec drapeau sur une rangée (x 270, 530, 790) se touchent : décaler en hauteur (personnage du milieu s 1.15, côtés s 0.9) ; titre de 4 mots et 19 lettres sur 2 lignes, de 4 mots et 15 lettres sur une ligne.",
     "Radar (14/12) : la page trends.google.com/trending?geo=MA, trouvée par WebSearch, se lit avec WebFetch (25 tendances sur 88, volumes et âge) alors que le flux RSS reste refusé pendant l'exécution planifiée : la lire en premier.",
     "Stats (14/12 au soir) : le reel du jour est resté figé à la lecture faite juste après sa publication (11 vues), alors que les soirs d'avant il arrivait frais (121 vues le 12/12, 167 le 13/12, vers 8 h 40 après la publication) ; avec l'offre Windsor Trial, force_refresh est refusé : le matin, lire les stats et les commentaires avant de publier, puis ne plus relire les vues ni la rétention du reel du jour avant le soir (à confirmer le 15/12 au soir).",
-    "Diagnostic (14/12 au soir, demande de Mohammed : « makaynch tafa3olat mohimma f les comptes bjoj khass tal9a l7al ») : Instagram : 5355 abonnés, dont 396 au Maroc sur environ 3 000 au pays connu (45 premiers pays, 13 % ; Inde 1015, Viêt Nam 237, Turquie 161, Brésil 149) et 86 % sans genre connu (2770 sur 3220) ; du 30/11 au 13/12, 97 % des vues viennent de non-abonnés et les abonnés touchés sont 0 à 8 comptes par jour : ces abonnés ne regardent pas, la croissance doit venir de nouveaux spectateurs ; 0 à 2 nouveaux abonnés par jour. TikTok (Metricool) : 7205 abonnés stables, 15 vidéos de 96 à 165 vues (537 pour la 1re, carburants), 2 à 13 likes, 0 commentaire, 2 partages en tout ; compte personnel : ni part regardée ni origine des vues. Les deux comptes : 0 commentaire sur 38 publications, aucune ne posait de question. Changements du playbook le 14/12 : question aux gens dans chaque post, reels de 15 à 25 s (4 ou 5 scènes, 40 à 60 mots, carte « تابعنا » de 2,5 s), priorité aux sujets utiles et qui font réagir, réponses aux réponses en premier, stats TikTok dans le rapport hebdo. Meilleures heures TikTok selon Metricool : 10 h et 18 h (Africa/Casablanca) ; la publication du matin reste près du pic de 10 h."
+    "Diagnostic (14/12 au soir, demande de Mohammed : « makaynch tafa3olat mohimma f les comptes bjoj khass tal9a l7al ») : Instagram : 5355 abonnés, dont 396 au Maroc sur environ 3 000 au pays connu (45 premiers pays, 13 % ; Inde 1015, Viêt Nam 237, Turquie 161, Brésil 149) et 86 % sans genre connu (2770 sur 3220) ; du 30/11 au 13/12, 97 % des vues viennent de non-abonnés et les abonnés touchés sont 0 à 8 comptes par jour : ces abonnés ne regardent pas, la croissance doit venir de nouveaux spectateurs ; 0 à 2 nouveaux abonnés par jour. TikTok (Metricool) : 7205 abonnés stables, 15 vidéos de 96 à 165 vues (537 pour la 1re, carburants), 2 à 13 likes, 0 commentaire, 2 partages en tout ; compte personnel : ni part regardée ni origine des vues. Les deux comptes : 0 commentaire sur 38 publications, aucune ne posait de question. Changements du playbook le 14/12 : question aux gens dans chaque post, reels de 15 à 25 s (4 ou 5 scènes, 40 à 60 mots, carte « تابعنا » de 2,5 s), priorité aux sujets utiles et qui font réagir, réponses aux réponses en premier, stats TikTok dans le rapport hebdo. Meilleures heures TikTok selon Metricool : 10 h et 18 h (Africa/Casablanca) ; la publication du matin reste près du pic de 10 h.",
+    "Rétention (15/12) : le 1er reel avec la consigne de voix énergique corrigée et le look paper (Real Madrid-Osasuna, 14/12, 28,6 s) fait 43,5 % partis dans les 3 premières secondes (médiane des 14 reels avec voix du 30/11 au 13/12 : 56,5 %) et 11,3 s regardées (39,5 % du reel, médiane 25,8 %), mais 75 vues en 23 h 30 (médiane 142) : meilleure rétention, moins de diffusion ; à confirmer sur les reels suivants (voix corrigée, looks, reels de 15 à 25 s).",
+    "Radar (15/12) : la page Google Trends lue avec WebFetch peut être une copie stockée ancienne (le 15/12 : copie du 26/10) ; regarder la date « retrieved_at » de la réponse avant de s'en servir, sinon passer à WebSearch et à la presse.",
+    "Rendu (15/12, look chalk) : une étiquette au-dessus d'un grand dessin (voiture s 1.6, zoom 1.15) touche la 2e ligne d'un titre sur 2 lignes ; avec un titre sur 2 lignes, garder le haut des dessins et des étiquettes sous y ≈ 650 à l'écran (voiture s 1.45 et zoom 1.1 au plus) ; un titre de 4 mots et 20 lettres (avec « MA ») passe sur 2 lignes."
   ]
 }
