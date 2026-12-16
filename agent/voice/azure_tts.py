@@ -30,8 +30,12 @@ import os
 import pathlib
 import re
 import sys
+import time
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
+# Several Gemini voices in one run (the Trial versions of a reel, playbook 2.10, Mohammed 16/12/2026):
+# wait this long between two Gemini requests so a per-minute quota is not hit.
+GEMINI_GAP_S = 21
 ROOTS = ["posts", "agent/voice/samples", "agent/voice/lab"]
 VOICES = {"ar-MA-JamalNeural", "ar-MA-MounaNeural"}
 MAX_SEGMENTS = 14
@@ -142,6 +146,7 @@ def synthesize(spec: dict, out_mp3: pathlib.Path) -> dict:
 
 def main() -> int:
     failures = 0
+    last_gemini = None
     for vj, h in pending():
         folder = vj.parent
         out_mp3, timing, status = folder / "voice.mp3", folder / "voice_timing.json", folder / "voice_status.json"
@@ -150,7 +155,14 @@ def main() -> int:
             spec = json.loads(vj.read_text("utf-8"))
             if spec.get("engine") == "gemini":
                 from gemini_tts import synthesize as synthesize_gemini
-                info = synthesize_gemini(spec, out_mp3)
+                if last_gemini is not None:
+                    pause = GEMINI_GAP_S - (time.monotonic() - last_gemini)
+                    if pause > 0:
+                        time.sleep(pause)
+                try:
+                    info = synthesize_gemini(spec, out_mp3)
+                finally:
+                    last_gemini = time.monotonic()
             else:
                 info = synthesize(spec, out_mp3)
             if not out_mp3.exists() or out_mp3.stat().st_size < 1000:

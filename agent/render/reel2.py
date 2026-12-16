@@ -58,6 +58,8 @@ Real-life cues without photos or logos (Mohammed, 13/12/2026: show the famous th
                                                 country's circle flag, and for "player", "player-cheer",
                                                 "player-run" the shirt colour and number (verified facts only)
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
+"crf" (optional, 18 to 30, default 20): H.264 quality; the Trial versions of a reel (playbook 2.10,
+Mohammed 16/12/2026) use 26 for files about half as big in the public repo (Instagram re-encodes anyway).
 """
 import base64
 import io
@@ -1088,7 +1090,7 @@ def page_html(spec, tl, photos=None):
             f"{outro}</div><script>{js}</script></body></html>")
 
 
-def render_video(html, total, out_mp4, audio_wav, cover_t, cover_path):
+def render_video(html, total, out_mp4, audio_wav, cover_t, cover_path, crf=20):
     from playwright.sync_api import sync_playwright
 
     n = int(round(total * FPS))
@@ -1097,7 +1099,7 @@ def render_video(html, total, out_mp4, audio_wav, cover_t, cover_path):
         hp.write_text(html, "utf-8")
         cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-c:v", "mjpeg", "-framerate", str(FPS),
                "-i", "-", "-i", str(audio_wav), "-map", "0:v", "-map", "1:a", "-shortest",
-               "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",
+               "-c:v", "libx264", "-preset", "veryfast", "-crf", str(crf), "-pix_fmt", "yuv420p",
                "-profile:v", "high", "-level", "4.1", "-c:a", "aac", "-b:a", "160k",
                "-movflags", "+faststart", str(out_mp4)]
         proc = subprocess.Popen(cmd, stdin=subprocess.PIPE)
@@ -1175,7 +1177,8 @@ def main():
         make_audio(tl, timing, voice_path, spec.get("seed"), wav)
         name = "preview.mp4" if voice_path is None else "reel.mp4"
         cover_t = float(spec.get("cover_ms", 1600)) / 1000
-        render_video(html, tl["total"], out / name, wav, cover_t, out / "cover.jpg")
+        crf = min(30, max(18, int(spec.get("crf", 20))))
+        render_video(html, tl["total"], out / name, wav, cover_t, out / "cover.jpg", crf=crf)
     print(json.dumps({"video": str(out / name), "cover": str(out / "cover.jpg"), "seconds": tl["total"],
                       "voice": voice_path is not None, "subtitles": len(tl["subs"]),
                       "images": len(photos)}, ensure_ascii=False))

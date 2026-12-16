@@ -2,9 +2,12 @@
 """Ask GitHub Actions for a reel's voice-over (and its AI scene images) and wait for them.
 
 Usage (inside the repo, on the marketmall-media branch):
-  python3 agent/render/voice.py send FOLDER        write FOLDER/voice.json (+ FOLDER/images.json when scenes
+  python3 agent/render/voice.py send FOLDER [FOLDER ...]
+                                                   write FOLDER/voice.json (+ FOLDER/images.json when scenes
                                                    have an "image" prompt) from FOLDER/spec.json, commit, push
-                                                   (this starts the workflow)
+                                                   (this starts the workflow); several folders (the Trial
+                                                   versions of a reel, playbook 2.10) go in one commit and one
+                                                   push, so one workflow run makes all their voices
   python3 agent/render/voice.py wait FOLDER [SEC]  pull until FOLDER/voice.mp3 + voice_timing.json arrive
                                                    (and images_status.json when images were asked; default
                                                    480 s); exit 2 on a voice error, exit 3 on timeout.
@@ -77,18 +80,25 @@ def images_request(spec: dict):
             "image_size": "1K", "images": items, "nonce": int(time.time())}
 
 
-def send(folder: pathlib.Path):
-    spec = json.loads((folder / "spec.json").read_text("utf-8"))
-    rel = folder.resolve().relative_to(REPO_ROOT).as_posix()
-    req = voice_request(spec)
-    (folder / "voice.json").write_text(json.dumps(req, ensure_ascii=False, indent=1) + "\n", "utf-8")
-    files = [f"{rel}/voice.json"]
-    img = images_request(spec)
-    if img:
-        (folder / "images.json").write_text(json.dumps(img, ensure_ascii=False, indent=1) + "\n", "utf-8")
-        files.append(f"{rel}/images.json")
+def send(folders):
+    if isinstance(folders, pathlib.Path):
+        folders = [folders]
+    files, sent = [], []
+    for folder in folders:
+        spec = json.loads((folder / "spec.json").read_text("utf-8"))
+        rel = folder.resolve().relative_to(REPO_ROOT).as_posix()
+        req = voice_request(spec)
+        (folder / "voice.json").write_text(json.dumps(req, ensure_ascii=False, indent=1) + "\n", "utf-8")
+        files.append(f"{rel}/voice.json")
+        img = images_request(spec)
+        if img:
+            (folder / "images.json").write_text(json.dumps(img, ensure_ascii=False, indent=1) + "\n", "utf-8")
+            files.append(f"{rel}/images.json")
+        sent.append({"folder": rel, "voice": req["voice"], "segments": len(req["segments"]),
+                     "images": len(img["images"]) if img else 0})
     git("add", *files)
-    git("commit", "-q", "-m", f"voice: demande {folder.name}", "--", *files)
+    label = folders[0].name if len(folders) == 1 else f"{folders[0].name} (+{len(folders) - 1})"
+    git("commit", "-q", "-m", f"voice: demande {label}", "--", *files)
     import subprocess
     check = subprocess.run([sys.executable, str(REPO_ROOT / "agent" / "security" / "check_secrets.py")], cwd=REPO_ROOT)
     if check.returncode != 0:  # security (Mohammed, 01/12/2026): nothing secret leaves for the public repo
@@ -97,8 +107,11 @@ def send(folder: pathlib.Path):
     push = git("push", "-q", "origin", branch, check=False)
     if push.returncode != 0:
         sys.exit("git push failed: " + push.stderr.strip())
-    print(json.dumps({"sent": files, "voice": req["voice"], "segments": len(req["segments"]),
-                      "images": len(img["images"]) if img else 0}, ensure_ascii=False))
+    if len(sent) == 1:
+        print(json.dumps({"sent": files, "voice": sent[0]["voice"], "segments": sent[0]["segments"],
+                          "images": sent[0]["images"]}, ensure_ascii=False))
+    else:
+        print(json.dumps({"sent": files, "folders": sent}, ensure_ascii=False))
 
 
 def _remote_json(branch: str, path: str):
@@ -160,10 +173,10 @@ def wait(folder: pathlib.Path, timeout: float):
 def main():
     if len(sys.argv) < 3 or sys.argv[1] not in ("send", "wait"):
         sys.exit(__doc__)
-    folder = pathlib.Path(sys.argv[2])
     if sys.argv[1] == "send":
-        send(folder)
+        send([pathlib.Path(a) for a in sys.argv[2:]])
     else:
+        folder = pathlib.Path(sys.argv[2])
         sys.exit(wait(folder, float(sys.argv[3]) if len(sys.argv) > 3 else 480))
 
 
