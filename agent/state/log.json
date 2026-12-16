@@ -843,6 +843,41 @@
         "id": "7719454948949314817",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7719454948949314817"
       }
+    },
+    {
+      "date": "2026-12-16",
+      "topic": "Prix des carburants au Maroc : le gasoil baisse de 52 centimes par litre à partir du mercredi 16/12/2026 (environ 15 DH selon les stations), l'essence ne change pas (environ 14 DH) ; 3e baisse du gasoil depuis la mi-novembre ; baisse des cours internationaux du pétrole (Brent vers 83 dollars le 15/12)",
+      "category": "économie",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-16-gasoil-baisse",
+      "media_id": "18140770354636787",
+      "permalink": "https://www.instagram.com/reel/DhAN0OrRZJw/",
+      "voice": "puck",
+      "look": "night",
+      "duration_s": 21.4,
+      "hook": "الغازوال رخص ب 52 سنتيم ف الليتر ابتداء من اليوم",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "question": "بشحال لقيتي الغازوال ف المحطة ديالك؟",
+      "sources": [
+        "لوماتان",
+        "هسبريس",
+        "ميديا24"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3 : nouveaux prix à la pompe depuis ce mercredi 16/12, articles du 15/12 au soir et du 16/12 au matin ; intérêt 3 : catégorie 1 « ce qui change le quotidien », tous les conducteurs ; partage 2 ; faits 2) ; noté la veille comme candidat (prix du 16/12) ; Google Trends Maroc lu avec WebFetch sur la page trending?geo=MA (données du jour : Copa del Rey du 15/12) : carburant 500+ (3 h), afriquia 1K+ (10 h), aussi real saragosse – barcelone 50K+ (Coupe du Roi, club étranger : priorité plus basse), مطر 2K+ et الطقس 5K+ (aucune alerte officielle de 2026 trouvée : les articles d'alerte trouvés dataient de décembre 2025), جياني إنفانتينو 5K+ (cause non trouvée), قانون المالية et محمد نبيل بنعبد الله (politique, écartés) ; finale de la Coupe intercontinentale PSG-Mamelodi Sundowns ce soir, gardée pour le 17/12 ; questions des gens : « pourquoi le gasoil est plus cher que l'essence ? » et « pourquoi les prix ne baissent pas autant que le pétrole ? » (titres de Le360, Bladi, TelQuel, wandaloo) : réponse factuelle à la scène 3 (essence inchangée, toujours moins chère), sans expliquer les causes (hook_source autre) ; accroches notées : impact « الغازوال رخص ب 52 سنتيم ف الليتر ابتداء من اليوم » 5/5 (retenue : modèle au skip_rate le plus bas, carburants 40 %), retournement « الغازوال نقص وليصانص ما تحركاتش » 4/5 (pas de chiffre), chiffre « تالت مرة الغازوال كينقص ف شهر » 4/5 (pas ce que ça change) ; vérifié par Le Matin (15/12, 19:27 : -52 centimes dès le mercredi 16/12, environ 14,98 DH contre 15,50, essence inchangée vers 14,10 DH, 3 baisses de suite depuis la mi-novembre), Hespress FR (15/12, 23:01 : -0,52 DH, moins de 15 DH, essence vers 14 DH, Brent 82,86 dollars le 15/12, offre mondiale attendue au-dessus de la demande en 2027) et Médias24 (16/12, 7:35 : 50 centimes dans le titre, 52 dans le texte, 14,70 à 15,20 DH à Casablanca selon la station, 3e baisse depuis la mi-novembre, Brent vers 83 dollars) ; laissés de côté : baisse cumulée de 1,72 DH (détail du 16/11 dans une seule source), prix exacts par ville ; caption : économie de 26 DH pour 50 litres (calcul sur -0,52) ; look night (rotation paper → chalk → night), accent orange, caméra pan, voix puck (rotation laomedeia → puck) ; repères : pompe avec étiquette « الغازوال » et drapeau ma, flèche vers le bas, pompe « ليصانص », graphique en baisse et globe (marché mondial), personnage au téléphone pour la question ; 1re voix refaite : la scène 2 finissait par un mot seul (« المحطة ») qui rejoignait le groupe de sous-titres précédent (5 mots, sur 2 lignes, sur le @handle) : scène 2 réécrite (« وكيختالف حسب المحطة ») et icône voiture de la scène 3 retirée (trop petite, sous le tuyau de la pompe) ; voix Puck 18,3 s pour 53 mots (2,9 mots/s), frontières des 5 scènes sur les silences (silencedetect), reel de 21,4 s ; check_media ok ; Instagram : URL jsDelivr refusée (container status ERROR) juste après le push, publié avec le fallback raw.githubusercontent à 08:51 UTC, label IA (is_ai_generated, voix Gemini) ; TikTok : programmé à 08:56 UTC (Metricool, URL jsDelivr acceptée)"
     }
   ],
   "comments": [],
@@ -1163,6 +1198,21 @@
       "date": "2026-12-15",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 15 h (aucun commentaire) ; media_comments_count lu sans cache vers 08:45 UTC : 0 commentaire sur tous les posts, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5355 abonnés"
+    },
+    {
+      "date": "2026-12-16",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents de la session ; le repo était déjà attaché et cloné (branche main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée"
+    },
+    {
+      "date": "2026-12-16",
+      "step": "comments",
+      "detail": "Table des commentaires sans cache : aucun commentaire sur les 30 derniers jours ; media_comments_count = 0 sur les 14 posts des 14 derniers jours, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5354 abonnés"
+    },
+    {
+      "date": "2026-12-16",
+      "step": "publish",
+      "detail": "Instagram n'a pas pu traiter la vidéo depuis l'URL jsDelivr (container status ERROR) quelques minutes après le push ; 2e essai avec le fallback raw.githubusercontent.com : publié (le serveur du bac à sable ne peut pas joindre jsDelivr pour vérifier)"
     }
   ],
   "plan": [
@@ -1234,6 +1284,10 @@
     "Diagnostic (14/12 au soir, demande de Mohammed : « makaynch tafa3olat mohimma f les comptes bjoj khass tal9a l7al ») : Instagram : 5355 abonnés, dont 396 au Maroc sur environ 3 000 au pays connu (45 premiers pays, 13 % ; Inde 1015, Viêt Nam 237, Turquie 161, Brésil 149) et 86 % sans genre connu (2770 sur 3220) ; du 30/11 au 13/12, 97 % des vues viennent de non-abonnés et les abonnés touchés sont 0 à 8 comptes par jour : ces abonnés ne regardent pas, la croissance doit venir de nouveaux spectateurs ; 0 à 2 nouveaux abonnés par jour. TikTok (Metricool) : 7205 abonnés stables, 15 vidéos de 96 à 165 vues (537 pour la 1re, carburants), 2 à 13 likes, 0 commentaire, 2 partages en tout ; compte personnel : ni part regardée ni origine des vues. Les deux comptes : 0 commentaire sur 38 publications, aucune ne posait de question. Changements du playbook le 14/12 : question aux gens dans chaque post, reels de 15 à 25 s (4 ou 5 scènes, 40 à 60 mots, carte « تابعنا » de 2,5 s), priorité aux sujets utiles et qui font réagir, réponses aux réponses en premier, stats TikTok dans le rapport hebdo. Meilleures heures TikTok selon Metricool : 10 h et 18 h (Africa/Casablanca) ; la publication du matin reste près du pic de 10 h.",
     "Rétention (15/12) : le 1er reel avec la consigne de voix énergique corrigée et le look paper (Real Madrid-Osasuna, 14/12, 28,6 s) fait 43,5 % partis dans les 3 premières secondes (médiane des 14 reels avec voix du 30/11 au 13/12 : 56,5 %) et 11,3 s regardées (39,5 % du reel, médiane 25,8 %), mais 75 vues en 23 h 30 (médiane 142) : meilleure rétention, moins de diffusion ; à confirmer sur les reels suivants (voix corrigée, looks, reels de 15 à 25 s).",
     "Radar (15/12) : la page Google Trends lue avec WebFetch peut être une copie stockée ancienne (le 15/12 : copie du 26/10) ; regarder la date « retrieved_at » de la réponse avant de s'en servir, sinon passer à WebSearch et à la presse.",
-    "Rendu (15/12, look chalk) : une étiquette au-dessus d'un grand dessin (voiture s 1.6, zoom 1.15) touche la 2e ligne d'un titre sur 2 lignes ; avec un titre sur 2 lignes, garder le haut des dessins et des étiquettes sous y ≈ 650 à l'écran (voiture s 1.45 et zoom 1.1 au plus) ; un titre de 4 mots et 20 lettres (avec « MA ») passe sur 2 lignes."
+    "Rendu (15/12, look chalk) : une étiquette au-dessus d'un grand dessin (voiture s 1.6, zoom 1.15) touche la 2e ligne d'un titre sur 2 lignes ; avec un titre sur 2 lignes, garder le haut des dessins et des étiquettes sous y ≈ 650 à l'écran (voiture s 1.45 et zoom 1.1 au plus) ; un titre de 4 mots et 20 lettres (avec « MA ») passe sur 2 lignes.",
+    "Rétention (16/12) : le 1er reel court avec question aux gens (plaques, 15/12, 21,2 s, chalk, laomedeia, impact) fait 120 vues à 24 h (0,97× la médiane des reels de 30 jours, 124), 67 % partis dans les 3 premières secondes (le plus haut des 16 reels avec voix, médiane 56,5 %) et 5,0 s regardées (24 %, médiane 25,5 %), 0 commentaire : un reel plus court ne retient pas mieux à lui seul ; l'accroche sur une règle administrative (السير الدولي) a perdu plus de monde que celles sur un prix ou un résultat (à confirmer). Real Madrid-Osasuna relu à 48 h : 79 vues (0,64×, pas un outlier), 41,5 %, 10,9 s (38 %).",
+    "Voix (16/12) : Puck a lu 53 mots en 18,3 s (2,9 mots/s) avec la consigne énergique ; reel de 21,4 s : pour 15 à 25 s avec Puck, viser 45 à 60 mots.",
+    "Rendu (16/12, look night) : un mot seul à la fin d'une scène rejoint le groupe de sous-titres précédent (5 mots, 21 lettres et plus) qui passe sur 2 lignes et touche le @handle : écrire chaque say pour que le dernier groupe de 4 mots ait au moins 2 mots (voix refaite une fois) ; une icône de 0,55 posée au sol à côté d'une grande pompe disparaît sous le tuyau.",
+    "Publication (16/12) : Instagram a refusé l'URL jsDelivr d'un fichier poussé 2 minutes avant (container ERROR), l'URL raw.githubusercontent.com a marché ; 4 minutes plus tard Metricool a bien pris l'URL jsDelivr : laisser quelques minutes entre le push et la publication, ou passer directement au fallback en cas d'erreur."
   ]
 }
