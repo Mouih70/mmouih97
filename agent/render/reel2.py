@@ -58,8 +58,8 @@ Real-life cues without photos or logos (Mohammed, 13/12/2026: show the famous th
                                                 country's circle flag, and for "player", "player-cheer",
                                                 "player-run" the shirt colour and number (verified facts only)
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
-"crf" (optional, 18 to 30, default 20): H.264 quality; the Trial versions of a reel (playbook 2.10,
-Mohammed 16/12/2026) use 26 for files about half as big in the public repo (Instagram re-encodes anyway).
+"crf" (optional, 18 to 30, default 20): H.264 quality; from 17/12/2026 the reels use 26 (playbook 2.5 and
+2.10: up to 10 reels a day, files about half as big in the public repo; Instagram and TikTok re-encode anyway).
 """
 import base64
 import io

@@ -33,7 +33,7 @@ import sys
 import time
 
 REPO = pathlib.Path(__file__).resolve().parents[2]
-# Several Gemini voices in one run (the Trial versions of a reel, playbook 2.10, Mohammed 16/12/2026):
+# Several Gemini voices in one run (up to 5 reels per run, playbook 2.10, Mohammed 16/12/2026):
 # wait this long between two Gemini requests so a per-minute quota is not hit.
 GEMINI_GAP_S = 21
 ROOTS = ["posts", "agent/voice/samples", "agent/voice/lab"]

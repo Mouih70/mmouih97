@@ -5,9 +5,9 @@ Usage (inside the repo, on the marketmall-media branch):
   python3 agent/render/voice.py send FOLDER [FOLDER ...]
                                                    write FOLDER/voice.json (+ FOLDER/images.json when scenes
                                                    have an "image" prompt) from FOLDER/spec.json, commit, push
-                                                   (this starts the workflow); several folders (the Trial
-                                                   versions of a reel, playbook 2.10) go in one commit and one
-                                                   push, so one workflow run makes all their voices
+                                                   (this starts the workflow); several folders (the reels of
+                                                   one run, playbook 2.10) go in one commit and one push, so
+                                                   one workflow run makes all their voices
   python3 agent/render/voice.py wait FOLDER [SEC]  pull until FOLDER/voice.mp3 + voice_timing.json arrive
                                                    (and images_status.json when images were asked; default
                                                    480 s); exit 2 on a voice error, exit 3 on timeout.
