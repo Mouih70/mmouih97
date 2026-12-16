@@ -1,292 +1,297 @@
 {
- "duration": 18.91,
+ "duration": 18.29,
  "segments": [
   {
-   "start": 0.2,
-   "end": 4.07
+   "start": 0.0,
+   "end": 3.96
   },
   {
-   "start": 4.07,
-   "end": 7.08
+   "start": 3.96,
+   "end": 7.77
   },
   {
-   "start": 7.08,
-   "end": 10.07
+   "start": 7.77,
+   "end": 10.47
   },
   {
-   "start": 10.07,
-   "end": 15.05
+   "start": 10.47,
+   "end": 15.09
   },
   {
-   "start": 15.05,
-   "end": 18.91
+   "start": 15.09,
+   "end": 18.29
   }
  ],
  "words": [
   {
    "text": "الغازوال",
-   "start": 0.2,
-   "end": 0.76
+   "start": 0.0,
+   "end": 0.57
   },
   {
    "text": "رخص",
-   "start": 0.78,
-   "end": 0.84
+   "start": 0.59,
+   "end": 0.77
   },
   {
    "text": "بتنين",
-   "start": 0.86,
-   "end": 1.18
+   "start": 0.79,
+   "end": 1.04
   },
   {
    "text": "وخمسين",
-   "start": 1.2,
-   "end": 1.63
+   "start": 1.06,
+   "end": 1.5
   },
   {
    "text": "سنتيم",
-   "start": 1.65,
-   "end": 1.94
+   "start": 1.52,
+   "end": 1.91
   },
   {
    "text": "ف",
-   "start": 1.96,
-   "end": 2.1
+   "start": 1.93,
+   "end": 2.09
   },
   {
    "text": "الليتر،",
-   "start": 2.12,
-   "end": 2.53
+   "start": 2.11,
+   "end": 2.46
   },
   {
    "text": "ابتداء",
-   "start": 2.73,
-   "end": 3.14
+   "start": 2.69,
+   "end": 3.13
   },
   {
    "text": "من",
-   "start": 3.16,
-   "end": 3.39
+   "start": 3.15,
+   "end": 3.19
   },
   {
    "text": "اليوم!",
-   "start": 3.41,
-   "end": 3.67
+   "start": 3.21,
+   "end": 3.63
   },
   {
    "text": "يعني",
-   "start": 4.07,
-   "end": 4.46
+   "start": 3.96,
+   "end": 4.28
   },
   {
    "text": "الليتر",
-   "start": 4.48,
-   "end": 4.86
+   "start": 4.3,
+   "end": 4.5
   },
   {
    "text": "ولا",
-   "start": 4.88,
-   "end": 5.12
+   "start": 4.52,
+   "end": 4.81
   },
   {
    "text": "قريب",
-   "start": 5.14,
-   "end": 5.47
+   "start": 4.83,
+   "end": 5.14
   },
   {
    "text": "من",
-   "start": 5.49,
-   "end": 5.63
+   "start": 5.16,
+   "end": 5.28
   },
   {
    "text": "خمستاش",
-   "start": 5.65,
-   "end": 6.11
+   "start": 5.3,
+   "end": 5.52
   },
   {
    "text": "درهم،",
-   "start": 6.13,
-   "end": 6.43
+   "start": 5.54,
+   "end": 5.87
+  },
+  {
+   "text": "وكيختالف",
+   "start": 6.08,
+   "end": 6.65
   },
   {
    "text": "حسب",
-   "start": 6.57,
-   "end": 6.62
+   "start": 6.67,
+   "end": 6.86
   },
   {
    "text": "المحطة.",
-   "start": 6.64,
-   "end": 6.67
+   "start": 6.88,
+   "end": 7.34
   },
   {
    "text": "أما",
-   "start": 7.08,
-   "end": 7.35
+   "start": 7.77,
+   "end": 8.04
   },
   {
    "text": "ليصانص",
-   "start": 7.37,
-   "end": 7.61
+   "start": 8.06,
+   "end": 8.31
   },
   {
    "text": "ما",
-   "start": 7.63,
-   "end": 7.94
+   "start": 8.33,
+   "end": 8.47
   },
   {
    "text": "تبدلاتش،",
-   "start": 7.96,
-   "end": 8.3
+   "start": 8.49,
+   "end": 8.94
   },
   {
    "text": "وباقا",
-   "start": 8.44,
-   "end": 8.68
+   "start": 8.96,
+   "end": 9.22
   },
   {
    "text": "أرخص",
-   "start": 8.7,
-   "end": 9.04
+   "start": 9.24,
+   "end": 9.5
   },
   {
    "text": "من",
-   "start": 9.06,
-   "end": 9.23
+   "start": 9.52,
+   "end": 9.64
   },
   {
    "text": "الغازوال.",
-   "start": 9.25,
-   "end": 9.6
+   "start": 9.66,
+   "end": 10.19
   },
   {
    "text": "هادي",
-   "start": 10.07,
-   "end": 10.34
+   "start": 10.47,
+   "end": 10.83
   },
   {
    "text": "تالت",
-   "start": 10.36,
-   "end": 10.73
+   "start": 10.85,
+   "end": 11.07
   },
   {
    "text": "مرة",
-   "start": 10.75,
-   "end": 10.89
+   "start": 11.09,
+   "end": 11.33
   },
   {
    "text": "كينقص",
-   "start": 10.91,
-   "end": 11.41
+   "start": 11.35,
+   "end": 11.67
   },
   {
    "text": "الغازوال",
-   "start": 11.43,
-   "end": 11.92
+   "start": 11.69,
+   "end": 12.19
   },
   {
    "text": "من",
-   "start": 11.94,
-   "end": 12.13
+   "start": 12.21,
+   "end": 12.43
   },
   {
    "text": "نص",
-   "start": 12.15,
-   "end": 12.23
+   "start": 12.45,
+   "end": 12.54
   },
   {
    "text": "نونبر،",
-   "start": 12.25,
-   "end": 12.69
+   "start": 12.56,
+   "end": 12.94
   },
   {
    "text": "حيت",
-   "start": 12.98,
-   "end": 13.19
+   "start": 13.21,
+   "end": 13.45
   },
   {
    "text": "البترول",
-   "start": 13.21,
-   "end": 13.61
+   "start": 13.47,
+   "end": 13.81
   },
   {
    "text": "نزل",
-   "start": 13.63,
-   "end": 13.79
+   "start": 13.83,
+   "end": 14.01
   },
   {
    "text": "ف",
-   "start": 13.81,
-   "end": 13.84
+   "start": 14.03,
+   "end": 14.06
   },
   {
    "text": "السوق",
-   "start": 13.82,
-   "end": 14.09
+   "start": 14.06,
+   "end": 14.24
   },
   {
    "text": "العالمية.",
-   "start": 14.11,
-   "end": 14.61
+   "start": 14.26,
+   "end": 14.71
   },
   {
    "text": "وأنت،",
-   "start": 15.05,
-   "end": 15.33
+   "start": 15.09,
+   "end": 15.41
   },
   {
    "text": "بشحال",
-   "start": 15.7,
-   "end": 16.02
+   "start": 15.56,
+   "end": 15.75
   },
   {
    "text": "لقيتي",
-   "start": 16.04,
-   "end": 16.12
+   "start": 15.77,
+   "end": 16.05
   },
   {
    "text": "الغازوال",
-   "start": 16.14,
-   "end": 16.59
+   "start": 16.07,
+   "end": 16.5
   },
   {
    "text": "ف",
-   "start": 16.61,
-   "end": 16.64
+   "start": 16.52,
+   "end": 16.55
   },
   {
    "text": "المحطة",
-   "start": 16.61,
-   "end": 16.89
+   "start": 16.52,
+   "end": 16.77
   },
   {
    "text": "ديالك؟",
-   "start": 16.91,
-   "end": 17.22
+   "start": 16.79,
+   "end": 17.09
   },
   {
    "text": "كتب",
-   "start": 17.71,
-   "end": 17.79
+   "start": 17.36,
+   "end": 17.48
   },
   {
    "text": "لينا",
-   "start": 17.81,
-   "end": 18.16
+   "start": 17.5,
+   "end": 17.72
   },
   {
    "text": "ف",
-   "start": 18.18,
-   "end": 18.21
+   "start": 17.74,
+   "end": 17.82
   },
   {
    "text": "الكومنتير.",
-   "start": 18.18,
-   "end": 18.6
+   "start": 17.84,
+   "end": 18.18
   }
  ],
  "voice": "gemini:Puck",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "916aabe99d44395b8c08d13bd4322a4cd99398f6b65b1c318a9a0c6485be4c75"
+ "source_sha": "4b4e991be1f4f1691c6f31133c014f1b414a28272a9ccc9e66d2b15f1181a49a"
 }
