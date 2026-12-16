@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الغازوال رخص بتنين وخمسين سنتيم ف الليتر، ابتداء من اليوم!",
+  "يعني الليتر ولا قريب من خمستاش درهم، حسب المحطة.",
+  "أما ليصانص ما تبدلاتش، وباقا أرخص من الغازوال.",
+  "هادي تالت مرة كينقص الغازوال من نص نونبر، حيت البترول نزل ف السوق العالمية.",
+  "وأنت، بشحال لقيتي الغازوال ف المحطة ديالك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797410728
+}
