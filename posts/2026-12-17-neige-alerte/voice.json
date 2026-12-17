@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "نشرة إنذارية: الثلج غادي يطيح من العشية ف ربعة د الأقاليم!",
+  "الأقاليم هي ميدلت، بني ملال، أزيلال، والحوز.",
+  "من الستة د العشية ديال اليوم، حتى الستة د الصباح ديال غدا.",
+  "الثلج متوقع فوق ألفين متر، ومستوى اليقظة برتقالي.",
+  "وأنت، واش كيطيح الثلج ف المدينة ديالك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797492617
+}

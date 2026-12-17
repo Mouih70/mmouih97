@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "روبرت داوني جونيور رجع لمارفل، ولكن هاد المرة ف دور الشرير!",
+  "كيلعب دور دكتور دوم، ماشي آيرون مان اللي عرفناه بيه.",
+  "الفيلم خرج ف القاعات ف المغرب نهار الأربعاء، من إخراج الإخوة روسو.",
+  "ونهار الجمعة، كيخرج ف أمريكا ف نفس النهار مع ديون الجزء التالت.",
+  "وأنت، شمن فيلم كتسنى كثر، أفنجرز ولا ديون؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797492617
+}
