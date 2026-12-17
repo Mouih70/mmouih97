@@ -965,6 +965,49 @@
         "checked": null
       },
       "note": "Radar 9/10 (fraîcheur 3 : finale la veille, paris-sg – sundowns 20K+ et لويس إنريكي 5K+ sur Google Maroc ; intérêt 2 : Hakimi ; partage 2 ; faits 2), candidat du plan du 16/12. Accroches : resultat 5/5 (retenue, skip_rate médian le plus bas des modèles, 55 %), chiffre « 2-0 ف النهائي » 4/5 ; « 2e fois » dit pour le PSG et pas pour Hakimi (sa présence en finale 2025 n'est pas vérifiée) ; « 1er club africain en finale » laissé de côté (confusion possible avec le Raja, finaliste du Mondial des clubs 2013). Voix Fenrir 21,0 s pour 59 mots, reel 24,1 s, check_media ok."
+    },
+    {
+      "date": "2026-12-17",
+      "topic": "Avengers: Doomsday (réalisé par Anthony et Joe Russo) sorti au cinéma le mercredi 16/12/2026 dans plusieurs pays (France, Royaume-Uni, Émirats), aux États-Unis le vendredi 18/12, le même jour que Dune: Part Three (« Dunesday ») ; Robert Downey Jr., l'ancien Iron Man, y joue Doctor Doom",
+      "category": "films",
+      "scope": "international",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-17-avengers-doomsday",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "night",
+      "accent": "pink",
+      "seed": 202612173,
+      "duration_s": 23.6,
+      "slot": "2026-12-17T11:00",
+      "metricool": {
+        "instagram": 472401229,
+        "tiktok": 472401237
+      },
+      "hook": "روبرت داوني جونيور رجع لمارفل، ولكن ف دور الشرير",
+      "hook_source": "autre",
+      "hook_model": "retournement",
+      "question": "شمن فيلم كتسنى كثر، أفنجرز ولا ديون؟",
+      "sources": [
+        "خليج تايمز",
+        "سورتير أ باري",
+        "بوكس أوفيس برو",
+        "إيه أو إل"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 2 : sortie le 16/12, États-Unis le 18/12 ; intérêt 2 : films ; partage 2 : choix entre deux films ; faits 2), candidat du plan (« Dunesday »). Accroches : retournement 5/5 (retenue), date « أفنجرز دومزداي ولا ف السينما » 5/5 ; la sortie au Maroc le 16/12 n'était que sur la page cinéma du Matin (une seule source) : scène 3 réécrite et revoicée (« ف بزاف د البلدان ») avant publication, aucun lien Maroc dit ; durée du film non dite (2 h 30 ou 2 h 45 selon les sources). Titres des scènes 1 et 4 raccourcis (mot seul à la ligne) ; voix Laomedeia 20,5 s pour 59 mots, reel 23,6 s, check_media ok."
     }
   ],
   "comments": [],
@@ -1305,6 +1348,21 @@
       "date": "2026-12-16",
       "step": "comments",
       "detail": "Exécution du soir : table des commentaires en cache d'environ 9 h (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur les 16 posts du 01/12 au 16/12, rien à traiter ; stats du soir lues sans cache (reel du jour à 131 vues, pas figé comme le 14/12) ; TikTok du jour confirmé PUBLISHED par Metricool (même id et même lien que le journal) ; handle inchangé (@trend_chno_wa9e3), 5356 abonnés ; outils add_repo et register_repo_root toujours absents, branche marketmall-media récupérée par git fetch --depth 1, main pas touchée"
+    },
+    {
+      "date": "2026-12-17",
+      "step": "prepare",
+      "detail": "Outils add_repo et register_repo_root absents ; repo déjà attaché et cloné (main) : branche marketmall-media récupérée par git fetch --depth 1 puis checkout ; main pas touchée ; flux RSS Google Trends refusé (permission non accordée), page trending?geo=MA lue avec WebFetch (données du jour : paris-sg – sundowns il y a 16 h)"
+    },
+    {
+      "date": "2026-12-17",
+      "step": "comments",
+      "detail": "Table des commentaires en cache d'environ 22 h (aucun commentaire) ; media_comments_count lu sans cache : 0 commentaire sur les 25 posts des 30 derniers jours, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5356 abonnés"
+    },
+    {
+      "date": "2026-12-17",
+      "step": "publish",
+      "detail": "Metricool a pris les URL jsDelivr environ 1 minute après le push (posts de 10:00 et 12:00) et 1 min 30 après (11:00), sans erreur ; le bac à sable ne peut pas joindre static.metricool.com pour vérifier les fichiers copiés : à confirmer au contrôle de 13:15"
     }
   ],
   "plan": [
@@ -1385,6 +1443,9 @@
     "Décision (16/12 au soir) : Mohammed a envoyé une vidéo de @ghalebgi sur les Trial Reels publiés par Claude (10 Trial Reels par jour au lieu d'un reel, un reel qui marche décliné en 5 accroches, apprentissage de ce qui retient) avec « tabba9 had ta3limat lli f video », puis, à la question du nombre, « dir max dyal les reels lli ta9dr 3lihom », à partir du 17/12 au matin. Appliqué : jusqu'à 10 Trial Reels par jour sur Instagram (4 versions du reel du matin, 5 versions d'un 2e sujet sûr le soir), post normal et TikTok inchangés (1 par jour), modèles d'accroche tahdir et khorafa (vidéo : question, avertissement, idée reçue), tests d'accroches dans les apprentissages (playbook 2.10, règle 8) ; outils : variants.py (versions, sans date relative), voice.py send groupé, 21 s entre deux voix Gemini, versions rendues en crf 26 (essai : 310 kb/s de vidéo contre 669 en crf 20) ; tâche planifiée mise à jour (la règle « au plus 1 post par jour et par réseau » remplacée). Pas repris : « علّق بكلمة ريلز » avec DM, la courbe de rétention seconde par seconde (absente de l'API), le public autour d'un produit.",
     "Décision (16/12, plus tard le soir) : Mohammed : « maddir 7ta 7aja trial lo7 kolchi mobachara dir dakchi lli gal f video » : plus de Trial Reels ; à partir du 17/12, jusqu'à 10 reels par jour (5 par exécution au plus), tous en post normal sur Instagram puis sur TikTok, chacun sur une info différente et sûre à 7/10 au moins, une PushNotification par post (playbook règle 8 et 2.10, tâche planifiée mise à jour). Les 5 accroches d'une même info ne sont pas publiées en post normal : les abonnés verraient 5 fois la même vidéo, et Instagram compte le contenu répété comme du spam (dans la vidéo, elles partent en Trial) ; à refaire seulement si Mohammed le redemande. variants.py retiré ; crf 26 et seed AAAAMMJJ + numéro du reel pour tous les reels.",
     "Heures (16/12, nuit) : Mohammed demande de répartir les reels aux heures qui touchent le plus de monde (« farra9 kolla reel f taw9it dyal nnachr bach ywaslo l akbar 3adad dyal jomhor w ttafa3olat »). Meilleures heures du compte TikTok selon Metricool (getBestTimeToPostByNetwork, Africa/Casablanca, moyenne du 17 au 23/12) : 10 h 1168, 18 h 1084, 12 h 1082, 16 h 893, 17 h 866, 19 h 828, 15 h 783, 11 h 771, 13 h 750, 14 h 729, 20 h 715 ; creux de 22 h à 7 h ; mêmes pics chaque jour, valeurs plus basses le samedi et le dimanche ; Windsor ne donne pas les heures d'activité d'Instagram (pas de online_followers). Instagram ne se programme pas par l'API : tâche planifiée passée de 08:39 et 17:39 à 09:15, 11:15, 15:15, 17:15 et 19:15, 2 reels au plus par exécution, publiés à 10:00 et 10:45, 12:00 et 12:45, 16:00 et 16:45, 18:00 et 18:45, 20:00 et 20:45 (playbook 2.10).",
-    "Metricool (16/12, nuit) : Mohammed a connecté Instagram (trend_chno_wa9e3) à la marque Metricool, à côté de TikTok, pour programmer les posts. Meilleures heures d'Instagram selon Metricool (moyenne du 17 au 23/12, Africa/Casablanca) : 10 h 5139, 11 h 4646, 12 h 4614, 18 h 4001, 9 h 3979, 17 h 3681, 16 h 3496, 15 h 3481 ; 20 h 2398 seulement (13e), creux de 22 h à 7 h. Score commun (Instagram/max + TikTok/max) : 10 h 2,00, 12 h 1,82, 18 h 1,71, 11 h 1,56, 17 h 1,46, 16 h 1,45, 9 h 1,37, 19 h 1,36, 15 h 1,35, 13 h 1,31, 14 h 1,27, 20 h 1,08. Nouveau fonctionnement : 2 exécutions par jour (07:15 et 13:15) qui programment les reels sur Metricool pour Instagram et TikTok, un par heure, aux créneaux 09:00 à 13:00 et 15:00 à 19:00, le 1er reel prêt à la meilleure heure (playbook 2.6 et 2.10) ; Windsor garde la lecture, les commentaires et le secours."
+    "Metricool (16/12, nuit) : Mohammed a connecté Instagram (trend_chno_wa9e3) à la marque Metricool, à côté de TikTok, pour programmer les posts. Meilleures heures d'Instagram selon Metricool (moyenne du 17 au 23/12, Africa/Casablanca) : 10 h 5139, 11 h 4646, 12 h 4614, 18 h 4001, 9 h 3979, 17 h 3681, 16 h 3496, 15 h 3481 ; 20 h 2398 seulement (13e), creux de 22 h à 7 h. Score commun (Instagram/max + TikTok/max) : 10 h 2,00, 12 h 1,82, 18 h 1,71, 11 h 1,56, 17 h 1,46, 16 h 1,45, 9 h 1,37, 19 h 1,36, 15 h 1,35, 13 h 1,31, 14 h 1,27, 20 h 1,08. Nouveau fonctionnement : 2 exécutions par jour (07:15 et 13:15) qui programment les reels sur Metricool pour Instagram et TikTok, un par heure, aux créneaux 09:00 à 13:00 et 15:00 à 19:00, le 1er reel prêt à la meilleure heure (playbook 2.6 et 2.10) ; Windsor garde la lecture, les commentaires et le secours.",
+    "Rendu (17/12, looks) : avec un look, chaque mot hors étoiles est un bloc à part ; un « و » ou une virgule entre deux mots en étoiles peut passer seul en début de ligne : mettre la ponctuation dans les étoiles, ou 2 noms par paire d'étoiles (« *ميدلت، بني ملال،* *أزيلال والحوز* ») pour un titre sur 2 lignes équilibrées ; un titre d'environ 21 lettres tient sur une ligne.",
+    "Vérification (17/12) : une date de sortie au Maroc vue seulement sur la page cinéma du Matin compte pour une seule source : chercher une 2e source (salle, presse) avant de dire « ف المغرب », sinon ne pas le dire (reel Avengers revoicé avant publication).",
+    "Rythme (17/12, 1re exécution à plusieurs reels) : 3 sujets à 8/10 et plus ; voix des 3 reels en un seul push (revenues en 2 min) ; rendu d'environ 1 min 30 par reel, 2 en parallèle (2 cœurs) ; tout programmé vers 07:50 UTC ; pas de 4e sujet à 7/10 (taux directeur de Bank Al-Maghrib 6/10, Arosa 0-5 Atlético sans surprise) : créneaux 09:00 et 13:00 laissés libres."
   ]
 }
