@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "نشرة إنذارية: الثلج غادي يوصل حتى خمسة وعشرين سنتيم نهار الأحد!",
+  "الثلج الكثير ف ميدلت وبولمان وإفران، فوق ألف وتمنمية متر.",
+  "والريح غادي تكون قوية، حتى خمسة وتمانين كيلومتر ف الساعة.",
+  "وأنت، واش المدينة ديالك ف اللائحة؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797600439
+}

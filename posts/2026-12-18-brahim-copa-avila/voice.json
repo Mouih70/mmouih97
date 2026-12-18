@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "إبراهيم دياز دار الباس الأول، وريال مدريد ربح أفيلا بتلاتة لواحد!",
+  "دومفريس سجل الكول اللول ف الدقيقة الخامسة، من باس ديال إبراهيم.",
+  "ومن بعد سجلو إسبي وفينيسيوس، وريال مدريد دوز لتمن النهائي.",
+  "وأنت، واش إبراهيم خاصو يلعب أساسي ف الريال؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797600439
+}

@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "المتقاعدين ديال الصندوق المغربي للتقاعد ولاو ياخدو شهادة المعاش من بريد كاش!",
+  "الخدمة موجهة للمتقاعدين اللي كيفضلو يقضيو الوراق ف الوكالة مباشرة.",
+  "وهادشي زايد على البوابة الإلكترونية والتطبيق ديال الصندوق.",
+  "وأنت، شنو كتفضل: الوكالة ولا التطبيق؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797600439
+}
