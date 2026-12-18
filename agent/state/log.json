@@ -1070,8 +1070,8 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-18-zabiri-40-millions",
-      "media_id": null,
-      "permalink": null,
+      "media_id": "17963248221292148",
+      "permalink": "https://www.instagram.com/reel/DhFs_RQhrC5/",
       "voice": "zephyr",
       "look": "chalk",
       "accent": "orange",
@@ -1104,7 +1104,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 2 : mise à jour du 15/12, reprise le 17/12 par Le360 et SNRTnews ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), resultat « الزابيري تالت هداف ف الليغا » 4/5 (pas le fait le plus fort) ; rumeurs de transfert et « top 5 des Lions les mieux valorisés » (une seule source) laissés de côté. Voix Zephyr 17,5 s pour 49 mots, reel 20,6 s, check_media ok."
+      "note": "Radar 9/10 (fraîcheur 2 : mise à jour du 15/12, reprise le 17/12 par Le360 et SNRTnews ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), resultat « الزابيري تالت هداف ف الليغا » 4/5 (pas le fait le plus fort) ; rumeurs de transfert et « top 5 des Lions les mieux valorisés » (une seule source) laissés de côté. Voix Zephyr 17,5 s pour 49 mots, reel 20,6 s, check_media ok.",
+      "published_at": "2026-12-18T12:01:14Z"
     },
     {
       "date": "2026-12-18",
@@ -1115,7 +1116,7 @@
       "trial": false,
       "folder": "posts/2026-12-18-langue-arabe",
       "media_id": "18235131412332818",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhFmIFwBgkO/",
       "voice": "fenrir",
       "look": "night",
       "accent": "yellow",
@@ -1147,7 +1148,7 @@
         "checked": null
       },
       "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok.",
-      "published_at": "2026-12-18T11:00Z"
+      "published_at": "2026-12-18T11:00:33Z"
     }
   ],
   "comments": [],
@@ -1527,7 +1528,7 @@
     {
       "date": "2026-12-18",
       "step": "comments",
-      "detail": "Table des commentaires en cache d'environ 18 h (aucun commentaire) ; media_comments_count : 0 sur les 28 posts des 30 derniers jours, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5357 abonnés"
+      "detail": "Table des commentaires en cache d'environ 18 h (aucun commentaire) ; media_comments_count : 0 sur les 28 posts des 30 derniers jours, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5357 abonnés ; relu à 12:03 sans cache (plage de dates du 18/11 au 18/12) : media_comments_count = 0 sur les 31 posts, rien à traiter"
     },
     {
       "date": "2026-12-18",
@@ -1622,6 +1623,8 @@
     "Rendu (17/12, looks) : avec un look, chaque mot hors étoiles est un bloc à part ; un « و » ou une virgule entre deux mots en étoiles peut passer seul en début de ligne : mettre la ponctuation dans les étoiles, ou 2 noms par paire d'étoiles (« *ميدلت، بني ملال،* *أزيلال والحوز* ») pour un titre sur 2 lignes équilibrées ; un titre d'environ 21 lettres tient sur une ligne.",
     "Vérification (17/12) : une date de sortie au Maroc vue seulement sur la page cinéma du Matin compte pour une seule source : chercher une 2e source (salle, presse) avant de dire « ف المغرب », sinon ne pas le dire (reel Avengers revoicé avant publication).",
     "Rythme (17/12, 1re exécution à plusieurs reels) : 3 sujets à 8/10 et plus ; voix des 3 reels en un seul push (revenues en 2 min) ; rendu d'environ 1 min 30 par reel, 2 en parallèle (2 cœurs) ; tout programmé vers 07:50 UTC ; pas de 4e sujet à 7/10 (taux directeur de Bank Al-Maghrib 6/10, Arosa 0-5 Atlético sans surprise) : créneaux 09:00 et 13:00 laissés libres.",
-    "Rétention (18/12, environ 20 h après publication, provisoire) : les 3 reels du 17/12 n'ont pas pris les vues les uns des autres : PSG-Hakimi (secours Windsor à 13:21, resultat, fenrir, chalk, 24,1 s) 234 vues, 44 % partis dans les 3 premières secondes, 12,2 s regardées (50 %) ; Avengers (11:00, retournement, laomedeia, night, 23,6 s) 214 vues, 62 %, 5,3 s (22 %) ; neige (10:00, tahdir, zephyr, paper, 19,4 s) 152 vues, 49 %, 7,5 s (39 %) ; médiane des reels des 30 jours vers 130 vues ; 0 commentaire malgré les questions."
+    "Rétention (18/12, environ 20 h après publication, provisoire) : les 3 reels du 17/12 n'ont pas pris les vues les uns des autres : PSG-Hakimi (secours Windsor à 13:21, resultat, fenrir, chalk, 24,1 s) 234 vues, 44 % partis dans les 3 premières secondes, 12,2 s regardées (50 %) ; Avengers (11:00, retournement, laomedeia, night, 23,6 s) 214 vues, 62 %, 5,3 s (22 %) ; neige (10:00, tahdir, zephyr, paper, 19,4 s) 152 vues, 49 %, 7,5 s (39 %) ; médiane des reels des 30 jours vers 130 vues ; 0 commentaire malgré les questions.",
+    "Windsor (18/12) : get_data renvoie une copie en cache (jusqu'à 2 h pour les posts, 22 h pour les commentaires) ; une combinaison de champs ou une plage date_from/date_to jamais demandée revient sans cache (cache_age vide) : c'est ainsi qu'on lit le permalink d'un reel publié quelques minutes avant, ou des chiffres frais.",
+    "Publication (18/12) : avec la limite du plan Free de Metricool, le secours Windsor publie les reels à l'heure exacte des créneaux si l'exécution reste ouverte (10:00:34, 11:00:33, 12:01:14) ; un essai TikTok Metricool passe PENDING puis PUBLISHING avant ERROR « account limit » environ 9 minutes après l'heure."
   ]
 }
