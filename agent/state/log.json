@@ -868,7 +868,7 @@
       ],
       "stats": {
         "views": 136,
-        "reach": 117,
+        "reach": 118,
         "saves": 0,
         "shares": 0,
         "likes": 3,
@@ -913,13 +913,13 @@
         "لو1"
       ],
       "stats": {
-        "views": 152,
-        "reach": 130,
+        "views": 153,
+        "reach": 131,
         "saves": 0,
         "shares": 0,
         "likes": 2,
         "comments": 0,
-        "skip_rate": 0.489,
+        "skip_rate": 0.485,
         "avg_watch_s": 7.5,
         "checked": "2026-12-18"
       },
@@ -958,14 +958,14 @@
         "بي إن سبورتس"
       ],
       "stats": {
-        "views": 234,
-        "reach": 212,
+        "views": 235,
+        "reach": 213,
         "saves": 0,
         "shares": 0,
         "likes": 4,
         "comments": 0,
-        "skip_rate": 0.444,
-        "avg_watch_s": 12.2,
+        "skip_rate": 0.447,
+        "avg_watch_s": 12.1,
         "checked": "2026-12-18"
       },
       "note": "Radar 9/10 (fraîcheur 3 : finale la veille, paris-sg – sundowns 20K+ et لويس إنريكي 5K+ sur Google Maroc ; intérêt 2 : Hakimi ; partage 2 ; faits 2), candidat du plan du 16/12. Accroches : resultat 5/5 (retenue, skip_rate médian le plus bas des modèles, 55 %), chiffre « 2-0 ف النهائي » 4/5 ; « 2e fois » dit pour le PSG et pas pour Hakimi (sa présence en finale 2025 n'est pas vérifiée) ; « 1er club africain en finale » laissé de côté (confusion possible avec le Raja, finaliste du Mondial des clubs 2013). Voix Fenrir 21,0 s pour 59 mots, reel 24,1 s, check_media ok.",
@@ -1049,15 +1049,15 @@
         "إتش24 أنفو (لاماب)"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 119,
+        "reach": 103,
+        "saves": 0,
+        "shares": 0,
+        "likes": 4,
+        "comments": 0,
+        "skip_rate": 0.563,
+        "avg_watch_s": 5.7,
+        "checked": "2026-12-18"
       },
       "note": "Radar 10/10 (fraîcheur 3 : bulletin du 17/12 au soir ; intérêt 3 : alerte officielle pour toute la côte atlantique, catégorie 1 ; partage 2 ; faits 2). Accroches : tahdir 5/5 (retenue), chiffre « 7 متر د الموج ف الساحل الأطلسي » 4/5, impact « اللي غادي للبحر هاد الويكاند » 3/5 (pas de chiffre) ; ni couleur d'alerte ni conseil de sécurité dans les sources, donc rien dit. Voix Puck 13,75 s pour 40 mots, reel 16,9 s, check_media ok.",
       "published_at": "2026-12-18T10:00:34Z"
@@ -1094,15 +1094,15 @@
         "إتش24 أنفو"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 39,
+        "reach": 22,
+        "saves": 1,
+        "shares": 0,
+        "likes": 0,
+        "comments": 0,
+        "skip_rate": 0.342,
+        "avg_watch_s": 5.8,
+        "checked": "2026-12-18"
       },
       "note": "Radar 9/10 (fraîcheur 2 : mise à jour du 15/12, reprise le 17/12 par Le360 et SNRTnews ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), resultat « الزابيري تالت هداف ف الليغا » 4/5 (pas le fait le plus fort) ; rumeurs de transfert et « top 5 des Lions les mieux valorisés » (une seule source) laissés de côté. Voix Zephyr 17,5 s pour 49 mots, reel 20,6 s, check_media ok.",
       "published_at": "2026-12-18T12:01:14Z"
@@ -1137,15 +1137,15 @@
         "إيجيبت توداي"
       ],
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 121,
+        "reach": 88,
+        "saves": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.683,
+        "avg_watch_s": 4.9,
+        "checked": "2026-12-18"
       },
       "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok.",
       "published_at": "2026-12-18T11:00:33Z"
@@ -1534,6 +1534,21 @@
       "date": "2026-12-18",
       "step": "publish",
       "detail": "Essai TikTok Metricool de 10:00 (vagues-atlantique, post 474052769) en ERROR « You have reached your Metricool account limit. » (PUBLISHING de 10:03 à 10:05, ERROR à 10:09) : la limite du plan Free est toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00:34"
+    },
+    {
+      "date": "2026-12-18",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant, main pas touchée ; Google Trends Maroc lu avec WebFetch (trending?geo=MA, dernières 24 h)."
+    },
+    {
+      "date": "2026-12-18",
+      "step": "comments",
+      "detail": "13:20 : media_comments_count = 0 sur les 20 posts du 03 au 18/12 (lecture sans cache), table des commentaires vide (cache 6 h) ; rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5357 abonnés."
+    },
+    {
+      "date": "2026-12-18",
+      "step": "publish",
+      "detail": "Limite Metricool (plan Free) toujours là : les 3 reels de l'après-midi passent par le secours Windsor aux créneaux 16:00, 17:00 et 18:00 ; pas de TikTok (pas de nouvel essai après l'ERROR de 10:00)."
     }
   ],
   "plan": [
@@ -1550,7 +1565,7 @@
     {
       "date": "2026-12-24",
       "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, Complexe Mohammed V ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00 ; une seule source pour l'instant : 2e source à trouver avant tout post",
-      "source": "Le Matin (15/12)"
+      "source": "Le Matin (15/12, 18:00) ; Medmar Media (17/12 : jeudi 24/12, Complexe Mohammed V, heure non donnée ; Wydad 3e avec 15 points, Raja 7e avec 12 et 2 matchs en retard)"
     }
   ],
   "learnings": [
@@ -1625,6 +1640,8 @@
     "Rythme (17/12, 1re exécution à plusieurs reels) : 3 sujets à 8/10 et plus ; voix des 3 reels en un seul push (revenues en 2 min) ; rendu d'environ 1 min 30 par reel, 2 en parallèle (2 cœurs) ; tout programmé vers 07:50 UTC ; pas de 4e sujet à 7/10 (taux directeur de Bank Al-Maghrib 6/10, Arosa 0-5 Atlético sans surprise) : créneaux 09:00 et 13:00 laissés libres.",
     "Rétention (18/12, environ 20 h après publication, provisoire) : les 3 reels du 17/12 n'ont pas pris les vues les uns des autres : PSG-Hakimi (secours Windsor à 13:21, resultat, fenrir, chalk, 24,1 s) 234 vues, 44 % partis dans les 3 premières secondes, 12,2 s regardées (50 %) ; Avengers (11:00, retournement, laomedeia, night, 23,6 s) 214 vues, 62 %, 5,3 s (22 %) ; neige (10:00, tahdir, zephyr, paper, 19,4 s) 152 vues, 49 %, 7,5 s (39 %) ; médiane des reels des 30 jours vers 130 vues ; 0 commentaire malgré les questions.",
     "Windsor (18/12) : get_data renvoie une copie en cache (jusqu'à 2 h pour les posts, 22 h pour les commentaires) ; une combinaison de champs ou une plage date_from/date_to jamais demandée revient sans cache (cache_age vide) : c'est ainsi qu'on lit le permalink d'un reel publié quelques minutes avant, ou des chiffres frais.",
-    "Publication (18/12) : avec la limite du plan Free de Metricool, le secours Windsor publie les reels à l'heure exacte des créneaux si l'exécution reste ouverte (10:00:34, 11:00:33, 12:01:14) ; un essai TikTok Metricool passe PENDING puis PUBLISHING avant ERROR « account limit » environ 9 minutes après l'heure."
+    "Publication (18/12) : avec la limite du plan Free de Metricool, le secours Windsor publie les reels à l'heure exacte des créneaux si l'exécution reste ouverte (10:00:34, 11:00:33, 12:01:14) ; un essai TikTok Metricool passe PENDING puis PUBLISHING avant ERROR « account limit » environ 9 minutes après l'heure.",
+    "Radar (18/12, 13:15) : Google Trends Maroc (trending?geo=MA) lu avec WebFetch, données des 24 h ; WebSearch en mode standard renvoie surtout des pages anciennes, le mode extended trouve les articles du jour (alerte DGM publiée vers 12:00, résultat de la veille) : l'utiliser pour les candidats du jour.",
+    "Rendu (18/12) : les sous-titres se coupent par 4 mots ou 20 lettres, et un mot seul en fin de scène rejoint le groupe d'avant : « الإلكترونية والتطبيق ديال الصندوق » (30 lettres) est passé sur 2 lignes sur le @handle ; compter avant la voix et éviter les mots longs en fin de scène (voix refaite une fois)."
   ]
 }
