@@ -1026,8 +1026,8 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-18-vagues-atlantique",
-      "media_id": null,
-      "permalink": null,
+      "media_id": "18137439496756043",
+      "permalink": "https://www.instagram.com/reel/DhFfQkcJn5i/",
       "voice": "puck",
       "look": "paper",
       "accent": "teal",
@@ -1059,7 +1059,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 10/10 (fraîcheur 3 : bulletin du 17/12 au soir ; intérêt 3 : alerte officielle pour toute la côte atlantique, catégorie 1 ; partage 2 ; faits 2). Accroches : tahdir 5/5 (retenue), chiffre « 7 متر د الموج ف الساحل الأطلسي » 4/5, impact « اللي غادي للبحر هاد الويكاند » 3/5 (pas de chiffre) ; ni couleur d'alerte ni conseil de sécurité dans les sources, donc rien dit. Voix Puck 13,75 s pour 40 mots, reel 16,9 s, check_media ok."
+      "note": "Radar 10/10 (fraîcheur 3 : bulletin du 17/12 au soir ; intérêt 3 : alerte officielle pour toute la côte atlantique, catégorie 1 ; partage 2 ; faits 2). Accroches : tahdir 5/5 (retenue), chiffre « 7 متر د الموج ف الساحل الأطلسي » 4/5, impact « اللي غادي للبحر هاد الويكاند » 3/5 (pas de chiffre) ; ni couleur d'alerte ni conseil de sécurité dans les sources, donc rien dit. Voix Puck 13,75 s pour 40 mots, reel 16,9 s, check_media ok.",
+      "published_at": "2026-12-18T10:00:34Z"
     },
     {
       "date": "2026-12-18",
@@ -1538,6 +1539,11 @@
       "date": "2026-12-18",
       "event": "Dune: Part Three et Avengers: Doomsday sortent le même jour aux États-Unis, vendredi 18/12 (« Dunesday ») ; dates de sortie au Maroc à vérifier ; candidat le 18/12 ou après les premiers chiffres du box-office",
       "source": "BoxOfficePro, AOL"
+    },
+    {
+      "date": "2026-12-24",
+      "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, Complexe Mohammed V ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00 ; une seule source pour l'instant : 2e source à trouver avant tout post",
+      "source": "Le Matin (15/12)"
     }
   ],
   "learnings": [
