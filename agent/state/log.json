@@ -1149,6 +1149,51 @@
       },
       "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok.",
       "published_at": "2026-12-18T11:00:33Z"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Caisse marocaine des retraites (CMR) et Barid Cash, communiqué conjoint des 16-17/12 relayé par la MAP : les pensionnés de la CMR peuvent désormais obtenir leur attestation de pension dans les agences Barid Cash, en plus du portail électronique (www.cmr.gov.ma) et de l'application mobile de la CMR",
+      "category": "services",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-18-cmr-attestation-barid",
+      "media_id": "18198570586409748",
+      "permalink": "https://www.instagram.com/reel/DhGId0gJQl3/",
+      "voice": "zephyr",
+      "look": "night",
+      "accent": "teal",
+      "seed": 202612186,
+      "duration_s": 18.7,
+      "slot": "2026-12-18T16:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "published_via": "windsor",
+      "hook": "المتقاعدين ولاو ياخدو شهادة المعاش من بريد كاش",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "question": "شنو كتفضل: الوكالة ولا التطبيق؟",
+      "sources": [
+        "تيل كيل (لاماب)",
+        "لو بريف",
+        "إيكو أكتو",
+        "بورس نيوز"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 2 : caisse marocaine des retraites 2K+ sur Google Maroc ; intérêt 2 ; partage 2 ; faits 2), dossier du 17/12 abandonné faute de source, repris avec 4 sources. Accroches : impact 5/5 (retenue), date 4/5, question 3/5. Voix refaite une fois (sous-titre de 30 lettres sur 2 lignes), reel 18,7 s, check_media ok.",
+      "published_at": "2026-12-18T16:00:37Z"
     }
   ],
   "comments": [],
