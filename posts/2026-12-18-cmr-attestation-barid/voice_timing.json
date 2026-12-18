@@ -1,228 +1,228 @@
 {
- "duration": 17.82,
+ "duration": 15.6,
  "segments": [
   {
-   "start": 0.18,
-   "end": 5.98
+   "start": 0.19,
+   "end": 5.27
   },
   {
-   "start": 5.98,
-   "end": 10.5
+   "start": 5.27,
+   "end": 9.51
   },
   {
-   "start": 10.5,
-   "end": 14.02
+   "start": 9.51,
+   "end": 12.01
   },
   {
-   "start": 14.02,
-   "end": 17.82
+   "start": 12.01,
+   "end": 15.6
   }
  ],
  "words": [
   {
    "text": "المتقاعدين",
-   "start": 0.18,
-   "end": 0.83
+   "start": 0.19,
+   "end": 0.73
   },
   {
    "text": "ديال",
-   "start": 0.85,
-   "end": 1.29
+   "start": 0.75,
+   "end": 1.14
   },
   {
    "text": "الصندوق",
-   "start": 1.31,
-   "end": 1.86
+   "start": 1.16,
+   "end": 1.54
   },
   {
    "text": "المغربي",
-   "start": 1.88,
-   "end": 2.29
+   "start": 1.56,
+   "end": 2.02
   },
   {
    "text": "للتقاعد",
-   "start": 2.31,
-   "end": 2.85
+   "start": 2.04,
+   "end": 2.43
   },
   {
    "text": "ولاو",
-   "start": 2.87,
-   "end": 3.37
+   "start": 2.45,
+   "end": 2.78
   },
   {
    "text": "ياخدو",
-   "start": 3.39,
-   "end": 3.66
+   "start": 2.8,
+   "end": 3.01
   },
   {
    "text": "شهادة",
-   "start": 3.68,
-   "end": 4.06
+   "start": 3.03,
+   "end": 3.45
   },
   {
    "text": "المعاش",
-   "start": 4.08,
-   "end": 4.55
+   "start": 3.47,
+   "end": 3.84
+  },
+  {
+   "text": "ديالهم",
+   "start": 3.86,
+   "end": 4.31
   },
   {
    "text": "من",
-   "start": 4.57,
-   "end": 4.91
+   "start": 4.33,
+   "end": 4.36
   },
   {
    "text": "بريد",
-   "start": 4.93,
-   "end": 5.15
+   "start": 4.36,
+   "end": 4.65
   },
   {
    "text": "كاش!",
-   "start": 5.17,
-   "end": 5.5
+   "start": 4.67,
+   "end": 4.95
   },
   {
    "text": "الخدمة",
-   "start": 5.98,
-   "end": 6.47
+   "start": 5.27,
+   "end": 5.74
   },
   {
    "text": "موجهة",
-   "start": 6.49,
-   "end": 6.85
+   "start": 5.76,
+   "end": 6.03
   },
   {
    "text": "للمتقاعدين",
-   "start": 6.87,
-   "end": 7.52
+   "start": 6.05,
+   "end": 6.72
   },
   {
    "text": "اللي",
-   "start": 7.54,
-   "end": 7.69
+   "start": 6.74,
+   "end": 6.89
   },
   {
    "text": "كيفضلو",
-   "start": 7.71,
-   "end": 8.27
+   "start": 6.91,
+   "end": 7.42
   },
   {
    "text": "يقضيو",
-   "start": 8.29,
-   "end": 8.53
+   "start": 7.44,
+   "end": 7.64
   },
   {
    "text": "الوراق",
-   "start": 8.55,
-   "end": 8.92
+   "start": 7.66,
+   "end": 8.1
   },
   {
    "text": "ف",
-   "start": 8.94,
-   "end": 9.18
+   "start": 8.12,
+   "end": 8.17
   },
   {
    "text": "الوكالة",
-   "start": 9.2,
-   "end": 9.6
+   "start": 8.19,
+   "end": 8.74
   },
   {
    "text": "مباشرة.",
-   "start": 9.62,
-   "end": 10.07
+   "start": 8.76,
+   "end": 9.12
   },
   {
    "text": "وهادشي",
-   "start": 10.5,
-   "end": 10.78
+   "start": 9.51,
+   "end": 9.76
   },
   {
    "text": "زايد",
-   "start": 10.8,
-   "end": 11.13
+   "start": 9.78,
+   "end": 10.08
   },
   {
    "text": "على",
-   "start": 11.15,
-   "end": 11.37
+   "start": 10.1,
+   "end": 10.16
   },
   {
-   "text": "البوابة",
-   "start": 11.39,
-   "end": 11.73
-  },
-  {
-   "text": "الإلكترونية",
-   "start": 11.75,
-   "end": 12.43
+   "text": "الموقع",
+   "start": 10.18,
+   "end": 10.65
   },
   {
    "text": "والتطبيق",
-   "start": 12.45,
-   "end": 12.75
+   "start": 10.67,
+   "end": 10.95
   },
   {
    "text": "ديال",
-   "start": 12.77,
-   "end": 13.09
+   "start": 10.97,
+   "end": 11.28
   },
   {
    "text": "الصندوق.",
-   "start": 13.11,
-   "end": 13.49
+   "start": 11.3,
+   "end": 11.58
   },
   {
    "text": "وأنت،",
-   "start": 14.02,
-   "end": 14.36
+   "start": 12.01,
+   "end": 12.27
   },
   {
    "text": "شنو",
-   "start": 14.54,
-   "end": 14.7
+   "start": 12.59,
+   "end": 12.76
   },
   {
    "text": "كتفضل:",
-   "start": 14.72,
-   "end": 15.16
+   "start": 12.78,
+   "end": 13.17
   },
   {
    "text": "الوكالة",
-   "start": 15.48,
-   "end": 15.84
+   "start": 13.39,
+   "end": 13.69
   },
   {
    "text": "ولا",
-   "start": 15.86,
-   "end": 16.1
+   "start": 13.71,
+   "end": 13.91
   },
   {
    "text": "التطبيق؟",
-   "start": 16.12,
-   "end": 16.48
+   "start": 13.93,
+   "end": 14.27
   },
   {
    "text": "كتب",
-   "start": 16.71,
-   "end": 16.84
+   "start": 14.59,
+   "end": 14.69
   },
   {
    "text": "لينا",
-   "start": 16.86,
-   "end": 17.21
+   "start": 14.71,
+   "end": 15.02
   },
   {
    "text": "ف",
-   "start": 17.23,
-   "end": 17.26
+   "start": 15.04,
+   "end": 15.07
   },
   {
    "text": "الكومنتير.",
-   "start": 17.23,
-   "end": 17.7
+   "start": 15.05,
+   "end": 15.42
   }
  ],
  "voice": "gemini:Zephyr",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "0a6bf1d0ee9bbe760ea85aadc54dc9d6702241d37a66bff446ab7bac4c199c23"
+ "source_sha": "3955eae3ea6de7a3f98723f83099b2e6b84ece0d292ad613c64840a97875189e"
 }
