@@ -1238,6 +1238,50 @@
       },
       "note": "Radar 9/10 (fraîcheur 3 : real ávila – real madrid 50K+ et إبراهيم دياز 1K+ sur Google Maroc ; intérêt 3 ; partage 1 ; faits 2). Question tirée de ce que les gens cherchent (temps de jeu de Brahim au Real). Titre de la scène 2 raccourci pour tenir sur une ligne (rendu refait), reel 18,4 s.",
       "published_at": "2026-12-18T17:00:56Z"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Bulletin d'alerte de la DGM (vigilance orange, publié le vendredi 18/12 vers midi) pour le dimanche 20/12 : neige de 15 à 25 cm au-dessus de 1 800 m à Midelt, Boulemane et Ifrane, de 5 à 15 cm à Taza, Béni Mellal, Sefrou, Al Hoceima, Guercif et Azilal ; rafales de 75 à 85 km/h dans 11 provinces (Ifrane, Midelt, Boulemane, Guercif, Taza, Ouarzazate, Taourirt, Nador, Figuig, Driouch, Tinghir) ; heures non données",
+      "category": "météo",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-18-neige-vent-dimanche",
+      "media_id": "18142443052663011",
+      "permalink": "https://www.instagram.com/reel/DhGWN_hN43O/",
+      "voice": "laomedeia",
+      "look": "paper",
+      "accent": "orange",
+      "seed": 202612184,
+      "duration_s": 19.7,
+      "slot": "2026-12-18T18:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "published_via": "windsor",
+      "hook": "نشرة إنذارية: الثلج حتى 25 سنتيم نهار الأحد",
+      "hook_source": "autre",
+      "hook_model": "tahdir",
+      "question": "واش المدينة ديالك ف اللائحة؟",
+      "sources": [
+        "سنرت نيوز",
+        "هسبريس",
+        "أخبارنا"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3 : bulletin de midi ; intérêt 3 ; partage 2 ; faits 2), autre info que les alertes du 17/12 (neige jeudi-vendredi) et du 18/12 à 10:00 (vagues). Accroches : tahdir 5/5 (retenue), chiffre 4/5 (10 mots), date 4/5. Reel 19,7 s, check_media ok.",
+      "published_at": "2026-12-18T18:00:38Z"
     }
   ],
   "comments": [],
@@ -1638,6 +1682,11 @@
       "date": "2026-12-18",
       "step": "publish",
       "detail": "Limite Metricool (plan Free) toujours là : les 3 reels de l'après-midi passent par le secours Windsor aux créneaux 16:00, 17:00 et 18:00 ; pas de TikTok (pas de nouvel essai après l'ERROR de 10:00)."
+    },
+    {
+      "date": "2026-12-18",
+      "step": "publish",
+      "detail": "16:00, 17:00 et 18:00 : 3 reels publiés sur Instagram par le secours Windsor (CMR et Barid Cash, Brahim Díaz, alerte neige et vent du dimanche), 6 reels dans la journée ; TikTok non publié (limite Metricool) ; getScheduledPosts vide à 18:01 ; 0 commentaire sur les 34 posts."
     }
   ],
   "plan": [
@@ -1731,6 +1780,7 @@
     "Windsor (18/12) : get_data renvoie une copie en cache (jusqu'à 2 h pour les posts, 22 h pour les commentaires) ; une combinaison de champs ou une plage date_from/date_to jamais demandée revient sans cache (cache_age vide) : c'est ainsi qu'on lit le permalink d'un reel publié quelques minutes avant, ou des chiffres frais.",
     "Publication (18/12) : avec la limite du plan Free de Metricool, le secours Windsor publie les reels à l'heure exacte des créneaux si l'exécution reste ouverte (10:00:34, 11:00:33, 12:01:14) ; un essai TikTok Metricool passe PENDING puis PUBLISHING avant ERROR « account limit » environ 9 minutes après l'heure.",
     "Radar (18/12, 13:15) : Google Trends Maroc (trending?geo=MA) lu avec WebFetch, données des 24 h ; WebSearch en mode standard renvoie surtout des pages anciennes, le mode extended trouve les articles du jour (alerte DGM publiée vers 12:00, résultat de la veille) : l'utiliser pour les candidats du jour.",
-    "Rendu (18/12) : les sous-titres se coupent par 4 mots ou 20 lettres, et un mot seul en fin de scène rejoint le groupe d'avant : « الإلكترونية والتطبيق ديال الصندوق » (30 lettres) est passé sur 2 lignes sur le @handle ; compter avant la voix et éviter les mots longs en fin de scène (voix refaite une fois)."
+    "Rendu (18/12) : les sous-titres se coupent par 4 mots ou 20 lettres, et un mot seul en fin de scène rejoint le groupe d'avant : « الإلكترونية والتطبيق ديال الصندوق » (30 lettres) est passé sur 2 lignes sur le @handle ; compter avant la voix et éviter les mots longs en fin de scène (voix refaite une fois).",
+    "Rythme (18/12, provisoire) : les reels de l'après-midi, 4e à 6e de la journée, démarrent très bas (CMR 10 vues à 2 h, Brahim 2 vues à 1 h, contre 39 à 121 vues à 1-3 h pour les 3 du matin) : à relire à 24 h avant de conclure (délai des stats d'Instagram ou moins de diffusion après 3 reels le même jour)."
   ]
 }
