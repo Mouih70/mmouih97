@@ -1114,7 +1114,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-18-langue-arabe",
-      "media_id": null,
+      "media_id": "18235131412332818",
       "permalink": null,
       "voice": "fenrir",
       "look": "night",
@@ -1146,7 +1146,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok."
+      "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok.",
+      "published_at": "2026-12-18T11:00Z"
     }
   ],
   "comments": [],
@@ -1527,6 +1528,11 @@
       "date": "2026-12-18",
       "step": "comments",
       "detail": "Table des commentaires en cache d'environ 18 h (aucun commentaire) ; media_comments_count : 0 sur les 28 posts des 30 derniers jours, rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5357 abonnés"
+    },
+    {
+      "date": "2026-12-18",
+      "step": "publish",
+      "detail": "Essai TikTok Metricool de 10:00 (vagues-atlantique, post 474052769) en ERROR « You have reached your Metricool account limit. » (PUBLISHING de 10:03 à 10:05, ERROR à 10:09) : la limite du plan Free est toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00:34"
     }
   ],
   "plan": [
