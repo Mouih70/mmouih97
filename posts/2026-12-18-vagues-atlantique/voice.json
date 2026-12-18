@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "نشرة إنذارية: الموج ف البحر غادي يوصل حتى سبعة متر!",
+  "هاد الموج متوقع ف الساحل الأطلسي، من العرائش حتى طرفاية.",
+  "كيبدا من ليلة السبت للحد، والبحر كيتحسن من الاثنين العشية.",
+  "وأنت، واش كتسكن قريب من البحر؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797579619
+}

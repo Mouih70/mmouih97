@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "قيمة الزابيري تضاعفات، وولات كتسوى أربعين مليون يورو!",
+  "موقع ترانسفير ماركت طلعها من عشرين لأربعين مليون.",
+  "هاد الموسم، سجل تلطاش د الكول ف ستطاش د الماتش ف الليغا.",
+  "ودابا هو تالت هداف ف الليغا، من ورا مبابي ورافينيا.",
+  "وأنت، شمن فريق كبير كتشوفو مناسب للزابيري؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797579619
+}
