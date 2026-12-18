@@ -1194,6 +1194,50 @@
       },
       "note": "Radar 8/10 (fraîcheur 2 : caisse marocaine des retraites 2K+ sur Google Maroc ; intérêt 2 ; partage 2 ; faits 2), dossier du 17/12 abandonné faute de source, repris avec 4 sources. Accroches : impact 5/5 (retenue), date 4/5, question 3/5. Voix refaite une fois (sous-titre de 30 lettres sur 2 lignes), reel 18,7 s, check_media ok.",
       "published_at": "2026-12-18T16:00:37Z"
+    },
+    {
+      "date": "2026-12-18",
+      "topic": "Coupe du Roi 2026-27, 16es de finale (jeudi 17/12, stade municipal Adolfo Suárez, Ávila) : Real Ávila 1-3 Real Madrid ; Dumfries ouvre le score à la 5e minute sur une passe décisive de Brahim Díaz, puis Carlos Espí (63e) et Vinícius (74e) ; but d'Ávila dans le temps additionnel ; le Real Madrid en 8es de finale",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-18-brahim-copa-avila",
+      "media_id": "18667056610033854",
+      "permalink": "https://www.instagram.com/reel/DhGPXMJBteZ/",
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "pink",
+      "seed": 202612185,
+      "duration_s": 18.4,
+      "slot": "2026-12-18T17:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "published_via": "windsor",
+      "hook": "إبراهيم دياز دار الباس الأول، والريال ربح أفيلا 3-1",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "question": "واش إبراهيم خاصو يلعب أساسي ف الريال؟",
+      "sources": [
+        "إي إس بي إن",
+        "فافيل",
+        "سبورت نيوز أفريكا"
+      ],
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3 : real ávila – real madrid 50K+ et إبراهيم دياز 1K+ sur Google Maroc ; intérêt 3 ; partage 1 ; faits 2). Question tirée de ce que les gens cherchent (temps de jeu de Brahim au Real). Titre de la scène 2 raccourci pour tenir sur une ligne (rendu refait), reel 18,4 s.",
+      "published_at": "2026-12-18T17:00:56Z"
     }
   ],
   "comments": [],
