@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "مدرب باريس لويس إنريكي متأكد: حكيمي غادي يولي مدرب ممتاز!",
+  "سولوه شكون يقدر يولي مدرب، وقال حتى فيتينيا، جواو نيفيش وفابيان رويز.",
+  "ولكن على حكيمي قال: أنا متأكد!",
+  "وزاد أن حكيمي من أكثر اللاعبين اللي كيركزو، مع الكابيتان ماركينيوس.",
+  "وأنت، واش كتشوف حكيمي مدرب ناجح ف المستقبل؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797687232
+}
