@@ -1370,6 +1370,49 @@
         "checked": null
       },
       "published_at": "2026-12-19T11:01:20Z"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Derby casablancais Raja-Wydad, 11e journée de la Botola Pro : jeudi 24/12/2026 à 18:00, complexe sportif Mohammed V à Casablanca (programme de la Ligue nationale)",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-19-derby-raja-wydad",
+      "media_id": "18658243633004594",
+      "permalink": "https://www.instagram.com/reel/DhIRzvMNX8s/",
+      "voice": "zephyr",
+      "look": "night",
+      "accent": "pink",
+      "seed": 202612192,
+      "duration_s": 17.2,
+      "slot": "2026-12-19T12:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "published_via": "windsor",
+      "hook": "الديربي البيضاوي: الرجاء ضد الوداد نهار الخميس 24 دجنبر",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "question": "شكون غادي يربح الديربي هاد المرة؟",
+      "sources": [
+        "سنرت نيوز",
+        "هسبورت"
+      ],
+      "note": "Radar 9/10 (fraîcheur 2 : programme du 14/12 repris le 18/12, événement du plan ; intérêt 3 ; partage 2 : pronostic ; faits 2). Accroches : date 5/5 (retenue), impact « الخميس الجاي: ديربي الرجاء والوداد » 4/5, question 3/5 (pas de fait) ; public du Raja seul (titres du 18/12 sans détail) et refus du Wydad (une seule source) laissés de côté. Raja à droite comme dans le titre (rendu refait), reel 17,2 s, check_media ok.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "published_at": "2026-12-19T12:00:54Z"
     }
   ],
   "comments": [],
@@ -1795,6 +1838,11 @@
       "date": "2026-12-19",
       "step": "publish",
       "detail": "Essai TikTok Metricool de 10:00 (hamdallah-record, post 475589857) en ERROR « You have reached your Metricool account limit. » vu à 10:10 : limite du plan Free toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00:54 (légende relue, correcte)."
+    },
+    {
+      "date": "2026-12-19",
+      "step": "publish",
+      "detail": "10:00, 11:00 et 12:00 : 3 reels publiés sur Instagram par le secours Windsor (hamdallah-record 10:00:54, chatgpt-video 11:01:20, derby-raja-wydad 12:00:54), légendes relues ; TikTok non publié (limite Metricool) ; getScheduledPosts vide après 12:00 ; 0 commentaire sur les 36 posts ; créneaux 09:00 et 13:00 laissés libres (pas de 4e sujet sûr à 7/10)."
     }
   ],
   "plan": [
@@ -1894,6 +1942,8 @@
     "Publication (18/12) : avec la limite du plan Free de Metricool, le secours Windsor publie les reels à l'heure exacte des créneaux si l'exécution reste ouverte (10:00:34, 11:00:33, 12:01:14) ; un essai TikTok Metricool passe PENDING puis PUBLISHING avant ERROR « account limit » environ 9 minutes après l'heure.",
     "Radar (18/12, 13:15) : Google Trends Maroc (trending?geo=MA) lu avec WebFetch, données des 24 h ; WebSearch en mode standard renvoie surtout des pages anciennes, le mode extended trouve les articles du jour (alerte DGM publiée vers 12:00, résultat de la veille) : l'utiliser pour les candidats du jour.",
     "Rendu (18/12) : les sous-titres se coupent par 4 mots ou 20 lettres, et un mot seul en fin de scène rejoint le groupe d'avant : « الإلكترونية والتطبيق ديال الصندوق » (30 lettres) est passé sur 2 lignes sur le @handle ; compter avant la voix et éviter les mots longs en fin de scène (voix refaite une fois).",
-    "Rythme (18/12, provisoire) : les reels de l'après-midi, 4e à 6e de la journée, démarrent très bas (CMR 10 vues à 2 h, Brahim 2 vues à 1 h, contre 39 à 121 vues à 1-3 h pour les 3 du matin) : à relire à 24 h avant de conclure (délai des stats d'Instagram ou moins de diffusion après 3 reels le même jour)."
+    "Rythme (18/12, provisoire) : les reels de l'après-midi, 4e à 6e de la journée, démarrent très bas (CMR 10 vues à 2 h, Brahim 2 vues à 1 h, contre 39 à 121 vues à 1-3 h pour les 3 du matin) : à relire à 24 h avant de conclure (délai des stats d'Instagram ou moins de diffusion après 3 reels le même jour).",
+    "Radar (19/12, 07:15) : WebFetch de trends.google.com/trending?geo=MA sans WebSearch avant = demande de permission retirée (5 min perdues) ; après un WebSearch « Google Trends trending now Morocco geo=MA » qui renvoie ce lien, la page passe (données des 24 h) ; relue vers 10:40, elle renvoie la copie du 26/10 : la lire une seule fois, tôt dans l'exécution.",
+    "Rétention (19/12, provisoire) : reel Hamdallah (modèle chiffre, voix puck, look chalk, 22,4 s, question à choix entre deux joueurs marocains) 237 vues à 1 h 40 et 360 vues à 2 h, le meilleur départ de la page depuis le reel Hakimi du 03/12 (485 vues en 8 h) ; sujet tiré de Google Trends Maroc (1K+) ; à relire à 24 h."
   ]
 }
