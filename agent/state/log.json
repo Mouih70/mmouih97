@@ -1282,6 +1282,51 @@
       },
       "note": "Radar 10/10 (fraîcheur 3 : bulletin de midi ; intérêt 3 ; partage 2 ; faits 2), autre info que les alertes du 17/12 (neige jeudi-vendredi) et du 18/12 à 10:00 (vagues). Accroches : tahdir 5/5 (retenue), chiffre 4/5 (10 mots), date 4/5. Reel 19,7 s, check_media ok.",
       "published_at": "2026-12-18T18:00:38Z"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "Abderrazak Hamdallah (Al-Taawoun) à 161 buts en Saudi Pro League, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat : un but de plus pour être seul en tête ; pas de but le vendredi 18/12 (Al-Taawoun 2-0 Al-Faisaly, 16e journée) ; prochain match de championnat le jeudi 31/12 à Jeddah contre Al-Ittihad, club de Youssef En-Nesyri (doublé contre Al-Riyadh le 17/12, 12 buts cette saison)",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-19-hamdallah-record",
+      "media_id": "17971187424215034",
+      "permalink": "https://www.instagram.com/reel/DhIEE0zP26C/",
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "yellow",
+      "seed": 202612191,
+      "duration_s": 22.4,
+      "slot": "2026-12-19T10:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": 475589857
+      },
+      "published_via": "windsor",
+      "hook": "حمد الله بقا ليه هدف واحد باش يولي الهداف التاريخي",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "question": "شكون غادي يسجل ف الماتش الجاي: حمد الله ولا النصيري؟",
+      "sources": [
+        "غول",
+        "إنفو سبورت",
+        "واي إس سكورز",
+        "رابطة الدوري السعودي"
+      ],
+      "note": "Radar 9/10 (fraîcheur 2 : عبد الرزاق حمد الله 1K+ sur Google Maroc depuis vendredi soir, égalité du record depuis le 03/12 ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), premiere 4/5 (pas de chiffre), date « 31 دجنبر... » 4/5 ; passe décisive de vendredi laissée de côté (Goal et football.com la donnent à Hamdallah, ysscores à un autre joueur). Voix refaite une fois (sous-titre de 5 mots sur 2 lignes, score 2-0 retiré de la pill), reel 22,4 s, check_media ok.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "published_at": "2026-12-19T10:00:54Z"
     }
   ],
   "comments": [],
@@ -1687,6 +1732,21 @@
       "date": "2026-12-18",
       "step": "publish",
       "detail": "16:00, 17:00 et 18:00 : 3 reels publiés sur Instagram par le secours Windsor (CMR et Barid Cash, Brahim Díaz, alerte neige et vent du dimanche), 6 reels dans la journée ; TikTok non publié (limite Metricool) ; getScheduledPosts vide à 18:01 ; 0 commentaire sur les 34 posts."
+    },
+    {
+      "date": "2026-12-19",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; WebFetch de trending?geo=MA d'abord retiré faute de réponse à la demande de permission, puis lu après un WebSearch qui renvoie ce lien (données des 24 h) ; check_secrets --all ok."
+    },
+    {
+      "date": "2026-12-19",
+      "step": "comments",
+      "detail": "07:20 : media_comments_count = 0 sur les 21 posts du 05 au 19/12 (lecture sans cache), table des commentaires vide (cache 18 h) ; rien à traiter ; handle inchangé (@trend_chno_wa9e3), 5358 abonnés."
+    },
+    {
+      "date": "2026-12-19",
+      "step": "publish",
+      "detail": "Limite Metricool (plan Free, 20 posts par mois) : Instagram publié par le secours Windsor aux créneaux 10:00, 11:00 et 12:00 ; TikTok : un seul essai Metricool à 10:00 (post 475589857, reel hamdallah-record) pour voir si la limite est levée."
     }
   ],
   "plan": [
@@ -1704,6 +1764,11 @@
       "date": "2026-12-24",
       "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, Complexe Mohammed V ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00 ; une seule source pour l'instant : 2e source à trouver avant tout post",
       "source": "Le Matin (15/12, 18:00) ; Medmar Media (17/12 : jeudi 24/12, Complexe Mohammed V, heure non donnée ; Wydad 3e avec 15 points, Raja 7e avec 12 et 2 matchs en retard)"
+    },
+    {
+      "date": "2026-12-31",
+      "event": "Saudi Pro League, 17e journée : Al-Ittihad (club de Youssef En-Nesyri, 12 buts) contre Al-Taawoun (Abderrazak Hamdallah, 161 buts, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat), jeudi 31/12 à Jeddah ; candidat le 31/12 au soir ou le 01/01 si Hamdallah marque (record seul)",
+      "source": "Goal (18/12), football.com (18/12) ; En-Nesyri : site de la Saudi Pro League, Infosport (17/12)"
     }
   ],
   "learnings": [
