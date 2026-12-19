@@ -1,312 +1,307 @@
 {
- "duration": 19.47,
+ "duration": 19.27,
  "segments": [
   {
-   "start": 0.02,
-   "end": 4.69
+   "start": 0.0,
+   "end": 4.41
   },
   {
-   "start": 4.69,
-   "end": 8.13
+   "start": 4.41,
+   "end": 8.21
   },
   {
-   "start": 8.13,
-   "end": 11.95
+   "start": 8.21,
+   "end": 11.42
   },
   {
-   "start": 11.95,
-   "end": 15.79
+   "start": 11.42,
+   "end": 15.62
   },
   {
-   "start": 15.79,
-   "end": 19.47
+   "start": 15.62,
+   "end": 19.27
   }
  ],
  "words": [
   {
    "text": "حمد",
-   "start": 0.02,
-   "end": 0.24
+   "start": 0.0,
+   "end": 0.25
   },
   {
    "text": "الله",
-   "start": 0.26,
-   "end": 0.57
+   "start": 0.27,
+   "end": 0.53
   },
   {
    "text": "بقا",
-   "start": 0.59,
-   "end": 0.69
+   "start": 0.55,
+   "end": 0.63
   },
   {
    "text": "ليه",
-   "start": 0.71,
-   "end": 0.94
+   "start": 0.65,
+   "end": 0.9
   },
   {
    "text": "هدف",
-   "start": 0.96,
-   "end": 1.14
+   "start": 0.92,
+   "end": 1.07
   },
   {
    "text": "واحد",
-   "start": 1.16,
-   "end": 1.47
+   "start": 1.09,
+   "end": 1.41
   },
   {
    "text": "باش",
-   "start": 1.49,
-   "end": 1.62
+   "start": 1.43,
+   "end": 1.53
   },
   {
    "text": "يولي",
-   "start": 1.64,
-   "end": 1.96
+   "start": 1.55,
+   "end": 1.75
   },
   {
    "text": "بوحدو",
-   "start": 1.98,
-   "end": 2.36
+   "start": 1.77,
+   "end": 2.02
   },
   {
    "text": "الهداف",
-   "start": 2.38,
-   "end": 2.76
+   "start": 2.04,
+   "end": 2.37
   },
   {
    "text": "التاريخي",
-   "start": 2.78,
-   "end": 3.1
+   "start": 2.39,
+   "end": 2.93
   },
   {
    "text": "ديال",
-   "start": 3.12,
-   "end": 3.36
+   "start": 2.95,
+   "end": 3.12
   },
   {
    "text": "الدوري",
-   "start": 3.38,
-   "end": 3.76
+   "start": 3.14,
+   "end": 3.56
   },
   {
    "text": "السعودي!",
-   "start": 3.78,
-   "end": 4.24
+   "start": 3.58,
+   "end": 3.89
   },
   {
    "text": "دابا",
-   "start": 4.69,
-   "end": 4.97
+   "start": 4.41,
+   "end": 4.78
   },
   {
    "text": "عندو",
-   "start": 4.99,
-   "end": 5.15
+   "start": 4.8,
+   "end": 4.95
   },
   {
    "text": "مية",
-   "start": 5.17,
-   "end": 5.4
+   "start": 4.97,
+   "end": 5.22
   },
   {
    "text": "وواحد",
-   "start": 5.42,
-   "end": 5.77
+   "start": 5.24,
+   "end": 5.71
   },
   {
    "text": "وستين",
-   "start": 5.79,
-   "end": 6.2
+   "start": 5.73,
+   "end": 5.96
   },
   {
    "text": "هدف،",
-   "start": 6.22,
-   "end": 6.35
+   "start": 5.98,
+   "end": 6.3
   },
   {
    "text": "بحال",
-   "start": 6.67,
-   "end": 6.89
+   "start": 6.64,
+   "end": 6.85
   },
   {
    "text": "السوري",
-   "start": 6.91,
-   "end": 7.09
+   "start": 6.87,
+   "end": 7.17
   },
   {
    "text": "عمر",
-   "start": 7.11,
-   "end": 7.27
+   "start": 7.19,
+   "end": 7.4
   },
   {
    "text": "السومة.",
-   "start": 7.29,
-   "end": 7.6
+   "start": 7.42,
+   "end": 7.72
   },
   {
    "text": "نهار",
-   "start": 8.13,
-   "end": 8.43
+   "start": 8.21,
+   "end": 8.34
   },
   {
    "text": "الجمعة",
-   "start": 8.45,
+   "start": 8.36,
    "end": 8.83
   },
   {
    "text": "ما",
    "start": 8.85,
-   "end": 9.09
+   "end": 8.94
   },
   {
    "text": "سجلش،",
-   "start": 9.11,
-   "end": 9.44
+   "start": 8.96,
+   "end": 9.13
   },
   {
-   "text": "والتعاون",
-   "start": 9.7,
-   "end": 10.25
+   "text": "ولكن",
+   "start": 9.4,
+   "end": 9.71
+  },
+  {
+   "text": "التعاون",
+   "start": 9.73,
+   "end": 10.08
   },
   {
    "text": "ربح",
-   "start": 10.27,
-   "end": 10.45
+   "start": 10.1,
+   "end": 10.33
   },
   {
-   "text": "الفيصلي",
-   "start": 10.47,
-   "end": 10.8
-  },
-  {
-   "text": "بجوج",
-   "start": 10.82,
-   "end": 11.19
-  },
-  {
-   "text": "لصفر.",
-   "start": 11.21,
-   "end": 11.42
+   "text": "الفيصلي.",
+   "start": 10.35,
+   "end": 10.68
   },
   {
    "text": "الماتش",
-   "start": 11.95,
-   "end": 12.22
+   "start": 11.42,
+   "end": 11.78
   },
   {
    "text": "الجاي",
-   "start": 12.24,
-   "end": 12.64
+   "start": 11.8,
+   "end": 12.12
   },
   {
    "text": "نهار",
-   "start": 12.66,
-   "end": 12.72
+   "start": 12.14,
+   "end": 12.27
   },
   {
    "text": "الخميس",
-   "start": 12.74,
-   "end": 13.08
+   "start": 12.29,
+   "end": 12.58
   },
   {
    "text": "واحد",
-   "start": 13.1,
-   "end": 13.4
+   "start": 12.6,
+   "end": 12.92
   },
   {
    "text": "وتلاتين",
-   "start": 13.42,
-   "end": 13.76
+   "start": 12.94,
+   "end": 13.2
   },
   {
    "text": "دجنبر،",
-   "start": 13.78,
-   "end": 14.06
+   "start": 13.22,
+   "end": 13.56
   },
   {
    "text": "ضد",
-   "start": 14.31,
-   "end": 14.41
+   "start": 13.86,
+   "end": 13.98
   },
   {
    "text": "الاتحاد",
-   "start": 14.43,
-   "end": 14.74
+   "start": 14.0,
+   "end": 14.28
   },
   {
    "text": "ديال",
-   "start": 14.76,
-   "end": 14.97
+   "start": 14.3,
+   "end": 14.52
   },
   {
    "text": "النصيري.",
-   "start": 14.99,
-   "end": 15.34
+   "start": 14.54,
+   "end": 14.96
   },
   {
    "text": "وأنت،",
-   "start": 15.79,
-   "end": 16.06
+   "start": 15.62,
+   "end": 15.9
   },
   {
    "text": "شكون",
-   "start": 16.37,
-   "end": 16.61
+   "start": 16.23,
+   "end": 16.5
   },
   {
    "text": "غادي",
-   "start": 16.63,
-   "end": 16.9
+   "start": 16.52,
+   "end": 16.74
   },
   {
    "text": "يسجل:",
-   "start": 16.92,
-   "end": 17.05
+   "start": 16.76,
+   "end": 16.9
   },
   {
    "text": "حمد",
-   "start": 17.31,
-   "end": 17.49
+   "start": 17.05,
+   "end": 17.26
   },
   {
    "text": "الله",
-   "start": 17.51,
-   "end": 17.61
+   "start": 17.28,
+   "end": 17.45
   },
   {
    "text": "ولا",
-   "start": 17.63,
-   "end": 17.94
+   "start": 17.47,
+   "end": 17.7
   },
   {
    "text": "النصيري؟",
-   "start": 17.96,
-   "end": 18.21
+   "start": 17.72,
+   "end": 17.97
   },
   {
    "text": "كتب",
-   "start": 18.57,
-   "end": 18.72
+   "start": 18.29,
+   "end": 18.45
   },
   {
    "text": "لينا",
-   "start": 18.74,
-   "end": 18.98
+   "start": 18.47,
+   "end": 18.71
   },
   {
    "text": "ف",
-   "start": 19.0,
-   "end": 19.03
+   "start": 18.73,
+   "end": 18.81
   },
   {
    "text": "الكومنتير.",
-   "start": 19.0,
-   "end": 19.35
+   "start": 18.83,
+   "end": 19.21
   }
  ],
  "voice": "gemini:Puck",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "23e2735abd3eef33977f0f62a0ca8638f0983ec8f45c8326139cb0d842c5b40f"
+ "source_sha": "da1e81d53660af08183fc9d8c82c2d2f8c6b0fefdf1b5105354d4b24a2234a28"
 }
