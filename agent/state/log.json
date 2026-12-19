@@ -1327,6 +1327,49 @@
         "checked": null
       },
       "published_at": "2026-12-19T10:00:54Z"
+    },
+    {
+      "date": "2026-12-19",
+      "topic": "OpenAI lance GPT-Live-1.2 (jeudi 18/12) : le mode vocal de ChatGPT comprend la vidéo en direct (caméra du téléphone) et le partage d'écran, par exemple pour traduire un menu ou monter un meuble pas à pas ; vidéo et partage d'écran pour les abonnés Plus, Pro, Business et Enterprise (iOS et Android) ; les utilisateurs Free et Go ont GPT-Live-1.2 Quip par défaut",
+      "category": "tech",
+      "scope": "international",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-19-chatgpt-video",
+      "media_id": "18659852569007480",
+      "permalink": "https://www.instagram.com/reel/DhILAEATAJ4/",
+      "voice": "fenrir",
+      "look": "paper",
+      "accent": "teal",
+      "seed": 202612193,
+      "duration_s": 23.3,
+      "slot": "2026-12-19T11:00",
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "published_via": "windsor",
+      "hook": "تشات جي بي تي ولا كيشوف الكاميرا ديالك وهو كيهضر معاك",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "question": "شنو كتخدم كثر، ChatGPT ولا Gemini؟",
+      "sources": [
+        "تيك كرانش",
+        "يونايت إيه آي"
+      ],
+      "note": "Radar 7/10 (fraîcheur 3 : annonce du 18/12 ; intérêt 1 : vidéo réservée aux abonnés payants ; partage 1 ; faits 2). Accroches : impact 4/5 (retenue, 10 mots), premiere « أول مرة تشات جي بي تي كيشوف وكيهضر ف نفس الوقت » 4/5, date 3/5 ; voix égyptiennes (une seule source, version 1.1 ?) laissées de côté. Titre de la scène 3 corrigé (« و » collé à « مساعدة »), reel 23,3 s, check_media ok.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "published_at": "2026-12-19T11:01:20Z"
     }
   ],
   "comments": [],
@@ -1747,6 +1790,11 @@
       "date": "2026-12-19",
       "step": "publish",
       "detail": "Limite Metricool (plan Free, 20 posts par mois) : Instagram publié par le secours Windsor aux créneaux 10:00, 11:00 et 12:00 ; TikTok : un seul essai Metricool à 10:00 (post 475589857, reel hamdallah-record) pour voir si la limite est levée."
+    },
+    {
+      "date": "2026-12-19",
+      "step": "publish",
+      "detail": "Essai TikTok Metricool de 10:00 (hamdallah-record, post 475589857) en ERROR « You have reached your Metricool account limit. » vu à 10:10 : limite du plan Free toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00:54 (légende relue, correcte)."
     }
   ],
   "plan": [
