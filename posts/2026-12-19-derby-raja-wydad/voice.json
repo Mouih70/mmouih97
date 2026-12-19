@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الديربي البيضاوي بين الرجاء والوداد غادي يكون نهار الخميس الجاي!",
+  "الماتش نهار الخميس أربعة وعشرين دجنبر، مع الستة د العشية.",
+  "ف المركب الرياضي محمد الخامس ف الدار البيضاء، ف الجولة الحداش د البطولة.",
+  "وأنت، شكون غادي يربح الديربي هاد المرة؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797665788
+}
