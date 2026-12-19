@@ -1,287 +1,237 @@
 {
- "duration": 24.23,
+ "duration": 17.13,
  "segments": [
   {
-   "start": 0.01,
-   "end": 6.0
+   "start": 0.15,
+   "end": 4.04
   },
   {
-   "start": 6.0,
-   "end": 10.33
+   "start": 4.04,
+   "end": 8.53
   },
   {
-   "start": 10.33,
-   "end": 13.06
+   "start": 8.53,
+   "end": 10.01
   },
   {
-   "start": 13.06,
-   "end": 19.95
+   "start": 10.01,
+   "end": 14.33
   },
   {
-   "start": 19.95,
-   "end": 24.23
+   "start": 14.33,
+   "end": 17.13
   }
  ],
  "words": [
   {
-   "text": "مدرب",
-   "start": 0.01,
-   "end": 0.54
-  },
-  {
-   "text": "باريس",
-   "start": 0.56,
-   "end": 1.03
-  },
-  {
    "text": "لويس",
-   "start": 1.05,
-   "end": 1.6
+   "start": 0.15,
+   "end": 0.45
   },
   {
    "text": "إنريكي",
-   "start": 1.62,
-   "end": 2.33
+   "start": 0.47,
+   "end": 0.97
   },
   {
    "text": "متأكد:",
-   "start": 2.35,
-   "end": 2.84
+   "start": 0.99,
+   "end": 1.41
   },
   {
    "text": "حكيمي",
-   "start": 3.1,
-   "end": 3.7
+   "start": 1.6,
+   "end": 2.1
   },
   {
    "text": "غادي",
-   "start": 3.72,
-   "end": 4.02
+   "start": 2.12,
+   "end": 2.47
   },
   {
    "text": "يولي",
-   "start": 4.04,
-   "end": 4.62
+   "start": 2.49,
+   "end": 2.89
   },
   {
    "text": "مدرب",
-   "start": 4.64,
-   "end": 4.93
+   "start": 2.91,
+   "end": 3.25
   },
   {
    "text": "ممتاز!",
-   "start": 4.95,
-   "end": 5.55
+   "start": 3.27,
+   "end": 3.65
   },
   {
    "text": "سولوه",
-   "start": 6.0,
-   "end": 6.44
+   "start": 4.04,
+   "end": 4.46
   },
   {
    "text": "شكون",
-   "start": 6.46,
-   "end": 6.67
+   "start": 4.48,
+   "end": 4.71
   },
   {
    "text": "يقدر",
-   "start": 6.69,
-   "end": 7.03
+   "start": 4.73,
+   "end": 5.08
   },
   {
    "text": "يولي",
-   "start": 7.05,
-   "end": 7.33
+   "start": 5.1,
+   "end": 5.37
   },
   {
    "text": "مدرب،",
-   "start": 7.35,
-   "end": 7.65
+   "start": 5.39,
+   "end": 5.61
   },
   {
    "text": "وقال",
-   "start": 7.94,
-   "end": 8.04
+   "start": 5.79,
+   "end": 6.17
   },
   {
-   "text": "حتى",
-   "start": 8.06,
-   "end": 8.23
+   "text": "فيتينيا",
+   "start": 6.19,
+   "end": 6.72
   },
   {
-   "text": "فيتينيا،",
-   "start": 8.25,
-   "end": 8.36
-  },
-  {
-   "text": "جواو",
-   "start": 8.47,
-   "end": 8.73
-  },
-  {
-   "text": "نيفيش",
-   "start": 8.75,
-   "end": 9.29
+   "text": "ونيفيش",
+   "start": 6.74,
+   "end": 7.25
   },
   {
    "text": "وفابيان",
-   "start": 9.31,
-   "end": 9.7
+   "start": 7.27,
+   "end": 7.75
   },
   {
    "text": "رويز.",
-   "start": 9.72,
-   "end": 10.14
+   "start": 7.77,
+   "end": 8.2
   },
   {
    "text": "ولكن",
-   "start": 10.33,
-   "end": 10.56
+   "start": 8.53,
+   "end": 8.72
   },
   {
    "text": "على",
-   "start": 10.58,
-   "end": 10.73
+   "start": 8.74,
+   "end": 8.9
   },
   {
    "text": "حكيمي",
-   "start": 10.75,
-   "end": 11.07
+   "start": 8.92,
+   "end": 9.15
   },
   {
    "text": "قال:",
-   "start": 11.09,
-   "end": 11.18
+   "start": 9.17,
+   "end": 9.23
   },
   {
    "text": "أنا",
-   "start": 11.42,
-   "end": 11.88
+   "start": 9.25,
+   "end": 9.43
   },
   {
    "text": "متأكد!",
-   "start": 11.9,
-   "end": 12.73
-  },
-  {
-   "text": "وزاد",
-   "start": 13.06,
-   "end": 13.51
-  },
-  {
-   "text": "أن",
-   "start": 13.53,
-   "end": 13.93
+   "start": 9.45,
+   "end": 9.65
   },
   {
    "text": "حكيمي",
-   "start": 13.95,
-   "end": 14.52
+   "start": 10.01,
+   "end": 10.55
   },
   {
    "text": "من",
-   "start": 14.54,
-   "end": 14.83
+   "start": 10.57,
+   "end": 10.68
   },
   {
    "text": "أكثر",
-   "start": 14.85,
-   "end": 15.51
+   "start": 10.7,
+   "end": 11.27
   },
   {
    "text": "اللاعبين",
-   "start": 15.53,
-   "end": 16.32
+   "start": 11.29,
+   "end": 11.93
   },
   {
    "text": "اللي",
-   "start": 16.34,
-   "end": 16.82
+   "start": 11.95,
+   "end": 12.37
   },
   {
    "text": "كيركزو،",
-   "start": 16.84,
-   "end": 17.62
+   "start": 12.39,
+   "end": 12.93
   },
   {
    "text": "مع",
-   "start": 17.86,
-   "end": 18.16
-  },
-  {
-   "text": "الكابيتان",
-   "start": 18.18,
-   "end": 18.75
+   "start": 13.04,
+   "end": 13.27
   },
   {
    "text": "ماركينيوس.",
-   "start": 18.77,
-   "end": 19.54
-  },
-  {
-   "text": "وأنت،",
-   "start": 19.95,
-   "end": 20.3
+   "start": 13.29,
+   "end": 14.02
   },
   {
    "text": "واش",
-   "start": 20.62,
-   "end": 20.89
+   "start": 14.33,
+   "end": 14.56
   },
   {
    "text": "كتشوف",
-   "start": 20.91,
-   "end": 21.21
+   "start": 14.58,
+   "end": 14.88
   },
   {
    "text": "حكيمي",
-   "start": 21.23,
-   "end": 21.63
+   "start": 14.9,
+   "end": 15.22
   },
   {
    "text": "مدرب",
-   "start": 21.65,
-   "end": 21.86
+   "start": 15.24,
+   "end": 15.42
   },
   {
-   "text": "ناجح",
-   "start": 21.88,
-   "end": 22.2
-  },
-  {
-   "text": "ف",
-   "start": 22.22,
-   "end": 22.25
-  },
-  {
-   "text": "المستقبل؟",
-   "start": 22.25,
-   "end": 22.81
+   "text": "ناجح؟",
+   "start": 15.44,
+   "end": 15.79
   },
   {
    "text": "كتب",
-   "start": 23.2,
-   "end": 23.33
+   "start": 16.07,
+   "end": 16.17
   },
   {
    "text": "لينا",
-   "start": 23.35,
-   "end": 23.69
+   "start": 16.19,
+   "end": 16.51
   },
   {
    "text": "ف",
-   "start": 23.71,
-   "end": 23.74
+   "start": 16.53,
+   "end": 16.56
   },
   {
    "text": "الكومنتير.",
-   "start": 23.73,
-   "end": 24.17
+   "start": 16.55,
+   "end": 16.94
   }
  ],
  "voice": "gemini:Zephyr",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "0848a04a3968c26662bbd39cec2f5aeecb449fe14cc9216fbbb17f3d8e6d4ff5"
+ "source_sha": "debbb040fc895f68a2d891bb8d3520bc6830e10d7ed5c7318f05b3f4b692e78b"
 }
