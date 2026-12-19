@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "تشات جي بي تي ولا كيشوف الكاميرا ديالك وهو كيهضر معاك!",
+  "أوبن إيه آي طلقات النسخة الجديدة نهار الخميس تمنطاش دجنبر.",
+  "كتشعل الفيديو، وكيعاونك تترجم منيو ولا تركب شي حاجة خطوة بخطوة.",
+  "الفيديو ومشاركة الشاشة غير للمشتركين ف بلس وبرو والشركات.",
+  "وأنت، شنو كتخدم كثر، تشات جي بي تي ولا جيميناي؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797666204
+}
