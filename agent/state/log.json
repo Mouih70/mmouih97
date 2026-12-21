@@ -1495,6 +1495,48 @@
         "checked": null
       },
       "note": "Instagram publié par le secours Windsor à 17:05:30 (limite Metricool), 5 minutes après le créneau à cause de la pause de la session ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "2026-12-21T18:00",
+      "topic": "Coupe de la Confédération de la CAF, phase de groupes, 3e journée (dimanche 20/12, stade international du Caire) : Al Ahly 3-1 Raja ; 0-0 à la mi-temps, Ahmed Nabil Koka (64e), égalisation de Younes Dahmani pour le Raja, puis l'international marocain Achraf Bencharki (89e) et un 3e but dans le temps additionnel sur une passe de Bencharki ; Raja 1 point en 3 matchs, Al Ahly 9",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-21-raja-ahly-caf",
+      "media_id": "17962709211271718",
+      "permalink": "https://www.instagram.com/reel/DhOElxJNovx/",
+      "voice": "puck",
+      "look": "paper",
+      "accent": "yellow",
+      "duration_s": 22.3,
+      "tiktok": null,
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "hook": "الأهلي ربح الرجاء 3-1، والمغربي بن شرقي سجل وصنع",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "سنرت نيوز",
+        "بطولات",
+        "إحاطة"
+      ],
+      "question": "واش الرجاء مازال يقدر يدوز للدور الجاي؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Instagram publié par le secours Windsor à 18:00:49 (limite Metricool) ; pas de TikTok. Minutes du but égalisateur et du 3e but différentes selon les sources : pas dites."
     }
   ],
   "comments": [],
