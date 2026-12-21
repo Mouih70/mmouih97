@@ -1413,6 +1413,47 @@
         "checked": "2026-12-21T13:25"
       },
       "published_at": "2026-12-19T12:00:54Z"
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "2026-12-21T15:00",
+      "topic": "Présidence du Ministère public : plateforme « Khadamat » (khadamat.pmp.ma) lancée le vendredi 18/12/2026, pour les Marocains au Maroc et à l'étranger et pour les avocats ; 5 services au départ (copie de la plainte ou du procès-verbal, suite donnée, attestation de classement, certificat du greffe, sortie du classement) ; demande en ligne sans se déplacer, suivi par SMS et e-mail, document avec code QR",
+      "category": "services",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-19-khadamat-pmp",
+      "media_id": "17943209253122481",
+      "permalink": "https://www.instagram.com/reel/DhNv_7KHZXB/",
+      "voice": "puck",
+      "look": "paper",
+      "accent": "yellow",
+      "duration_s": 23.1,
+      "tiktok": null,
+      "metricool": {
+        "instagram": null,
+        "tiktok": 478554099
+      },
+      "hook": "دابا تقدر تطلب الوثائق ديال النيابة العامة من التيليفون",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "sources": [
+        "سنرت نيوز",
+        "هسبريس"
+      ],
+      "question": "شمن وثيقة إدارية بغيتيها تولي أونلاين حتى هي؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Reel préparé le 19/12 après-midi et jamais publié (exécution arrêtée) ; faits encore vrais le 21/12 (service lancé le 18/12), voix sans date relative. Instagram publié par le secours Windsor à 15:00:54 (limite Metricool) ; essai TikTok Metricool à 15:00."
     }
   ],
   "comments": [],
