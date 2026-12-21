@@ -1537,6 +1537,48 @@
         "checked": null
       },
       "note": "Instagram publié par le secours Windsor à 18:00:49 (limite Metricool) ; pas de TikTok. Minutes du but égalisateur et du 3e but différentes selon les sources : pas dites."
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "2026-12-21T19:00",
+      "topic": "Solstice d'hiver : le lundi 21/12/2026 est le jour le plus court et la nuit la plus longue de l'année au Maroc ; l'hiver astronomique commence à 20:50 heure du Maroc (GMT) ; environ 9 h 53 min de jour à Rabat et à Fès, plus de 14 h de nuit ; les jours rallongent à partir du mardi 22/12, de quelques secondes au début, jusqu'au solstice d'été de juin",
+      "category": "science",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-21-solstice-chta",
+      "media_id": "18106185452383889",
+      "permalink": "https://www.instagram.com/reel/DhOLdFysX-D/",
+      "voice": "fenrir",
+      "look": "night",
+      "accent": "orange",
+      "duration_s": 20.1,
+      "tiktok": null,
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "hook": "اليوم أقصر نهار ف العام، والليلة أطول ليلة",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "فاس نيوز",
+        "لوسيت أنفو",
+        "لو12"
+      ],
+      "question": "شنو كتفضل: الشتا ولا الصيف؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Prévu à 16:00, publié au créneau de 19:00 à cause de la pause de la session (avant le solstice de 20:50) ; Instagram par le secours Windsor à 19:00:51 ; pas de TikTok."
     }
   ],
   "comments": [],
@@ -2130,6 +2172,8 @@
     "Looks (W51) : chalk 5 reels, médiane 164 vues ; night 5, 137 ; paper 4, 135 : aucun look à 0,7× ou moins des autres, rotation gardée.",
     "Question aux gens et reels courts (bilan W51, playbook 3) : 15 reels de 17 à 24 s avec question : skip_rate médian 54 % (56 % avant le 15/12), part regardée médiane 35 % (26 % avant), 10 partages et 7 enregistrements dans la semaine (W50 : 1 et 0) ; toujours 0 commentaire sur Instagram et TikTok : varier le type de question (choix entre deux, pronostic, expérience).",
     "Fuseau (21/12) : le Maroc est revenu à GMT (UTC+0) le 20/09/2026 (Fès News, d'après un communiqué de la Présidence du gouvernement ; tzdata 2026f du conteneur) : les créneaux Africa/Casablanca sont des heures UTC, décalage +00:00.",
-    "Rendu (21/12) : reel2.py lit la virgule d'un stat.value comme un séparateur de milliers (« 64,76% » affiché « 6,476% ») : un nombre décimal va dans le titre, pas dans stat ; dans une étiquette, « 81,79% » s'affiche « %81,79 » (ordre arabe, lisible)."
+    "Rendu (21/12) : reel2.py lit la virgule d'un stat.value comme un séparateur de milliers (« 64,76% » affiché « 6,476% ») : un nombre décimal va dans le titre, pas dans stat ; dans une étiquette, « 81,79% » s'affiche « %81,79 » (ordre arabe, lisible).",
+    "Session (21/12) : la session s'est mise en pause de 15:31 à 17:03 pendant l'attente des créneaux (sleep de 10 min), puis a repris quand les rappels send_later de 15:03, 16:03 et 17:03 sont arrivés ensemble à 17:03 ; créneau de 16:00 perdu, sujet du jour (solstice) passé à 19:00 et reel hakimi-entraineur laissé de côté. Un rappel send_later ne peut pas être supprimé dans une exécution planifiée (delete_trigger refusé) : il arrive après la fin du tour, sans effet si le créneau est déjà publié.",
+    "Départs (21/12, provisoire) : raja-ahly-caf (18:00, resultat, puck, paper) 99 vues en 1 h ; sdoud-64 (17:05, chiffre, laomedeia, chalk) 7 vues en 2 h ; khadamat-pmp (15:00, impact, puck, paper, reel du 19/12) 17 vues en 4 h : à relire à 24 h (foot marocain devant, services et chiffres sans enjeu immédiat derrière)."
   ]
 }
