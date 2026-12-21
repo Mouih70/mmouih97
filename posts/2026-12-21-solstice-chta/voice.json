@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "اليوم الاثنين هو أقصر نهار ف العام، والليلة هي أطول ليلة!",
+  "الشتا كيبدا رسميا ف الحساب الفلكي الليلة، مع التسعة إلا عشرة.",
+  "النهار اليوم أقل من عشرة د السوايع، والليل كثر من أربعطاش ساعة.",
+  "ومن غدا الثلاثاء، النهار غادي يبدا يطوال، بثواني ف اللول.",
+  "وأنت، شنو كتفضل: الشتا ولا الصيف؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797859749
+}
