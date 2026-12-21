@@ -1454,6 +1454,47 @@
         "checked": null
       },
       "note": "Reel préparé le 19/12 après-midi et jamais publié (exécution arrêtée) ; faits encore vrais le 21/12 (service lancé le 18/12), voix sans date relative. Instagram publié par le secours Windsor à 15:00:54 (limite Metricool) ; essai TikTok Metricool à 15:00."
+    },
+    {
+      "date": "2026-12-21",
+      "slot": "2026-12-21T17:00",
+      "topic": "Barrages du Maroc (données du ministère de l'Équipement et de l'Eau) : taux de remplissage de 64,76 % le samedi 19/12/2026, environ 11,03 milliards de m³, contre 33,13 % le 19/12/2025 (presque le double) ; Tensift en tête avec 81,79 %, Drâa-Oued Noun le plus bas des bassins avec réserve, 41,31 %",
+      "category": "eau",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-21-sdoud-64",
+      "media_id": "18124635332051071",
+      "permalink": "https://www.instagram.com/reel/DhN-LZMtJnB/",
+      "voice": "laomedeia",
+      "look": "chalk",
+      "accent": "teal",
+      "duration_s": 22.8,
+      "tiktok": null,
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "hook": "السدود فيها ضعف الما ديال العام اللي فات",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "sources": [
+        "هسبريس",
+        "أخبارنا"
+      ],
+      "question": "واش طاحت الشتا عندكم هاد الأيام؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Instagram publié par le secours Windsor à 17:05:30 (limite Metricool), 5 minutes après le créneau à cause de la pause de la session ; pas de TikTok."
     }
   ],
   "comments": [],
@@ -1933,6 +1974,16 @@
       "date": "2026-12-21",
       "step": "create",
       "detail": "Reel sdoud-64 : le champ stat « 64,76% » s'affichait « 6,476% » (reel2.py lit la virgule comme séparateur de milliers) : stat retirée, le chiffre reste dans le titre, rendu refait ; reel raja-ahly-caf, scène 3 : étiquette trop près du titre, dessin réduit et rendu refait."
+    },
+    {
+      "date": "2026-12-21",
+      "step": "publish",
+      "detail": "Essai TikTok Metricool de 15:00 (khadamat-pmp, post 478554099) en ERROR « You have reached your Metricool account limit. » vu à 15:11 : limite du plan Free toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 15:00:54. Les rappels de secours send_later (15:03 à 19:03) n'ont pas pu être supprimés : delete_trigger refusé dans une exécution planifiée sans accord de Mohammed."
+    },
+    {
+      "date": "2026-12-21",
+      "step": "publish",
+      "detail": "Session en pause de 15:31 à 17:03 (aucune action possible) : le créneau de 16:00 (solstice-chta) est passé sans publication ; reprise à 17:03 par les rappels send_later. Plan revu : 17:00 sdoud-64 (publié à 17:05), 18:00 raja-ahly-caf, 19:00 solstice-chta (sujet du jour, avant 20:50) ; hakimi-entraineur (préparé le 19/12, 7/10) pas publié, laissé à l'exécution suivante si ses faits sont encore vrais."
     }
   ],
   "plan": [
