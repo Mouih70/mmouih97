@@ -1471,6 +1471,30 @@
       "reels_views": 981,
       "carousels_views": 0,
       "note": "vues du compte du 07 au 13/12, relues le 13/12 vers 17:40 UTC (13/12 encore partiel : 165 vues) ; lecture du matin vers 09:00 UTC : 855 vues du 07 au 12/12, 9 comptes engagés, 9 interactions, 8 likes, 1 partage, 5354 abonnés ; vues par jour : 135, 189, 143, 141, 124, 123, 165 ; W49 complète relue le 13/12 : 1267 vues (791 sans le 03/12, jour du reel Hakimi : 476), 16 comptes engagés, 17 interactions, 15 likes, 3 partages ; 7 posts, tous des reels avec voix Gemini : 981 vues (122 à 167 chacun ; aucun outlier parmi les 6 de 24 h ou plus) ; meilleur post en vues : Google Year in Search (13/12, modèle resultat, voix zephyr, 167 vues en 8 h 40, 56 % partis dans les 3 premières secondes, 26 % regardés) ; meilleure rétention et seul partage : temps froid (08/12, impact, puck, 160 vues, 46 %, 37 %) ; skip_rate médian des 7 reels 56 %, part regardée médiane 26 % ; 0 commentaire, 0 correction ; abonnés 5354 (W49 : 5357)"
+    },
+    {
+      "week": "2026-W51",
+      "followers": 5357,
+      "views": 3788,
+      "posts": 15,
+      "accounts_engaged": 108,
+      "interactions": 121,
+      "likes": 94,
+      "comments": 0,
+      "saves": 7,
+      "shares": 10,
+      "best_post": "17971187424215034",
+      "reels_views": 3809,
+      "carousels_views": 0,
+      "tiktok": {
+        "followers": 7207,
+        "videos": 5,
+        "views": 662,
+        "likes": 37,
+        "comments": 0,
+        "shares": 3
+      },
+      "note": "rapport fait en retard le lundi 21/12 vers 13:45 UTC (aucune exécution le 20/12) ; vues du compte du 14 au 20/12 (W50 : 1020) ; 15 reels, tous avec voix et question, 17 à 24 s sauf le 14/12 (28,6 s) : 3809 vues, médiane 137 ; meilleur : Hamdallah (19/12, chiffre, puck, chalk) 1223 vues, 38,6 % partis dans les 3 premières secondes ; derby Raja-Wydad (19/12) 929 vues, 9 partages ; skip_rate médian 54 % (W50 : 56 %), part regardée médiane 35 % (W50 : 26 %) ; 0 commentaire, 0 correction ; TikTok : 5 vidéos du 14 au 17/12, plus rien ensuite (limite Metricool Free) ; taille du repo 119 030 Ko ; médiane des vues des 7 derniers jours 140,5 (garde-fou à 62 : pas atteint) ; meilleures heures Metricool du 21 au 27/12 identiques (10 h, 12 h, 18 h en tête)"
     }
   ],
   "errors": [
@@ -1872,24 +1896,19 @@
   ],
   "plan": [
     {
-      "date": "2026-12-16",
-      "event": "Finale de la Coupe intercontinentale de la FIFA 2026, mercredi 16/12 à 19h locales (16h GMT), stade Ahmad Bin Ali (Qatar) : PSG (tenant de la Ligue des champions, club de Hakimi) contre Mamelodi Sundowns, vainqueur de Palmeiras aux tirs au but en Challenger Cup le samedi 12/12 (1er club africain en finale) ; présence de Hakimi à vérifier ; candidat le 17/12 (résultat)",
-      "source": "FIFA, Sport-Flash ; Challenger Cup : ESPN Africa, FIFA, CAF, Al Jazeera (vu le 14/12)"
-    },
-    {
-      "date": "2026-12-18",
-      "event": "Dune: Part Three et Avengers: Doomsday sortent le même jour aux États-Unis, vendredi 18/12 (« Dunesday ») ; dates de sortie au Maroc à vérifier ; candidat le 18/12 ou après les premiers chiffres du box-office",
-      "source": "BoxOfficePro, AOL"
-    },
-    {
       "date": "2026-12-24",
-      "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, Complexe Mohammed V ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00 ; une seule source pour l'instant : 2e source à trouver avant tout post",
-      "source": "Le Matin (15/12, 18:00) ; Medmar Media (17/12 : jeudi 24/12, Complexe Mohammed V, heure non donnée ; Wydad 3e avec 15 points, Raja 7e avec 12 et 2 matchs en retard)"
+      "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, complexe Mohammed V (déjà publié le 19/12 : seulement le résultat est un candidat, le 24/12 au soir ou le 25/12) ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00, une seule source",
+      "source": "SNRTnews, Hespress (reel du 19/12) ; Le Matin (15/12) pour le Clasico"
     },
     {
       "date": "2026-12-31",
       "event": "Saudi Pro League, 17e journée : Al-Ittihad (club de Youssef En-Nesyri, 12 buts) contre Al-Taawoun (Abderrazak Hamdallah, 161 buts, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat), jeudi 31/12 à Jeddah ; candidat le 31/12 au soir ou le 01/01 si Hamdallah marque (record seul)",
       "source": "Goal (18/12), football.com (18/12) ; En-Nesyri : site de la Saudi Pro League, Infosport (17/12)"
+    },
+    {
+      "date": "2027-01-08",
+      "event": "Coupe de la CAF, 4e journée : Raja-Al Ahly à Casablanca, entre le 8 et le 10/01/2027 (après Al Ahly 3-1 Raja le 20/12) ; une seule source pour la date : 2e source à trouver avant tout post",
+      "source": "SNRTnews (20/12)"
     }
   ],
   "learnings": [
@@ -1969,6 +1988,14 @@
     "Rendu (18/12) : les sous-titres se coupent par 4 mots ou 20 lettres, et un mot seul en fin de scène rejoint le groupe d'avant : « الإلكترونية والتطبيق ديال الصندوق » (30 lettres) est passé sur 2 lignes sur le @handle ; compter avant la voix et éviter les mots longs en fin de scène (voix refaite une fois).",
     "Rythme (18/12, provisoire) : les reels de l'après-midi, 4e à 6e de la journée, démarrent très bas (CMR 10 vues à 2 h, Brahim 2 vues à 1 h, contre 39 à 121 vues à 1-3 h pour les 3 du matin) : à relire à 24 h avant de conclure (délai des stats d'Instagram ou moins de diffusion après 3 reels le même jour).",
     "Radar (19/12, 07:15) : WebFetch de trends.google.com/trending?geo=MA sans WebSearch avant = demande de permission retirée (5 min perdues) ; après un WebSearch « Google Trends trending now Morocco geo=MA » qui renvoie ce lien, la page passe (données des 24 h) ; relue vers 10:40, elle renvoie la copie du 26/10 : la lire une seule fois, tôt dans l'exécution.",
-    "Rétention (19/12, provisoire) : reel Hamdallah (modèle chiffre, voix puck, look chalk, 22,4 s, question à choix entre deux joueurs marocains) 237 vues à 1 h 40 et 360 vues à 2 h, le meilleur départ de la page depuis le reel Hakimi du 03/12 (485 vues en 8 h) ; sujet tiré de Google Trends Maroc (1K+) ; à relire à 24 h."
+    "Rétention (19/12, provisoire) : reel Hamdallah (modèle chiffre, voix puck, look chalk, 22,4 s, question à choix entre deux joueurs marocains) 237 vues à 1 h 40 et 360 vues à 2 h, le meilleur départ de la page depuis le reel Hakimi du 03/12 (485 vues en 8 h) ; sujet tiré de Google Trends Maroc (1K+) ; à relire à 24 h.",
+    "Outlier haut (21/12) : Hamdallah (19/12, chiffre, puck, chalk, 22,4 s, question à choix entre deux joueurs marocains, sujet tiré de Google Trends Maroc) 1223 vues = 8,9× la médiane des reels des 30 jours (137) ; 38,6 % partis dans les 3 premières secondes, 10,4 s regardées (46 %).",
+    "Outlier haut (21/12) : derby Raja-Wydad (19/12, date, zephyr, night, 17,2 s, question pronostic) 929 vues = 6,8× la médiane, 9 partages et 3 enregistrements (record de la page) ; avec Hamdallah : foot marocain + question à choix ou pronostic = le format qui marche le mieux.",
+    "Outlier bas (21/12) : chatgpt-video (19/12 11:00, impact, fenrir, paper, 23,3 s) 2 vues et 2 comptes touchés après 2 jours (0,01×) : reel presque pas diffusé, cause inconnue (Windsor ne donne pas le statut du compte) ; cmr-attestation-barid (18/12, impact, zephyr, night) 30 vues (0,22×), 89,7 % partis dans les 3 premières secondes : service administratif sans chiffre ni enjeu fort.",
+    "Accroches (W51, reels de plus de 5 vues) : chiffre 2 reels, médiane 673 vues, skip_rate 45,7 % ; resultat 3, 164 vues, 43,8 % ; tahdir 3, 144 vues, 53,7 % ; date 2, 526 vues, 62,1 % ; retournement 1, 215 vues, 62 % ; impact 3, 124 vues, 67,8 % : chiffre et resultat en premier, impact en dernier cette semaine.",
+    "Looks (W51) : chalk 5 reels, médiane 164 vues ; night 5, 137 ; paper 4, 135 : aucun look à 0,7× ou moins des autres, rotation gardée.",
+    "Question aux gens et reels courts (bilan W51, playbook 3) : 15 reels de 17 à 24 s avec question : skip_rate médian 54 % (56 % avant le 15/12), part regardée médiane 35 % (26 % avant), 10 partages et 7 enregistrements dans la semaine (W50 : 1 et 0) ; toujours 0 commentaire sur Instagram et TikTok : varier le type de question (choix entre deux, pronostic, expérience).",
+    "Fuseau (21/12) : le Maroc est revenu à GMT (UTC+0) le 20/09/2026 (Fès News, d'après un communiqué de la Présidence du gouvernement ; tzdata 2026f du conteneur) : les créneaux Africa/Casablanca sont des heures UTC, décalage +00:00.",
+    "Rendu (21/12) : reel2.py lit la virgule d'un stat.value comme un séparateur de milliers (« 64,76% » affiché « 6,476% ») : un nombre décimal va dans le titre, pas dans stat ; dans une étiquette, « 81,79% » s'affiche « %81,79 » (ordre arabe, lisible)."
   ]
 }
