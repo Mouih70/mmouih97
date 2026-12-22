@@ -2438,6 +2438,11 @@
       "date": "2026-12-22",
       "step": "publish",
       "detail": "Bilan 18:02 : 4 reels publiés sur Instagram par le secours Windsor à 15:01:50 (alerte vent), 16:01:55 (Bounou), 17:01:25 (Ice Swim) et 18:01:23 (En-Nesyri), URL jsDelivr acceptée à chaque fois, permaliens confirmés par get_data ; 8 reels dans la journée ; pas de TikTok (limite Metricool Free jusqu'au 01/01, aucun compte tiktok_organic)."
+    },
+    {
+      "date": "2026-12-22",
+      "step": "publish",
+      "detail": "19:00 : Mohammed a connecté TikTok (@mohammed1983mm) dans Windsor et demandé de publier sur TikTok tous les reels du jour ; 1er essai (alerte-vent-oriental) refusé par TikTok pour l'URL jsDelivr puis pour l'URL raw : « The video URL must be on a domain or URL prefix verified for Windsor's TikTok app » ; rien n'est parti sur TikTok."
     }
   ],
   "plan": [
@@ -2550,6 +2555,7 @@
     "Publication (22/12) : Instagram a refusé une fois une URL jsDelivr (container ERROR, reel hakimi-entraineur, fichier d'un ancien commit) et accepté l'URL raw au 2e essai ; les 3 autres reels du jour sont passés avec jsDelivr.",
     "Départs (22/12 13:35, provisoire) : hakimi-entraineur (09:00, resultat, zephyr, chalk, question oui/non) 1175 vues en 4 h 30, 43,3 % partis dans les 3 premières secondes, 22 likes ; regragui-rennes (10:00, resultat, laomedeia, night) 368 vues, 42,3 % ; moto-carte-grise (11:00, date, fenrir, paper) 130 vues, 59,8 % ; belmokhtar-idder (13:00) pas encore de vues : 4e reel de foot marocain au-dessus de 900 vues en 4 jours.",
     "Session (22/12, 13:15) : les 4 rappels send_later (15:00 à 18:00) ont réveillé la session à l'heure (arrivés entre :00:20 et :00:33), publication à chaque fois avant :02, sans pause ; la session finissait son tour entre deux créneaux au lieu d'attendre avec sleep : à garder tant que Metricool ne programme plus.",
-    "Départs (22/12 18:02, provisoire) : alerte-vent-oriental (15:01, tahdir, zephyr, night) 128 vues en 1 h ; bounou-47 (16:01, resultat, fenrir, paper) 98 vues en 1 h ; ice-swim-sidi-ali (17:01, chiffre, puck, night) 4 vues en 1 h, départ très lent comme chatgpt-video le 19/12 ; le matin : hakimi-entraineur 1209 vues, regragui-rennes 703, belmokhtar-idder 167, moto-carte-grise 130."
+    "Départs (22/12 18:02, provisoire) : alerte-vent-oriental (15:01, tahdir, zephyr, night) 128 vues en 1 h ; bounou-47 (16:01, resultat, fenrir, paper) 98 vues en 1 h ; ice-swim-sidi-ali (17:01, chiffre, puck, night) 4 vues en 1 h, départ très lent comme chatgpt-video le 19/12 ; le matin : hakimi-entraineur 1209 vues, regragui-rennes 703, belmokhtar-idder 167, moto-carte-grise 130.",
+    "TikTok par Windsor (22/12) : le compte se connecte, mais TikTok refuse les vidéos du repo (jsDelivr et raw.githubusercontent.com ne sont pas des domaines vérifiés pour l'appli TikTok de Windsor, qui ne stocke aucun fichier) : ce secours ne marche pas tant que les vidéos sont sur GitHub ; TikTok automatique seulement par Metricool (plan Starter, ou 20 posts par mois avec le plan Free)."
   ]
 }
