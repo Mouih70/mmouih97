@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "جوج مغاربة عندهم تمنطاش عام سجلو ف كأس فرنسا!",
+  "نهار السبت، إيدر سجل مع باريس، تمن دقايق من بعد ما دخل.",
+  "ونهار الأحد، بلمختار سجل مع موناكو وعطى باص.",
+  "وولا أصغر مغربي سجل ف هاد الدور من الكأس ف سبعين عام.",
+  "وأنت، شكون غادي يولي نجم كبير: إيدر ولا بلمختار؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797924798
+}
