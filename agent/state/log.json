@@ -1579,6 +1579,45 @@
         "checked": "2026-12-22T07:25"
       },
       "note": "Prévu à 16:00, publié au créneau de 19:00 à cause de la pause de la session (avant le solstice de 20:50) ; Instagram par le secours Windsor à 19:00:51 ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T09:00",
+      "topic": "Luis Enrique, entraîneur du PSG (conférence de presse du vendredi 18/12, avant PSG-Saint-Pierre-Milizac en Coupe de France) : parmi les joueurs qui peuvent devenir entraîneurs, il cite Vitinha, João Neves et Fabián Ruiz, « mais pour Hakimi, j'en suis sûr » ; Hakimi parmi les plus attentifs aux explications tactiques, avec le capitaine Marquinhos",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-19-hakimi-entraineur",
+      "media_id": "18654310426053744",
+      "permalink": "https://www.instagram.com/reel/DhPrq_bqWF4/",
+      "voice": "zephyr",
+      "look": "chalk",
+      "accent": "pink",
+      "hook": "لويس إنريكي متأكد: حكيمي غادي يولي مدرب ممتاز",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "البطولة",
+        "راديو مارس",
+        "باري سوبورتيرز"
+      ],
+      "question": "واش كتشوف حكيمي مدرب ناجح؟",
+      "metricool": null,
+      "tiktok": null,
+      "note": "Reel préparé le 19/12 (7/10) et laissé par les exécutions du 19 et du 21/12 ; faits encore vrais le 22/12. Instagram publié par le secours Windsor à 09:01:48 (limite Metricool) : URL jsDelivr refusée (container ERROR), URL raw acceptée au 2e essai ; pas de TikTok.",
+      "duration_s": 20.2,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
