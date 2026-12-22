@@ -1739,6 +1739,44 @@
         "avg_watch_s": 0.0,
         "checked": "2026-12-22T13:35"
       }
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T15:00",
+      "topic": "Bulletin d'alerte orange de la DGM (22/12) : rafales de 75 à 90 km/h, avec possible chasse-poussière, du mardi 22/12 13:00 au mercredi 23/12 09:00 (Nador, Taourirt, Midelt, Boulemane, Driouch, Figuig, Jerada) ; fortes pluies de 20 à 30 mm du mardi 18:00 au mercredi 03:00 (Oujda-Angad, Jerada, Berkane)",
+      "category": "météo",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-22-alerte-vent-oriental",
+      "media_id": "18133990369880565",
+      "permalink": null,
+      "voice": "zephyr",
+      "look": "night",
+      "accent": "teal",
+      "duration_s": 21.0,
+      "hook": "نشرة برتقالية: الريح حتى 90 كلم ف الساعة",
+      "hook_source": "autre",
+      "hook_model": "tahdir",
+      "question": "واش كاينة الريح عندكم دابا؟",
+      "sources": [
+        "المديرية العامة للأرصاد الجوية",
+        "ميدي 1",
+        "ميديا 15"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2), mis au 1er créneau libre (15:00) pour arriver avant la pluie de 18:00 ; accroches notées : tahdir 5/5 (retenue), date 4/5, question 3/5. Instagram publié par le secours Windsor à 15:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
     }
   ],
   "comments": [],
