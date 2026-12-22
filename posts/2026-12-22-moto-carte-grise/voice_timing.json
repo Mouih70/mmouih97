@@ -1,292 +1,297 @@
 {
- "duration": 19.17,
+ "duration": 18.14,
  "segments": [
   {
    "start": 0.0,
-   "end": 3.88
+   "end": 4.05
   },
   {
-   "start": 3.88,
-   "end": 8.09
+   "start": 4.05,
+   "end": 7.57
   },
   {
-   "start": 8.09,
-   "end": 11.58
+   "start": 7.57,
+   "end": 10.75
   },
   {
-   "start": 11.58,
-   "end": 15.51
+   "start": 10.75,
+   "end": 14.6
   },
   {
-   "start": 15.51,
-   "end": 19.17
+   "start": 14.6,
+   "end": 18.14
   }
  ],
  "words": [
   {
    "text": "من",
    "start": 0.0,
-   "end": 0.13
+   "end": 0.2
   },
   {
    "text": "فاتح",
-   "start": 0.15,
-   "end": 0.48
+   "start": 0.22,
+   "end": 0.46
   },
   {
    "text": "يناير،",
-   "start": 0.5,
-   "end": 0.98
+   "start": 0.48,
+   "end": 0.91
   },
   {
    "text": "الموطور",
-   "start": 1.12,
-   "end": 1.44
+   "start": 0.93,
+   "end": 1.48
   },
   {
    "text": "الصغير",
-   "start": 1.46,
-   "end": 1.83
+   "start": 1.5,
+   "end": 1.86
   },
   {
    "text": "غادي",
-   "start": 1.85,
-   "end": 2.08
+   "start": 1.88,
+   "end": 2.25
   },
   {
    "text": "تولي",
-   "start": 2.1,
-   "end": 2.39
+   "start": 2.27,
+   "end": 2.5
   },
   {
    "text": "عندو",
-   "start": 2.41,
-   "end": 2.65
+   "start": 2.52,
+   "end": 2.95
   },
   {
    "text": "بطاقة",
-   "start": 2.67,
-   "end": 2.89
+   "start": 2.97,
+   "end": 3.18
   },
   {
    "text": "رمادية!",
-   "start": 2.91,
-   "end": 3.3
+   "start": 3.2,
+   "end": 3.71
   },
   {
-   "text": "كتعني",
-   "start": 3.88,
-   "end": 4.27
+   "text": "شكون",
+   "start": 4.05,
+   "end": 4.29
   },
   {
-   "text": "الموطورات",
-   "start": 4.29,
-   "end": 4.78
+   "text": "معني؟",
+   "start": 4.31,
+   "end": 4.55
+  },
+  {
+   "text": "الموطور",
+   "start": 4.57,
+   "end": 4.8
   },
   {
    "text": "حتى",
-   "start": 4.8,
-   "end": 4.96
+   "start": 4.82,
+   "end": 4.98
   },
   {
    "text": "خمسين",
-   "start": 4.98,
-   "end": 5.19
+   "start": 5.0,
+   "end": 5.16
   },
   {
    "text": "سي",
-   "start": 5.21,
-   "end": 5.37
+   "start": 5.18,
+   "end": 5.25
   },
   {
    "text": "سي،",
-   "start": 5.39,
-   "end": 5.62
+   "start": 5.27,
+   "end": 5.43
   },
   {
-   "text": "والكهربائية",
-   "start": 5.94,
-   "end": 6.65
+   "text": "والكهربائي",
+   "start": 5.63,
+   "end": 6.13
   },
   {
    "text": "حتى",
-   "start": 6.67,
-   "end": 6.73
+   "start": 6.15,
+   "end": 6.31
   },
   {
    "text": "ربعة",
-   "start": 6.75,
-   "end": 7.11
+   "start": 6.33,
+   "end": 6.72
   },
   {
    "text": "كيلوواط.",
-   "start": 7.13,
-   "end": 7.54
+   "start": 6.74,
+   "end": 7.07
   },
   {
    "text": "التسجيل",
-   "start": 8.09,
-   "end": 8.54
+   "start": 7.57,
+   "end": 7.94
   },
   {
    "text": "وتحويل",
-   "start": 8.56,
-   "end": 8.83
+   "start": 7.96,
+   "end": 8.29
   },
   {
    "text": "الملكية",
-   "start": 8.85,
-   "end": 9.33
+   "start": 8.31,
+   "end": 8.56
   },
   {
    "text": "غادي",
-   "start": 9.35,
-   "end": 9.45
+   "start": 8.58,
+   "end": 8.81
   },
   {
    "text": "يوليو",
-   "start": 9.47,
-   "end": 9.81
+   "start": 8.83,
+   "end": 9.15
   },
   {
    "text": "ف",
-   "start": 9.83,
-   "end": 10.0
+   "start": 9.17,
+   "end": 9.36
   },
   {
    "text": "بريد",
-   "start": 10.02,
-   "end": 10.28
+   "start": 9.38,
+   "end": 9.53
   },
   {
    "text": "كاش",
-   "start": 10.3,
-   "end": 10.37
+   "start": 9.55,
+   "end": 9.77
   },
   {
    "text": "والبريد",
-   "start": 10.39,
-   "end": 10.87
+   "start": 9.79,
+   "end": 10.19
   },
   {
    "text": "بنك.",
-   "start": 10.89,
-   "end": 11.06
+   "start": 10.21,
+   "end": 10.32
   },
   {
    "text": "واللي",
-   "start": 11.58,
-   "end": 11.9
+   "start": 10.75,
+   "end": 11.05
   },
   {
    "text": "عندو",
-   "start": 11.92,
-   "end": 12.18
+   "start": 11.07,
+   "end": 11.35
   },
   {
    "text": "سند",
-   "start": 12.2,
-   "end": 12.37
+   "start": 11.37,
+   "end": 11.57
   },
   {
    "text": "الملكية",
-   "start": 12.39,
-   "end": 12.85
+   "start": 11.59,
+   "end": 11.84
   },
   {
    "text": "دابا،",
-   "start": 12.87,
-   "end": 13.11
+   "start": 11.86,
+   "end": 12.13
   },
   {
    "text": "ما",
-   "start": 13.4,
-   "end": 13.5
+   "start": 12.41,
+   "end": 12.52
   },
   {
    "text": "خاصوش",
-   "start": 13.52,
-   "end": 13.76
+   "start": 12.54,
+   "end": 12.84
   },
   {
    "text": "يبدلو",
-   "start": 13.78,
-   "end": 14.16
+   "start": 12.86,
+   "end": 13.24
   },
   {
    "text": "حتى",
-   "start": 14.18,
-   "end": 14.23
+   "start": 13.26,
+   "end": 13.43
   },
   {
    "text": "يبيع",
-   "start": 14.25,
-   "end": 14.55
+   "start": 13.45,
+   "end": 13.59
   },
   {
    "text": "الموطور.",
-   "start": 14.57,
-   "end": 14.86
+   "start": 13.61,
+   "end": 14.08
   },
   {
    "text": "وأنت،",
-   "start": 15.51,
-   "end": 15.84
+   "start": 14.6,
+   "end": 14.85
   },
   {
    "text": "شنو",
-   "start": 16.0,
-   "end": 16.16
+   "start": 15.15,
+   "end": 15.27
   },
   {
    "text": "كتسوق:",
-   "start": 16.18,
-   "end": 16.54
+   "start": 15.29,
+   "end": 15.58
   },
   {
    "text": "موطور",
-   "start": 16.74,
-   "end": 17.04
+   "start": 15.9,
+   "end": 16.09
   },
   {
    "text": "عادي",
-   "start": 17.06,
-   "end": 17.22
+   "start": 16.11,
+   "end": 16.34
   },
   {
    "text": "ولا",
-   "start": 17.24,
-   "end": 17.46
+   "start": 16.36,
+   "end": 16.55
   },
   {
    "text": "كهربائي؟",
-   "start": 17.48,
-   "end": 17.92
+   "start": 16.57,
+   "end": 17.0
   },
   {
    "text": "كتب",
-   "start": 18.27,
-   "end": 18.34
+   "start": 17.3,
+   "end": 17.4
   },
   {
    "text": "لينا",
-   "start": 18.36,
-   "end": 18.69
+   "start": 17.42,
+   "end": 17.71
   },
   {
    "text": "ف",
-   "start": 18.71,
-   "end": 18.74
+   "start": 17.73,
+   "end": 17.76
   },
   {
    "text": "الكومنتير.",
-   "start": 18.71,
-   "end": 19.08
+   "start": 17.73,
+   "end": 18.09
   }
  ],
  "voice": "gemini:Fenrir",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "4cd82dd7311cf63f2cee1701c14d0e061e4b8891ff86afd84cf6751f848e55b1"
+ "source_sha": "48dd48a96a9b0ebed652badbcf420c30699c16ae9670d4b25da82fd82dfc4660"
 }

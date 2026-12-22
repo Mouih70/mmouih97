@@ -1,302 +1,287 @@
 {
- "duration": 18.03,
+ "duration": 18.97,
  "segments": [
   {
-   "start": 0.02,
-   "end": 3.52
+   "start": 0.0,
+   "end": 3.74
   },
   {
-   "start": 3.52,
-   "end": 7.08
+   "start": 3.74,
+   "end": 7.7
   },
   {
-   "start": 7.08,
-   "end": 10.6
+   "start": 7.7,
+   "end": 10.93
   },
   {
-   "start": 10.6,
-   "end": 14.23
+   "start": 10.93,
+   "end": 14.78
   },
   {
-   "start": 14.23,
-   "end": 18.03
+   "start": 14.78,
+   "end": 18.97
   }
  ],
  "words": [
   {
    "text": "جوج",
-   "start": 0.02,
-   "end": 0.34
+   "start": 0.0,
+   "end": 0.28
   },
   {
-   "text": "مغاربة",
-   "start": 0.36,
-   "end": 0.77
-  },
-  {
-   "text": "عندهم",
-   "start": 0.79,
-   "end": 1.0
+   "text": "مغاربة،",
+   "start": 0.3,
+   "end": 0.74
   },
   {
    "text": "تمنطاش",
-   "start": 1.02,
-   "end": 1.48
+   "start": 1.03,
+   "end": 1.58
   },
   {
-   "text": "عام",
-   "start": 1.5,
-   "end": 1.76
+   "text": "عام،",
+   "start": 1.6,
+   "end": 1.9
   },
   {
    "text": "سجلو",
-   "start": 1.78,
-   "end": 1.99
+   "start": 2.05,
+   "end": 2.35
   },
   {
    "text": "ف",
-   "start": 2.01,
-   "end": 2.27
+   "start": 2.37,
+   "end": 2.57
   },
   {
    "text": "كأس",
-   "start": 2.29,
-   "end": 2.51
+   "start": 2.59,
+   "end": 2.78
   },
   {
    "text": "فرنسا!",
-   "start": 2.53,
-   "end": 2.85
+   "start": 2.8,
+   "end": 3.13
   },
   {
    "text": "نهار",
-   "start": 3.52,
-   "end": 3.92
+   "start": 3.74,
+   "end": 4.08
   },
   {
    "text": "السبت،",
-   "start": 3.94,
-   "end": 4.24
+   "start": 4.1,
+   "end": 4.34
   },
   {
    "text": "إيدر",
-   "start": 4.26,
-   "end": 4.61
+   "start": 4.56,
+   "end": 4.94
   },
   {
    "text": "سجل",
-   "start": 4.63,
-   "end": 4.75
+   "start": 4.96,
+   "end": 5.18
   },
   {
    "text": "مع",
-   "start": 4.77,
-   "end": 5.03
+   "start": 5.2,
+   "end": 5.31
   },
   {
    "text": "باريس،",
-   "start": 5.05,
-   "end": 5.33
+   "start": 5.33,
+   "end": 5.69
   },
   {
    "text": "تمن",
-   "start": 5.56,
-   "end": 5.81
+   "start": 6.0,
+   "end": 6.12
   },
   {
    "text": "دقايق",
-   "start": 5.83,
-   "end": 6.08
+   "start": 6.14,
+   "end": 6.46
   },
   {
    "text": "من",
-   "start": 6.1,
-   "end": 6.13
+   "start": 6.48,
+   "end": 6.64
   },
   {
    "text": "بعد",
-   "start": 6.11,
-   "end": 6.4
+   "start": 6.66,
+   "end": 6.8
   },
   {
    "text": "ما",
-   "start": 6.42,
-   "end": 6.53
+   "start": 6.82,
+   "end": 7.06
   },
   {
    "text": "دخل.",
-   "start": 6.55,
-   "end": 6.71
-  },
-  {
-   "text": "ونهار",
    "start": 7.08,
-   "end": 7.29
+   "end": 7.23
   },
   {
-   "text": "الأحد،",
-   "start": 7.31,
-   "end": 7.63
+   "text": "والحد،",
+   "start": 7.7,
+   "end": 8.13
   },
   {
    "text": "بلمختار",
-   "start": 7.86,
-   "end": 8.49
-  },
-  {
-   "text": "سجل",
-   "start": 8.51,
+   "start": 8.31,
    "end": 8.81
   },
   {
-   "text": "مع",
+   "text": "سجل",
    "start": 8.83,
-   "end": 8.94
+   "end": 9.21
+  },
+  {
+   "text": "مع",
+   "start": 9.23,
+   "end": 9.36
   },
   {
    "text": "موناكو",
-   "start": 8.96,
-   "end": 9.56
+   "start": 9.38,
+   "end": 9.87
   },
   {
    "text": "وعطى",
-   "start": 9.58,
-   "end": 9.84
+   "start": 9.89,
+   "end": 10.32
   },
   {
    "text": "باص.",
-   "start": 9.86,
-   "end": 10.16
+   "start": 10.34,
+   "end": 10.61
   },
   {
    "text": "وولا",
-   "start": 10.6,
-   "end": 10.84
+   "start": 10.93,
+   "end": 11.31
   },
   {
    "text": "أصغر",
-   "start": 10.86,
-   "end": 11.15
+   "start": 11.33,
+   "end": 11.6
   },
   {
    "text": "مغربي",
-   "start": 11.17,
-   "end": 11.5
+   "start": 11.62,
+   "end": 11.91
   },
   {
    "text": "سجل",
-   "start": 11.52,
-   "end": 11.79
+   "start": 11.93,
+   "end": 12.28
   },
   {
    "text": "ف",
-   "start": 11.81,
-   "end": 12.02
+   "start": 12.3,
+   "end": 12.34
   },
   {
    "text": "هاد",
-   "start": 12.04,
-   "end": 12.22
+   "start": 12.36,
+   "end": 12.56
   },
   {
    "text": "الدور",
-   "start": 12.24,
-   "end": 12.49
+   "start": 12.58,
+   "end": 12.95
   },
   {
    "text": "من",
-   "start": 12.51,
-   "end": 12.83
+   "start": 12.97,
+   "end": 13.23
   },
   {
    "text": "الكأس",
-   "start": 12.85,
-   "end": 13.06
+   "start": 13.25,
+   "end": 13.65
   },
   {
    "text": "ف",
-   "start": 13.08,
-   "end": 13.33
+   "start": 13.67,
+   "end": 13.7
   },
   {
    "text": "سبعين",
-   "start": 13.35,
-   "end": 13.69
+   "start": 13.67,
+   "end": 14.14
   },
   {
    "text": "عام.",
-   "start": 13.71,
-   "end": 13.86
+   "start": 14.16,
+   "end": 14.36
   },
   {
    "text": "وأنت،",
-   "start": 14.23,
-   "end": 14.49
+   "start": 14.78,
+   "end": 15.04
   },
   {
    "text": "شكون",
-   "start": 14.76,
-   "end": 15.02
+   "start": 15.35,
+   "end": 15.56
   },
   {
    "text": "غادي",
-   "start": 15.04,
-   "end": 15.15
-  },
-  {
-   "text": "يولي",
-   "start": 15.17,
-   "end": 15.46
-  },
-  {
-   "text": "نجم",
-   "start": 15.48,
-   "end": 15.61
-  },
-  {
-   "text": "كبير:",
-   "start": 15.63,
+   "start": 15.58,
    "end": 15.86
   },
   {
+   "text": "يولي",
+   "start": 15.88,
+   "end": 16.08
+  },
+  {
+   "text": "نجم:",
+   "start": 16.1,
+   "end": 16.21
+  },
+  {
    "text": "إيدر",
-   "start": 16.12,
-   "end": 16.33
+   "start": 16.57,
+   "end": 16.94
   },
   {
    "text": "ولا",
-   "start": 16.35,
-   "end": 16.54
+   "start": 16.96,
+   "end": 17.05
   },
   {
    "text": "بلمختار؟",
-   "start": 16.56,
-   "end": 16.95
+   "start": 17.07,
+   "end": 17.63
   },
   {
    "text": "كتب",
-   "start": 17.18,
-   "end": 17.28
+   "start": 18.04,
+   "end": 18.13
   },
   {
    "text": "لينا",
-   "start": 17.3,
-   "end": 17.57
+   "start": 18.15,
+   "end": 18.44
   },
   {
    "text": "ف",
-   "start": 17.59,
-   "end": 17.62
+   "start": 18.46,
+   "end": 18.49
   },
   {
    "text": "الكومنتير.",
-   "start": 17.59,
-   "end": 17.93
+   "start": 18.47,
+   "end": 18.81
   }
  ],
  "voice": "gemini:Puck",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "320d817bbb19ddfc140dee80792c78b650b6b3f9d83125842ab29430098a4db4"
+ "source_sha": "dcf629e005922abc48e7816c463d6c1dcc56fbae50b73a55c84c20869ba3bd6d"
 }
