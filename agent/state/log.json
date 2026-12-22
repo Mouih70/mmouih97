@@ -1660,6 +1660,45 @@
         "avg_watch_s": null,
         "checked": null
       }
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T11:00",
+      "topic": "NARSA (communiqué du 18/12, relayé par la MAP, Le360 et Madar) : à partir du 01/01/2027, la carte grise remplace le titre de propriété des cyclomoteurs (moteur de 50 cm³ au plus) et des deux-roues électriques (4 kW au plus), 50 km/h au plus ; immatriculation, mutation et duplicata dans les agences Barid Cash et Al Barid Bank au lieu des centres de visite technique ; récépissé valable pour rouler, SMS quand la carte est prête ; les propriétaires actuels ne changent ni titre ni plaque sauf en cas de vente ou de duplicata (arrêté 640.26, BO 7531 du 03/08/2026)",
+      "category": "transport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-22-moto-carte-grise",
+      "media_id": "17930862489202812",
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "paper",
+      "accent": "yellow",
+      "hook": "من فاتح يناير، الموطور الصغير غادي تولي عندو بطاقة رمادية",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "لو360",
+        "لوسيت أنفو (لاماب)",
+        "مدار"
+      ],
+      "question": "شنو كتسوق: موطور عادي ولا كهربائي؟",
+      "metricool": null,
+      "tiktok": null,
+      "note": "Instagram publié par le secours Windsor à 11:00 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
+      "duration_s": 21.2,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
@@ -2169,6 +2208,11 @@
       "date": "2026-12-22",
       "step": "create",
       "detail": "Sous-titres : un groupe de 22 lettres (moto-carte-grise) et un groupe de 25 lettres (regragui-rennes, mot seul rattaché au groupe d'avant) passaient sur 2 lignes ; textes raccourcis et voix refaites une fois pour les 3 reels du jour avant publication."
+    },
+    {
+      "date": "2026-12-22",
+      "step": "publish",
+      "detail": "Essai TikTok Metricool de 10:00 (regragui-rennes, post 479952150) en ERROR « You have reached your Metricool account limit. » vu à 10:06 : limite du plan Free toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00 (09:01 pour hakimi-entraineur : URL jsDelivr refusée par Instagram, URL raw acceptée)."
     }
   ],
   "plan": [
