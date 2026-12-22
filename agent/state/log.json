@@ -1750,7 +1750,7 @@
       "trial": false,
       "folder": "posts/2026-12-22-alerte-vent-oriental",
       "media_id": "18133990369880565",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhQU4JxTPvN/",
       "voice": "zephyr",
       "look": "night",
       "accent": "teal",
@@ -1777,6 +1777,43 @@
         "checked": null
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2), mis au 1er créneau libre (15:00) pour arriver avant la pluie de 18:00 ; accroches notées : tahdir 5/5 (retenue), date 4/5, question 3/5. Instagram publié par le secours Windsor à 15:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T16:00",
+      "topic": "Yassine Bounou (Al Hilal) : 47 matchs sans but encaissé en Saudi Pro League, à égalité avec Yasser Al-Mosailem à la 5e place de l'histoire (derrière Al-Muaiouf 85, Waleed Abdullah 71, Grohe 58, Malayekah 56), après Al Hilal 4-0 Al Riyadh (match en retard de la 9e journée, lundi 21/12) ; 103 matchs, 91 buts encaissés, 4e saison",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-22-bounou-47",
+      "media_id": "18200776537392145",
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "paper",
+      "accent": "yellow",
+      "duration_s": 18.5,
+      "hook": "بونو دخل لأحسن 5 حراس ف تاريخ الدوري السعودي",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "question": "واش بونو يقدر يوصل للمرتبة اللولة؟",
+      "sources": [
+        "هسبريس",
+        "الوطن السعودية"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « بونو وصل ل 47 ماتش بلا هدف » 5/5 (gardé pour la scène 2), question 4/5. Instagram publié par le secours Windsor à 16:00 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
     }
   ],
   "comments": [],
