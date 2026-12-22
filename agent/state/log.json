@@ -1699,6 +1699,46 @@
         "avg_watch_s": null,
         "checked": null
       }
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T13:00",
+      "topic": "Deux Marocains de 18 ans buteurs en Coupe de France : Younes Idder (PSG, 18 ans et 11 mois) entre à la 78e et marque à la 86e pour son 1er match avec l'équipe première, PSG 6-0 Saint-Pierre-Milizac (samedi 19/12) ; Ilies Belmokhtar (AS Monaco, 18 ans et 7 mois) marque et fait une passe décisive, Riviera FC 0-6 Monaco (dimanche 20/12), plus jeune buteur marocain à ce stade de la Coupe de France depuis 70 ans selon l'AS Monaco et Stats Foot, devant Idder",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-22-belmokhtar-idder",
+      "media_id": "17989200399136517",
+      "permalink": null,
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "orange",
+      "hook": "جوج مغاربة عندهم 18 عام سجلو ف كأس فرنسا",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "sources": [
+        "الموقع الرسمي لموناكو",
+        "أفريك فوت",
+        "أطلس أنفو",
+        "راديو مارس"
+      ],
+      "question": "شكون غادي يولي نجم كبير: إيدر ولا بلمختار؟",
+      "metricool": null,
+      "tiktok": null,
+      "note": "Prévu à 12:00 ; la session s'est arrêtée de 11:28 à 12:58 pendant l'attente du créneau, publié au créneau de 13:00 par le secours Windsor (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
+      "duration_s": 22.1,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
@@ -2213,6 +2253,11 @@
       "date": "2026-12-22",
       "step": "publish",
       "detail": "Essai TikTok Metricool de 10:00 (regragui-rennes, post 479952150) en ERROR « You have reached your Metricool account limit. » vu à 10:06 : limite du plan Free toujours là, plus aucun essai TikTok ce jour-là ; Instagram publié par Windsor à 10:00 (09:01 pour hakimi-entraineur : URL jsDelivr refusée par Instagram, URL raw acceptée)."
+    },
+    {
+      "date": "2026-12-22",
+      "step": "publish",
+      "detail": "Session arrêtée de 11:28 à 12:58 pendant l'attente du créneau de 12:00 (même problème que le 21/12) : belmokhtar-idder publié au créneau de 13:00 par Windsor. Message de Mohammed à 10:24 sur TikTok qui ne reçoit plus rien : réponse envoyée (limite Metricool Free) ; Mohammed d'accord pour publier TikTok par le connecteur Windsor tiktok_organic, qu'il doit d'abord connecter (pas de compte connecté le 22/12 à 13:00)."
     }
   ],
   "plan": [
@@ -2321,6 +2366,7 @@
     "Session (21/12) : la session s'est mise en pause de 15:31 à 17:03 pendant l'attente des créneaux (sleep de 10 min), puis a repris quand les rappels send_later de 15:03, 16:03 et 17:03 sont arrivés ensemble à 17:03 ; créneau de 16:00 perdu, sujet du jour (solstice) passé à 19:00 et reel hakimi-entraineur laissé de côté. Un rappel send_later ne peut pas être supprimé dans une exécution planifiée (delete_trigger refusé) : il arrive après la fin du tour, sans effet si le créneau est déjà publié.",
     "Départs (21/12, provisoire) : raja-ahly-caf (18:00, resultat, puck, paper) 99 vues en 1 h ; sdoud-64 (17:05, chiffre, laomedeia, chalk) 7 vues en 2 h ; khadamat-pmp (15:00, impact, puck, paper, reel du 19/12) 17 vues en 4 h : à relire à 24 h (foot marocain devant, services et chiffres sans enjeu immédiat derrière).",
     "Départs (22/12, provisoire) : raja-ahly-caf (21/12 18:00, resultat, puck, paper, question pronostic) 1193 vues en 13 h, 39,2 % partis dans les 3 premières secondes ; solstice-chta (19:00) 158 vues, 3 partages ; sdoud-64 (17:05) 62 vues, 71,9 % ; khadamat-pmp (15:00) 39 vues, 94,3 % : 3e reel de foot marocain au-dessus de 900 vues (après Hamdallah et le derby), les services administratifs restent derniers ; à relire à 24 h pour les lignes Outlier.",
-    "Rendu (22/12) : 20 à 21 lettres tiennent sur une ligne de sous-titres, 22 passent sur 2 lignes ; un mot seul en fin de scène rejoint le groupe d'avant (5 mots, jusqu'à 25 lettres) : simuler les groupes avec subtitle_chunks de reel2.py avant de demander la voix."
+    "Rendu (22/12) : 20 à 21 lettres tiennent sur une ligne de sous-titres, 22 passent sur 2 lignes ; un mot seul en fin de scène rejoint le groupe d'avant (5 mots, jusqu'à 25 lettres) : simuler les groupes avec subtitle_chunks de reel2.py avant de demander la voix.",
+    "Publication (22/12) : Instagram a refusé une fois une URL jsDelivr (container ERROR, reel hakimi-entraineur, fichier d'un ancien commit) et accepté l'URL raw au 2e essai ; les 3 autres reels du jour sont passés avec jsDelivr."
   ]
 }
