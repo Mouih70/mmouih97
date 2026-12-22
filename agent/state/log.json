@@ -1788,7 +1788,7 @@
       "trial": false,
       "folder": "posts/2026-12-22-bounou-47",
       "media_id": "18200776537392145",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhQbzYlHCOh/",
       "voice": "fenrir",
       "look": "paper",
       "accent": "yellow",
@@ -1825,7 +1825,7 @@
       "trial": false,
       "folder": "posts/2026-12-22-ice-swim-sidi-ali",
       "media_id": "18405577387202319",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhQimoFQp3R/",
       "voice": "puck",
       "look": "night",
       "accent": "teal",
@@ -1852,6 +1852,43 @@
         "checked": null
       },
       "note": "Radar 7/10 (fraîcheur 1 : course du samedi 19/12, articles du 21/12 ; intérêt 2 ; partage 2 ; faits 2) ; accroches notées : chiffre 5/5 (retenue), question « واش تقدر تعوم ف 4 درجات؟ » 3/5 (gardée pour la dernière scène). Instagram publié par le secours Windsor à 17:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-22",
+      "slot": "2026-12-22T18:00",
+      "topic": "Youssef En-Nesyri (Al-Ittihad) marque à la 32e minute, Al-Ittihad 4-4 Al-Shabab (match en retard de la 9e journée, lundi 21/12) : 13 buts en Saudi Pro League, à égalité avec Cristiano Ronaldo à la 2e place des buteurs, derrière Ivan Toney (Al-Ahli, 20) ; Al-Nassr sans match de championnat avant le 01/01/2027",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-22-nesyri-ronaldo",
+      "media_id": "18225263356357760",
+      "permalink": "https://www.instagram.com/reel/DhQpdvuhpC5/",
+      "voice": "laomedeia",
+      "look": "chalk",
+      "accent": "pink",
+      "duration_s": 21.6,
+      "hook": "النصيري عادل رونالدو: 13 هدف لكل واحد ف الدوري السعودي",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "question": "شكون غادي يكمل قدام: النصيري ولا رونالدو؟",
+      "sources": [
+        "هسبريس",
+        "واي إس سكورز"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2) ; accroches notées : chiffre 5/5 (retenue), resultat « النصيري تاني ف الهدافين ف السعودية » 4/5, question 4/5 ; Al-Nassr sans match de championnat avant le 01/01 (Kooora), donc 13 = 13 encore vrai à 18:00. Instagram publié par le secours Windsor à 18:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
     }
   ],
   "comments": [],
@@ -2396,6 +2433,11 @@
       "date": "2026-12-22",
       "step": "publish",
       "detail": "4 reels prêts à 13:41 : Instagram par le secours Windsor aux créneaux 15:00 (alerte vent, utile avant la pluie de 18:00), 16:00 (Bounou), 17:00 (Ice Swim) et 18:00 (En-Nesyri) ; la session finit son tour et se fait réveiller par un rappel send_later à chaque créneau (pas d'attente avec sleep, cause des pauses du 21 et du 22/12) ; pas de TikTok (limite Metricool, pas de compte tiktok_organic)."
+    },
+    {
+      "date": "2026-12-22",
+      "step": "publish",
+      "detail": "Bilan 18:02 : 4 reels publiés sur Instagram par le secours Windsor à 15:01:50 (alerte vent), 16:01:55 (Bounou), 17:01:25 (Ice Swim) et 18:01:23 (En-Nesyri), URL jsDelivr acceptée à chaque fois, permaliens confirmés par get_data ; 8 reels dans la journée ; pas de TikTok (limite Metricool Free jusqu'au 01/01, aucun compte tiktok_organic)."
     }
   ],
   "plan": [
@@ -2506,6 +2548,8 @@
     "Départs (22/12, provisoire) : raja-ahly-caf (21/12 18:00, resultat, puck, paper, question pronostic) 1193 vues en 13 h, 39,2 % partis dans les 3 premières secondes ; solstice-chta (19:00) 158 vues, 3 partages ; sdoud-64 (17:05) 62 vues, 71,9 % ; khadamat-pmp (15:00) 39 vues, 94,3 % : 3e reel de foot marocain au-dessus de 900 vues (après Hamdallah et le derby), les services administratifs restent derniers ; à relire à 24 h pour les lignes Outlier.",
     "Rendu (22/12) : 20 à 21 lettres tiennent sur une ligne de sous-titres, 22 passent sur 2 lignes ; un mot seul en fin de scène rejoint le groupe d'avant (5 mots, jusqu'à 25 lettres) : simuler les groupes avec subtitle_chunks de reel2.py avant de demander la voix.",
     "Publication (22/12) : Instagram a refusé une fois une URL jsDelivr (container ERROR, reel hakimi-entraineur, fichier d'un ancien commit) et accepté l'URL raw au 2e essai ; les 3 autres reels du jour sont passés avec jsDelivr.",
-    "Départs (22/12 13:35, provisoire) : hakimi-entraineur (09:00, resultat, zephyr, chalk, question oui/non) 1175 vues en 4 h 30, 43,3 % partis dans les 3 premières secondes, 22 likes ; regragui-rennes (10:00, resultat, laomedeia, night) 368 vues, 42,3 % ; moto-carte-grise (11:00, date, fenrir, paper) 130 vues, 59,8 % ; belmokhtar-idder (13:00) pas encore de vues : 4e reel de foot marocain au-dessus de 900 vues en 4 jours."
+    "Départs (22/12 13:35, provisoire) : hakimi-entraineur (09:00, resultat, zephyr, chalk, question oui/non) 1175 vues en 4 h 30, 43,3 % partis dans les 3 premières secondes, 22 likes ; regragui-rennes (10:00, resultat, laomedeia, night) 368 vues, 42,3 % ; moto-carte-grise (11:00, date, fenrir, paper) 130 vues, 59,8 % ; belmokhtar-idder (13:00) pas encore de vues : 4e reel de foot marocain au-dessus de 900 vues en 4 jours.",
+    "Session (22/12, 13:15) : les 4 rappels send_later (15:00 à 18:00) ont réveillé la session à l'heure (arrivés entre :00:20 et :00:33), publication à chaque fois avant :02, sans pause ; la session finissait son tour entre deux créneaux au lieu d'attendre avec sleep : à garder tant que Metricool ne programme plus.",
+    "Départs (22/12 18:02, provisoire) : alerte-vent-oriental (15:01, tahdir, zephyr, night) 128 vues en 1 h ; bounou-47 (16:01, resultat, fenrir, paper) 98 vues en 1 h ; ice-swim-sidi-ali (17:01, chiffre, puck, night) 4 vues en 1 h, départ très lent comme chatgpt-video le 19/12 ; le matin : hakimi-entraineur 1209 vues, regragui-rennes 703, belmokhtar-idder 167, moto-carte-grise 130."
   ]
 }
