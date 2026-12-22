@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "مية وتلاتة وخمسين واحد عامو ف ما ديال ربعة درجات!",
+  "ف بحيرة أكلمام سيدي علي، ف إقليم ميدلت، نهار السبت.",
+  "سباحين مغاربة وأجانب، من أمريكا وفرنسا والمكسيك وبلدان أخرى.",
+  "وهادي الدورة العاشرة، وهي مرحلة من كاس العالم ديال السباحة الجليدية.",
+  "وأنت، واش تقدر تعوم ف ما بارد بحال هادا؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797946263
+}

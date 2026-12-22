@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "النصيري عادل رونالدو ف الدوري السعودي: تلطاش هدف لكل واحد!",
+  "نهار الإثنين، النصيري سجل ف الدقيقة تنين وتلاتين، والماتش ضد الشباب سالا بربعة لربعة.",
+  "والأول ف الهدافين هو إيفان توني، بعشرين هدف.",
+  "بقاو ليه سبعة د الأهداف باش يلحق توني.",
+  "وأنت، شكون غادي يكمل قدام: النصيري ولا رونالدو؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1797946263
+}
