@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "chalk",
+  "accent": "orange",
+  "tag": "ترند اليوم",
+  "voice": "puck",
+  "seed": 202612223,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "جوج مغاربة، تمنطاش عام، سجلو ف كأس فرنسا!",
+      "pill": "ف ويكاند واحد",
+      "title": "*جوج مغاربة* عندهم *18 عام*",
+      "zoom": 1.05,
+      "art": [
+        {"prop": "player", "x": 230, "kit": "blue", "label": "إيدر", "flag": "ma"},
+        {"prop": "ball", "x": 540, "y": 1110, "s": 0.6, "anim": "pop", "loop": "bob", "at": 0.4},
+        {"prop": "player-cheer", "x": 850, "kit": "red", "label": "بلمختار", "flag": "ma", "flip": true, "at": 0.15}
+      ]
+    },
+    {
+      "say": "نهار السبت، إيدر سجل مع باريس، تمن دقايق من بعد ما دخل.",
+      "pill": "أول ماتش مع باريس",
+      "title": "*إيدر*: هدف ف *8 دقايق*",
+      "art": [
+        {"prop": "player-run", "x": 240, "kit": "blue", "label": "إيدر", "flag": "ma", "move": 280},
+        {"icon": "stopwatch", "x": 610, "y": 760, "s": 0.6, "anim": "pop", "loop": "pulse", "at": 0.35},
+        {"prop": "goal", "x": 860, "s": 0.8, "at": 0.15}
+      ]
+    },
+    {
+      "say": "والحد، بلمختار سجل مع موناكو وعطى باص.",
+      "pill": "موناكو",
+      "title": "*بلمختار*: هدف و*باص*",
+      "zoom": 1.2,
+      "focus": [540, 1050],
+      "art": [
+        {"prop": "player-cheer", "x": 540, "s": 1.4, "kit": "red", "label": "بلمختار", "flag": "ma"},
+        {"icon": "sparkles", "x": 820, "y": 760, "s": 0.55, "anim": "pop", "loop": "pulse", "at": 0.45}
+      ]
+    },
+    {
+      "say": "وولا أصغر مغربي سجل ف هاد الدور من الكأس ف سبعين عام.",
+      "pill": "رقم جديد",
+      "title": "أصغر مغربي ف *70 عام*",
+      "stat": {"value": "70", "label": "عام"},
+      "art": [
+        {"icon": "sports-medal", "x": 540, "s": 0.7, "loop": "swing", "at": 0.4}
+      ]
+    },
+    {
+      "say": "وأنت، شكون غادي يولي نجم: إيدر ولا بلمختار؟ كتب لينا ف الكومنتير.",
+      "pill": "سؤال ليك",
+      "title": "*إيدر* ولا *بلمختار*؟",
+      "art": [
+        {"prop": "player", "x": 230, "kit": "blue", "label": "إيدر", "flag": "ma"},
+        {"prop": "question", "x": 540, "y": 840, "s": 0.7, "anim": "pop", "loop": "bob", "at": 0.35},
+        {"prop": "player", "x": 850, "kit": "red", "label": "بلمختار", "flag": "ma", "flip": true, "at": 0.15}
+      ]
+    }
+  ],
+  "outro": {"title": "تابعنا", "points": ["ترند جديد كل نهار", "معلومة مأكدة"], "seconds": 2.5}
+}
