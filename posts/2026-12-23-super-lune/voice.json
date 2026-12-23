@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الليلة غادي يبان أكبر قمر ف عام ألفين وستة وعشرين!",
+  "البدر الكامل غادي يكون مع الوحدة وتمنية وعشرين دقيقة ف الليل.",
+  "القمر غادي يكون قريب للأرض: حوالي تلاتمية وستة وخمسين ألف كيلومتر.",
+  "وهادا هو التالت والأخير من القمر العملاق ف هاد العام.",
+  "وأنت، من شمن مدينة غادي تشوفو؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798032883
+}

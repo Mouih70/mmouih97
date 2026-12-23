@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "قريبا غادي تجدد البطاقة الوطنية ديالك عن بعد!",
+  "الأمن الوطني قال بلي الخدمة واجدة، ولكن مازال ما عطاو تاريخ.",
+  "ف عام ألفين وستة وعشرين، تصاوبو كتر من تلاتة مليون بطاقة جديدة.",
+  "وف ألفين وسبعة وعشرين، مراكز جداد غادي يتزادو ف ستة د المدن.",
+  "وأنت، شحال خداك ديك المرة باش جددتيها؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798032883
+}
