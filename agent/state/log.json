@@ -1928,7 +1928,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « 3 أسود ف لائحة فوربس » 4/5 (titre de la scène 1), question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 10:01 (URL jsDelivr acceptée, media 18182876665448865) malgré la lecture en pause ; permalien à relever quand la lecture reviendra."
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « 3 أسود ف لائحة فوربس » 4/5 (titre de la scène 1), question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 10:01 (URL jsDelivr acceptée, media 18182876665448865) malgré la lecture en pause ; permalien à relever quand la lecture reviendra. TikTok publié par Windsor tiktok_organic à 19:01 (créneau de 19:00, pas d'id renvoyé).",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     },
     {
       "date": "2026-12-23",
@@ -2717,6 +2721,11 @@
       "date": "2026-12-23",
       "step": "publish",
       "detail": "Bilan 18:02 : 2 reels publiés sur Instagram par le secours Windsor, super-lune à 17:01 (media 18113215817317556) et cnie-a-distance à 18:00 (media 18005570922016985), 5 reels Instagram dans la journée ; TikTok par Windsor tiktok_organic : super-lune à 17:54 et cnie-a-distance à 18:01, sans id renvoyé ; forbes-30-under-30 prévu sur TikTok à 19:00 (rappel send_later) ; commentaires et stats non lus (lecture Windsor en pause)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "tiktok",
+      "detail": "Bilan 19:01 : 3 reels publiés sur TikTok par Windsor tiktok_organic (super-lune 17:54, cnie-a-distance 18:01, forbes-30-under-30 19:00), URL jsDelivr acceptée à chaque fois, aucun id renvoyé par TikTok (liens à relever) ; belahyane-supercoppa et inflation-novembre restent sans TikTok (plus de créneau aujourd'hui) ; Mohammed n'a pas encore dit si les exécutions suivantes doivent publier TikTok par Windsor."
     }
   ],
   "plan": [
