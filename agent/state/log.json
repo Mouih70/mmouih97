@@ -2047,7 +2047,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok. Publié sur Instagram par Windsor à 17:02 (URL jsDelivr acceptée, media 18113215817317556) ; permalien à relever quand la lecture Windsor reviendra."
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok. Publié sur Instagram par Windsor à 17:02 (URL jsDelivr acceptée, media 18113215817317556) ; permalien à relever quand la lecture Windsor reviendra. TikTok publié par Windsor tiktok_organic à 17:54 (URL jsDelivr acceptée, TikTok ne renvoie pas d'id : lien à relever).",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     },
     {
       "date": "2026-12-23",
@@ -2699,6 +2703,11 @@
       "date": "2026-12-23",
       "step": "publish",
       "detail": "17:02 : reel super-lune publié sur Instagram par le secours Windsor (media 18113215817317556, URL jsDelivr acceptée) ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "tiktok",
+      "detail": "17:52 : Mohammed (en direct) signale que TikTok ne reçoit toujours rien et choisit d'essayer Windsor tiktok_organic ; la description de l'action a changé (Windsor fait passer la vidéo par un lien temporaire à lui, sans stocker de fichier) : super-lune publié sur TikTok à 17:54 avec l'URL jsDelivr, sans id renvoyé. Plan validé : CNIE à 18:00 (Instagram et TikTok), forbes-30-under-30 sur TikTok à 19:00."
     }
   ],
   "plan": [
@@ -2815,6 +2824,7 @@
     "TikTok par Windsor (22/12) : le compte se connecte, mais TikTok refuse les vidéos du repo (jsDelivr et raw.githubusercontent.com ne sont pas des domaines vérifiés pour l'appli TikTok de Windsor, qui ne stocke aucun fichier) : ce secours ne marche pas tant que les vidéos sont sur GitHub ; TikTok automatique seulement par Metricool (plan Starter, ou 20 posts par mois avec le plan Free).",
     "Windsor (23/12) : avec 2 comptes connectés sur le plan Free (instagram et tiktok_organic), get_data est en pause (« reads are paused ») mais create_video_post marche : 3 reels publiés à 10:01, 11:00 et 12:01 ; sans lecture, pas de permalien, de stats ni de commentaires.",
     "Rendu (23/12) : un score « 2-1 » dans un titre s'affiche dans l'autre sens que dans la pill (les mots du titre sont posés un par un) : écrire le score en lettres dans le titre et la pill (« لاتسيو ربح إنتر », « بجوج لواحد »).",
-    "Rendu (23/12) : une barre de recherche sans x se place sur la rangée des dessins (centrée vers x 300 avec 2 éléments) et sort de l'image : toujours lui donner x 540 ; avec un personnage dessous, y 650 au plus. Un stat « 01:28 » (heure) s'affiche tel quel, sans compteur, dans le bon sens."
+    "Rendu (23/12) : une barre de recherche sans x se place sur la rangée des dessins (centrée vers x 300 avec 2 éléments) et sort de l'image : toujours lui donner x 540 ; avec un personnage dessous, y 650 au plus. Un stat « 01:28 » (heure) s'affiche tel quel, sans compteur, dans le bon sens.",
+    "TikTok par Windsor (23/12) : l'action create_video_post fait maintenant passer la vidéo par un lien temporaire de Windsor : l'URL jsDelivr du repo est acceptée (super-lune à 17:54), mais TikTok ne renvoie pas d'id de post : lien à relever dans l'appli ou dans Metricool. Tant que TikTok reste connecté à Windsor (plan Free, 1 compte), la lecture Instagram reste en pause."
   ]
 }
