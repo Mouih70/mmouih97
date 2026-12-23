@@ -2021,7 +2021,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-23-super-lune",
-      "media_id": null,
+      "media_id": "18113215817317556",
       "permalink": null,
       "voice": "laomedeia",
       "look": "night",
@@ -2047,7 +2047,7 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok."
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok. Publié sur Instagram par Windsor à 17:02 (URL jsDelivr acceptée, media 18113215817317556) ; permalien à relever quand la lecture Windsor reviendra."
     },
     {
       "date": "2026-12-23",
@@ -2694,6 +2694,11 @@
       "date": "2026-12-23",
       "step": "publish",
       "detail": "2 reels prêts et poussés à 13:45 : Instagram par le secours Windsor aux créneaux 17:00 (super lune) et 18:00 (CNIE), réveil de la session par un rappel send_later à chaque créneau ; pas de TikTok (limite Metricool Free jusqu'au 01/01, URL GitHub refusées par TikTok via Windsor)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "publish",
+      "detail": "17:02 : reel super-lune publié sur Instagram par le secours Windsor (media 18113215817317556, URL jsDelivr acceptée) ; pas de TikTok."
     }
   ],
   "plan": [
