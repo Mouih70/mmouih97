@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "رضا بلحيان ربح السوبر الإيطالي مع لاتسيو!",
+  "نهار التلات ف سان سيرو، لاتسيو ربح إنتر بجوج لواحد.",
+  "إيساكسن سجل جوج أهداف، وسبينس نقص الفارق ف الدقيقة ستة وسبعين.",
+  "وهاد الربحة جات من بعد ما إنتر ربح لاتسيو ف فينال كاس إيطاليا ف ماي.",
+  "وأنت، شحال تعطي لبلحيان من عشرة هاد الموسم؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798011354
+}
