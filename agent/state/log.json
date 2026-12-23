@@ -2062,7 +2062,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-23-cnie-a-distance",
-      "media_id": null,
+      "media_id": "18005570922016985",
       "permalink": null,
       "voice": "puck",
       "look": "paper",
@@ -2088,7 +2088,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2), sujet pratique (priorité 1) ; accroches notées : impact 5/5 (retenue), chiffre « كتر من 3 مليون بطاقة وطنية تصاوبو ف 2026 » 4/5, question 3/5 ; seule la partie CNIE du bilan est reprise. Prévu par le secours Windsor au créneau de 18:00 ; pas de TikTok."
+      "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2), sujet pratique (priorité 1) ; accroches notées : impact 5/5 (retenue), chiffre « كتر من 3 مليون بطاقة وطنية تصاوبو ف 2026 » 4/5, question 3/5 ; seule la partie CNIE du bilan est reprise. Prévu par le secours Windsor au créneau de 18:00 ; pas de TikTok. Publié sur Instagram par Windsor à 18:00 (URL jsDelivr acceptée, media 18005570922016985) et sur TikTok par Windsor tiktok_organic à 18:01 (pas d'id renvoyé) ; permalien et lien TikTok à relever.",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     }
   ],
   "comments": [],
@@ -2708,6 +2712,11 @@
       "date": "2026-12-23",
       "step": "tiktok",
       "detail": "17:52 : Mohammed (en direct) signale que TikTok ne reçoit toujours rien et choisit d'essayer Windsor tiktok_organic ; la description de l'action a changé (Windsor fait passer la vidéo par un lien temporaire à lui, sans stocker de fichier) : super-lune publié sur TikTok à 17:54 avec l'URL jsDelivr, sans id renvoyé. Plan validé : CNIE à 18:00 (Instagram et TikTok), forbes-30-under-30 sur TikTok à 19:00."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "publish",
+      "detail": "Bilan 18:02 : 2 reels publiés sur Instagram par le secours Windsor, super-lune à 17:01 (media 18113215817317556) et cnie-a-distance à 18:00 (media 18005570922016985), 5 reels Instagram dans la journée ; TikTok par Windsor tiktok_organic : super-lune à 17:54 et cnie-a-distance à 18:01, sans id renvoyé ; forbes-30-under-30 prévu sur TikTok à 19:00 (rappel send_later) ; commentaires et stats non lus (lecture Windsor en pause)."
     }
   ],
   "plan": [
