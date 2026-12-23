@@ -2011,6 +2011,80 @@
         "checked": null
       },
       "note": "Radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), retournement « لاتسيو ردات على إنتر بعد فينال ماي » 4/5, chiffre 3/5 ; score écrit en lettres dans le titre (« 2-1 » s'affichait à l'envers dans un titre). Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 11:00 (URL jsDelivr acceptée, media 17926233846531874), lecture Windsor toujours en pause ; permalien à relever."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-23T17:00",
+      "topic": "Super Lune froide : pleine lune du jeudi 24/12/2026 à 01:28 heure du Maroc (GMT), dans la nuit du mercredi 23 au jeudi 24 ; Lune à environ 356 740 km de la Terre, plus grande pleine lune de 2026, 3e et dernière super lune de l'année (après le 03/01 et le 24/11 selon la Cité de l'espace) ; visible à l'œil nu si le ciel est dégagé",
+      "category": "science",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-23-super-lune",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "night",
+      "accent": "yellow",
+      "duration_s": 20.0,
+      "hook": "الليلة غادي يبان أكبر قمر ف 2026",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "question": "من شمن مدينة غادي تشوفو؟",
+      "sources": [
+        "سيتي دو ليسباس",
+        "ستار ووك"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-23T18:00",
+      "topic": "Bilan annuel 2026 de la DGSN (Le Matin du 23/12, Le Nouvelliste du 22/12) : renouvellement de la CNIE à distance prêt techniquement, bientôt sur le portail Cnie.ma (date et conditions pas encore annoncées) ; plus de 3 millions de CNIE nouvelle génération produites en 2026, dont 313 148 pour les Marocains du monde ; CNIE bientôt dans l'appli « Mon identité numérique » (phase finale) ; bornes dans 6 grandes gares avec l'ONCF ; nouveaux centres en 2027 à Ouarzazate, Errachidia, El Kelaâ des Sraghna, Tétouan, Agadir et Marrakech",
+      "category": "services",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-23-cnie-a-distance",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "paper",
+      "accent": "pink",
+      "duration_s": 21.4,
+      "hook": "قريبا غادي تجدد البطاقة الوطنية ديالك عن بعد",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "question": "شحال خداك ديك المرة باش جددتيها؟",
+      "sources": [
+        "لوماتان",
+        "لونوفيليست"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2), sujet pratique (priorité 1) ; accroches notées : impact 5/5 (retenue), chiffre « كتر من 3 مليون بطاقة وطنية تصاوبو ف 2026 » 4/5, question 3/5 ; seule la partie CNIE du bilan est reprise. Prévu par le secours Windsor au créneau de 18:00 ; pas de TikTok."
     }
   ],
   "comments": [],
@@ -2595,6 +2669,31 @@
       "date": "2026-12-23",
       "step": "publish",
       "detail": "Bilan 12:02 : 3 reels publiés sur Instagram par le secours Windsor (Metricool à la limite du plan Free) : Forbes 30 Under 30 à 10:01 (media 18182876665448865), Bélahyane et la Supercoupe à 11:00 (17926233846531874), inflation de novembre à 12:01 (18002134353101733), URL jsDelivr acceptée à chaque fois ; permaliens pas lisibles (lecture en pause) ; pas de TikTok ; créneaux 09:00 et 13:00 laissés libres (pas d'autre sujet sûr à 7/10) ; notification de fin envoyée à Mohammed vers 12:05 avec ces 3 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok ; Windsor toujours en pause pour la lecture (2 comptes connectés, instagram et tiktok_organic, sur le plan Free) : @handle, stats et commentaires non lus ; Metricool : limite du plan Free (aucun essai) ; aucune vidéo TikTok du 18 au 23/12 dans les stats Metricool (liens TikTok du 22/12 toujours introuvables) ; notification de début envoyée à 13:21."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "radar",
+      "detail": "13:20 : Google Trends Maroc pas lu (demande de permission sans réponse) ; radar avec WebSearch (standard puis extended), Hespress, Le360 Sport et la revue de presse de Hespress FR : CNIE à distance (10/10), super lune de la nuit du 23 au 24/12 (9/10) ; écartés : derniers barrages du Mondial féminin 2027 à Rabat le 26/02/2027 (6/10, peu d'intérêt), moteur de recherche du Bulletin officiel (6/10), projet de loi sur les crypto-actifs (crypto et gouvernement), variant du COVID (santé), décès de Clint Eastwood (mort), prolongation de Hakimi au PSG (rumeur), alerte météo (aucun nouveau bulletin depuis celui du 22/12), MA-INDAR (annoncé le 23/11, rien de nouveau)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "comments",
+      "detail": "13:20 : lecture Windsor en pause (plan Free, 2 comptes connectés) : commentaires pas lus, rien traité."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "create",
+      "detail": "Aperçus : la Lune de la scène 1 (super-lune) cachait le titre, descendue à y 960 ; la barre de recherche de la scène 2 (CNIE) cachait la tête du personnage, montée à y 650 et rendu refait ; voix Gemini revenues 1 min 40 s après la demande."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "publish",
+      "detail": "2 reels prêts et poussés à 13:45 : Instagram par le secours Windsor aux créneaux 17:00 (super lune) et 18:00 (CNIE), réveil de la session par un rappel send_later à chaque créneau ; pas de TikTok (limite Metricool Free jusqu'au 01/01, URL GitHub refusées par TikTok via Windsor)."
     }
   ],
   "plan": [
@@ -2710,6 +2809,7 @@
     "Départs (22/12 18:02, provisoire) : alerte-vent-oriental (15:01, tahdir, zephyr, night) 128 vues en 1 h ; bounou-47 (16:01, resultat, fenrir, paper) 98 vues en 1 h ; ice-swim-sidi-ali (17:01, chiffre, puck, night) 4 vues en 1 h, départ très lent comme chatgpt-video le 19/12 ; le matin : hakimi-entraineur 1209 vues, regragui-rennes 703, belmokhtar-idder 167, moto-carte-grise 130.",
     "TikTok par Windsor (22/12) : le compte se connecte, mais TikTok refuse les vidéos du repo (jsDelivr et raw.githubusercontent.com ne sont pas des domaines vérifiés pour l'appli TikTok de Windsor, qui ne stocke aucun fichier) : ce secours ne marche pas tant que les vidéos sont sur GitHub ; TikTok automatique seulement par Metricool (plan Starter, ou 20 posts par mois avec le plan Free).",
     "Windsor (23/12) : avec 2 comptes connectés sur le plan Free (instagram et tiktok_organic), get_data est en pause (« reads are paused ») mais create_video_post marche : 3 reels publiés à 10:01, 11:00 et 12:01 ; sans lecture, pas de permalien, de stats ni de commentaires.",
-    "Rendu (23/12) : un score « 2-1 » dans un titre s'affiche dans l'autre sens que dans la pill (les mots du titre sont posés un par un) : écrire le score en lettres dans le titre et la pill (« لاتسيو ربح إنتر », « بجوج لواحد »)."
+    "Rendu (23/12) : un score « 2-1 » dans un titre s'affiche dans l'autre sens que dans la pill (les mots du titre sont posés un par un) : écrire le score en lettres dans le titre et la pill (« لاتسيو ربح إنتر », « بجوج لواحد »).",
+    "Rendu (23/12) : une barre de recherche sans x se place sur la rangée des dessins (centrée vers x 300 avec 2 éléments) et sort de l'image : toujours lui donner x 540 ; avec un personnage dessous, y 650 au plus. Un stat « 01:28 » (heure) s'affiche tel quel, sans compteur, dans le bon sens."
   ]
 }
