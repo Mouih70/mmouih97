@@ -1889,6 +1889,128 @@
         "checked": null
       },
       "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2) ; accroches notées : chiffre 5/5 (retenue), resultat « النصيري تاني ف الهدافين ف السعودية » 4/5, question 4/5 ; Al-Nassr sans match de championnat avant le 01/01 (Kooora), donc 13 = 13 encore vrai à 18:00. Instagram publié par le secours Windsor à 18:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-23T10:00",
+      "topic": "Forbes Middle East publie le lundi 22/12/2026 sa liste « 30 Under 30 » 2026 : trois internationaux marocains, Brahim Díaz, Ismael Saibari et Ayyoub Bouaddi, dans la catégorie sport, divertissement et lifestyle ; Bouaddi 2e plus jeune joueur d'un quart de finale de Coupe du monde après Pelé (Mondial 2026, Opta)",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-23-forbes-30-under-30",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "night",
+      "accent": "yellow",
+      "duration_s": 21.5,
+      "hook": "تلاتة د اللعابة المغاربة دخلو لائحة فوربس",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "question": "شكون فيهم كتشوفو الأحسن هاد العام؟",
+      "sources": [
+        "لو360",
+        "موروكو وورلد نيوز"
+      ],
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « 3 أسود ف لائحة فوربس » 4/5 (titre de la scène 1), question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible)."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-23T12:00",
+      "topic": "HCP, indice des prix à la consommation de novembre 2026 (note du lundi 21/12) : +2,9 % sur un an et +0,4 % sur un mois ; alimentaire +2,4 %, non alimentaire +3,3 %, transport +12,3 % sur un an ; sur un mois légumes +6,7 %, lait-fromage-œufs +1,3 %, carburants +1,1 %, fruits -2,4 % ; inflation sous-jacente +1,4 % sur un an",
+      "category": "économie",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-23-inflation-novembre",
+      "media_id": null,
+      "permalink": null,
+      "voice": "zephyr",
+      "look": "paper",
+      "accent": "teal",
+      "duration_s": 21.1,
+      "hook": "الخضرة طلعات ب 6,7% ف شهر واحد",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "question": "شنو هي الحاجة اللي حسيتي بالغلا ديالها كتر؟",
+      "sources": [
+        "هسبريس",
+        "تيل كيل"
+      ],
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 1 : note du 21/12, intérêt 3, partage 2, faits 2), sujet prix (priorité 1) ; accroches notées : chiffre 5/5 (retenue), impact « الأسعار طلعات ب 2,9% » 4/5, question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible)."
+    },
+    {
+      "date": "2026-12-23",
+      "slot": "2026-12-23T11:00",
+      "topic": "Supercoupe d'Italie, finale du mardi 22/12/2026 à San Siro (Milan) : Lazio 2-1 Inter (Isaksen 29' et 56', Spence 76') ; l'international marocain Reda Belahyane joue la finale avec la Lazio ; l'Inter avait battu la Lazio 2-0 en finale de la Coupe d'Italie le 13/05/2026",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-23-belahyane-supercoppa",
+      "media_id": null,
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "chalk",
+      "accent": "orange",
+      "duration_s": 22.8,
+      "hook": "رضا بلحيان ربح السوبر الإيطالي مع لاتسيو",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "question": "شحال تعطي لبلحيان من عشرة هاد الموسم؟",
+      "sources": [
+        "لو360",
+        "أنسا",
+        "إل فاتو كوتيديانو",
+        "موقع إنتر"
+      ],
+      "metricool": {
+        "instagram": null,
+        "tiktok": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), retournement « لاتسيو ردات على إنتر بعد فينال ماي » 4/5, chiffre 3/5 ; score écrit en lettres dans le titre (« 2-1 » s'affichait à l'envers dans un titre). Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible)."
     }
   ],
   "comments": [],
@@ -2448,6 +2570,21 @@
       "date": "2026-12-22",
       "step": "publish",
       "detail": "19:05 : Mohammed a choisi de publier lui-même sur TikTok les 8 reels du jour : vidéos et textes TikTok (légende Instagram avec « تابعنا » et #شنو_واقع) envoyés dans la conversation ; liens TikTok à relever à l'exécution suivante."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok ; Metricool : Instagram et TikTok connectés, limite du plan Free (aucun essai). Windsor : lectures en pause (« reads are paused because you have 2 accounts connected (instagram: 1, tiktok_organic: 1) and your Free plan includes 1 account ») : handle, stats et commentaires non lus ; Mohammed prévenu à 07:25 (retirer TikTok de Windsor ou passer au plan Basic)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "radar",
+      "detail": "Google Trends Maroc pas lu (demande de permission sans réponse) ; radar avec WebSearch extended, Le360 Sport et Hespress FR : Forbes 30 Under 30 (9/10), inflation de novembre (8/10), Bélahyane et la Supercoupe (8/10) ; écartés : Starship de SpaceX (aucun écho au Maroc trouvé), Avengers au box-office (film déjà traité le 17/12), échéances fiscales de la DGI (entreprises seulement), Ouazane (mineur), finale du Mondial 2030 (polémique politique en Espagne)."
+    },
+    {
+      "date": "2026-12-23",
+      "step": "tiktok",
+      "detail": "TikTok du 22/12 publiés à la main par Mohammed : aucun lien trouvé (Metricool ne montre que les 5 vidéos du 14 au 17/12, lecture Windsor en pause) ; à relever plus tard."
     }
   ],
   "plan": [
