@@ -2125,6 +2125,44 @@
         "id": null,
         "url": null
       }
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "2026-12-24T10:00",
+      "topic": "The Guardian, liste des 100 meilleurs footballeurs de 2026 (places 100 à 11 publiées les 22 et 23/12, top 10 révélé à part) : Achraf Hakimi (PSG) 15e (7e en 2025), Ayyoub Bouaddi (Manchester City) 59e (219e en 2025), Ismael Saibari 75e (150e en 2025)",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-24-guardian-top-100",
+      "media_id": "18002569142863056",
+      "permalink": null,
+      "voice": "zephyr",
+      "look": "chalk",
+      "accent": "yellow",
+      "duration_s": 21.3,
+      "hook": "تلاتة د المغاربة دخلو ف لائحة الغارديان ديال أحسن مية لاعب ف العالم",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "question": "ف شمن بلاصة كان خاصو يكون حكيمي؟",
+      "sources": [
+        "لو360",
+        "موروكو وورلد نيوز",
+        "إتش24 إنفو"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2) ; accroches notées : resultat « تلاتة د المغاربة دخلو ف لائحة الغارديان » 5/5 (retenue), chiffre « بوعدي طلع من 219 ل 59 » 4/5, retournement « حكيمي طاح من 7 ل 15 » 3/5. Vérifié par Le360 Sport (23/12 14:54), Morocco World News (23/12 19:49) et H24info (23/12 18:00) ; club de Saibari laissé de côté (Bayern pour Le360 et MWN, PSV pour H24info). Publié par le secours Windsor à 10:01 UTC (URL jsDelivr acceptée), voix Zephyr 18,2 s, pas de TikTok."
     }
   ],
   "comments": [],
