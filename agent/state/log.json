@@ -2200,6 +2200,44 @@
         "checked": null
       },
       "note": "Radar 8/10 (fraîcheur 1 : à une semaine du 01/01 ; intérêt 3 : catégorie 1, jours fériés et école ; partage 2 ; faits 2) ; accroches notées : chiffre « يناير الجاي فيه 3 د العطل » 5/5 (retenue), date « من 24 يناير، عطلة نص العام » 4/5, impact « 3 د العطل ف يناير » 4/5. Vérifié par Le Matin (calendrier officiel des vacances 2026-2027, 08/07/2026, jours de la semaine compris) et la page jours fériés et vacances de Le360 (mise à jour de septembre 2026). Publié par le secours Windsor à 11:01 UTC (URL jsDelivr acceptée), voix Laomedeia 15,1 s, pas de TikTok."
+    },
+    {
+      "date": "2026-12-24",
+      "slot": "2026-12-24T12:00",
+      "topic": "Lyali (« أربعينية الشتاء ») dans le calendrier agricole marocain : du 25 décembre au 2 février, 40 jours ; « الليالي البيض » du 25/12 au 13/01, puis « الليالي السود » du 14/01 au 02/02 ; période connue pour le grand froid et les tempêtes, liée à la saison agricole",
+      "category": "culture",
+      "scope": "maroc",
+      "format": "reel",
+      "trial": false,
+      "folder": "posts/2026-12-24-lyali-chta",
+      "media_id": "18195500392410388",
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "night",
+      "accent": "teal",
+      "duration_s": 21.7,
+      "hook": "غدا كتبدا الليالي، أربعين يوم ديال البرد ف التقويم الفلاحي",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "question": "شنو هي الماكلة اللي كتسخنك ف الليالي؟",
+      "sources": [
+        "أخبارنا",
+        "و م ع",
+        "سنيرت نيوز"
+      ],
+      "metricool": null,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 2 : début le 25/12, Hespress le 24/12 à 01:33 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : date « غدا كتبدا الليالي: 40 يوم ديال البرد » 5/5 (retenue), chiffre « 40 يوم ديال البرد كتبدا من غدا » 5/5, question « شنو هي الليالي اللي كتبدا غدا؟ » 4/5. Dates vérifiées par Akhbarona (16/12/2026), la MAP reprise par Al3omk (05/01/2021) et SNRTnews (23/01/2022, début le 25/12) ; un article de SNRTnews de 2020 (22/12 au 31/01) laissé de côté, contradictoire. Publié par le secours Windsor à 12:01 UTC (URL jsDelivr acceptée), voix Fenrir 18,6 s, pas de TikTok."
     }
   ],
   "comments": [],
@@ -2854,6 +2892,11 @@
       "date": "2026-12-24",
       "step": "tiktok",
       "detail": "TikTok : Metricool à la limite du plan Free jusqu'au 01/01 (aucun essai) ; secours Windsor tiktok_organic pas utilisé dans cette exécution sans Mohammed : la consigne de la tâche planifiée, qui prime sur le playbook, ne prévoit que Metricool pour publier et le connecteur Windsor instagram pour le secours ; Mohammed prévenu, vidéos et textes TikTok mis à sa disposition."
+    },
+    {
+      "date": "2026-12-24",
+      "step": "publish",
+      "detail": "Bilan 12:02 : 3 reels publiés sur Instagram par le secours Windsor (Metricool à la limite du plan Free) : guardian-top-100 à 10:01 (media 18002569142863056), 3otal-yanayer à 11:01 (17962197579337770), lyali-chta à 12:01 (18195500392410388), URL jsDelivr acceptée à chaque fois ; permaliens pas encore dans Metricool à 12:02 (à relever à 13:15) ; pas de TikTok ; créneaux 09:00 et 13:00 laissés libres (pas d'autre sujet sûr à 7/10) ; notification de fin envoyée à 07:52 avec les 3 posts et l'heure."
     }
   ],
   "plan": [
