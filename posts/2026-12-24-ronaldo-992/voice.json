@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "رونالدو سجل الهدف رقم تسعمية وتنين وتسعين ف المسيرة ديالو!",
+  "نهار الأربعاء ف الكويت، النصر ربح الأهلي بتلاتة لواحد ف نهائي كأس السوبر.",
+  "دابا بقاو ليه غير تمنية د الأهداف باش يوصل للألف.",
+  "وأنت، واش رونالدو غادي يوصل للألف هاد الموسم؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798119144
+}

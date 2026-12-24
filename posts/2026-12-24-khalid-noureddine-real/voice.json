@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "لاعب مغربي من القسم التالت ف إسبانيا غادي يواجه ريال مدريد!",
+  "خالد نور الدين كيلعب مع فريق أوروبا، فريق صغير من برشلونة.",
+  "سجل ستة د الأهداف ف كأس الملك، وهو الهداف الأول.",
+  "الماتش ضد الريال غادي يكون بين خمسة وسبعة يناير، ف الملعب ديال أوروبا.",
+  "وأنت، واش خالد غادي يسجل ف الريال؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798119144
+}
