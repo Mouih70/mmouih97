@@ -2248,7 +2248,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-24-far-tiznit",
-      "media_id": null,
+      "media_id": "17885737134549286",
       "permalink": null,
       "voice": "zephyr",
       "look": "paper",
@@ -3072,6 +3072,11 @@
       "date": "2026-12-24",
       "step": "publish",
       "detail": "13:45 : 4 reels prêts et poussés (commit 74e9b7e) : Instagram par le secours Windsor aux créneaux 15:00 (far-tiznit), 16:00 (ronaldo-992), 17:00 (khalid-noureddine-real) et 18:00 (taxi-rabat-carte), réveil de la session par un rappel send_later à chaque créneau ; ordre des créneaux changé à cause du derby Raja-Wydad de 18:00 (foot avant, sujet pratique pendant le match) ; créneau 19:00 laissé libre ; pas de TikTok (limite Metricool Free, secours tiktok_organic hors des moyens de la tâche planifiée)."
+    },
+    {
+      "date": "2026-12-24",
+      "step": "publish",
+      "detail": "15:01 : reel far-tiznit publié sur Instagram par le secours Windsor (media 17885737134549286, URL jsDelivr acceptée, légende identique à caption.txt) ; permalien à relever ; pas de TikTok."
     }
   ],
   "plan": [
