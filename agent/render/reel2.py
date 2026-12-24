@@ -57,6 +57,14 @@ Real-life cues without photos or logos (Mohammed, 13/12/2026: show the famous th
   "label": "حكيمي", "flag": "ma", "num": "2", "kit": "red"   on any art item: a name tag above it with the
                                                 country's circle flag, and for "player", "player-cheer",
                                                 "player-run" the shirt colour and number (verified facts only)
+Satellite map card (Mohammed, 24/12/2026: keep the line-art, mixed with a satellite map on the scenes where the
+place matters): per line-art scene, "card": {"view": "place", "place": "rabat", "width_deg": 8}
+  | {"view": "route", "from": "madrid", "to": "barcelona"} | {"view": "morocco"}
+  | {"view": "area", "center": [lat, lon], "width_deg": 15}
+  + optional "pins" (places, or {"name", "lat", "lon", "flag"}), "chips" (0-3 {"t": "24 letters at most",
+  "icon": "..."}, at 0.9 s then every 1.2 s, or "at"), "rot" (degrees, -4 to 4). A card like a photo taped on
+  the page covers the drawing band (y 640-1250) for the whole scene: NASA Blue Marble with Natural Earth relief
+  (public domain, assets/basemap.jpg, 30°W-16°E, 10°N-58°N), Morocco whole in green. Not with "stat".
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 "crf" (optional, 18 to 30, default 20): H.264 quality; from 17/12/2026 the reels use 26 (playbook 2.5 and
 2.10: up to 10 reels a day, files about half as big in the public repo; Instagram and TikTok re-encode anyway).
@@ -126,6 +134,12 @@ LINE = "#EEF0F6"
 GROUND_Y = 1230
 ROWS = {1: [540], 2: [330, 750], 3: [210, 540, 870], 4: [170, 410, 670, 910], 5: [140, 340, 540, 740, 940]}
 K = MAP["k"]
+# satellite map card taped over the drawing band of a line-art scene ("card" in a scene; Mohammed, 24/12/2026:
+# the line-art stays, with a satellite map card on the scenes where the place matters). The image is NASA Blue
+# Marble with Natural Earth relief (public domain), in the same Mercator units as map.json: 30°W-16°E, 10°N-58°N.
+BASEMAP = {"file": ASSETS / "basemap.jpg", "x0": -300.0, "y0": -715.7163115138259, "pxu": 6.0, "w": 2760, "h": 3691}
+MC = {"x": 70, "y": 640, "w": 940, "h": 610, "b": 12}
+MC_IW, MC_IH = MC["w"] - 2 * MC["b"], MC["h"] - 2 * MC["b"]
 # looks of the line-art style: line colour, accent colours, background texture, faint far background
 LOOKS = {
     "night": {"line": LINE, "accents": ACCENTS, "texture": None, "far": "city", "far_opacity": 0.13},
@@ -205,6 +219,74 @@ def camera_for(view: dict):
         pad_lon, pad_lat = max(3.0, (lon1 - lon0) * 0.22), max(3.0, (lat1 - lat0) * 0.35)
         return fit(lon0 - pad_lon, lat0 - pad_lat, lon1 + pad_lon, lat1 + pad_lat, box_h=900)
     sys.exit(f"Unknown map view '{kind}'")
+
+
+def map_card(cd, i, start, end):
+    """A satellite map card for a line-art scene: {"view": "place" | "route" | "morocco" | "area", ...,
+    "pins": [...], "chips": [{"t": "...", "icon": "..."}], "rot": -1.6}."""
+    if not isinstance(cd, dict):
+        sys.exit('"card" must be an object, for example {"view": "place", "place": "rabat"}')
+    kind = cd.get("view", "morocco")
+    pins, arc = [], None
+    if kind == "morocco":
+        lon0, lat0, lon1, lat1 = MAR["bbox"]
+        c = fit(lon0, lat0, lon1, lat1, box_w=MC_IW * 0.9, box_h=MC_IH * 0.9)
+    elif kind == "place":
+        p = place(cd["place"])
+        c = {"cx": p["x"], "cy": p["y"], "s": MC_IW / (float(cd.get("width_deg", 8.0)) * K)}
+        pins.append((p, cd["place"]))
+    elif kind == "route":
+        a, b = place(cd["from"]), place(cd["to"])
+        lon0, lon1 = sorted([a["lon"], b["lon"]])
+        lat0, lat1 = sorted([a["lat"], b["lat"]])
+        pad_lon, pad_lat = max(1.5, (lon1 - lon0) * 0.3), max(1.5, (lat1 - lat0) * 0.5)
+        c = fit(lon0 - pad_lon, lat0 - pad_lat, lon1 + pad_lon, lat1 + pad_lat, box_w=MC_IW * 0.86, box_h=MC_IH * 0.8)
+        pins += [(a, cd["from"]), (b, cd["to"])]
+        mx, my = (a["x"] + b["x"]) / 2, (a["y"] + b["y"]) / 2 - math.hypot(b["x"] - a["x"], b["y"] - a["y"]) * 0.32
+        arc = f"M{a['x']:.2f},{a['y']:.2f} Q{mx:.2f},{my:.2f} {b['x']:.2f},{b['y']:.2f}"
+    elif kind == "area":
+        try:
+            lat, lon = (float(v) for v in cd["center"])
+        except (KeyError, TypeError, ValueError):
+            sys.exit('"card" with "view": "area" needs "center": [lat, lon]')
+        x, y = proj(lat, lon)
+        c = {"cx": x, "cy": y, "s": MC_IW / (float(cd.get("width_deg", 15.0)) * K)}
+    else:
+        sys.exit(f"Unknown card view '{kind}' (place, route, morocco or area)")
+    if not 5.0 <= MC_IW / (c["s"] * K) <= 40.0:
+        sys.exit('"card": the map shows 5 to 40 degrees of longitude ("width_deg"; a route or a view that fits)')
+    for pid in cd.get("pins") or []:
+        pins.append((place(pid), pid))
+    half_w, half_h = MC_IW / 2 / c["s"] * 1.06, MC_IH / 2 / c["s"] * 1.06
+    bx1 = BASEMAP["x0"] + BASEMAP["w"] / BASEMAP["pxu"]
+    by1 = BASEMAP["y0"] + BASEMAP["h"] / BASEMAP["pxu"]
+    if (c["cx"] - half_w < BASEMAP["x0"] or c["cx"] + half_w > bx1 or c["cy"] - half_h < BASEMAP["y0"]
+            or c["cy"] + half_h > by1):
+        sys.exit('"card": the satellite map only covers 30°W to 16°E and 10°N to 58°N')
+    out_pins, seen = [], set()
+    for p, raw in pins:
+        if p["id"] in seen:
+            continue
+        seen.add(p["id"])
+        flag = raw.get("flag") if isinstance(raw, dict) else None
+        if flag and f"flag-{flag}" not in ICONS:
+            sys.exit(f"Unknown flag '{flag}' (flag-{flag} is not in assets/icons.json)")
+        out_pins.append({"x": p["x"], "y": p["y"], "name": p["name"], "flag": flag})
+    chips = []
+    raw_chips = cd.get("chips") or []
+    if len(raw_chips) > 3:
+        sys.exit('"card": 3 "chips" at most')
+    for k, ch in enumerate(raw_chips):
+        ch = ch if isinstance(ch, dict) else {"t": ch}
+        text, icon = str(ch.get("t", "")).strip(), ch.get("icon")
+        if not text or len(text) > 24:
+            sys.exit('"chips": a short text, 24 letters at most')
+        if icon and icon not in ICONS:
+            sys.exit(f"Unknown icon '{icon}' (see agent/render/assets/icons.json)")
+        chips.append({"text": text, "icon": icon, "at": round(start + float(ch.get("at", 0.9 + 1.2 * k)), 3)})
+    rot = max(-4.0, min(4.0, float(cd.get("rot", -1.6 if i % 2 == 0 else 1.4))))
+    return {"id": f"mc{i}", "start": round(start, 3), "end": round(end, 3), "cx": c["cx"], "cy": c["cy"],
+            "s": c["s"], "rot": rot, "pins": out_pins, "arc": arc, "chips": chips}
 
 
 # ---------------------------------------------------------------- timing
@@ -725,6 +807,30 @@ function seek(t) {
       `translate(${(e.dir ? 1 : -1)*26*p}px, ${-16*p}px) scale(${1.05 + .11*easeIO(p)})`;
   }
   drawArt(t);
+  for (const e of (TL.mcards || [])) {      // satellite map cards taped over the drawing band
+    const w = document.getElementById(e.id), M = TL.mc;
+    if (t < e.start - .01 || t > e.end + .3) { w.style.display = 'none'; continue; }
+    w.style.display = 'block';
+    const a = easeOut(clamp((t - e.start)/.4, 0, 1)), out = clamp((t - e.end)/.3, 0, 1);
+    const sc = (.86 + .14*backOut(clamp((t - e.start)/.45, 0, 1)))*(1 - .06*out);
+    w.style.opacity = (a*(1 - out)).toFixed(3);
+    w.style.transform = `rotate(${e.rot}deg) scale(${sc.toFixed(4)})`;
+    const q = clamp((t - e.start)/Math.max(1, e.end - e.start), 0, 1), s = e.s*(1 + .05*q);
+    w.querySelector('.mc-map').style.transform =
+      `translate(${(M.iw/2 - (e.cx - M.x0)*s).toFixed(2)}px, ${(M.ih/2 - (e.cy - M.y0)*s).toFixed(2)}px) scale(${(s/M.pxu).toFixed(5)})`;
+    w.querySelectorAll('.mc-pin').forEach((el, k) => {
+      const p = e.pins[k], x = M.iw/2 + (p.x - e.cx)*s, y = M.ih/2 + (p.y - e.cy)*s;
+      const pa = backOut(clamp((t - e.start - .35 - .25*k)/.4, 0, 1));
+      el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px) scale(${Math.max(0, pa).toFixed(3)})`;
+    });
+    w.querySelectorAll('.mc-chip').forEach((el, k) => {
+      const ca = easeOut(clamp((t - e.chips[k].at)/.35, 0, 1));
+      el.style.opacity = ca.toFixed(3);
+      el.style.transform = `translate(${(-(1 - ca)*60).toFixed(1)}px, ${(22 + k*74).toFixed(1)}px)`;
+    });
+    const arc = w.querySelector('.mca');
+    if (arc) arc.style.strokeDashoffset = (1 - easeIO(clamp((t - e.start - .6)/1.2, 0, 1))).toFixed(4);
+  }
   const svg = document.getElementById('arcs'); let html = '';
   for (const e of TL.arcs) {
     if (t < e.start || t > e.end) continue;
@@ -824,6 +930,31 @@ CSS3 = """
 .look-chalk #outro .b{background:var(--acc);color:#16291F}
 """
 
+# satellite map card ("card" in a line-art scene), like a photo taped on the page
+CSS4 = """
+.mc{position:absolute;left:__X__px;top:__Y__px;width:__W__px;height:__H__px;display:none;transform-origin:50% 50%}
+.mc-card{position:absolute;inset:0;border:__B__px solid #fff;border-radius:26px;overflow:hidden;background:#0b2a4a;
+  box-shadow:0 22px 44px rgba(20,16,10,.35),0 2px 0 rgba(0,0,0,.08)}
+.mc-map{position:absolute;left:0;top:0;width:__IMGW__px;height:__IMGH__px;transform-origin:0 0}
+.mc-map img,.mc-map svg{position:absolute;left:0;top:0;width:__IMGW__px;height:__IMGH__px}
+.mc-tape{position:absolute;top:-14px;width:150px;height:46px;background:rgba(246,232,190,.82);
+  box-shadow:0 2px 4px rgba(0,0,0,.12)}
+.mc-tape.l{left:-34px;transform:rotate(-24deg)}
+.mc-tape.r{right:-34px;transform:rotate(22deg)}
+.mc-pin{position:absolute;left:0;top:0;width:0;height:0}
+.mc-dot{position:absolute;left:-13px;top:-13px;width:26px;height:26px;border-radius:50%;background:#FF3B4E;
+  border:5px solid #fff;box-shadow:0 0 0 7px rgba(255,59,78,.3)}
+.mc-tag{position:absolute;left:0;bottom:24px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;
+  direction:rtl;white-space:nowrap;background:#FFE15A;color:#1F1D1B;font-weight:800;font-size:32px;
+  padding:6px 18px 8px;border-radius:999px;border:3px solid #1F1D1B}
+.mc-chip{position:absolute;left:22px;top:0;display:flex;align-items:center;gap:10px;direction:rtl;white-space:nowrap;
+  background:#fff;color:#1F1D1B;font-weight:800;font-size:34px;padding:8px 20px 10px;border-radius:999px;
+  border:3px solid #1F1D1B;box-shadow:0 5px 0 rgba(31,29,27,.25);opacity:0}
+.mc-chip svg,.mc-tag svg{display:block;flex:none}
+""".replace("__X__", str(MC["x"])).replace("__Y__", str(MC["y"])).replace("__W__", str(MC["w"])) \
+   .replace("__H__", str(MC["h"])).replace("__B__", str(MC["b"])).replace("__IMGW__", str(BASEMAP["w"])) \
+   .replace("__IMGH__", str(BASEMAP["h"]))
+
 
 def build(spec, timing, photos=None):
     photos = photos or {}
@@ -837,7 +968,7 @@ def build(spec, timing, photos=None):
 
     # camera keyframes (intro zoom from far away, then one move per scene)
     cams, prev, starts = [], None, []
-    pins, arcs, cards, icons, needed, shots, art = [], [], [], [], [], [], []
+    pins, arcs, cards, icons, needed, shots, art, mcards = [], [], [], [], [], [], [], []
     style = spec.get("style", "map")
     if style not in ("map", "lineart"):
         sys.exit('"style" must be "map" or "lineart"')
@@ -883,6 +1014,12 @@ def build(spec, timing, photos=None):
                              "end": end})
         card_start = (-HOOK_PRE if i == 0 else sh(segs[i]["start"]) - 0.05)
         card_end = (sh(segs[i + 1]["start"]) - 0.05) if i + 1 < len(scenes) else sh(segs[i]["end"]) + 0.35
+        if sc.get("card"):
+            if style != "lineart":
+                sys.exit('"card" (satellite map card) is for the line-art style only')
+            if sc.get("stat"):
+                sys.exit('"card" and "stat" do not go together in one scene (the big number would be covered)')
+            mcards.append(map_card(sc["card"], i, card_start, card_end))
         if sc.get("title") or sc.get("stat"):
             st = None
             if sc.get("stat"):
@@ -973,7 +1110,8 @@ def build(spec, timing, photos=None):
             shots_cam.append({"t": starts[i], "cx": float(focus[0]) - i * STEP, "cy": float(focus[1]), "s": zoom})
         lcam = {"scenes": shots_cam, "end": round(outro_start, 3), "fy": CAM_Y, "par": PARALLAX}
     return {"cams": cams, "pins": pins, "arcs": arcs, "cards": cards, "icons": icons, "subs": subs,
-            "shots": shots, "art": art, "style": style, "look": look, "lcam": lcam,
+            "shots": shots, "art": art, "style": style, "look": look, "lcam": lcam, "mcards": mcards,
+            "mc": {"iw": MC_IW, "ih": MC_IH, "x0": BASEMAP["x0"], "y0": BASEMAP["y0"], "pxu": BASEMAP["pxu"]},
             "ground": {"start": -HOOK_PRE, "end": round(outro_start, 3),
                        "x0": 1080 + 400, "x1": -(len(scenes) - 1) * STEP - 400 if pan else 0} if style == "lineart" else None,
             "outro": {"start": round(outro_start, 3), "handle": CFG["handle"]},
@@ -1061,6 +1199,25 @@ def page_html(spec, tl, photos=None):
                f"</g></g><g id='worldc'>{crisp}</g></g></svg>")
         if look["texture"]:
             tex = texture_uri(look["texture"])
+    mch = ""
+    if tl.get("mcards"):
+        bm = BASEMAP
+        src = bm["file"].resolve().as_uri()
+        uw, uh = bm["w"] / bm["pxu"], bm["h"] / bm["pxu"]
+        for e in tl["mcards"]:
+            arc = (f"<path class='mca' d='{e['arc']}' fill='none' stroke='#FFE15A' stroke-width='{8 / e['s']:.3f}' "
+                   "stroke-linecap='round' pathLength='1' stroke-dasharray='1' stroke-dashoffset='1'/>"
+                   if e["arc"] else "")
+            svg_m = (f"<svg viewBox='{bm['x0']} {bm['y0']} {uw} {uh}' width='{bm['w']}' height='{bm['h']}'>"
+                     f"<path d='{MAR['d']}' fill='rgba(32,170,64,.58)' stroke='rgba(150,255,150,.95)' stroke-width='3' "
+                     f"vector-effect='non-scaling-stroke' stroke-linejoin='round'/>{arc}</svg>")
+            pins_h = "".join(f"<div class='mc-pin'><div class='mc-tag'><span>{esc(p['name'])}</span>"
+                             f"{icon_svg('flag-' + p['flag'], 36) if p.get('flag') else ''}</div>"
+                             f"<div class='mc-dot'></div></div>" for p in e["pins"])
+            chips_h = "".join(f"<div class='mc-chip'><span>{esc(ch['text'])}</span>"
+                              f"{icon_svg(ch['icon'], 40) if ch.get('icon') else ''}</div>" for ch in e["chips"])
+            mch += (f"<div class='mc' id='{e['id']}'><div class='mc-card'><div class='mc-map'><img src='{src}'>"
+                    f"{svg_m}</div>{pins_h}{chips_h}</div><div class='mc-tape l'></div><div class='mc-tape r'></div></div>")
     bg = f" style=\"background-image:url('{tex}');background-size:cover\"" if tex else ""
     body_cls = tl.get("style", "map") + (f" look-{tl['look']}" if lineart_style and "look" in spec else "")
     pins = "".join(f"<div class='pin' id='{p['id']}'><div class='ring'></div><div class='dot'></div>"
@@ -1082,8 +1239,8 @@ def page_html(spec, tl, photos=None):
                                           ensure_ascii=False))
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
     return ("<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>"
-            f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}</style></head><body class='{body_cls}' "
-            f"style='--acc:{accent}'><div id='stage'{bg}>{svg}<div class='grain'></div>{shots}{art}"
+            f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}\n{CSS4}</style></head><body class='{body_cls}' "
+            f"style='--acc:{accent}'><div id='stage'{bg}>{svg}<div class='grain'></div>{shots}{art}{mch}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
             f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div>"
             f"<div id='prog'><div id='progfill'></div></div></div>"
