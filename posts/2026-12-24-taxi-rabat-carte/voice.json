@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "لأول مرة ف الرباط، شي طاكسيات صغار ولاو كيقبلو الكارطة البنكية!",
+  "كتحط الكارطة ديالك على التيليفون ديال الشيفور، فيه تطبيق ديال بريد كاش.",
+  "دابا حوالي ميتين وخمسين طاكسي صغير ف الرباط فيهم هاد الخدمة.",
+  "وأنت، واش كتفضل تخلص الطاكسي بالكارطة ولا بالكاش؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798119432
+}

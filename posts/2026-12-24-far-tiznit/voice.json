@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "بعشرة د اللاعبين، الجيش الملكي ربح أمل تيزنيت بجوج لصفر!",
+  "ألان أوكيلو خرج بالحمرا ف الدقيقة أربعطاش.",
+  "آيت ورخان سجل بينالتي ف الدقيقة واحد وتلاتين، ومرموك زاد التاني ف تسعة وستين.",
+  "دابا الجيش عندو سبعطاش نقطة، بحال اتحاد طنجة، ف البوديوم.",
+  "وأنت، شكون كتشوف غادي يربح البطولة هاد الموسم؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798119432
+}
