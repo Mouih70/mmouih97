@@ -2360,7 +2360,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-24-taxi-rabat-carte",
-      "media_id": null,
+      "media_id": "18023141189976010",
       "permalink": null,
       "voice": "fenrir",
       "look": "night",
@@ -3087,6 +3087,16 @@
       "date": "2026-12-24",
       "step": "publish",
       "detail": "17:01 : reel khalid-noureddine-real refusé une fois avec l'URL jsDelivr (container ERROR), puis publié sur Instagram par le secours Windsor avec l'URL raw (media 18018762590786677, légende identique à caption.txt) ; permalien à relever ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-24",
+      "step": "publish",
+      "detail": "18:01 : reel taxi-rabat-carte publié sur Instagram par le secours Windsor (media 18023141189976010, URL jsDelivr acceptée, légende identique à caption.txt) ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-24",
+      "step": "publish",
+      "detail": "Bilan 18:02 : 4 reels publiés sur Instagram par le secours Windsor : far-tiznit à 15:01 (17885737134549286), ronaldo-992 à 16:01 (18132703039913850), khalid-noureddine-real à 17:01 (18018762590786677, URL raw après un refus de jsDelivr), taxi-rabat-carte à 18:01 (18023141189976010) ; 7 reels Instagram dans la journée ; permaliens pas encore dans Metricool (IGRE vide pour le 24/12 à 18:02) : à relever le 25/12 avec ceux du matin ; pas de TikTok ; créneau 19:00 laissé libre ; notification de fin envoyée à 13:43 avec ces 4 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
