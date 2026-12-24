@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "يناير الجاي فيه تلاتة د العطل الرسمية، وعطلة ديال المدارس!",
+  "فاتح يناير نهار الجمعة، وحداش يناير نهار الإثنين.",
+  "والخميس ربعطاش يناير، راس العام الأمازيغي.",
+  "وعطلة نص العام ديال المدارس، من أربعة وعشرين حتى لواحد وتلاتين يناير.",
+  "وأنت، شمن عطلة فيهم كتسناها كتر؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798098133
+}

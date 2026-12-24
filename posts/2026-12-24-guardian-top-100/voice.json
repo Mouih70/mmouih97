@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "تلاتة د المغاربة دخلو ف لائحة الغارديان ديال أحسن مية لاعب ف العالم!",
+  "حكيمي جا ف البلاصة خمسطاش، والعام اللي فات كان سابع.",
+  "بوعدي كان ف البلاصة ميتين وتسعطاش، ودابا ولا تسعة وخمسين!",
+  "والصيباري حتى هو طلع، من مية وخمسين للبلاصة خمسة وسبعين.",
+  "وأنت، ف شمن بلاصة كان خاصو يكون حكيمي؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798098133
+}

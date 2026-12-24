@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "غدا كتبدا الليالي، أربعين يوم ديال البرد ف التقويم الفلاحي!",
+  "كتبدا من خمسة وعشرين دجنبر، حتى لجوج د فبراير.",
+  "عشرين يوم اللولين هوما الليالي البيض، وكيساليو ف تلطاش يناير.",
+  "ومن بعدها كتجي الليالي السود، عشرين يوم خرين.",
+  "وأنت، شنو هي الماكلة اللي كتسخنك ف الليالي؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798098133
+}
