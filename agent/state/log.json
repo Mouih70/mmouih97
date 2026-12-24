@@ -2322,7 +2322,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-24-khalid-noureddine-real",
-      "media_id": null,
+      "media_id": "18018762590786677",
       "permalink": null,
       "voice": "laomedeia",
       "look": "paper",
@@ -3082,6 +3082,11 @@
       "date": "2026-12-24",
       "step": "publish",
       "detail": "16:01 : reel ronaldo-992 publié sur Instagram par le secours Windsor (media 18132703039913850, URL jsDelivr acceptée, légende identique à caption.txt) ; permalien à relever ; pas de TikTok."
+    },
+    {
+      "date": "2026-12-24",
+      "step": "publish",
+      "detail": "17:01 : reel khalid-noureddine-real refusé une fois avec l'URL jsDelivr (container ERROR), puis publié sur Instagram par le secours Windsor avec l'URL raw (media 18018762590786677, légende identique à caption.txt) ; permalien à relever ; pas de TikTok."
     }
   ],
   "plan": [
@@ -3202,6 +3207,7 @@
     "TikTok par Windsor (23/12) : l'action create_video_post fait maintenant passer la vidéo par un lien temporaire de Windsor : l'URL jsDelivr du repo est acceptée (super-lune à 17:54), mais TikTok ne renvoie pas d'id de post : lien à relever dans l'appli ou dans Metricool. Tant que TikTok reste connecté à Windsor (plan Free, 1 compte), la lecture Instagram reste en pause.",
     "Lecture (24/12) : quand la lecture Windsor est en pause, Metricool getAnalyticsDataByMetrics donne les reels Instagram (IGRE04 id, IGRE06 permalien, IGRE23 vues, IGRE11 reach, IGRE07 commentaires, IGRE21 partages, IGRE30 skip rate en %, IGRE24 temps moyen en s) et les liens TikTok (TKPO03, TKPO05 pour reconnaître la vidéo).",
     "Outliers (24/12, médiane des reels de 24 h ou plus du 24/11 au 22/12 : 141,5 vues) : hauts : raja-ahly-caf (21/12 18:00, resultat, puck, paper) 1213 vues = 8,6× ; hakimi-entraineur (22/12 09:00, resultat, zephyr, chalk) 1225 = 8,7× ; regragui-rennes (22/12 10:00, resultat, laomedeia, night) 790 = 5,6× ; bas : cmr-attestation-barid (18/12 16:00, impact) 30 = 0,21× ; khadamat-pmp (21/12 15:00, impact) 45 = 0,32× ; sdoud-64 (21/12 17:05, chiffre) 63 = 0,45× : les hauts sont du foot marocain avec un joueur ou un entraîneur connu (modèle resultat), les bas des services et chiffres officiels sans date proche.",
-    "Départs (24/12, provisoire, Metricool) : forbes-30-under-30 (23/12 10:00, resultat, puck, night) 808 vues en 22 h, 40,2 % partis dans les 3 premières secondes, 3 partages ; belahyane-supercoppa (11:00) 170 ; super-lune (17:00) 136 ; cnie-a-distance (18:00) 124 ; inflation-novembre (12:00) 108 : encore les joueurs marocains devant ; TikTok du 22/12 (publiés par Mohammed) : 126 à 151 vues chacun."
+    "Départs (24/12, provisoire, Metricool) : forbes-30-under-30 (23/12 10:00, resultat, puck, night) 808 vues en 22 h, 40,2 % partis dans les 3 premières secondes, 3 partages ; belahyane-supercoppa (11:00) 170 ; super-lune (17:00) 136 ; cnie-a-distance (18:00) 124 ; inflation-novembre (12:00) 108 : encore les joueurs marocains devant ; TikTok du 22/12 (publiés par Mohammed) : 126 à 151 vues chacun.",
+    "Publication (24/12) : 2e refus d'une URL jsDelivr par Instagram (container ERROR, khalid-noureddine-real, alors que far-tiznit et ronaldo-992 du même commit sont passés), URL raw acceptée au 2e essai comme le 22/12 : garder l'essai raw dès le 1er refus."
   ]
 }
