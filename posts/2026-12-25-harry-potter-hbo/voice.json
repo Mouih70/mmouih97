@@ -1,0 +1,13 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "من اليوم، مسلسل هاري بوتر الجديد بدا ف إتش بي أو، بجوج د الحلقات!",
+  "الموسم اللول فيه تمنية د الحلقات، على أول كتاب ف السلسلة.",
+  "والحلقات الباقيين غادي يخرجو حلقة كل سيمانة، حتى لشهر فبراير.",
+  "وأنت، تعرفتي على هاري بوتر ف الكتوب ولا ف الأفلام؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798205460
+}

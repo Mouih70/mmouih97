@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "السردين ف مراسي الجنوب ولا عندو ثمن محدد: خمسة دراهم للكيلو!",
+  "هاد الثمن كيخص المراسي من أكادير حتى للجنوب.",
+  "وف سوق الجملة، الثمن ما يفوتش سبعة دراهم للكيلو.",
+  "وثمن السردين غادي يتعلن كل نهار، من المرسى حتى لسوق الجملة.",
+  "وأنت، بشحال كاين السردين ف مدينتك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798205460
+}
