@@ -2484,7 +2484,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-25-harry-potter-hbo",
-      "media_id": null,
+      "media_id": "18136981828685301",
       "permalink": null,
       "voice": "zephyr",
       "look": "night",
@@ -2511,7 +2511,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 8/10 (fraîcheur 3 : sortie ce matin à 08:00 heure du Maroc ; intérêt 1 : Google Trends Maroc « harry potter » 100+ ; partage 2 ; faits 2) ; accroches notées : date « من اليوم، مسلسل هاري بوتر الجديد بدا » 5/5 (retenue), chiffre « 8 حلقات، وجوج خرجو اليوم » 4/5, premiere « لأول مرة هاري بوتر ف مسلسل » 3/5 (pas vérifié). Vérifié par Deseret News (01/12) et WSB-TV (02/12) : 2 épisodes le 25/12 à 3 h ET (8 h GMT), 8 épisodes, puis du 03/01 au 07/02 ; Lithgow et Frost (une seule source) et disponibilité au Maroc laissés de côté. Aucun dessin de personnage de la saga (télé, livres, étoiles seulement), créneau 17:00 par le secours Windsor."
+      "note": "Radar 8/10 (fraîcheur 3 : sortie ce matin à 08:00 heure du Maroc ; intérêt 1 : Google Trends Maroc « harry potter » 100+ ; partage 2 ; faits 2) ; accroches notées : date « من اليوم، مسلسل هاري بوتر الجديد بدا » 5/5 (retenue), chiffre « 8 حلقات، وجوج خرجو اليوم » 4/5, premiere « لأول مرة هاري بوتر ف مسلسل » 3/5 (pas vérifié). Vérifié par Deseret News (01/12) et WSB-TV (02/12) : 2 épisodes le 25/12 à 3 h ET (8 h GMT), 8 épisodes, puis du 03/01 au 07/02 ; Lithgow et Frost (une seule source) et disponibilité au Maroc laissés de côté. Aucun dessin de personnage de la saga (télé, livres, étoiles seulement), créneau 17:00 par le secours Windsor.",
+      "tiktok_windsor": "2026-12-25T17:01"
     },
     {
       "date": "2026-12-25",
@@ -3326,6 +3327,11 @@
       "date": "2026-12-25",
       "step": "publish",
       "detail": "13:40 : 2 reels prêts (voix Gemini revenues en 2 min) : harry-potter-hbo à 17:00 et sardine-5-dh à 18:00, Instagram par le secours Windsor à l'heure du créneau (réveil par send_later), puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 15:00, 16:00 et 19:00 laissés libres (pas d'autre sujet sûr à 7/10) ; 4 posts dans la journée."
+    },
+    {
+      "date": "2026-12-25",
+      "step": "publish",
+      "detail": "17:00 : reel harry-potter-hbo publié sur Instagram par le secours Windsor (media 18136981828685301, URL jsDelivr acceptée, légende identique à caption.txt) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
