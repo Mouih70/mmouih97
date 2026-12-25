@@ -2524,7 +2524,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-25-sardine-5-dh",
-      "media_id": null,
+      "media_id": "18444174040146504",
       "permalink": null,
       "voice": "fenrir",
       "look": "paper",
@@ -2552,7 +2552,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 10/10 (fraîcheur 3 : Google Trends Maroc « سردين » 5K+ depuis 7 h, 1er du jour ; intérêt 3 : prix, catégorie 1 ; partage 2 ; faits 2) ; accroches notées : impact « السردين ب 5 دراهم للكيلو ف مراسي الجنوب » 5/5 (retenue), chiffre « 5 دراهم ف المرسى و7 ف سوق الجملة » 4/5 (trop long), premiere « لأول مرة ثمن السردين غادي يتعلن كل نهار » 4/5. Vérifié par Le360 (25/12 11:13), H24info (25/12 13:14) et Medi1 News (25/12 10:07), qui concordent ; durée de la mesure (Ramadan seulement ou non) et tonnages laissés de côté (sources pas d'accord). Carte satellite en encart (Agadir, Laâyoune, Dakhla) sur la scène 2 ; voix refaite une fois pour un sous-titre sur deux lignes qui cachait le @handle."
+      "note": "Radar 10/10 (fraîcheur 3 : Google Trends Maroc « سردين » 5K+ depuis 7 h, 1er du jour ; intérêt 3 : prix, catégorie 1 ; partage 2 ; faits 2) ; accroches notées : impact « السردين ب 5 دراهم للكيلو ف مراسي الجنوب » 5/5 (retenue), chiffre « 5 دراهم ف المرسى و7 ف سوق الجملة » 4/5 (trop long), premiere « لأول مرة ثمن السردين غادي يتعلن كل نهار » 4/5. Vérifié par Le360 (25/12 11:13), H24info (25/12 13:14) et Medi1 News (25/12 10:07), qui concordent ; durée de la mesure (Ramadan seulement ou non) et tonnages laissés de côté (sources pas d'accord). Carte satellite en encart (Agadir, Laâyoune, Dakhla) sur la scène 2 ; voix refaite une fois pour un sous-titre sur deux lignes qui cachait le @handle.",
+      "tiktok_windsor": "2026-12-25T18:01"
     }
   ],
   "comments": [],
@@ -3332,6 +3333,16 @@
       "date": "2026-12-25",
       "step": "publish",
       "detail": "17:00 : reel harry-potter-hbo publié sur Instagram par le secours Windsor (media 18136981828685301, URL jsDelivr acceptée, légende identique à caption.txt) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-25",
+      "step": "publish",
+      "detail": "18:00 : reel sardine-5-dh publié sur Instagram par le secours Windsor (media 18444174040146504, URL jsDelivr acceptée, légende identique à caption.txt) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-25",
+      "step": "publish",
+      "detail": "Bilan 18:02 : 2 reels publiés sur Instagram par le secours Windsor (harry-potter-hbo à 17:00, media 18136981828685301 ; sardine-5-dh à 18:00, media 18444174040146504) et sur TikTok par Windsor tiktok_organic (17:01 et 18:01) ; 4 reels Instagram et 4 TikTok dans la journée ; getScheduledPosts Metricool vide ; permaliens Instagram du 25/12 pas encore dans Metricool (IGRE vide à 18:02) : à relever le 26/12 ; aucune vidéo TikTok du 23 au 25/12 dans Metricool (TKPO vide) : liens TikTok introuvables ; notification de fin envoyée à 13:41 avec ces 2 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
