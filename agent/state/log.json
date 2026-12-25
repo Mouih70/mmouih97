@@ -2440,7 +2440,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-25-perihelie-3lach",
-      "media_id": null,
+      "media_id": "18084483947418750",
       "permalink": null,
       "voice": "puck",
       "look": "chalk",
@@ -2471,7 +2471,8 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "tiktok_windsor": "2026-12-25T12:01"
     }
   ],
   "comments": [],
@@ -3211,6 +3212,16 @@
       "date": "2026-12-25",
       "step": "publish",
       "detail": "10:01 : reel raja-wydad-3-2 publié sur Instagram par le secours Windsor (media 18056972948821935, URL jsDelivr acceptée, légende identique à caption.txt) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-25",
+      "step": "publish",
+      "detail": "12:01 : dossier perihelie-3lach publié sur Instagram par le secours Windsor (media 18084483947418750, URL jsDelivr acceptée, légende identique à caption.txt) ; 12:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-25",
+      "step": "publish",
+      "detail": "Bilan 12:02 : 2 reels publiés sur Instagram par le secours Windsor (raja-wydad-3-2 à 10:01, media 18056972948821935 ; perihelie-3lach à 12:01, media 18084483947418750) et sur TikTok par Windsor tiktok_organic (10:02 et 12:01) ; getScheduledPosts Metricool vide ; permaliens Instagram pas encore dans Metricool (IGRE vide pour le 25/12 à 12:02) : à relever à 13:15 ; aucune vidéo TikTok du 23 au 25/12 dans Metricool (TKPO vide) : liens TikTok introuvables, Mohammed prévenu le matin ; notification de fin envoyée à 07:44 avec ces 2 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
