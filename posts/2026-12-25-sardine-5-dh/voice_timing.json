@@ -1,277 +1,272 @@
 {
- "duration": 18.55,
+ "duration": 16.41,
  "segments": [
   {
-   "start": 0.0,
-   "end": 4.68
+   "start": 0.03,
+   "end": 4.36
   },
   {
-   "start": 4.68,
-   "end": 7.73
+   "start": 4.36,
+   "end": 7.22
   },
   {
-   "start": 7.73,
-   "end": 11.35
+   "start": 7.22,
+   "end": 9.92
   },
   {
-   "start": 11.35,
-   "end": 15.45
+   "start": 9.92,
+   "end": 13.73
   },
   {
-   "start": 15.45,
-   "end": 18.55
+   "start": 13.73,
+   "end": 16.41
   }
  ],
  "words": [
   {
    "text": "السردين",
-   "start": 0.0,
+   "start": 0.03,
    "end": 0.46
   },
   {
    "text": "ف",
    "start": 0.48,
-   "end": 0.59
+   "end": 0.61
   },
   {
    "text": "مراسي",
-   "start": 0.61,
-   "end": 0.89
+   "start": 0.63,
+   "end": 0.92
   },
   {
    "text": "الجنوب",
-   "start": 0.91,
-   "end": 1.32
+   "start": 0.94,
+   "end": 1.38
   },
   {
    "text": "ولا",
-   "start": 1.34,
-   "end": 1.65
+   "start": 1.4,
+   "end": 1.61
   },
   {
    "text": "عندو",
-   "start": 1.67,
-   "end": 1.97
+   "start": 1.63,
+   "end": 2.03
   },
   {
    "text": "ثمن",
-   "start": 1.99,
-   "end": 2.15
+   "start": 2.05,
+   "end": 2.28
   },
   {
    "text": "محدد:",
-   "start": 2.17,
-   "end": 2.46
+   "start": 2.3,
+   "end": 2.51
   },
   {
    "text": "خمسة",
-   "start": 2.83,
-   "end": 3.16
+   "start": 2.75,
+   "end": 3.01
   },
   {
    "text": "دراهم",
-   "start": 3.18,
-   "end": 3.53
+   "start": 3.03,
+   "end": 3.54
   },
   {
    "text": "للكيلو!",
-   "start": 3.55,
-   "end": 3.98
+   "start": 3.56,
+   "end": 3.91
   },
   {
    "text": "هاد",
-   "start": 4.68,
-   "end": 4.82
+   "start": 4.36,
+   "end": 4.49
   },
   {
    "text": "الثمن",
-   "start": 4.84,
-   "end": 5.14
+   "start": 4.51,
+   "end": 4.85
   },
   {
    "text": "كيخص",
-   "start": 5.16,
-   "end": 5.43
+   "start": 4.87,
+   "end": 5.11
   },
   {
    "text": "المراسي",
-   "start": 5.45,
-   "end": 6.0
+   "start": 5.13,
+   "end": 5.71
   },
   {
    "text": "من",
-   "start": 6.02,
-   "end": 6.05
+   "start": 5.73,
+   "end": 5.76
   },
   {
    "text": "أكادير",
-   "start": 6.03,
-   "end": 6.55
+   "start": 5.75,
+   "end": 6.27
   },
   {
    "text": "حتى",
-   "start": 6.57,
-   "end": 6.64
+   "start": 6.29,
+   "end": 6.35
   },
   {
    "text": "للجنوب.",
-   "start": 6.66,
-   "end": 7.07
+   "start": 6.37,
+   "end": 6.81
   },
   {
    "text": "وف",
-   "start": 7.73,
-   "end": 7.79
+   "start": 7.22,
+   "end": 7.43
   },
   {
    "text": "سوق",
-   "start": 7.81,
-   "end": 8.01
+   "start": 7.45,
+   "end": 7.48
   },
   {
    "text": "الجملة،",
-   "start": 8.03,
-   "end": 8.41
+   "start": 7.49,
+   "end": 7.85
   },
   {
-   "text": "الثمن",
-   "start": 8.85,
-   "end": 9.07
+   "text": "الكيلو",
+   "start": 8.1,
+   "end": 8.4
   },
   {
    "text": "ما",
-   "start": 9.09,
-   "end": 9.32
+   "start": 8.42,
+   "end": 8.67
   },
   {
    "text": "يفوتش",
-   "start": 9.34,
-   "end": 9.55
+   "start": 8.69,
+   "end": 8.94
   },
   {
    "text": "سبعة",
-   "start": 9.57,
-   "end": 9.97
+   "start": 8.96,
+   "end": 9.18
   },
   {
-   "text": "دراهم",
-   "start": 9.99,
-   "end": 10.29
-  },
-  {
-   "text": "للكيلو.",
-   "start": 10.31,
-   "end": 10.57
+   "text": "دراهم.",
+   "start": 9.2,
+   "end": 9.46
   },
   {
    "text": "وثمن",
-   "start": 11.35,
-   "end": 11.67
+   "start": 9.92,
+   "end": 10.35
   },
   {
    "text": "السردين",
-   "start": 11.69,
-   "end": 12.0
+   "start": 10.37,
+   "end": 10.89
   },
   {
    "text": "غادي",
-   "start": 12.02,
-   "end": 12.31
+   "start": 10.91,
+   "end": 11.41
   },
   {
    "text": "يتعلن",
-   "start": 12.33,
-   "end": 12.57
+   "start": 11.43,
+   "end": 11.85
   },
   {
    "text": "كل",
-   "start": 12.59,
-   "end": 12.9
+   "start": 11.87,
+   "end": 12.23
   },
   {
    "text": "نهار،",
-   "start": 12.92,
-   "end": 13.1
+   "start": 12.25,
+   "end": 12.57
   },
   {
    "text": "من",
-   "start": 13.41,
-   "end": 13.57
+   "start": 12.67,
+   "end": 12.77
   },
   {
    "text": "المرسى",
-   "start": 13.59,
-   "end": 13.91
+   "start": 12.79,
+   "end": 12.94
   },
   {
    "text": "حتى",
-   "start": 13.93,
-   "end": 14.04
+   "start": 12.96,
+   "end": 12.99
   },
   {
    "text": "لسوق",
-   "start": 14.06,
-   "end": 14.33
+   "start": 12.96,
+   "end": 13.08
   },
   {
    "text": "الجملة.",
-   "start": 14.35,
-   "end": 14.7
+   "start": 13.1,
+   "end": 13.31
   },
   {
    "text": "وأنت،",
-   "start": 15.45,
-   "end": 15.69
+   "start": 13.73,
+   "end": 13.95
   },
   {
    "text": "بشحال",
-   "start": 16.1,
-   "end": 16.32
+   "start": 14.23,
+   "end": 14.43
   },
   {
    "text": "كاين",
-   "start": 16.34,
-   "end": 16.56
+   "start": 14.45,
+   "end": 14.67
   },
   {
    "text": "السردين",
-   "start": 16.58,
-   "end": 16.83
+   "start": 14.69,
+   "end": 14.93
   },
   {
    "text": "ف",
-   "start": 16.85,
-   "end": 16.88
+   "start": 14.95,
+   "end": 15.06
   },
   {
    "text": "مدينتك؟",
-   "start": 16.85,
-   "end": 17.17
+   "start": 15.08,
+   "end": 15.3
   },
   {
    "text": "كتب",
-   "start": 17.63,
-   "end": 17.75
+   "start": 15.57,
+   "end": 15.63
   },
   {
    "text": "لينا",
-   "start": 17.77,
-   "end": 18.08
+   "start": 15.65,
+   "end": 15.95
   },
   {
    "text": "ف",
-   "start": 18.1,
-   "end": 18.13
+   "start": 15.97,
+   "end": 16.0
   },
   {
    "text": "الكومنتير.",
-   "start": 18.1,
-   "end": 18.5
+   "start": 15.97,
+   "end": 16.35
   }
  ],
  "voice": "gemini:Fenrir",
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "7270c623f5696c3770d9aac9e663f940d642a02311fd13160635c3c5411273ba"
+ "source_sha": "323df9f0ea0ce9eb43f4316fb7e82a3ed1fcec462ea9927d8721d2b5570ebdeb"
 }
