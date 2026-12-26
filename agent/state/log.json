@@ -2652,7 +2652,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-26-unesco-9-sites",
-      "media_id": null,
+      "media_id": "18157264846532550",
       "permalink": null,
       "voice": "zephyr",
       "look": "paper",
@@ -2681,7 +2681,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-26T12:01:00Z",
+      "tiktok_windsor": "2026-12-26T12:01"
     }
   ],
   "comments": [],
@@ -3511,6 +3514,16 @@
       "date": "2026-12-26",
       "step": "publish",
       "detail": "11:01 : reel bounou-yamal publié sur Instagram par le secours Windsor (media 18110364248378927, URL jsDelivr acceptée, légende identique à caption.txt) ; 11:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "12:01 : dossier unesco-9-sites publié sur Instagram par le secours Windsor (media 18157264846532550, URL jsDelivr acceptée, légende identique à caption.txt) ; 12:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "Bilan 12:02 : 3 reels publiés sur Instagram par le secours Windsor (mercato-lnfp à 10:01, media 18135396082876655 ; bounou-yamal à 11:01, 18110364248378927 ; unesco-9-sites à 12:01, 18157264846532550, dossier) et sur TikTok par Windsor tiktok_organic (10:01, 11:01, 12:01, sans id) ; getScheduledPosts Metricool vide ; permaliens pas encore dans Metricool (IGRE sans les reels du 26/12 à 12:02, chiffres du 25/12 inchangés depuis 07:30) : à relever à 13:15 ; harry-potter-hbo toujours à 0 vue dans Metricool ; notification de fin envoyée à 07:43 avec ces 3 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
