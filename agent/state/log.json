@@ -2696,7 +2696,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-26-kousouf-2027",
-      "media_id": null,
+      "media_id": "18039263426913949",
       "permalink": null,
       "voice": "fenrir",
       "look": "chalk",
@@ -2726,7 +2726,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-26T18:01:00Z",
+      "tiktok_windsor": "2026-12-26T18:01"
     }
   ],
   "comments": [],
@@ -3591,6 +3594,21 @@
       "date": "2026-12-26",
       "step": "publish",
       "detail": "13:45 : 1 dossier prêt et poussé (commit b859d75, voix Fenrir revenue en 2 min, aperçu puis rendu de 44,0 s, check_media ok) : kousouf-2027 au créneau 18:00, Instagram par le secours Windsor (réveil de la session par un rappel send_later à 18:00), puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 15:00, 16:00, 17:00 et 19:00 laissés libres (pas d'autre sujet sûr à 7/10) ; nouveau radar rapide à 16:50 pour un éventuel reel d'actualité à 19:00 ; 4 posts dans la journée avec celui de 18:00."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "radar",
+      "detail": "16:50 : radar rapide pour un reel d'actualité à 19:00 : aucun sujet à 7/10 (Premier League du Boxing Day sans joueur marocain dans les nouvelles, traversées Tarifa-Tanger perturbées les 24 et 25/12 puis reprises, rappel de l'Alpine A390 en France, le reste politique ou guerre) : rien ajouté, créneau 19:00 laissé libre."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "18:01 : dossier kousouf-2027 publié sur Instagram par le secours Windsor (media 18039263426913949, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "Bilan 18:02 : 4 reels Instagram et 4 TikTok dans la journée (mercato-lnfp 10:01, bounou-yamal 11:01, unesco-9-sites 12:01, kousouf-2027 18:01), tous par Windsor ; getScheduledPosts Metricool vide ; permaliens des 4 reels du 26/12 pas encore dans Metricool (IGRE sans les reels du 26/12 à 18:02, chiffres du 25/12 inchangés depuis 07:30) : à relever le 27/12 ; notification de fin envoyée à 13:46 avec ce post (à ne pas renvoyer)."
     }
   ],
   "plan": [
