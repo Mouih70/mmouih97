@@ -3581,6 +3581,16 @@
       "date": "2026-12-26",
       "step": "radar",
       "detail": "13:30 : Google Trends Maroc lu seulement en copie ancienne (26/10), flux RSS refusé (permission sans réponse) ; radar avec WebSearch (standard puis extended), Hespress FR (À la une), Le360 Sport et Medi1 News : dossier de l'éclipse totale du 02/08/2027 (8/10) ; écartés : Belahyane (Newcastle, Dortmund, Leipzig) et Aït Boudlal prolongé à Rennes (pas officiels), prix des tomates à Casablanca (une seule source, sans chiffre officiel), autoroute continentale Rabat-Casablanca (23 % et fin 2028 dans une seule source, coût et date contradictoires : 6/10), Kawkab leader provisoire de la Botola (classement qui change ce soir avec MAT-AS FAR et CODM-MAS), WhatsApp sur les vieux téléphones en 2027 (liste non officielle), loi de finances 2027 (gouvernement), Mondial 2030 et RFEF (politique), Tchad (guerre), primes du Raja (décès), Doumbé-Jake Paul (sport de combat), Brahim Díaz à Ouarzazate (publicité)."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "comments",
+      "detail": "13:45 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 45 reels du 12 au 25/12 : rien à traiter."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "13:45 : 1 dossier prêt et poussé (commit b859d75, voix Fenrir revenue en 2 min, aperçu puis rendu de 44,0 s, check_media ok) : kousouf-2027 au créneau 18:00, Instagram par le secours Windsor (réveil de la session par un rappel send_later à 18:00), puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 15:00, 16:00, 17:00 et 19:00 laissés libres (pas d'autre sujet sûr à 7/10) ; nouveau radar rapide à 16:50 pour un éventuel reel d'actualité à 19:00 ; 4 posts dans la journée avec celui de 18:00."
     }
   ],
   "plan": [
