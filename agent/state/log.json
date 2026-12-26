@@ -2609,7 +2609,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-26-bounou-yamal",
-      "media_id": null,
+      "media_id": "18110364248378927",
       "permalink": null,
       "voice": "puck",
       "look": "night",
@@ -2637,7 +2637,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-26T11:01:00Z",
+      "tiktok_windsor": "2026-12-26T11:01"
     },
     {
       "date": "2026-12-26",
@@ -3503,6 +3506,11 @@
       "date": "2026-12-26",
       "step": "publish",
       "detail": "10:01 : reel mercato-lnfp publié sur Instagram par le secours Windsor (media 18135396082876655, URL jsDelivr acceptée, légende identique à caption.txt) ; 10:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever ; l'action TikTok de Windsor a maintenant une option is_ai_generated, pas cochée pour ce post (label IA à ajouter dans l'appli), cochée pour les suivants comme isAigc dans Metricool (2.6)."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "11:01 : reel bounou-yamal publié sur Instagram par le secours Windsor (media 18110364248378927, URL jsDelivr acceptée, légende identique à caption.txt) ; 11:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
