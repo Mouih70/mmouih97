@@ -3490,6 +3490,11 @@
       "date": "2026-12-26",
       "step": "create",
       "detail": "Sous-titres : un groupe de 28 lettres (« القسم التاني ممنوعين، والميركاتو ») passait sur deux lignes et cachait le @handle dans l'aperçu : textes de voix réécrits avant le rendu (groupes de 24 lettres au plus) et voix redemandées une fois ; carte de la scène 3 du dossier décalée (les chips cachaient l'étiquette de Marrakech). Voix Gemini revenues en 2 à 4 min."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "07:43 : 3 reels prêts et poussés (commit c47cb2a) : Instagram par le secours Windsor aux créneaux 10:00 (mercato-lnfp), 11:00 (bounou-yamal) et 12:00 (unesco-9-sites, dossier), réveil de la session par un rappel send_later à chaque créneau, puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 09:00 et 13:00 laissés libres (3 reels par exécution au plus) ; notification de fin envoyée à 07:43 avec ces 3 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
