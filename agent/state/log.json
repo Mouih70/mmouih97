@@ -2565,7 +2565,7 @@
       "format": "reel",
       "trial": false,
       "folder": "posts/2026-12-26-mercato-lnfp",
-      "media_id": null,
+      "media_id": "18135396082876655",
       "permalink": null,
       "voice": "laomedeia",
       "look": "chalk",
@@ -2594,7 +2594,10 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-26T10:01:00Z",
+      "tiktok_windsor": "2026-12-26T10:01"
     },
     {
       "date": "2026-12-26",
@@ -3495,6 +3498,11 @@
       "date": "2026-12-26",
       "step": "publish",
       "detail": "07:43 : 3 reels prêts et poussés (commit c47cb2a) : Instagram par le secours Windsor aux créneaux 10:00 (mercato-lnfp), 11:00 (bounou-yamal) et 12:00 (unesco-9-sites, dossier), réveil de la session par un rappel send_later à chaque créneau, puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 09:00 et 13:00 laissés libres (3 reels par exécution au plus) ; notification de fin envoyée à 07:43 avec ces 3 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-26",
+      "step": "publish",
+      "detail": "10:01 : reel mercato-lnfp publié sur Instagram par le secours Windsor (media 18135396082876655, URL jsDelivr acceptée, légende identique à caption.txt) ; 10:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok), sans id renvoyé : lien à relever ; l'action TikTok de Windsor a maintenant une option is_ai_generated, pas cochée pour ce post (label IA à ajouter dans l'appli), cochée pour les suivants comme isAigc dans Metricool (2.6)."
     }
   ],
   "plan": [
