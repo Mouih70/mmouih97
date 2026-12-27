@@ -105,6 +105,24 @@ def access_token():
     for n in names:
         if any(c.isspace() or c in "\"'" for c in vals[n]):
             shape.append(f"{n} contient un espace, un retour a la ligne ou un guillemet")
+    marks = {names[0]: ".apps.googleusercontent.com", names[1]: "GOCSPX-", names[2]: "1//"}
+    for n in names if shape else ():
+        v = vals[n]
+        inside = [k for k in names if marks[k] in v]
+        if n in inside:
+            shape.append(f"{n} : la bonne cle est dedans, mais avec du texte en trop")
+        elif inside:
+            shape.append(f"{n} contient en fait {', '.join(inside)}")
+        elif len(v) < 20:
+            shape.append(f"{n} est trop court")
+        elif v.startswith("http") or v.startswith("{"):
+            shape.append(f"{n} contient une adresse ou un bloc JSON")
+        elif len(v) > 300:
+            shape.append(f"{n} est beaucoup trop long")
+        elif set(v) & set("*\u2022\u25cf") or "\u2026" in v or "..." in v:
+            shape.append(f"{n} contient une version masquee ou coupee (points ou etoiles)")
+    if shape and len(set(vals.values())) < 3:
+        shape.append("le meme texte a ete colle dans plusieurs secrets")
     if shape and not os.environ.get("YT_OAUTH_URL"):
         raise Refused("cle mal collee : " + " ; ".join(shape))
     body = urllib.parse.urlencode({"client_id": vals[names[0]], "client_secret": vals[names[1]],
