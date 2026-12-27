@@ -2783,7 +2783,7 @@
       "kind": "dossier",
       "trial": false,
       "folder": "posts/2026-12-27-ifrane-23-9",
-      "media_id": null,
+      "media_id": "18118078970135052",
       "permalink": null,
       "voice": "puck",
       "look": "paper",
@@ -2812,7 +2812,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Dossier (9 scènes, 116 mots, voix 45,2 s) ; radar 8/10 (fraîcheur 1 : saison froide et vacances de fin d'année ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, kousouf 2,45×), chiffre « ناقص 23.9 درجة ف إفران » 4/5, premiere 3/5. Record, date et altitude : OMM (tableau des records), Futura Sciences et Hespress FR ; « petite Suisse » : Futura et Hespress FR ; magots : Natural History Museum et UICN ; chiffres de population (une seule source) et nourrissage laissés de côté. Carte satellite en encart (Ifrane, Fès) sur la scène 4."
+      "note": "Dossier (9 scènes, 116 mots, voix 45,2 s) ; radar 8/10 (fraîcheur 1 : saison froide et vacances de fin d'année ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, kousouf 2,45×), chiffre « ناقص 23.9 درجة ف إفران » 4/5, premiere 3/5. Record, date et altitude : OMM (tableau des records), Futura Sciences et Hespress FR ; « petite Suisse » : Futura et Hespress FR ; magots : Natural History Museum et UICN ; chiffres de population (une seule source) et nourrissage laissés de côté. Carte satellite en encart (Ifrane, Fès) sur la scène 4.",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     }
   ],
   "comments": [],
@@ -3751,6 +3755,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "17:00 : reel far-mat-bach publié sur Instagram par le secours Windsor (media 18124563110097021, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "18:00 : dossier ifrane-23-9 publié sur Instagram par le secours Windsor (media 18118078970135052, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
