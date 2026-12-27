@@ -78,7 +78,13 @@
   ],
   "weekly": [],
   "learnings": [],
-  "errors": [],
+  "errors": [
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "yt-01-nassab : Zapier upload_video, 3 essais entre 22:18 et 22:25, erreur 429 « Too Many Requests » avec les URLs jsDelivr et raw ; rien de publié (8 vidéos sur la chaîne avant et après)."
+    }
+  ],
   "pending": [
     "youtube/yt-01-nassab"
   ]
