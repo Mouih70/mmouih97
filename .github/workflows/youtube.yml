@@ -1,0 +1,100 @@
+# Publishes the Shorts of the YouTube channel with the YouTube Data API (free, up to 100 uploads a day).
+# Asked by Mohammed on 27/12/2026 (another free way to publish more videos, without him).
+# Runs only on the marketmall-media branch, when the agent pushes a youtube/<slug>/publish.json.
+# Secrets: YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN.
+#
+# Security, as in voice.yml: the "upload" job has the keys but read-only access to the repo and no git
+# credentials; the "commit" job can write but has no key, and commits only publish_result.json files.
+# No third-party package; actions pinned to full commit SHAs; no permission by default.
+name: youtube
+
+on:
+  push:
+    branches: [marketmall-media]
+    paths:
+      - "youtube/**/publish.json"
+
+permissions: {}
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+jobs:
+  upload:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: marketmall-media
+          persist-credentials: false
+          sparse-checkout: |
+            youtube
+            agent/youtube
+
+      - name: Publish
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python3 -I agent/youtube/upload_api.py
+
+      - name: Pack the results (no key in them)
+        if: always()
+        run: |
+          mkdir -p "$RUNNER_TEMP/out"
+          git add -A youtube
+          git diff --cached --binary --full-index > "$RUNNER_TEMP/out/youtube.patch"
+          git diff --cached --name-status
+
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        if: always()
+        with:
+          name: youtube-patch
+          path: ${{ runner.temp }}/out/youtube.patch
+          retention-days: 7
+          if-no-files-found: ignore
+
+  commit:
+    needs: upload
+    if: always()
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          ref: marketmall-media
+          sparse-checkout: |
+            youtube
+
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        continue-on-error: true
+        with:
+          name: youtube-patch
+          path: ${{ runner.temp }}/in
+
+      - name: Commit only the expected files
+        run: |
+          p="$RUNNER_TEMP/in/youtube.patch"
+          if [ ! -s "$p" ]; then echo "nothing to commit"; exit 0; fi
+          git apply --index "$p"
+          bad=$(git diff --cached --name-only | grep -vE '^youtube/[a-z0-9-]+/publish_result\.json$' || true)
+          if [ -n "$bad" ]; then
+            echo "Refused: unexpected files in the results:"
+            echo "$bad"
+            exit 1
+          fi
+          if git diff --cached --quiet; then echo "nothing to commit"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "youtube: resultat [skip ci]"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin marketmall-media && git push -q origin HEAD:marketmall-media && exit 0
+            sleep 5
+          done
+          exit 1
