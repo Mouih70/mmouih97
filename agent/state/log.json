@@ -2828,7 +2828,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-27-tiznit-raja-2-1",
-      "media_id": null,
+      "media_id": "18653049016050542",
       "permalink": null,
       "voice": "zephyr",
       "look": "chalk",
@@ -2855,7 +2855,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 10/10 (fraîcheur 3 : fin du match vers 17:50 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الرجاء خسر قدام أمل تزنيت بجوج لواحد » 5/5 (retenue, médiane 801 vues), retournement « أمل تزنيت قلب الطاولة على الرجاء » 5/5, chiffre « تلاتة د الأيام من بعد الديربي، الرجاء خسر » 4/5. Score et but de Fadiz (78e) : Le Site Info (17:59), Sport7 (17:58) et Ahdath Alyom, score aussi chez Soccerway ; noms des buteurs de la 4e et de la 7e minute laissés de côté (différents selon les sources) ; stade : Le Site Info et YSScores. Question sur l'équipe qu'on soutient, une réponse d'un mot."
+      "note": "Radar 10/10 (fraîcheur 3 : fin du match vers 17:50 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الرجاء خسر قدام أمل تزنيت بجوج لواحد » 5/5 (retenue, médiane 801 vues), retournement « أمل تزنيت قلب الطاولة على الرجاء » 5/5, chiffre « تلاتة د الأيام من بعد الديربي، الرجاء خسر » 4/5. Score et but de Fadiz (78e) : Le Site Info (17:59), Sport7 (17:58) et Ahdath Alyom, score aussi chez Soccerway ; noms des buteurs de la 4e et de la 7e minute laissés de côté (différents selon les sources) ; stade : Le Site Info et YSScores. Question sur l'équipe qu'on soutient, une réponse d'un mot.",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     }
   ],
   "comments": [],
@@ -3804,6 +3808,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "18:05 : résultat d'Amal Tiznit-Raja (2-1) vérifié par 3 sources, reel tiznit-raja-2-1 prêt à 18:09 (voix Zephyr 16,1 s revenue en 2 min, rendu de 19,2 s, check_media ok, images contrôlées) : créneau 19:00 par le secours Windsor (Instagram puis TikTok), 3e reel de l'exécution et de la journée."
+    },
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "19:00 : reel tiznit-raja-2-1 publié sur Instagram par le secours Windsor (media 18653049016050542, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 19:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 19:02 : 3 reels Instagram et 3 TikTok dans la journée (far-mat-bach 17:00, ifrane-23-9 18:00, tiznit-raja-2-1 19:00), tous par Windsor ; Metricool vide pour le 27/12 à 19:02 : permaliens à relever le 28/12 ; notifications envoyées à 16:18 et 18:09 avec les posts programmés (à ne pas renvoyer)."
     }
   ],
   "plan": [
