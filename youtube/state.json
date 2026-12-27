@@ -13,13 +13,22 @@
       "sent_at": "2026-12-27T22:43",
       "duration_s": 36.6,
       "stats": null
+    },
+    {
+      "date": "2026-12-28",
+      "folder": "youtube/yt-02-tele-3amer",
+      "title": "التيليفون عامر؟ خويه بلا ما تمسح تصاورك (3 خطوات)",
+      "theme": "téléphone",
+      "video_id": null,
+      "url": null,
+      "buffer_post": "6b31972e31208f43e1bbbee2",
+      "status": "scheduled",
+      "due_at": "2026-12-28T22:50",
+      "duration_s": 40.7,
+      "stats": null
     }
   ],
   "ideas": [
-    {
-      "theme": "téléphone",
-      "idea": "Téléphone plein : libérer de la place sans effacer ses photos"
-    },
     {
       "theme": "maison",
       "idea": "Facture d'électricité qui monte : quels appareils consomment le plus"
@@ -98,6 +107,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "yt-01-nassab : Zapier upload_video, 3 essais entre 22:18 et 22:25, erreur 429 « Too Many Requests » avec les URLs jsDelivr et raw ; rien de publié (8 vidéos sur la chaîne avant et après)."
+    },
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "yt-02 : Buffer refuse un 2e Short le même jour (1 par 24 h sur le plan gratuit), Zapier 429 ; programmé dans Buffer le 28/12 à 22:50."
     }
   ],
   "pending": []
