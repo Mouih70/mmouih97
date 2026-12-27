@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "source_sha": "d05c458127240b03ff1541c0b36293c5d2909ae904652488b6a7051744c1b9a1",
+ "error": "secrets GitHub manquants : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"
+}
