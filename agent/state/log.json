@@ -2741,7 +2741,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-27-far-mat-bach",
-      "media_id": null,
+      "media_id": "18124563110097021",
       "permalink": null,
       "voice": "laomedeia",
       "look": "night",
@@ -2767,7 +2767,11 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 2 : match de samedi soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الجيش ربح ف تطوان وقرب من الصدارة » 5/5 (retenue, médiane 801 vues), chiffre « جوج أهداف ديال أنس باش رجعو الجيش للسباق » 4/5, date 2/5. Vérifié par Hespress FR (26/12 21:25) et Le360 avec MAP (26/12 20:11) ; points du Kawkab laissés de côté (seulement « à une unité du leader »). Carte satellite en encart (Tétouan) sur la scène 2 ; créneau 17:00, avant la fin d'Amal Tiznit-Raja."
+      "note": "Radar 9/10 (fraîcheur 2 : match de samedi soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الجيش ربح ف تطوان وقرب من الصدارة » 5/5 (retenue, médiane 801 vues), chiffre « جوج أهداف ديال أنس باش رجعو الجيش للسباق » 4/5, date 2/5. Vérifié par Hespress FR (26/12 21:25) et Le360 avec MAP (26/12 20:11) ; points du Kawkab laissés de côté (seulement « à une unité du leader »). Carte satellite en encart (Tétouan) sur la scène 2 ; créneau 17:00, avant la fin d'Amal Tiznit-Raja.",
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     },
     {
       "date": "2026-12-27",
@@ -3742,6 +3746,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "16:10 : push GitHub accepté après la reconnexion faite par Mohammed (« chof daba ») ; voix Gemini revenues en 2 min (Laomedeia 17,5 s, Puck 45,2 s) ; rendus de 20,6 s et 48,3 s, check_media ok, images contrôlées ; far-mat-bach à 17:00 et ifrane-23-9 à 18:00 par le secours Windsor (Instagram puis TikTok tiktok_organic), réveil par send_later ; résultat d'Amal Tiznit-Raja (16:00) candidat pour 19:00."
+    },
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "17:00 : reel far-mat-bach publié sur Instagram par le secours Windsor (media 18124563110097021, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
