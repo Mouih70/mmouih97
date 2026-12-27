@@ -1,5 +1,5 @@
 {
  "ok": false,
- "source_sha": "8ceaf4b2216e05039304b2f16dc87012c9506639e01a256dc4566fdcb5052aec",
- "error": "connexion Google: YT_CLIENT_ID ou YT_CLIENT_SECRET incorrect (invalid_client)"
+ "source_sha": "894fc2c186b2ec32a057831815fa4865f3acc6c2c0fce6be95f7bcad28c07ddf",
+ "error": "cle mal collee : YT_CLIENT_ID ne finit pas par .apps.googleusercontent.com ; YT_CLIENT_SECRET ne commence pas par GOCSPX- ; YT_REFRESH_TOKEN ne commence pas par 1//"
 }
