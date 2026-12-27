@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الجيش الملكي ربح على المغرب التطواني بجوج لصفر، ف تطوان!",
+  "الماتش كان نهار السبت، ف الدورة الطناش.",
+  "أنس باش سجل الجوج: ف الدقيقة سبعة، وف الدقيقة سبعة وخمسين.",
+  "دابا الجيش عندو عشرين نقطة، والمتصدر هو الكوكب المراكشي، بنقطة وحدة كتر.",
+  "وأنت، شكون كتشوف غادي ياخد البطولة هاد العام؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798379035
+}
