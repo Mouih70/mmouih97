@@ -1,7 +1,20 @@
 {
   "version": 2,
   "channel_checked": "2026-12-27",
-  "shorts": [],
+  "shorts": [
+    {
+      "date": "2026-12-27",
+      "folder": "youtube/yt-01-nassab",
+      "title": "رسالة « ربحتي جائزة »؟ 3 علامات كيفضحو النصاب",
+      "theme": "sécurité",
+      "video_id": "N24THKpj4jQ",
+      "url": "https://www.youtube.com/watch?v=N24THKpj4jQ",
+      "buffer_post": "6b319490d04507edc8a636d3",
+      "sent_at": "2026-12-27T22:43",
+      "duration_s": 36.6,
+      "stats": null
+    }
+  ],
   "ideas": [
     {
       "theme": "téléphone",
@@ -77,7 +90,9 @@
     }
   ],
   "weekly": [],
-  "learnings": [],
+  "learnings": [
+    "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4."
+  ],
   "errors": [
     {
       "date": "2026-12-27",
@@ -85,7 +100,5 @@
       "detail": "yt-01-nassab : Zapier upload_video, 3 essais entre 22:18 et 22:25, erreur 429 « Too Many Requests » avec les URLs jsDelivr et raw ; rien de publié (8 vidéos sur la chaîne avant et après)."
     }
   ],
-  "pending": [
-    "youtube/yt-01-nassab"
-  ]
+  "pending": []
 }
