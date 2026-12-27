@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الرجاء خسر قدام أمل تزنيت بجوج لواحد، ف الدورة الطناش!",
+  "الرجاء سجل ف الدقيقة ربعة، ولكن أمل تزنيت عادل ف الدقيقة سبعة.",
+  "وف الدقيقة تمنية وسبعين، عثمان فاديز جاب الفوز.",
+  "وهاد الخسارة جات تلاتة د الأيام من بعد ما الرجاء ربح الديربي.",
+  "وأنت، أشمن فريق كتشجع ف البطولة؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798394693
+}
