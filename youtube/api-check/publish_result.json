@@ -1,5 +1,5 @@
 {
  "ok": false,
- "source_sha": "0fee1147400e4ebfc7de0d246bf2e0eb8f486535e69487577682a72873cbb2df",
- "error": "secrets GitHub manquants : YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN"
+ "source_sha": "8ceaf4b2216e05039304b2f16dc87012c9506639e01a256dc4566fdcb5052aec",
+ "error": "connexion Google: YT_CLIENT_ID ou YT_CLIENT_SECRET incorrect (invalid_client)"
 }
