@@ -114,5 +114,6 @@
       "detail": "yt-02 : Buffer refuse un 2e Short le même jour (1 par 24 h sur le plan gratuit), Zapier 429 ; programmé dans Buffer le 28/12 à 22:50."
     }
   ],
-  "pending": []
+  "pending": [],
+  "api_ready": false
 }
