@@ -1,19 +1,85 @@
 {
   "version": 2,
-  "channel_checked": null,
+  "channel_checked": "2026-12-27",
   "shorts": [],
   "ideas": [
-    "Facture d'électricité qui monte : quels appareils consomment le plus à la maison",
-    "Téléphone plein : libérer de la place sans effacer ses photos",
-    "La paie finie avant le milieu du mois : noter où part l'argent",
-    "Wi-Fi lent dans une seule pièce : où placer le routeur",
-    "Batterie vide avant le soir : les réglages qui comptent",
-    "On oublie tout : la méthode d'une seule feuille",
-    "La nourriture jetée chaque semaine : ranger le frigo",
-    "Papiers de l'administration : la liste à vérifier avant de sortir",
-    "Voiture qui consomme trop : 5 choses à vérifier"
+    {
+      "theme": "téléphone",
+      "idea": "Téléphone plein : libérer de la place sans effacer ses photos"
+    },
+    {
+      "theme": "maison",
+      "idea": "Facture d'électricité qui monte : quels appareils consomment le plus"
+    },
+    {
+      "theme": "organisation",
+      "idea": "On oublie tout : la méthode d'une seule feuille"
+    },
+    {
+      "theme": "budget",
+      "idea": "La paie finie avant le milieu du mois : voir où part l'argent"
+    },
+    {
+      "theme": "maison",
+      "idea": "Wi-Fi lent dans une seule pièce : où placer le routeur"
+    },
+    {
+      "theme": "administration",
+      "idea": "Papiers de l'administration : la liste à vérifier avant de sortir"
+    },
+    {
+      "theme": "cuisine",
+      "idea": "La nourriture jetée chaque semaine : ranger le frigo"
+    },
+    {
+      "theme": "téléphone",
+      "idea": "Batterie vide avant le soir : les réglages qui comptent"
+    },
+    {
+      "theme": "voiture",
+      "idea": "Voiture qui consomme trop : 5 choses à vérifier"
+    },
+    {
+      "theme": "sécurité",
+      "idea": "WhatsApp piraté : activer la vérification en deux étapes"
+    },
+    {
+      "theme": "achats",
+      "idea": "Acheter en ligne sans se faire avoir : 4 vérifications"
+    },
+    {
+      "theme": "maison",
+      "idea": "Humidité et moisissure l'hiver : les gestes simples"
+    },
+    {
+      "theme": "téléphone",
+      "idea": "Numéros inconnus qui appellent sans arrêt : les bloquer"
+    },
+    {
+      "theme": "travail",
+      "idea": "CV sans réponse : les 3 erreurs les plus courantes"
+    },
+    {
+      "theme": "études",
+      "idea": "On relit et on oublie : réviser avec des questions"
+    },
+    {
+      "theme": "achats",
+      "idea": "Promo vraie ou fausse : comment vérifier le prix"
+    },
+    {
+      "theme": "organisation",
+      "idea": "Toujours en retard le matin : préparer la veille en 10 minutes"
+    },
+    {
+      "theme": "voiture",
+      "idea": "Batterie de voiture faible quand il fait froid : les signes"
+    }
   ],
   "weekly": [],
   "learnings": [],
-  "errors": []
+  "errors": [],
+  "pending": [
+    "youtube/yt-01-nassab"
+  ]
 }
