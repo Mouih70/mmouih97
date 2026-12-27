@@ -56,6 +56,11 @@ def call(method, url, headers=None, body=None, timeout=300):
 
 def refused(step, status, body):
     text = body.decode("utf-8", "replace")
+    if "invalid_client" in text:
+        if "not found" in text:
+            return Refused(f"{step}: YT_CLIENT_ID inconnu de Google (client supprime ou mal copie)")
+        return Refused(f"{step}: YT_CLIENT_SECRET refuse (l'ID client existe ; code secret mal copie, "
+                       "supprime, ou d'un autre client)")
     for key, hint in HINTS.items():
         if key in text:
             return Refused(f"{step}: {hint} ({key})")
@@ -87,6 +92,21 @@ def access_token():
     missing = [n for n in names if not vals[n]]
     if missing:
         raise Refused("secrets GitHub manquants : " + ", ".join(missing))
+    shape = []  # says which key is in the wrong box, never shows a value
+    if not vals[names[0]].endswith(".apps.googleusercontent.com"):
+        shape.append("YT_CLIENT_ID ne finit pas par .apps.googleusercontent.com" +
+                     (" (on dirait le code secret)" if vals[names[0]].startswith("GOCSPX-") else ""))
+    if not vals[names[1]].startswith("GOCSPX-"):
+        shape.append("YT_CLIENT_SECRET ne commence pas par GOCSPX-" +
+                     (" (on dirait l'ID client)" if "googleusercontent" in vals[names[1]] else ""))
+    if not vals[names[2]].startswith("1//"):
+        shape.append("YT_REFRESH_TOKEN ne commence pas par 1//" +
+                     (" (on dirait l'access token)" if vals[names[2]].startswith("ya29.") else ""))
+    for n in names:
+        if any(c.isspace() or c in "\"'" for c in vals[n]):
+            shape.append(f"{n} contient un espace, un retour a la ligne ou un guillemet")
+    if shape and not os.environ.get("YT_OAUTH_URL"):
+        raise Refused("cle mal collee : " + " ; ".join(shape))
     body = urllib.parse.urlencode({"client_id": vals[names[0]], "client_secret": vals[names[1]],
                                    "refresh_token": vals[names[2]], "grant_type": "refresh_token"}).encode()
     _, raw = with_retry("connexion Google", lambda: call(
