@@ -2730,6 +2730,85 @@
       "published_via": "windsor",
       "published_at": "2026-12-26T18:01:00Z",
       "tiktok_windsor": "2026-12-26T18:01"
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "2026-12-27T17:00",
+      "topic": "Botola Pro D1, 12e journée : l'AS FAR bat le MAT 2-0 à Tétouan (samedi 26/12), doublé d'Anas Bach (7e, 57e) ; l'AS FAR 2e avec 20 points, à égalité avec le CODM, à une unité du leader, le Kawkab de Marrakech ; le MAT avant-dernier avec 7 points",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "trial": false,
+      "folder": "posts/2026-12-27-far-mat-bach",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "night",
+      "accent": "teal",
+      "duration_s": 20.6,
+      "metricool": {},
+      "hook": "الجيش الملكي ربح على المغرب التطواني بجوج لصفر ف تطوان",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "هسبريس",
+        "لو360"
+      ],
+      "question": "شكون كتشوف غادي ياخد البطولة هاد العام؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 2 : match de samedi soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الجيش ربح ف تطوان وقرب من الصدارة » 5/5 (retenue, médiane 801 vues), chiffre « جوج أهداف ديال أنس باش رجعو الجيش للسباق » 4/5, date 2/5. Vérifié par Hespress FR (26/12 21:25) et Le360 avec MAP (26/12 20:11) ; points du Kawkab laissés de côté (seulement « à une unité du leader »). Carte satellite en encart (Tétouan) sur la scène 2 ; créneau 17:00, avant la fin d'Amal Tiznit-Raja."
+    },
+    {
+      "date": "2026-12-27",
+      "slot": "2026-12-27T18:00",
+      "topic": "Dossier : Ifrane détient le record officiel de froid d'Afrique, -23,9 °C le 11/02/1935 (OMM) ; 1635 m, Moyen Atlas, près de Fès, surnommée « la petite Suisse du Maroc » ; les forêts du Moyen Atlas près d'Ifrane abritent la plus grande population de magots, présents seulement au Maroc, en Algérie et à Gibraltar, seul macaque hors d'Asie, espèce en danger (UICN)",
+      "category": "nature",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "dossier",
+      "trial": false,
+      "folder": "posts/2026-12-27-ifrane-23-9",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "paper",
+      "accent": "orange",
+      "duration_s": 48.3,
+      "metricool": {},
+      "hook": "واش عارف بلي أبرد درجة تسجلات ف إفريقيا كاملة كانت ف إفران؟",
+      "hook_source": "autre",
+      "hook_model": "wach3aref",
+      "sources": [
+        "المنظمة العالمية للأرصاد الجوية",
+        "فوتورا ساينس",
+        "هسبريس",
+        "متحف التاريخ الطبيعي ف لندن",
+        "الاتحاد الدولي لحماية الطبيعة"
+      ],
+      "question": "واش عمرك شفتي الثلج ف إفران؟",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Dossier (9 scènes, 116 mots, voix 45,2 s) ; radar 8/10 (fraîcheur 1 : saison froide et vacances de fin d'année ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, kousouf 2,45×), chiffre « ناقص 23.9 درجة ف إفران » 4/5, premiere 3/5. Record, date et altitude : OMM (tableau des records), Futura Sciences et Hespress FR ; « petite Suisse » : Futura et Hespress FR ; magots : Natural History Museum et UICN ; chiffres de population (une seule source) et nourrissage laissés de côté. Carte satellite en encart (Ifrane, Fès) sur la scène 4."
     }
   ],
   "comments": [],
@@ -3658,6 +3737,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "13:35 : 2 reels prêts (far-mat-bach pour 17:00, dossier ifrane-23-9 pour 18:00, aperçus vérifiés) mais git push refusé (403 : « Claude doesn't have GitHub access to Mouih70/mmouih97 ») au 1er essai et au 2e ; commit par l'API GitHub bloqué par le mode auto : voix pas demandées, aucun post ; Mohammed prévenu (reconnecter GitHub, installer l'app Claude sur le repo) ; un nouvel essai prévu à 16:40."
+    },
+    {
+      "date": "2026-12-27",
+      "step": "publish",
+      "detail": "16:10 : push GitHub accepté après la reconnexion faite par Mohammed (« chof daba ») ; voix Gemini revenues en 2 min (Laomedeia 17,5 s, Puck 45,2 s) ; rendus de 20,6 s et 48,3 s, check_media ok, images contrôlées ; far-mat-bach à 17:00 et ifrane-23-9 à 18:00 par le secours Windsor (Instagram puis TikTok tiktok_organic), réveil par send_later ; résultat d'Amal Tiznit-Raja (16:00) candidat pour 19:00."
     }
   ],
   "plan": [
