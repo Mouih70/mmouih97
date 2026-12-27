@@ -28,6 +28,7 @@ def main():
             sys.exit(f"{need} missing in {src.name}: it cannot become a Short")
     out = ROOT / "youtube" / src.name
     out.mkdir(parents=True, exist_ok=True)
+    (out / "short.mp4").unlink(missing_ok=True)  # a failed render must not leave an old video behind
     tmp = pathlib.Path("/tmp/yt-short") / src.name
     shutil.rmtree(tmp, ignore_errors=True)
     tmp.mkdir(parents=True)
@@ -41,7 +42,21 @@ def main():
     import common
     base = common.load_config
     common.load_config = lambda: {**base(), "brand": CHANNEL, "handle": CHANNEL}
-    sys.argv = [str(RENDER / "reel2.py"), str(tmp / "spec.json"), str(tmp)]
+    # YouTube only: a last word that would wrap the subtitle onto two lines (over the channel name)
+    # is shown with the word before it instead. agent/render/reel2.py itself is not changed.
+    code = (RENDER / "reel2.py").read_text(encoding="utf-8")
+    old = "                chunks[-1].append(group[0])\n"
+    if code.count(old) != 1:
+        sys.exit("reel2.py changed: check the subtitle rule in make_short.py")
+    new = ("                if sum(len(clean(x['text'])) for x in chunks[-1] + group) > 24 and len(chunks[-1]) > 2:\n"
+           "                    group.insert(0, chunks[-1].pop())\n"
+           "                    chunks.append(group)\n"
+           "                else:\n"
+           "                    chunks[-1].append(group[0])\n")
+    script = tmp / "reel2_youtube.py"
+    code = code.replace(old, new).replace("pathlib.Path(__file__).resolve().parent", f"pathlib.Path({str(RENDER)!r})")
+    script.write_text(code, encoding="utf-8")
+    sys.argv = [str(script), str(tmp / "spec.json"), str(tmp)]
     try:
         runpy.run_path(sys.argv[0], run_name="__main__")
     except SystemExit as e:
