@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "أشرف حكيمي تختار أحسن مدافع ف العالم ف جوائز غلوب سوكر ف دبي!",
+  "فات على مدافعين كبار، بحال كوبارسي ديال برشلونة.",
+  "وهادا ف عام ربح فيه دوري الأبطال للمرة التانية على التوالي مع باريس.",
+  "ف الشرق الأوسط، بونو ورحيمي كانو ف النهائي، وربحها فيليكس.",
+  "وأنت، شكون أحسن لاعب مغربي ف ألفين وستة وعشرين عندك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798478688
+}
