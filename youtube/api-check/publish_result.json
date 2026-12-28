@@ -1,5 +1,5 @@
 {
  "ok": false,
- "source_sha": "4b4ddf5d7fd658b17c5f1fd3c00534c4faeba46ffdffa7c7ffb8aba528571d92",
- "error": "cle mal collee : YT_CLIENT_ID ne finit pas par .apps.googleusercontent.com ; YT_CLIENT_SECRET ne commence pas par GOCSPX- ; YT_REFRESH_TOKEN ne commence pas par 1// ; YT_REFRESH_TOKEN contient en fait YT_CLIENT_SECRET ; le meme texte a ete colle dans plusieurs secrets"
+ "source_sha": "df84ed2ae5333533eef74928b8e96ee5aa3aeb37ddaa9373a98d1a7ad6ffd9ff",
+ "error": "cle mal collee : YT_REFRESH_TOKEN ne commence pas par 1// (on dirait l'access token) ; YT_CLIENT_ID : la bonne cle est dedans, mais avec du texte en trop ; YT_CLIENT_SECRET : la bonne cle est dedans, mais avec du texte en trop"
 }
