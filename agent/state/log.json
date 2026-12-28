@@ -3101,7 +3101,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-28-vignette-2027",
-      "media_id": null,
+      "media_id": "18086907785765036",
       "permalink": null,
       "voice": "fenrir",
       "look": "paper",
@@ -3131,7 +3131,14 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 9/10 (fraîcheur 2 : guide de Médias24 du 28/12 à 12:04, banques déjà ouvertes au paiement de 2027 ; intérêt 3 : tous les automobilistes, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; accroches notées : tahdir « الفينييت ديال 2027 خاصك تخلصها قبل 31 يناير » 5/5 (retenue), date « من 1 يناير، خلص الفينييت ديال 2027 أونلاين بلاش » 4/5, khorafa 3/5 (idée fausse pas vérifiée). Vérifié par Médias24 (28/12/2026, articles 208, 260, 261 du CGI), Le Matin (07/01/2026), Maroc.ma avec la MAP (communiqué de la DGI du 21/01/2026) et finances.gov.ma (paiement électronique gratuit) ; laissés de côté : tarifs 2027 (une seule source de 2027), effacement des arriérés des véhicules de plus de 10 ans (loi de finances 2027, gouvernement), détail des pénalités (10 % ou 15 % selon les sources). Scène 3 réécrite et revoicée après le 1er rendu (groupe de sous-titres de 5 mots sur 2 lignes, sur le @handle ; titre avec un mot seul à la ligne) ; voix Fenrir 21,2 s pour 52 mots, reel de 24,3 s, check_media ok."
+      "note": "Radar 9/10 (fraîcheur 2 : guide de Médias24 du 28/12 à 12:04, banques déjà ouvertes au paiement de 2027 ; intérêt 3 : tous les automobilistes, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; accroches notées : tahdir « الفينييت ديال 2027 خاصك تخلصها قبل 31 يناير » 5/5 (retenue), date « من 1 يناير، خلص الفينييت ديال 2027 أونلاين بلاش » 4/5, khorafa 3/5 (idée fausse pas vérifiée). Vérifié par Médias24 (28/12/2026, articles 208, 260, 261 du CGI), Le Matin (07/01/2026), Maroc.ma avec la MAP (communiqué de la DGI du 21/01/2026) et finances.gov.ma (paiement électronique gratuit) ; laissés de côté : tarifs 2027 (une seule source de 2027), effacement des arriérés des véhicules de plus de 10 ans (loi de finances 2027, gouvernement), détail des pénalités (10 % ou 15 % selon les sources). Scène 3 réécrite et revoicée après le 1er rendu (groupe de sous-titres de 5 mots sur 2 lignes, sur le @handle ; titre avec un mot seul à la ligne) ; voix Fenrir 21,2 s pour 52 mots, reel de 24,3 s, check_media ok.",
+      "published_via": "windsor",
+      "published_at": "2026-12-28T17:00:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-28T17:02"
     }
   ],
   "comments": [],
@@ -4150,6 +4157,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "13:49 : 2 reels prêts et poussés (bakkali-1349, commit bba550e ; vignette-2027, commit 861e70c ; voix Gemini revenues en 1 à 2 min, check_media ok, images contrôlées) : secours Windsor aux créneaux 17:00 (vignette-2027) et 18:00 (bakkali-1349), réveil par send_later, puis TikTok par Windsor tiktok_organic au même créneau ; créneau 19:00 gardé pour les Globe Soccer Awards ; notification de fin envoyée vers 13:52 avec ces posts."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "17:00 : reel vignette-2027 publié sur Instagram par le secours Windsor (media 18086907785765036, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
