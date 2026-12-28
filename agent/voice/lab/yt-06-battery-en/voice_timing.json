@@ -1,0 +1,530 @@
+{
+ "duration": 28.75,
+ "segments": [
+  {
+   "start": 0.03,
+   "end": 3.88
+  },
+  {
+   "start": 3.88,
+   "end": 7.3
+  },
+  {
+   "start": 7.3,
+   "end": 11.9
+  },
+  {
+   "start": 11.9,
+   "end": 16.7
+  },
+  {
+   "start": 16.7,
+   "end": 21.25
+  },
+  {
+   "start": 21.25,
+   "end": 25.65
+  },
+  {
+   "start": 25.65,
+   "end": 28.75
+  }
+ ],
+ "words": [
+  {
+   "text": "Phone",
+   "start": 0.03,
+   "end": 0.21
+  },
+  {
+   "text": "dead",
+   "start": 0.23,
+   "end": 0.4
+  },
+  {
+   "text": "by",
+   "start": 0.42,
+   "end": 0.55
+  },
+  {
+   "text": "dinner?",
+   "start": 0.57,
+   "end": 0.83
+  },
+  {
+   "text": "Change",
+   "start": 1.07,
+   "end": 1.34
+  },
+  {
+   "text": "these",
+   "start": 1.36,
+   "end": 1.59
+  },
+  {
+   "text": "three",
+   "start": 1.61,
+   "end": 1.73
+  },
+  {
+   "text": "settings",
+   "start": 1.75,
+   "end": 2.1
+  },
+  {
+   "text": "before",
+   "start": 2.12,
+   "end": 2.49
+  },
+  {
+   "text": "you",
+   "start": 2.51,
+   "end": 2.66
+  },
+  {
+   "text": "blame",
+   "start": 2.68,
+   "end": 2.94
+  },
+  {
+   "text": "the",
+   "start": 2.96,
+   "end": 3.0
+  },
+  {
+   "text": "battery.",
+   "start": 3.02,
+   "end": 3.34
+  },
+  {
+   "text": "Your",
+   "start": 3.88,
+   "end": 4.09
+  },
+  {
+   "text": "screen",
+   "start": 4.11,
+   "end": 4.4
+  },
+  {
+   "text": "is",
+   "start": 4.42,
+   "end": 4.45
+  },
+  {
+   "text": "one",
+   "start": 4.42,
+   "end": 4.73
+  },
+  {
+   "text": "of",
+   "start": 4.75,
+   "end": 4.78
+  },
+  {
+   "text": "the",
+   "start": 4.78,
+   "end": 4.91
+  },
+  {
+   "text": "biggest",
+   "start": 4.93,
+   "end": 5.32
+  },
+  {
+   "text": "battery",
+   "start": 5.34,
+   "end": 5.52
+  },
+  {
+   "text": "drains,",
+   "start": 5.54,
+   "end": 5.88
+  },
+  {
+   "text": "so",
+   "start": 5.9,
+   "end": 6.07
+  },
+  {
+   "text": "start",
+   "start": 6.09,
+   "end": 6.36
+  },
+  {
+   "text": "there.",
+   "start": 6.38,
+   "end": 6.54
+  },
+  {
+   "text": "One.",
+   "start": 7.3,
+   "end": 7.56
+  },
+  {
+   "text": "Turn",
+   "start": 7.75,
+   "end": 7.88
+  },
+  {
+   "text": "on",
+   "start": 7.9,
+   "end": 8.1
+  },
+  {
+   "text": "auto",
+   "start": 8.12,
+   "end": 8.38
+  },
+  {
+   "text": "brightness.",
+   "start": 8.4,
+   "end": 8.81
+  },
+  {
+   "text": "The",
+   "start": 9.02,
+   "end": 9.16
+  },
+  {
+   "text": "screen",
+   "start": 9.18,
+   "end": 9.72
+  },
+  {
+   "text": "gets",
+   "start": 9.74,
+   "end": 9.92
+  },
+  {
+   "text": "bright",
+   "start": 9.94,
+   "end": 10.38
+  },
+  {
+   "text": "only",
+   "start": 10.4,
+   "end": 10.69
+  },
+  {
+   "text": "when",
+   "start": 10.71,
+   "end": 10.96
+  },
+  {
+   "text": "it",
+   "start": 10.98,
+   "end": 11.03
+  },
+  {
+   "text": "needs",
+   "start": 11.05,
+   "end": 11.35
+  },
+  {
+   "text": "to.",
+   "start": 11.37,
+   "end": 11.62
+  },
+  {
+   "text": "Two.",
+   "start": 11.9,
+   "end": 12.01
+  },
+  {
+   "text": "Make",
+   "start": 12.11,
+   "end": 12.25
+  },
+  {
+   "text": "the",
+   "start": 12.27,
+   "end": 12.46
+  },
+  {
+   "text": "screen",
+   "start": 12.48,
+   "end": 12.61
+  },
+  {
+   "text": "turn",
+   "start": 12.63,
+   "end": 12.76
+  },
+  {
+   "text": "off",
+   "start": 12.78,
+   "end": 12.91
+  },
+  {
+   "text": "sooner.",
+   "start": 12.93,
+   "end": 13.17
+  },
+  {
+   "text": "Thirty",
+   "start": 13.39,
+   "end": 13.66
+  },
+  {
+   "text": "seconds",
+   "start": 13.68,
+   "end": 13.89
+  },
+  {
+   "text": "is",
+   "start": 13.91,
+   "end": 14.0
+  },
+  {
+   "text": "enough.",
+   "start": 14.02,
+   "end": 14.35
+  },
+  {
+   "text": "On",
+   "start": 14.74,
+   "end": 14.83
+  },
+  {
+   "text": "iPhone,",
+   "start": 14.85,
+   "end": 15.12
+  },
+  {
+   "text": "look",
+   "start": 15.14,
+   "end": 15.42
+  },
+  {
+   "text": "for",
+   "start": 15.44,
+   "end": 15.5
+  },
+  {
+   "text": "Auto-Lock.",
+   "start": 15.52,
+   "end": 16.01
+  },
+  {
+   "text": "Three.",
+   "start": 16.7,
+   "end": 16.92
+  },
+  {
+   "text": "Open",
+   "start": 17.22,
+   "end": 17.49
+  },
+  {
+   "text": "Settings,",
+   "start": 17.51,
+   "end": 17.83
+  },
+  {
+   "text": "then",
+   "start": 17.85,
+   "end": 18.08
+  },
+  {
+   "text": "Battery.",
+   "start": 18.1,
+   "end": 18.39
+  },
+  {
+   "text": "Find",
+   "start": 18.8,
+   "end": 19.06
+  },
+  {
+   "text": "the",
+   "start": 19.08,
+   "end": 19.11
+  },
+  {
+   "text": "app",
+   "start": 19.09,
+   "end": 19.27
+  },
+  {
+   "text": "that",
+   "start": 19.29,
+   "end": 19.42
+  },
+  {
+   "text": "uses",
+   "start": 19.44,
+   "end": 19.77
+  },
+  {
+   "text": "the",
+   "start": 19.79,
+   "end": 19.82
+  },
+  {
+   "text": "most,",
+   "start": 19.8,
+   "end": 20.06
+  },
+  {
+   "text": "and",
+   "start": 20.08,
+   "end": 20.18
+  },
+  {
+   "text": "limit",
+   "start": 20.2,
+   "end": 20.62
+  },
+  {
+   "text": "it.",
+   "start": 20.64,
+   "end": 20.72
+  },
+  {
+   "text": "Long",
+   "start": 21.25,
+   "end": 21.45
+  },
+  {
+   "text": "day",
+   "start": 21.47,
+   "end": 21.68
+  },
+  {
+   "text": "ahead?",
+   "start": 21.7,
+   "end": 21.9
+  },
+  {
+   "text": "Switch",
+   "start": 22.14,
+   "end": 22.37
+  },
+  {
+   "text": "on",
+   "start": 22.39,
+   "end": 22.57
+  },
+  {
+   "text": "Battery",
+   "start": 22.59,
+   "end": 23.0
+  },
+  {
+   "text": "Saver",
+   "start": 23.02,
+   "end": 23.14
+  },
+  {
+   "text": "in",
+   "start": 23.16,
+   "end": 23.31
+  },
+  {
+   "text": "the",
+   "start": 23.33,
+   "end": 23.55
+  },
+  {
+   "text": "morning,",
+   "start": 23.57,
+   "end": 23.9
+  },
+  {
+   "text": "not",
+   "start": 24.01,
+   "end": 24.22
+  },
+  {
+   "text": "at",
+   "start": 24.24,
+   "end": 24.36
+  },
+  {
+   "text": "five",
+   "start": 24.38,
+   "end": 24.58
+  },
+  {
+   "text": "percent.",
+   "start": 24.6,
+   "end": 24.88
+  },
+  {
+   "text": "So,",
+   "start": 25.65,
+   "end": 25.82
+  },
+  {
+   "text": "which",
+   "start": 25.84,
+   "end": 26.14
+  },
+  {
+   "text": "app",
+   "start": 26.16,
+   "end": 26.22
+  },
+  {
+   "text": "is",
+   "start": 26.24,
+   "end": 26.47
+  },
+  {
+   "text": "first",
+   "start": 26.49,
+   "end": 26.66
+  },
+  {
+   "text": "on",
+   "start": 26.68,
+   "end": 26.86
+  },
+  {
+   "text": "your",
+   "start": 26.88,
+   "end": 27.16
+  },
+  {
+   "text": "battery",
+   "start": 27.18,
+   "end": 27.56
+  },
+  {
+   "text": "list?",
+   "start": 27.58,
+   "end": 27.74
+  },
+  {
+   "text": "Tell",
+   "start": 27.95,
+   "end": 28.05
+  },
+  {
+   "text": "me",
+   "start": 28.07,
+   "end": 28.27
+  },
+  {
+   "text": "in",
+   "start": 28.29,
+   "end": 28.32
+  },
+  {
+   "text": "the",
+   "start": 28.29,
+   "end": 28.51
+  },
+  {
+   "text": "comments.",
+   "start": 28.53,
+   "end": 28.71
+  }
+ ],
+ "voice": "gemini:Puck",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "3b3f2fc1f8024ee2540c7121a9dbf97fc3fda46e23c141c4718458c531c03d84"
+}
