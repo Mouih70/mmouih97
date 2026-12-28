@@ -65,6 +65,10 @@ place matters): per line-art scene, "card": {"view": "place", "place": "rabat", 
   "icon": "..."}, at 0.9 s then every 1.2 s, or "at"), "rot" (degrees, -4 to 4). A card like a photo taped on
   the page covers the drawing band (y 640-1250) for the whole scene: NASA Blue Marble with Natural Earth relief
   (public domain, assets/basemap.jpg, 30°W-16°E, 10°N-58°N), Morocco whole in green. Not with "stat".
+English reels (Mohammed, 28/12/2026: a mix with the latest news in English, for viewers abroad): "lang": "en"
+  lays the page out left to right (titles word by word from the left, subtitles, labels, chips, outro, progress
+  bar) and gives English defaults to "tag" and "outro"; "lang": "ar" (default) is unchanged. No "search" in an
+  English reel (the bar is drawn for right-to-left typing).
 Writes FOLDER/reel.mp4 and FOLDER/cover.jpg (frame used as cover, see "cover_ms").
 "crf" (optional, 18 to 30, default 20): H.264 quality; from 17/12/2026 the reels use 26 (playbook 2.5 and
 2.10: up to 10 reels a day, files about half as big in the public repo; Instagram and TikTok re-encode anyway).
@@ -355,9 +359,10 @@ def rich(text):
 ARABIC = re.compile(r"[؀-ۿݐ-ݿࢠ-ࣿﭐ-﷿ﹰ-﻿]")
 
 
-def rich_words(text):
+def rich_words(text, ltr=False):
     """Like rich(), one span per word (titles that come in word by word); *words* get the marker.
-    Words without Arabic letters that follow each other ("GTA 6") stay in one span, to keep their order."""
+    Words without Arabic letters that follow each other ("GTA 6") stay in one span, to keep their order
+    (right-to-left titles only: in an English title, "ltr", every word is its own span)."""
     out = []
     for p in re.split(r"(\*[^*]+\*)", text or ""):
         if p.startswith("*") and p.endswith("*") and len(p) > 2:
@@ -372,7 +377,7 @@ def rich_words(text):
                 k += 1
                 continue
             run = [tok]
-            while (not ARABIC.search(run[-1]) and k + 2 < len(toks) and not toks[k + 1].strip()
+            while (not ltr and not ARABIC.search(run[-1]) and k + 2 < len(toks) and not toks[k + 1].strip()
                    and not ARABIC.search(toks[k + 2]) and not ARABIC.search(tok)):
                 run += [" ", toks[k + 2]]
                 k += 2
@@ -955,6 +960,17 @@ CSS4 = """
    .replace("__H__", str(MC["h"])).replace("__B__", str(MC["b"])).replace("__IMGW__", str(BASEMAP["w"])) \
    .replace("__IMGH__", str(BASEMAP["h"]))
 
+# English reels ("lang": "en", Mohammed, 28/12/2026): the same page, read left to right
+CSS_LTR = """
+.sub .in{direction:ltr}
+body:not(.look-paper) .sub .in{border-right:none;border-left:10px solid var(--acc)}
+.lineart .card .t.kin{direction:ltr}
+.lineart .hm{background-position:0 var(--mpos)}
+#outro li{direction:ltr}
+.mc-tag,.mc-chip{direction:ltr}
+#progfill{right:auto;left:0}
+"""
+
 
 def build(spec, timing, photos=None):
     photos = photos or {}
@@ -972,6 +988,10 @@ def build(spec, timing, photos=None):
     style = spec.get("style", "map")
     if style not in ("map", "lineart"):
         sys.exit('"style" must be "map" or "lineart"')
+    lang = str(spec.get("lang", "ar")).lower()
+    if lang not in ("ar", "en"):
+        sys.exit('"lang" must be "ar" (default) or "en"')
+    ltr = lang == "en"
     look = spec.get("look", "night")
     if look not in LOOKS:
         sys.exit(f'"look" must be one of {", ".join(LOOKS)}')
@@ -1064,6 +1084,8 @@ def build(spec, timing, photos=None):
                          "accent": palette.get(it.get("accent")), "scene": i, "move": move,
                          "gait": lineart.GAIT_STEP.get(name, 0) if move else 0}
                 if kind == "search":
+                    if ltr:
+                        sys.exit('"search" is not available in an English reel ("lang": "en")')
                     w_bar = float(it.get("w", 720))
                     entry.update({"q": str(it["search"]).strip(), "w": w_bar, "qx": w_bar / 2 - 104,
                                   "results": max(0, min(4, int(it.get("results", 3))))})
@@ -1136,6 +1158,8 @@ def visible_countries(needed):
 
 def page_html(spec, tl, photos=None):
     photos = photos or {}
+    lang = "en" if str(spec.get("lang", "ar")).lower() == "en" else "ar"   # checked in build()
+    ltr = lang == "en"
     countries = visible_countries(tl["needed"])
     paths = "".join(f"<path class='{'mar' if c['id'] == 'MAR' else 'land'}' d='{c['d']}'/>" for c in countries)
     svg = (f"<svg id='map' width='{W}' height='{H}' viewBox='0 0 {W} {H}'>"
@@ -1146,7 +1170,7 @@ def page_html(spec, tl, photos=None):
     for c in tl["cards"]:
         inner = f"<div class='pill'>{esc(c['pill'])}</div>" if c.get("pill") else ""
         if c.get("title"):
-            inner += (f"<div class='t kin'>{rich_words(c['title'])}</div>" if c.get("kin")
+            inner += (f"<div class='t kin'>{rich_words(c['title'], ltr)}</div>" if c.get("kin")
                       else f"<div class='t'>{rich(c['title'])}</div>")
         if c.get("statraw") is not None:
             num = esc(c["statraw"]) if not c.get("stat") else ""
@@ -1157,7 +1181,7 @@ def page_html(spec, tl, photos=None):
     icons = "".join(f"<div class='ico' id='{e['id']}' style='left:0;top:0;width:{e['size']}px;height:{e['size']}px'>"
                     f"{icon_svg(e['name'], e['size'])}</div>" for e in tl["icons"])
     shots = "".join(f"<div class='photo' id='{e['id']}'><img src='{photos[int(e['id'][2:])]}'>"
-                    f"<div class='ai'>صورة توضيحية</div></div>" for e in tl["shots"])
+                    f"<div class='ai'>{'Illustration' if ltr else 'صورة توضيحية'}</div></div>" for e in tl["shots"])
     look = LOOKS[tl.get("look", "night")]
     lineart_style = tl.get("style") == "lineart"
     palette = look["accents"] if lineart_style else ACCENTS
@@ -1226,20 +1250,26 @@ def page_html(spec, tl, photos=None):
                    "".join(f"<span class='w' id='{w['id']}'>{esc(w['text'])}</span>" for w in s["words"]) +
                    "</div></div>" for s in tl["subs"])
     o = spec.get("outro") or {}
+    d_pts, d_title, d_footer, d_tag = ((["New trend every day", "Verified facts"], "Follow us",
+                                        "Send it to someone who needs to know", "TRENDING TODAY") if ltr else
+                                       (["ترند جديد كل نهار", "معلومة مأكدة"], "تابعنا",
+                                        "صيفطها لشي واحد خاصو يعرف", "ترند اليوم"))
     pts = "".join(f"<li class='pop'><i></i><span>{esc(p)}</span></li>"
-                  for p in (o.get("points") or ["ترند جديد كل نهار", "معلومة مأكدة"]))
+                  for p in (o.get("points") or d_pts))
     outro = (f"<div id='outro'{bg}><div class='b pop'>{esc(CFG['brand'])}</div>"
-             f"<div class='tt pop'>{esc(o.get('title', 'تابعنا'))}</div>"
+             f"<div class='tt pop'>{esc(o.get('title', d_title))}</div>"
              f"<div class='search pop'>{icon_svg('magnifying-glass-tilted-left', 64)}<span class='q' id='q'></span>"
              f"<span class='caret' id='caret'></span></div><ul>{pts}</ul>"
-             f"<div class='f pop'>{esc(o.get('footer', 'صيفطها لشي واحد خاصو يعرف'))}</div></div>")
-    head = (f"<div class='head'><div class='tag'>{esc(spec.get('tag', 'ترند اليوم'))}</div>"
+             f"<div class='f pop'>{esc(o.get('footer', d_footer))}</div></div>")
+    head = (f"<div class='head'><div class='tag'>{esc(spec.get('tag', d_tag))}</div>"
             f"<div class='brand'>{esc(CFG['brand'])}</div></div>")
     js = (JS.replace("__TL__", json.dumps({k: v for k, v in tl.items() if k not in ("needed", "starts")},
                                           ensure_ascii=False))
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
-    return ("<!doctype html><html lang='ar' dir='rtl'><head><meta charset='utf-8'>"
-            f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}\n{CSS4}</style></head><body class='{body_cls}' "
+    if ltr:  # English reel: the name tags of the drawings read left to right too
+        art = art.replace("direction='rtl'", "direction='ltr'")
+    return (f"<!doctype html><html lang='{lang}' dir='{'ltr' if ltr else 'rtl'}'><head><meta charset='utf-8'>"
+            f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}\n{CSS4}{CSS_LTR if ltr else ''}</style></head><body class='{body_cls}' "
             f"style='--acc:{accent}'><div id='stage'{bg}>{svg}<div class='grain'></div>{shots}{art}{mch}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
             f"<div id='chrome'>{head}{''.join(cards)}{icons}{subs}<div class='handle'>{esc(CFG['handle'])}</div>"
