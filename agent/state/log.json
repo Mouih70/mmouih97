@@ -3139,6 +3139,47 @@
         "url": null
       },
       "tiktok_windsor": "2026-12-28T17:02"
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28T19:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "trial": false,
+      "folder": "posts/2026-12-28-hakimi-globe",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "chalk",
+      "accent": "yellow",
+      "card": false,
+      "seed": 202612286,
+      "duration_s": 22.45,
+      "metricool": {},
+      "hook": "أشرف حكيمي أحسن مدافع ف العالم ف جوائز غلوب سوكر 2026",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "الشرق للأخبار الرياضية",
+        "غول",
+        "بطولات"
+      ],
+      "question": "شكون أحسن لاعب مغربي ف 2026 عندك؟",
+      "topic": "Globe Soccer Awards 2026 (lundi 28/12, Atlantis The Palm, Dubaï) : Achraf Hakimi (PSG) élu meilleur défenseur, devant notamment Pau Cubarsí (Barcelone), l'année de sa 2e Ligue des champions de suite avec le PSG ; meilleur joueur du Moyen-Orient : João Félix (Al-Nassr), devant les finalistes marocains Yassine Bounou (Al-Hilal) et Soufiane Rahimi (Al Ain), après 3 éditions gagnées par Cristiano Ronaldo",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 10/10 (fraîcheur 3 : prix remis vers 16:50, cérémonie en cours ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « حكيمي أحسن مدافع ف العالم ف غلوب سوكر » 5/5 (retenue), chiffre « جوج د دوري الأبطال وجائزة أحسن مدافع » 3/5, premiere 2/5 (pas vérifiée). Vérifié par Asharq Sports (16:53 et 17:00), Goal, Al Moharir et Btolat (17:04) ; meilleur joueur du monde pas encore annoncé à 17:30 (Hakimi parmi les 14 finalistes), « 1re fois pour un Marocain » et finale de la CAN laissés de côté. Titres des scènes 1 et 5 raccourcis après le 1er rendu (mot seul à la ligne) ; voix Laomedeia 19,4 s pour 58 mots, reel de 22,5 s, check_media ok."
     }
   ],
   "comments": [],
