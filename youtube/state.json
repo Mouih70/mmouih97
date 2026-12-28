@@ -26,7 +26,8 @@
       "duration_s": 40.7,
       "stats": null,
       "via": "api",
-      "sent_at": "2026-12-28T10:00"
+      "sent_at": "2026-12-28T10:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-28",
@@ -35,11 +36,12 @@
       "theme": "maison",
       "video_id": "VRrSFp4CchE",
       "url": "https://www.youtube.com/watch?v=VRrSFp4CchE",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-28T13:00",
       "duration_s": 34.7,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "in_playlist": true
     },
     {
       "date": "2026-12-28",
@@ -48,11 +50,12 @@
       "theme": "voiture",
       "video_id": "RwNUzbBBlw0",
       "url": "https://www.youtube.com/watch?v=RwNUzbBBlw0",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-28T16:00",
       "duration_s": 40.3,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "in_playlist": true
     },
     {
       "date": "2026-12-29",
@@ -130,7 +133,8 @@
   "learnings": [
     "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4.",
     "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API.",
-    "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier."
+    "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier.",
+    "Dessins (28/12) : dans yt-03, le routeur est dessiné comme une radio ; vérifier que chaque dessin montre le bon objet."
   ],
   "errors": [
     {
@@ -145,5 +149,29 @@
     }
   ],
   "pending": [],
-  "api_ready": true
+  "api_ready": true,
+  "playlist_id": "PLLKUgpXyMkrA",
+  "channel": {
+    "date": "2026-12-28",
+    "description": "darija, série « الحل ساهل »",
+    "country": "MA",
+    "previous": {
+      "description": "",
+      "keywords": "",
+      "country": null,
+      "banner": null
+    },
+    "section": "iJLXf_7B368",
+    "unlisted": [
+      "oUsF57i1RtE",
+      "et6Q0MZMaX4",
+      "zwStR1bkRsU",
+      "Lmyyxwu7Z2I",
+      "lS7sLtV091U",
+      "BbUP4vAHLrM",
+      "KJEybT7gN-I",
+      "qnphBZ7HXuw"
+    ],
+    "note": "publiques avant le 28/12/2026 ; à remettre publiques si Mohammed le demande"
+  }
 }

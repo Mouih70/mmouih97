@@ -6,6 +6,7 @@ The agent pushes youtube/<slug>/publish.json next to short.mp4 and meta.json:
 This script uploads the video (public now, or scheduled by YouTube itself at publish_at) and writes
 youtube/<slug>/publish_result.json: {"ok", "video_id", "url", "publish_at", "source_sha"} or {"ok": false, "error"}.
 youtube/api-check/publish.json only checks the keys and the channel, without uploading.
+youtube/channel-banner/publish.json sends youtube/channel-banner/banner.png as the channel banner (2560x1440, 6 MB).
 
 Secrets (GitHub > Settings > Secrets and variables > Actions): YT_CLIENT_ID, YT_CLIENT_SECRET, YT_REFRESH_TOKEN
 (scopes youtube.upload and youtube.readonly). They are never printed. Standard library only.
@@ -203,6 +204,16 @@ def upload(path, body, token):
     raise Refused(f"envoi interrompu, resultat inconnu ({last}) : verifier la chaine avant tout nouvel essai")
 
 
+def upload_banner(path, token):
+    data = path.read_bytes()
+    if len(data) > 6 * 1024 * 1024 or data[:8] != b"\x89PNG\r\n\x1a\n":
+        raise Refused("banniere refusee : PNG de 6 Mo au plus")
+    _, raw = with_retry("envoi de la banniere", lambda: call(
+        "POST", f"{API}/upload/youtube/v3/channelBanners/insert?uploadType=media",
+        {"Authorization": f"Bearer {token}", "Content-Type": "image/png"}, data, 300))
+    return json.loads(raw).get("url")
+
+
 def when(value):
     """publish_at as UTC, or None when it is empty or less than 10 minutes away (then: public now)."""
     if not value:
@@ -244,6 +255,8 @@ def main():
                 raise Refused(failure)
             if req.parent.name == "api-check":
                 out.update(ok=True, check="cles et chaine marketmall : ok")
+            elif req.parent.name == "channel-banner":
+                out.update(ok=True, banner_url=upload_banner(req.with_name("banner.png"), token))
             else:
                 video = req.with_name("short.mp4")
                 vsha = hashlib.sha256(video.read_bytes()).hexdigest()
