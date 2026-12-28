@@ -2914,7 +2914,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-28-wydad-husa-2-2",
-      "media_id": null,
+      "media_id": "18115421372306612",
       "permalink": null,
       "voice": "fenrir",
       "look": "night",
@@ -2948,7 +2948,10 @@
       "tiktok": {
         "id": null,
         "url": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-28T10:00:00Z",
+      "tiktok_windsor": "2026-12-28T10:02"
     },
     {
       "date": "2026-12-28",
@@ -4019,6 +4022,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "07:57 : 3 reels prêts et poussés (commit 04c623c ; voix Gemini revenues en 2 à 3 min, voix du dossier redemandée une fois pour un groupe de sous-titres trop long ; check_media ok sur les 3 reels, images contrôlées ; cover.jpg 9:16 refusée par check_media comme image de post, sans effet : la couverture est l'image à 1,6 s) : Instagram par le secours Windsor aux créneaux 10:00 (wydad-husa-2-2), 11:00 (avengers-1-5-milliard) et 12:00 (asoud-2026, dossier), réveil de la session par un rappel send_later à chaque créneau, puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 09:00 et 13:00 laissés libres (3 reels par exécution au plus) ; notification de fin envoyée vers 07:58 avec ces 3 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "10:00 : reel wydad-husa-2-2 publié sur Instagram par le secours Windsor (media 18115421372306612, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
