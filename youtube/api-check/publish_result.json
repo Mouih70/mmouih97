@@ -1,5 +1,5 @@
 {
- "ok": false,
- "source_sha": "46ade352ae07311863f692b63c7138d991f54e9cc1a61b595544aafdeb35a9cf",
- "error": "cle mal collee : YT_REFRESH_TOKEN ne commence pas par 1// (on dirait l'access token) ; ID client et code secret : acceptes par Google"
+ "ok": true,
+ "source_sha": "1bb0db05c0f51eed195386608ad032f78060421fb577e885d2752640f9b433ef",
+ "check": "cles et chaine marketmall : ok"
 }
