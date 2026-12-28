@@ -15,17 +15,17 @@
       "stats": null
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-28",
       "folder": "youtube/yt-02-tele-3amer",
       "title": "التيليفون عامر؟ خويه بلا ما تمسح تصاورك (3 خطوات)",
       "theme": "téléphone",
       "video_id": null,
       "url": null,
-      "buffer_post": "6b31972e31208f43e1bbbee2",
       "status": "scheduled",
-      "due_at": "2026-12-29T15:40",
+      "due_at": "2026-12-28T10:00",
       "duration_s": 40.7,
-      "stats": null
+      "stats": null,
+      "via": "api"
     }
   ],
   "ideas": [
@@ -100,7 +100,8 @@
   ],
   "weekly": [],
   "learnings": [
-    "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4."
+    "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4.",
+    "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API."
   ],
   "errors": [
     {
@@ -115,5 +116,5 @@
     }
   ],
   "pending": [],
-  "api_ready": false
+  "api_ready": true
 }
