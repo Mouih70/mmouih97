@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "channel_checked": "2026-12-27",
+  "channel_checked": "2026-12-28",
   "shorts": [
     {
       "date": "2026-12-27",
@@ -21,9 +21,49 @@
       "theme": "téléphone",
       "video_id": "JTih-27MeoY",
       "url": "https://www.youtube.com/watch?v=JTih-27MeoY",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-28T10:00",
       "duration_s": 40.7,
+      "stats": null,
+      "via": "api",
+      "sent_at": "2026-12-28T10:00"
+    },
+    {
+      "date": "2026-12-28",
+      "folder": "youtube/yt-03-wifi",
+      "title": "الويفي ضعيف ف بيت واحد؟ 3 أغلاط ف بلاصة الروتر",
+      "theme": "maison",
+      "video_id": "VRrSFp4CchE",
+      "url": "https://www.youtube.com/watch?v=VRrSFp4CchE",
+      "status": "scheduled",
+      "due_at": "2026-12-28T13:00",
+      "duration_s": 34.7,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-28",
+      "folder": "youtube/yt-04-lisans",
+      "title": "الطوموبيل كتشرب ليسانس بزاف؟ شوف هادشي قبل الميكانيسيان",
+      "theme": "voiture",
+      "video_id": "RwNUzbBBlw0",
+      "url": "https://www.youtube.com/watch?v=RwNUzbBBlw0",
+      "status": "scheduled",
+      "due_at": "2026-12-28T16:00",
+      "duration_s": 40.3,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-29",
+      "folder": "youtube/yt-05-lkhelsa",
+      "title": "الخلصة سالات قبل الشهر؟ تمرين ساهل باش تعرف فين مشات",
+      "theme": "budget",
+      "video_id": "cQSrwu1Qwa0",
+      "url": "https://www.youtube.com/watch?v=cQSrwu1Qwa0",
+      "status": "scheduled",
+      "due_at": "2026-12-29T10:00",
+      "duration_s": 35.6,
       "stats": null,
       "via": "api"
     }
@@ -38,14 +78,6 @@
       "idea": "On oublie tout : la méthode d'une seule feuille"
     },
     {
-      "theme": "budget",
-      "idea": "La paie finie avant le milieu du mois : voir où part l'argent"
-    },
-    {
-      "theme": "maison",
-      "idea": "Wi-Fi lent dans une seule pièce : où placer le routeur"
-    },
-    {
       "theme": "administration",
       "idea": "Papiers de l'administration : la liste à vérifier avant de sortir"
     },
@@ -56,10 +88,6 @@
     {
       "theme": "téléphone",
       "idea": "Batterie vide avant le soir : les réglages qui comptent"
-    },
-    {
-      "theme": "voiture",
-      "idea": "Voiture qui consomme trop : 5 choses à vérifier"
     },
     {
       "theme": "sécurité",
@@ -101,7 +129,8 @@
   "weekly": [],
   "learnings": [
     "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4.",
-    "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API."
+    "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API.",
+    "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier."
   ],
   "errors": [
     {
