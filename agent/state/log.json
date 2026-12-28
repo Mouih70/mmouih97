@@ -4125,6 +4125,31 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "12:01 : dossier asoud-2026 publié sur Instagram par le secours Windsor (media 18136919173881721, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 12:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 12:02 : 3 reels Instagram et 3 TikTok dans la matinée (wydad-husa-2-2 10:01, media 18115421372306612 ; avengers-1-5-milliard 11:01, 18365109049220928 ; asoud-2026 12:01, 18136919173881721, dossier), tous par Windsor ; getScheduledPosts Metricool vide ; reels et TikTok du 28/12 pas encore dans Metricool (IGRE et TKPO vides à 12:02) : permaliens et liens TikTok à relever à 13:15 ; notification de fin envoyée vers 07:58 avec ces 3 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (647 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free), @handle non lu ; Metricool : limite du plan Free (aucun essai avant le 01/01), getScheduledPosts vide ; notification de début envoyée vers 13:20 avec les 3 posts du matin (liens pas encore dans Metricool)."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "stats",
+      "detail": "13:25 : stats des 50 reels du 14 au 27/12 lues par Metricool (IGRE) ; reels et TikTok du 28/12 pas encore dans Metricool (IGRE et TKPO) : permaliens et liens TikTok à relever le 29/12."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "radar",
+      "detail": "13:30 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA seulement en copie du 26/10 ; radar avec Hespress FR (À la une), Google Actualités Maroc, Hespress sport et WebSearch : vignette 2027 (9/10), El Bakkali 1er du classement mondial du steeple (8/10), Globe Soccer Awards du soir à Dubaï (Hakimi, Bounou, Rahimi finalistes, gardé pour 19:00) ; écartés : listes électorales, défense, Cuba, Guterres, Brésil (politique), variant de Covid et hôpital de Khénifra (santé), Toto (polémique), Zabiri, Brahim Díaz, Ezzalzouli (rumeurs de transfert), Yamal à la mosquée (religion, vie privée), Disney 6 milliards (box-office déjà traité le matin), barrages à 11 milliards de m3 (déjà traité le 21/12), Sone Aluko (6/10), classement d'Onze Mondial (source faible), rial marocain (sources pas d'accord)."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "comments",
+      "detail": "13:50 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 50 reels du 14 au 27/12 et TKPO09 = 0 sur les 30 TikTok : rien à traiter."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "13:49 : 2 reels prêts et poussés (bakkali-1349, commit bba550e ; vignette-2027, commit 861e70c ; voix Gemini revenues en 1 à 2 min, check_media ok, images contrôlées) : secours Windsor aux créneaux 17:00 (vignette-2027) et 18:00 (bakkali-1349), réveil par send_later, puis TikTok par Windsor tiktok_organic au même créneau ; créneau 19:00 gardé pour les Globe Soccer Awards ; notification de fin envoyée vers 13:52 avec ces posts."
     }
   ],
   "plan": [
