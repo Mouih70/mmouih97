@@ -93,6 +93,8 @@ def access_token():
     if missing:
         raise Refused("secrets GitHub manquants : " + ", ".join(missing))
     shape = []  # says which key is in the wrong box, never shows a value
+    good = {names[0]: vals[names[0]].endswith(".apps.googleusercontent.com"),
+            names[1]: vals[names[1]].startswith("GOCSPX-"), names[2]: vals[names[2]].startswith("1//")}
     if not vals[names[0]].endswith(".apps.googleusercontent.com"):
         shape.append("YT_CLIENT_ID ne finit pas par .apps.googleusercontent.com" +
                      (" (on dirait le code secret)" if vals[names[0]].startswith("GOCSPX-") else ""))
@@ -106,7 +108,9 @@ def access_token():
         if any(c.isspace() or c in "\"'" for c in vals[n]):
             shape.append(f"{n} contient un espace, un retour a la ligne ou un guillemet")
     marks = {names[0]: ".apps.googleusercontent.com", names[1]: "GOCSPX-", names[2]: "1//"}
-    for n in names if shape else ():
+    for n in names:
+        if good[n]:
+            continue
         v = vals[n]
         inside = [k for k in names if marks[k] in v]
         if n in inside:
@@ -123,6 +127,15 @@ def access_token():
             shape.append(f"{n} contient une version masquee ou coupee (points ou etoiles)")
     if shape and len(set(vals.values())) < 3:
         shape.append("le meme texte a ete colle dans plusieurs secrets")
+    if shape and good[names[0]] and good[names[1]]:  # Google says whether these two are right on their own
+        body = urllib.parse.urlencode({"client_id": vals[names[0]], "client_secret": vals[names[1]],
+                                       "refresh_token": "1//test", "grant_type": "refresh_token"}).encode()
+        try:
+            _, _, raw = call("POST", OAUTH, {"Content-Type": "application/x-www-form-urlencoded"}, body, 60)
+            shape.append("ID client et code secret : " +
+                         ("acceptes par Google" if b"invalid_grant" in raw else "REFUSES par Google"))
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            pass
     if shape and not os.environ.get("YT_OAUTH_URL"):
         raise Refused("cle mal collee : " + " ; ".join(shape))
     body = urllib.parse.urlencode({"client_id": vals[names[0]], "client_secret": vals[names[1]],
