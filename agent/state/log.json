@@ -2950,7 +2950,7 @@
         "url": null
       },
       "published_via": "windsor",
-      "published_at": "2026-12-28T10:00:00Z",
+      "published_at": "2026-12-28T10:01:00Z",
       "tiktok_windsor": "2026-12-28T10:02"
     },
     {
@@ -2962,7 +2962,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-28-avengers-1-5-milliard",
-      "media_id": null,
+      "media_id": "18365109049220928",
       "permalink": null,
       "voice": "laomedeia",
       "look": "paper",
@@ -2995,7 +2995,10 @@
       "tiktok": {
         "id": null,
         "url": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-28T11:01:00Z",
+      "tiktok_windsor": "2026-12-28T11:03"
     },
     {
       "date": "2026-12-28",
@@ -4027,6 +4030,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "10:00 : reel wydad-husa-2-2 publié sur Instagram par le secours Windsor (media 18115421372306612, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "11:01 : reel avengers-1-5-milliard publié sur Instagram par le secours Windsor (media 18365109049220928, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 11:03 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever ; heure Instagram du reel de 10:00 corrigée à 10:01."
     }
   ],
   "plan": [
