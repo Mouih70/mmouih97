@@ -1,0 +1,332 @@
+{
+ "duration": 17.9,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.56
+  },
+  {
+   "start": 4.56,
+   "end": 7.35
+  },
+  {
+   "start": 7.35,
+   "end": 10.96
+  },
+  {
+   "start": 10.96,
+   "end": 15.68
+  },
+  {
+   "start": 15.68,
+   "end": 17.9
+  }
+ ],
+ "words": [
+  {
+   "text": "Achraf",
+   "start": 0.0,
+   "end": 0.35
+  },
+  {
+   "text": "Hakimi",
+   "start": 0.37,
+   "end": 0.71
+  },
+  {
+   "text": "was",
+   "start": 0.73,
+   "end": 0.83
+  },
+  {
+   "text": "named",
+   "start": 0.85,
+   "end": 1.07
+  },
+  {
+   "text": "the",
+   "start": 1.09,
+   "end": 1.24
+  },
+  {
+   "text": "world's",
+   "start": 1.26,
+   "end": 1.63
+  },
+  {
+   "text": "best",
+   "start": 1.65,
+   "end": 1.88
+  },
+  {
+   "text": "defender",
+   "start": 1.9,
+   "end": 2.44
+  },
+  {
+   "text": "at",
+   "start": 2.46,
+   "end": 2.49
+  },
+  {
+   "text": "the",
+   "start": 2.48,
+   "end": 2.78
+  },
+  {
+   "text": "Globe",
+   "start": 2.8,
+   "end": 3.07
+  },
+  {
+   "text": "Soccer",
+   "start": 3.09,
+   "end": 3.27
+  },
+  {
+   "text": "Awards",
+   "start": 3.29,
+   "end": 3.7
+  },
+  {
+   "text": "in",
+   "start": 3.72,
+   "end": 3.82
+  },
+  {
+   "text": "Dubai!",
+   "start": 3.84,
+   "end": 4.1
+  },
+  {
+   "text": "He",
+   "start": 4.56,
+   "end": 4.7
+  },
+  {
+   "text": "beat",
+   "start": 4.72,
+   "end": 4.9
+  },
+  {
+   "text": "big",
+   "start": 4.92,
+   "end": 5.26
+  },
+  {
+   "text": "names,",
+   "start": 5.28,
+   "end": 5.51
+  },
+  {
+   "text": "like",
+   "start": 5.61,
+   "end": 5.81
+  },
+  {
+   "text": "Barcelona's",
+   "start": 5.83,
+   "end": 6.37
+  },
+  {
+   "text": "Pau",
+   "start": 6.39,
+   "end": 6.42
+  },
+  {
+   "text": "Cubarsi.",
+   "start": 6.43,
+   "end": 6.83
+  },
+  {
+   "text": "It",
+   "start": 7.35,
+   "end": 7.45
+  },
+  {
+   "text": "caps",
+   "start": 7.47,
+   "end": 7.64
+  },
+  {
+   "text": "a",
+   "start": 7.66,
+   "end": 7.74
+  },
+  {
+   "text": "year",
+   "start": 7.76,
+   "end": 8.08
+  },
+  {
+   "text": "with",
+   "start": 8.1,
+   "end": 8.29
+  },
+  {
+   "text": "back-to-back",
+   "start": 8.31,
+   "end": 8.8
+  },
+  {
+   "text": "Champions",
+   "start": 8.82,
+   "end": 9.38
+  },
+  {
+   "text": "League",
+   "start": 9.4,
+   "end": 9.68
+  },
+  {
+   "text": "titles",
+   "start": 9.7,
+   "end": 9.87
+  },
+  {
+   "text": "for",
+   "start": 9.89,
+   "end": 10.15
+  },
+  {
+   "text": "PSG.",
+   "start": 10.17,
+   "end": 10.32
+  },
+  {
+   "text": "Moroccans",
+   "start": 10.96,
+   "end": 11.42
+  },
+  {
+   "text": "Bounou",
+   "start": 11.44,
+   "end": 11.56
+  },
+  {
+   "text": "and",
+   "start": 11.58,
+   "end": 11.84
+  },
+  {
+   "text": "Rahimi",
+   "start": 11.86,
+   "end": 12.02
+  },
+  {
+   "text": "were",
+   "start": 12.04,
+   "end": 12.37
+  },
+  {
+   "text": "finalists",
+   "start": 12.39,
+   "end": 12.76
+  },
+  {
+   "text": "for",
+   "start": 12.78,
+   "end": 12.91
+  },
+  {
+   "text": "best",
+   "start": 12.93,
+   "end": 13.06
+  },
+  {
+   "text": "Middle",
+   "start": 13.08,
+   "end": 13.41
+  },
+  {
+   "text": "East",
+   "start": 13.43,
+   "end": 13.63
+  },
+  {
+   "text": "player,",
+   "start": 13.65,
+   "end": 13.84
+  },
+  {
+   "text": "won",
+   "start": 14.23,
+   "end": 14.38
+  },
+  {
+   "text": "by",
+   "start": 14.4,
+   "end": 14.59
+  },
+  {
+   "text": "Joao",
+   "start": 14.61,
+   "end": 14.81
+  },
+  {
+   "text": "Felix.",
+   "start": 14.83,
+   "end": 15.22
+  },
+  {
+   "text": "Which",
+   "start": 15.68,
+   "end": 15.84
+  },
+  {
+   "text": "country",
+   "start": 15.86,
+   "end": 16.05
+  },
+  {
+   "text": "are",
+   "start": 16.07,
+   "end": 16.24
+  },
+  {
+   "text": "you",
+   "start": 16.26,
+   "end": 16.35
+  },
+  {
+   "text": "watching",
+   "start": 16.37,
+   "end": 16.68
+  },
+  {
+   "text": "from?",
+   "start": 16.7,
+   "end": 16.86
+  },
+  {
+   "text": "Tell",
+   "start": 17.14,
+   "end": 17.28
+  },
+  {
+   "text": "us",
+   "start": 17.3,
+   "end": 17.45
+  },
+  {
+   "text": "in",
+   "start": 17.47,
+   "end": 17.5
+  },
+  {
+   "text": "the",
+   "start": 17.47,
+   "end": 17.6
+  },
+  {
+   "text": "comments.",
+   "start": 17.62,
+   "end": 17.86
+  }
+ ],
+ "voice": "gemini:Puck",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "3be048e9c724040f8d7cc71e335857972176ceb6f228627f1ce287885a9ae22f"
+}
