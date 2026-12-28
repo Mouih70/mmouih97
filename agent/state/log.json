@@ -3156,7 +3156,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-28-hakimi-globe",
-      "media_id": null,
+      "media_id": "17969120691246540",
       "permalink": null,
       "voice": "laomedeia",
       "look": "chalk",
@@ -3187,7 +3187,14 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 10/10 (fraîcheur 3 : prix remis vers 16:50, cérémonie en cours ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « حكيمي أحسن مدافع ف العالم ف غلوب سوكر » 5/5 (retenue), chiffre « جوج د دوري الأبطال وجائزة أحسن مدافع » 3/5, premiere 2/5 (pas vérifiée). Vérifié par Asharq Sports (16:53 et 17:00), Goal, Al Moharir et Btolat (17:04) ; meilleur joueur du monde (Kylian Mbappé, Hakimi parmi les 14 finalistes) annoncé vers 17:45 et ajouté à 18:05 dans la légende seulement, vérifié par beIN SPORTS (liste complète) et Goal, « 1re fois pour un Marocain » et finale de la CAN laissés de côté. Titres des scènes 1 et 5 raccourcis après le 1er rendu (mot seul à la ligne) ; voix Laomedeia 19,4 s pour 58 mots, reel de 22,5 s, check_media ok."
+      "note": "Radar 10/10 (fraîcheur 3 : prix remis vers 16:50, cérémonie en cours ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « حكيمي أحسن مدافع ف العالم ف غلوب سوكر » 5/5 (retenue), chiffre « جوج د دوري الأبطال وجائزة أحسن مدافع » 3/5, premiere 2/5 (pas vérifiée). Vérifié par Asharq Sports (16:53 et 17:00), Goal, Al Moharir et Btolat (17:04) ; meilleur joueur du monde (Kylian Mbappé, Hakimi parmi les 14 finalistes) annoncé vers 17:45 et ajouté à 18:05 dans la légende seulement, vérifié par beIN SPORTS (liste complète) et Goal, « 1re fois pour un Marocain » et finale de la CAN laissés de côté. Titres des scènes 1 et 5 raccourcis après le 1er rendu (mot seul à la ligne) ; voix Laomedeia 19,4 s pour 58 mots, reel de 22,5 s, check_media ok.",
+      "published_via": "windsor",
+      "published_at": "2026-12-28T19:00:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-28T19:02"
     }
   ],
   "comments": [],
@@ -4216,6 +4223,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "18:00 : reel bakkali-1349 publié sur Instagram par le secours Windsor (media 18127891448067444, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever. Reel hakimi-globe prêt depuis 17:30 (commit e79fd7e) pour 19:00."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "19:00 : reel hakimi-globe publié sur Instagram par le secours Windsor (media 17969120691246540, URL jsDelivr acceptée, légende identique à caption.txt avec la ligne sur Mbappé ajoutée à 18:02, label IA) ; 19:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan : 6 reels Instagram et 6 TikTok dans la journée (10:01, 11:01, 12:01, 17:00, 18:00, 19:00), tous par Windsor ; getScheduledPosts Metricool vide ; reels et TikTok du 28/12 pas encore dans Metricool (IGRE et TKPO vides à 19:02) : permaliens et liens TikTok à relever le 29/12 ; notification de fin envoyée vers 19:02."
     }
   ],
   "plan": [
