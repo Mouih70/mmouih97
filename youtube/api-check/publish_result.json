@@ -1,5 +1,5 @@
 {
  "ok": false,
- "source_sha": "df84ed2ae5333533eef74928b8e96ee5aa3aeb37ddaa9373a98d1a7ad6ffd9ff",
- "error": "cle mal collee : YT_REFRESH_TOKEN ne commence pas par 1// (on dirait l'access token) ; YT_CLIENT_ID : la bonne cle est dedans, mais avec du texte en trop ; YT_CLIENT_SECRET : la bonne cle est dedans, mais avec du texte en trop"
+ "source_sha": "46ade352ae07311863f692b63c7138d991f54e9cc1a61b595544aafdeb35a9cf",
+ "error": "cle mal collee : YT_REFRESH_TOKEN ne commence pas par 1// (on dirait l'access token) ; ID client et code secret : acceptes par Google"
 }
