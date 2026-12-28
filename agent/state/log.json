@@ -3060,7 +3060,7 @@
       "kind": "news",
       "trial": false,
       "folder": "posts/2026-12-28-bakkali-1349",
-      "media_id": null,
+      "media_id": "18127891448067444",
       "permalink": null,
       "voice": "zephyr",
       "look": "night",
@@ -3090,7 +3090,14 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "note": "Radar 8/10 (fraîcheur 1 : revue de World Athletics du 24/12, reprise par Hespress et Le12 le 26/12 au soir et par Morocco World News le 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « البقالي سالا 2026 الأول ف العالم ف الموانع » 5/5 (retenue, modèle à la médiane la plus haute), chiffre « 5 د النقط فرقات البقالي على غودانا » 4/5, wach3aref 4/5. Vérifié par World Athletics (classement, 7:57.25 à Rabat le 31/05, deux défaites contre Godana), Hespress (26/12 22:04), Le12 (26/12 23:39) et Morocco World News (27/12) ; ordre des 3 victoires (Rabat, Stockholm, Doha) pas dit (sources pas d'accord), âge de Godana laissé de côté (une seule source). Carte satellite en encart (Rabat) sur la scène 3 ; titre de la scène 2 raccourci après le 1er rendu (mot seul à la ligne) ; voix Zephyr 21,5 s pour 60 mots, reel de 24,6 s, check_media ok."
+      "note": "Radar 8/10 (fraîcheur 1 : revue de World Athletics du 24/12, reprise par Hespress et Le12 le 26/12 au soir et par Morocco World News le 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « البقالي سالا 2026 الأول ف العالم ف الموانع » 5/5 (retenue, modèle à la médiane la plus haute), chiffre « 5 د النقط فرقات البقالي على غودانا » 4/5, wach3aref 4/5. Vérifié par World Athletics (classement, 7:57.25 à Rabat le 31/05, deux défaites contre Godana), Hespress (26/12 22:04), Le12 (26/12 23:39) et Morocco World News (27/12) ; ordre des 3 victoires (Rabat, Stockholm, Doha) pas dit (sources pas d'accord), âge de Godana laissé de côté (une seule source). Carte satellite en encart (Rabat) sur la scène 3 ; titre de la scène 2 raccourci après le 1er rendu (mot seul à la ligne) ; voix Zephyr 21,5 s pour 60 mots, reel de 24,6 s, check_media ok.",
+      "published_via": "windsor",
+      "published_at": "2026-12-28T18:00:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-28T18:01"
     },
     {
       "date": "2026-12-28",
@@ -4203,6 +4210,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "17:00 : reel vignette-2027 publié sur Instagram par le secours Windsor (media 18086907785765036, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "publish",
+      "detail": "18:00 : reel bakkali-1349 publié sur Instagram par le secours Windsor (media 18127891448067444, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever. Reel hakimi-globe prêt depuis 17:30 (commit e79fd7e) pour 19:00."
     }
   ],
   "plan": [
