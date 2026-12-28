@@ -3091,6 +3091,47 @@
         "checked": null
       },
       "note": "Radar 8/10 (fraîcheur 1 : revue de World Athletics du 24/12, reprise par Hespress et Le12 le 26/12 au soir et par Morocco World News le 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « البقالي سالا 2026 الأول ف العالم ف الموانع » 5/5 (retenue, modèle à la médiane la plus haute), chiffre « 5 د النقط فرقات البقالي على غودانا » 4/5, wach3aref 4/5. Vérifié par World Athletics (classement, 7:57.25 à Rabat le 31/05, deux défaites contre Godana), Hespress (26/12 22:04), Le12 (26/12 23:39) et Morocco World News (27/12) ; ordre des 3 victoires (Rabat, Stockholm, Doha) pas dit (sources pas d'accord), âge de Godana laissé de côté (une seule source). Carte satellite en encart (Rabat) sur la scène 3 ; titre de la scène 2 raccourci après le 1er rendu (mot seul à la ligne) ; voix Zephyr 21,5 s pour 60 mots, reel de 24,6 s, check_media ok."
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28T17:00",
+      "category": "services",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "trial": false,
+      "folder": "posts/2026-12-28-vignette-2027",
+      "media_id": null,
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "paper",
+      "accent": "teal",
+      "card": false,
+      "seed": 202612285,
+      "duration_s": 24.3,
+      "metricool": {},
+      "hook": "الفينييت ديال 2027 خاصك تخلصها قبل 31 يناير",
+      "hook_source": "autre",
+      "hook_model": "tahdir",
+      "sources": [
+        "ميدياس 24",
+        "لوماتان",
+        "المديرية العامة للضرائب"
+      ],
+      "question": "واش كتخلص الفينييت من التيليفون ولا ف البنكة؟",
+      "topic": "Vignette (taxe spéciale annuelle sur les véhicules) 2027 : véhicules en circulation jusqu'à 9 t, paiement en janvier (1er au 31) ; véhicule immatriculé en cours d'année : 60 jours après le récépissé de la demande de carte grise ; paiement en ligne gratuit (applis et sites des banques, guichets automatiques, établissements de paiement agréés) ; véhicules électriques et hybrides exonérés ; retard : pénalité et majoration, 100 DH au minimum",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "note": "Radar 9/10 (fraîcheur 2 : guide de Médias24 du 28/12 à 12:04, banques déjà ouvertes au paiement de 2027 ; intérêt 3 : tous les automobilistes, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; accroches notées : tahdir « الفينييت ديال 2027 خاصك تخلصها قبل 31 يناير » 5/5 (retenue), date « من 1 يناير، خلص الفينييت ديال 2027 أونلاين بلاش » 4/5, khorafa 3/5 (idée fausse pas vérifiée). Vérifié par Médias24 (28/12/2026, articles 208, 260, 261 du CGI), Le Matin (07/01/2026), Maroc.ma avec la MAP (communiqué de la DGI du 21/01/2026) et finances.gov.ma (paiement électronique gratuit) ; laissés de côté : tarifs 2027 (une seule source de 2027), effacement des arriérés des véhicules de plus de 10 ans (loi de finances 2027, gouvernement), détail des pénalités (10 % ou 15 % selon les sources). Scène 3 réécrite et revoicée après le 1er rendu (groupe de sous-titres de 5 mots sur 2 lignes, sur le @handle ; titre avec un mot seul à la ligne) ; voix Fenrir 21,2 s pour 52 mots, reel de 24,3 s, check_media ok."
     }
   ],
   "comments": [],
