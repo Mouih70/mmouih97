@@ -1268,7 +1268,9 @@ def page_html(spec, tl, photos=None):
           .replace("__W__", str(W)).replace("__FX__", str(FOCUS[0])).replace("__FY__", str(FOCUS[1])))
     if ltr:  # English reel: the name tags of the drawings read left to right too
         art = art.replace("direction='rtl'", "direction='ltr'")
-    return (f"<!doctype html><html lang='{lang}' dir='{'ltr' if ltr else 'rtl'}'><head><meta charset='utf-8'>"
+    # the Arabic opening tag stays written out in full: agent/youtube/make_short.py looks for it
+    html_open = "<html lang='en' dir='ltr'>" if ltr else "<html lang='ar' dir='rtl'>"
+    return ("<!doctype html>" + html_open + "<head><meta charset='utf-8'>"
             f"<style>{font_css()}\n{CSS}\n{CSS2}\n{CSS3}\n{CSS4}{CSS_LTR if ltr else ''}</style></head><body class='{body_cls}' "
             f"style='--acc:{accent}'><div id='stage'{bg}>{svg}<div class='grain'></div>{shots}{art}{mch}"
             f"<svg id='arcs' width='{W}' height='{H}'></svg>{pins}<div class='vign'></div>"
