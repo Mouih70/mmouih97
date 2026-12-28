@@ -2904,6 +2904,143 @@
         "id": "7724061047035841800",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7724061047035841800"
       }
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28T10:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "trial": false,
+      "folder": "posts/2026-12-28-wydad-husa-2-2",
+      "media_id": null,
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "night",
+      "accent": "orange",
+      "card": true,
+      "seed": 202612281,
+      "duration_s": 23.4,
+      "metricool": {},
+      "hook": "الوداد كان خاسر بجوج لصفر ورجع تعادل مع الحسنية",
+      "hook_source": "autre",
+      "hook_model": "retournement",
+      "sources": [
+        "هسبورت",
+        "هبة زووم",
+        "إتش نيوز"
+      ],
+      "question": "واش الوداد يقدر ياخد البطولة هاد العام؟",
+      "topic": "Botola Pro D1, 12e journée : Wydad 2-2 Hassania Agadir (dimanche 27/12, 18:00, complexe Mohammed V de Casablanca) ; le HUSA mène 2-0 à la pause (but contre son camp de Yahya Attiat-Allah, 30e, puis Moustapha Sahd) ; Wydad revient avec Silvère Ganvoula (penalty) et Oussama Zemraoui (65e) ; Wydad à dix après l'expulsion de Salaheddine Koufi (84e)",
+      "note": "Radar 9/10 (fraîcheur 2 : match de dimanche soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : retournement « الوداد كان خاسر بجوج لصفر ورجع تعادل » 5/5 (retenue, test 40 %), resultat « الوداد تعادل مع الحسنية بجوج لجوج » 4/5, chiffre « جوج أهداف ف الشوط التاني رجعو الوداد » 4/5. Score, pause 2-0, buteurs, 65e et 84e : Hesport (27/12 20:10), Hiba Zoom (20:35) et Hnews (22:00) ; minutes du 2e but du HUSA et du penalty (une minute d'écart) et classement (16 ou 19 points selon les sources) laissés de côté, protestations contre l'arbitrage pas reprises. Carte satellite en encart (Casablanca) sur la scène 2.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28T11:00",
+      "category": "cinema",
+      "scope": "international",
+      "format": "reel",
+      "kind": "news",
+      "trial": false,
+      "folder": "posts/2026-12-28-avengers-1-5-milliard",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "paper",
+      "accent": "teal",
+      "card": false,
+      "seed": 202612282,
+      "duration_s": 23.5,
+      "metricool": {},
+      "hook": "أفنجرز دومزداي فات مليار ونص دولار ف العالم",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "sources": [
+        "ذا راب",
+        "HNGN"
+      ],
+      "question": "واش شفتيه ف السينما ولا مازال؟",
+      "topic": "Box-office : Avengers: Doomsday dépasse 1,54 milliard de dollars dans le monde (chiffres du dimanche 27/12), moins de deux semaines après sa sortie ; 118 millions de dollars en Amérique du Nord sur le week-end de Noël (2e week-end, toujours 1er) ; record de démarrage nord-américain (365,3 millions) et 1 milliard dans le monde en 6 jours",
+      "note": "Radar 7/10 (fraîcheur 3 : chiffres du 27/12 ; intérêt 1 : film international, pas d'angle marocain vérifié ; partage 1 ; faits 2) ; accroches notées : chiffre « أفنجرز دومزداي فات مليار ونص دولار » 5/5 (retenue), premiere « أكبر بداية ف التاريخ ديال السينما ف أمريكا » 4/5, resultat « أفنجرز اللول ف الكريسماس للأسبوع التاني » 4/5. Vérifié par TheWrap (via Just Jared sur Yahoo, 27/12 17:18 UTC) et HNGN (27/12 22:14 EST) ; total nord-américain (637,2 M, une seule source) et part internationale laissés de côté.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
+    },
+    {
+      "date": "2026-12-28",
+      "slot": "2026-12-28T12:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "dossier",
+      "trial": false,
+      "folder": "posts/2026-12-28-asoud-2026",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "yellow",
+      "card": false,
+      "seed": 202612283,
+      "duration_s": 46.4,
+      "metricool": {},
+      "hook": "واش عارف بلي المغرب طلع لأول مرة للمرتبة الخامسة ف تصنيف الفيفا ف 2026؟",
+      "hook_source": "autre",
+      "hook_model": "wach3aref",
+      "sources": [
+        "الفيفا",
+        "لوبريف",
+        "H24info",
+        "سبور نيوز أفريكا",
+        "المشهد",
+        "بلبريس"
+      ],
+      "question": "شنو هو أحسن ماتش ديال المنتخب ف 2026 عندك؟",
+      "topic": "Dossier, l'année 2026 des Lions de l'Atlas : 5e au classement FIFA du 18/11/2026, meilleur rang depuis 1993, 1re sélection africaine et arabe ; Mondial 2026 : quarts de finale pour la 2e fois de suite (Brésil 1-1, Écosse 1-0, Haïti 4-2, Pays-Bas 1-1 et 3-2 aux tirs au but, Canada 3-0, France 0-2), 10 buts marqués et 6 encaissés en 6 matchs ; Hakimi joueur africain de l'année pour la 2e fois de suite (CAF Awards du 02/12) ; qualifié pour la prochaine CAN",
+      "note": "Dossier (10 scènes, 115 mots, voix 43,3 s) ; radar 8/10 (fraîcheur 1 : bilans de fin d'année publiés du 26 au 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, skip médian du modèle 48 %), resultat « المغرب خامس ف العالم لأول مرة » 5/5, chiffre « 10 أهداف ف 6 ماتشات ف كاس العالم » 4/5. Classement : FIFA (18/11), Le Brief et H24info ; Mondial : SNA (11/12), Al-Mashhad (26/12), Wikipédia et NPR pour France 2-0 ; Hakimi et CAN : Belpresse et Al-Mashhad ; finale de la CAN 2025 et recours devant la CAF et le TAS, buteurs, « 1er pays arabe dans le top 5 » (Al Jazeera seule) et hôtes de la CAN 2027 laissés de côté.",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "tiktok": {
+        "id": null,
+        "url": null
+      }
     }
   ],
   "comments": [],
@@ -3857,6 +3994,26 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "19:00 : reel tiznit-raja-2-1 publié sur Instagram par le secours Windsor (media 18653049016050542, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 19:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 19:02 : 3 reels Instagram et 3 TikTok dans la journée (far-mat-bach 17:00, ifrane-23-9 18:00, tiznit-raja-2-1 19:00), tous par Windsor ; Metricool vide pour le 27/12 à 19:02 : permaliens à relever le 28/12 ; notifications envoyées à 16:18 et 18:09 avec les posts programmés (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok ; Windsor : lecture toujours en pause (2 comptes, plan Free), @handle non lu ; Metricool : limite du plan Free (aucun essai avant le 01/01), getScheduledPosts vide ; notification de début envoyée vers 07:28 avec les 3 liens Instagram et TikTok du 27/12."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "stats",
+      "detail": "07:25 : stats des 50 reels du 14 au 27/12 et permaliens des 3 reels du 27/12 lus par Metricool (IGRE) ; TikTok de nouveau dans Metricool (TKPO) : liens des 17 TikTok publiés par Windsor du 23 au 27/12 relevés et notés."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "radar",
+      "detail": "07:20 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA seulement en copie du 26/10 ; radar avec WebSearch (standard et extended), Hespress FR et presse sportive : Wydad 2-2 HUSA (9/10), dossier de l'année 2026 des Lions (8/10), box-office d'Avengers: Doomsday (7/10) ; écartés : Year in Search 2026 du Maroc (déjà publié le 13/12), loi de finances 2027 (IR, droits de douane des téléphones : gouvernement), Guterres et puces d'IA (politique), santé mentale (santé), 21 millions de touristes (annonce du 09/12, pas fraîche), Ligue saoudienne (16e journée du 15 au 18/12, déjà traitée), météo du 28/12 sans alerte."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "comments",
+      "detail": "07:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 50 reels du 14 au 27/12 et TKPO09 = 0 sur les TikTok : rien à traiter."
     }
   ],
   "plan": [
