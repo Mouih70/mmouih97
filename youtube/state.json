@@ -70,6 +70,20 @@
       "duration_s": 35.6,
       "stats": null,
       "via": "api"
+    },
+    {
+      "date": "2026-12-29",
+      "folder": "youtube/yt-06-battery-en",
+      "title": "Phone Dead by Dinner? Change These 3 Settings First",
+      "theme": "téléphone",
+      "lang": "en",
+      "video_id": "dad8VQSGkdc",
+      "url": "https://www.youtube.com/watch?v=dad8VQSGkdc",
+      "status": "scheduled",
+      "due_at": "2026-12-29T16:00",
+      "duration_s": 31.3,
+      "stats": null,
+      "via": "api"
     }
   ],
   "ideas": [
