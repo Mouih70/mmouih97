@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "Achraf Hakimi was named the world's best defender at the Globe Soccer Awards in Dubai!",
+  "He beat big names, like Barcelona's Pau Cubarsi.",
+  "It caps a year with back-to-back Champions League titles for PSG.",
+  "Moroccans Bounou and Rahimi were finalists for best Middle East player, won by Joao Felix.",
+  "Which country are you watching from? Tell us in the comments."
+ ],
+ "nonce": 1798486475
+}
