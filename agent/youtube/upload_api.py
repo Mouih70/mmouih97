@@ -162,9 +162,12 @@ def metadata(meta, publish_at):
     title, text = meta["title"].strip(), meta["description"].strip()
     if not title or len(title) > 100 or len(text.encode("utf-8")) > 5000 or any(c in title + text for c in "<>"):
         raise Refused("titre ou description refuses par YouTube (longueur, « < » ou « > »)")
+    lang = meta.get("lang", "ar")  # language of the title and of the voice
+    if lang not in ("ar", "en"):
+        raise Refused("lang doit etre ar ou en")
     return {"snippet": {"title": title, "description": text, "tags": meta.get("tags", [])[:15],
-                        "categoryId": str(meta.get("category_id", 26)), "defaultLanguage": "ar",
-                        "defaultAudioLanguage": "ar"}, "status": status}
+                        "categoryId": str(meta.get("category_id", 26)), "defaultLanguage": lang,
+                        "defaultAudioLanguage": lang}, "status": status}
 
 
 def upload(path, body, token):
