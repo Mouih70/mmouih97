@@ -4228,6 +4228,11 @@
       "date": "2026-12-28",
       "step": "publish",
       "detail": "19:00 : reel hakimi-globe publié sur Instagram par le secours Windsor (media 17969120691246540, URL jsDelivr acceptée, légende identique à caption.txt avec la ligne sur Mbappé ajoutée à 18:02, label IA) ; 19:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan : 6 reels Instagram et 6 TikTok dans la journée (10:01, 11:01, 12:01, 17:00, 18:00, 19:00), tous par Windsor ; getScheduledPosts Metricool vide ; reels et TikTok du 28/12 pas encore dans Metricool (IGRE et TKPO vides à 19:02) : permaliens et liens TikTok à relever le 29/12 ; notification de fin envoyée vers 19:02."
+    },
+    {
+      "date": "2026-12-28",
+      "step": "config",
+      "detail": "19:05 : demande de Mohammed en direct (« dir mélange 7ta b akhir akhbar b l'anglais bach njibo akbar nisba dyal mochahada f international ») : reel2.py accepte \"lang\": \"en\" (page lue de gauche à droite ; rendu arabe identique, vérifié sur 4 reels du jour ; Shorts anglais de make_short.py toujours bons), playbook mis à jour (2 reels en anglais par jour au plus dans les 6, un par exécution, sur une info différente), reel de test avec voix Puck en anglais dans agent/voice/lab/reel-test-en (17,9 s pour 60 mots, jamais publié) ; 6 posts par réseau déjà faits le 28/12 : 1ers reels en anglais le 29/12."
     }
   ],
   "plan": [
@@ -4356,6 +4361,7 @@
     "Outliers (26/12, médiane des reels de 24 h ou plus sur 30 jours : 145,5 vues) : hauts : ronaldo-992 (24/12 16:00, chiffre, puck, chalk, 15,3 s, le plus court) 1165 vues = 8,0× ; guardian-top-100 (24/12 10:00, resultat, zephyr, chalk) 478 = 3,3× ; aucun nouveau bas ; raja-wydad-3-2 (25/12 10:00, resultat, carte satellite en encart) déjà à 1209 vues en 21 h : le foot marocain et les noms connus restent devant.",
     "Semaine W52 (21-27/12, Metricool) : 32 reels, 12 869 vues (W51 : 3 825) ; modèle resultat (12 reels) médiane 801,5 vues et skip 45 %, chiffre (7) 157 vues et 48,6 %, date (5) 143 et 60 %, impact (3) 79 et 73 % : resultat d'abord pour le foot marocain ; dossiers 126 à 385 vues.",
     "Outliers (27/12, médiane des reels de 24 h ou plus sur 30 jours : 157 vues) : hauts : bounou-yamal (26/12 11:00, resultat, puck, night) 1306 = 8,3× ; mercato-lnfp (26/12 10:00, resultat, laomedeia, chalk) 1241 = 7,9× ; raja-wydad-3-2 1213 = 7,7× ; kousouf-2027 (26/12 18:00, dossier, wach3aref, fenrir, chalk) 385 = 2,45×, premier dossier au-dessus de 2× ; bas : harry-potter-hbo 2 vues = 0,01×, sardine-5-dh 79 = 0,5×.",
-    "GitHub (27/12, 13:35) : git push refusé (403, accès de l'app Claude au repo) alors que gh api lit le repo ; commit par l'API GitHub bloqué par le mode auto : sans push, pas de voix Gemini ni d'URL publique, donc aucun post possible."
+    "GitHub (27/12, 13:35) : git push refusé (403, accès de l'app Claude au repo) alors que gh api lit le repo ; commit par l'API GitHub bloqué par le mode auto : sans push, pas de voix Gemini ni d'URL publique, donc aucun post possible.",
+    "Anglais (28/12) : reel2.py avec \"lang\": \"en\" ; la voix Gemini Puck lit 60 mots en 17,9 s (3,3 mots/s, plus vite que la darija) ; titre anglais de 27 lettres sur 2 lignes (garder 22 lettres environ), « ? » après une étoile se détache : le mettre dans les étoiles."
   ]
 }

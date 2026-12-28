@@ -1,0 +1,151 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "paper",
+  "accent": "teal",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "puck",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202612299,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "Achraf Hakimi was named the world's best defender at the Globe Soccer Awards in Dubai!",
+      "pill": "Globe Soccer 2026",
+      "title": "*Hakimi* best *defender*",
+      "art": [
+        {
+          "prop": "player-cheer",
+          "x": 300,
+          "s": 1.15,
+          "kit": "blue",
+          "label": "Hakimi",
+          "flag": "ma"
+        },
+        {
+          "icon": "trophy",
+          "x": 790,
+          "s": 1.25,
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "say": "He beat big names, like Barcelona's Pau Cubarsi.",
+      "pill": "Best defender",
+      "title": "Ahead of *Cubarsi*",
+      "zoom": 1.05,
+      "art": [
+        {
+          "prop": "player-run",
+          "x": 230,
+          "kit": "blue",
+          "label": "Hakimi",
+          "flag": "ma"
+        },
+        {
+          "prop": "bolt",
+          "x": 540,
+          "y": 1110,
+          "s": 0.75,
+          "anim": "pop",
+          "loop": "shake",
+          "at": 0.45
+        },
+        {
+          "prop": "player-run",
+          "x": 850,
+          "flip": true,
+          "kit": "red",
+          "label": "Cubarsi",
+          "flag": "es",
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "It caps a year with back-to-back Champions League titles for PSG.",
+      "pill": "2026",
+      "title": "*Champions League* again",
+      "stat": {
+        "value": "2",
+        "label": "titles in a row"
+      },
+      "art": [
+        {
+          "icon": "trophy",
+          "x": 850,
+          "y": 1180,
+          "s": 0.7,
+          "anim": "pop",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "say": "Moroccans Bounou and Rahimi were finalists for best Middle East player, won by Joao Felix.",
+      "pill": "Middle East finalists",
+      "title": "*Bounou* and *Rahimi*",
+      "art": [
+        {
+          "prop": "player",
+          "x": 200,
+          "s": 1.0,
+          "kit": "blue",
+          "label": "Bounou",
+          "flag": "ma"
+        },
+        {
+          "prop": "player",
+          "x": 520,
+          "s": 1.0,
+          "kit": "white",
+          "label": "Rahimi",
+          "flag": "ma",
+          "at": 0.2
+        },
+        {
+          "prop": "player-cheer",
+          "x": 850,
+          "s": 1.0,
+          "kit": "yellow",
+          "label": "Felix",
+          "flag": "pt",
+          "flip": true,
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments.",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 230,
+          "s": 0.9,
+          "at": 0.5
+        },
+        {
+          "prop": "speech",
+          "x": 500,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "prop": "person-think",
+          "x": 820,
+          "flip": true
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
