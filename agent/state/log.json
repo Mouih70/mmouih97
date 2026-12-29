@@ -3394,7 +3394,7 @@
       "lang": "en",
       "trial": false,
       "folder": "posts/2026-12-29-records-2026-en",
-      "media_id": null,
+      "media_id": "18188857960438892",
       "permalink": null,
       "voice": "puck",
       "look": "chalk",
@@ -3424,7 +3424,14 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-29T17:02:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-29T17:02"
     }
   ],
   "comments": [],
@@ -4543,6 +4550,11 @@
       "date": "2026-12-29",
       "step": "publish",
       "detail": "13:56 : 2 reels prêts et poussés (commit a227ab6) : secours Windsor aux créneaux 17:00 (records-2026-en, anglais) et 18:00 (finale-2030-aips), réveil de la session par send_later, puis TikTok par Windsor tiktok_organic au même créneau ; 16:00 et 19:00 laissés libres (aucun autre sujet sûr à 7/10) ; total du jour prévu : 5 reels par réseau, dont 2 en anglais."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "publish",
+      "detail": "17:02 : reel anglais records-2026-en publié sur Instagram par le secours Windsor (media 18188857960438892, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
