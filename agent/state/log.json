@@ -3304,14 +3304,14 @@
       "lang": "en",
       "trial": false,
       "folder": "posts/2026-12-29-quadrantids-en",
-      "media_id": null,
+      "media_id": "17964833544293630",
       "permalink": null,
       "voice": "fenrir",
       "look": "night",
       "accent": "yellow",
       "card": false,
       "seed": 202612293,
-      "metricool": null,
+      "metricool": {},
       "hook": "The first big meteor shower of 2027 peaks on the night of January 3 to 4",
       "hook_source": "autre",
       "hook_model": "date",
@@ -3333,7 +3333,14 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-29T12:01:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-29T12:01"
     }
   ],
   "comments": [],
@@ -4417,6 +4424,11 @@
       "date": "2026-12-29",
       "step": "publish",
       "detail": "11:01 : dossier can-2025-ar9am publié sur Instagram par le secours Windsor (media 18121965175833033, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 11:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "publish",
+      "detail": "12:01 : reel anglais quadrantids-en publié sur Instagram par le secours Windsor (media 17964833544293630, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 12:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 12:02 : 3 reels Instagram et 3 TikTok dans la matinée (clasico-wac-far 10:01, media 17939903727145125 ; can-2025-ar9am 11:01, 18121965175833033, dossier ; quadrantids-en 12:01, 17964833544293630, 1er reel en anglais), tous par Windsor ; getScheduledPosts Metricool vide ; reels du 29/12 pas encore dans Metricool (IGRE) et TikTok du 28 et du 29/12 pas encore dans TKPO : permaliens et liens TikTok à relever à 13:15 ; notification de fin envoyée vers 08:10 avec ces 3 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
