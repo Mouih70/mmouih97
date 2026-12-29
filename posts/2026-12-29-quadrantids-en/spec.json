@@ -1,0 +1,141 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "night",
+  "accent": "yellow",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "fenrir",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202612293,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "2027's first big meteor shower peaks on the night of January 3 to 4!",
+      "pill": "Quadrantids 2027",
+      "title": "*Meteors* on *Jan 4*",
+      "art": [
+        {
+          "prop": "person-point",
+          "x": 260
+        },
+        {
+          "prop": "star",
+          "x": 700,
+          "y": 1000,
+          "s": 0.75,
+          "anim": "pop",
+          "loop": "pulse",
+          "at": 0.2
+        },
+        {
+          "icon": "crescent-moon",
+          "x": 900,
+          "y": 820,
+          "s": 0.6,
+          "anim": "pop",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "say": "The Quadrantids peak around three thirty in the morning, UTC, January 4.",
+      "pill": "Peak time",
+      "title": "Peak around *3:30 UTC*",
+      "stat": {
+        "value": "03:30",
+        "label": "UTC, January 4"
+      },
+      "art": [
+        {
+          "icon": "alarm-clock",
+          "x": 840,
+          "y": 1180,
+          "s": 0.7,
+          "anim": "pop",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "say": "Under dark skies, you could see dozens of meteors every hour.",
+      "pill": "How many?",
+      "title": "*Dozens* every *hour*",
+      "art": [
+        {
+          "prop": "star",
+          "x": 230,
+          "y": 1080,
+          "s": 0.7,
+          "anim": "fall"
+        },
+        {
+          "prop": "star",
+          "x": 540,
+          "y": 1010,
+          "s": 0.9,
+          "anim": "fall",
+          "at": 0.2
+        },
+        {
+          "prop": "star",
+          "x": 850,
+          "y": 1120,
+          "s": 0.6,
+          "anim": "fall",
+          "at": 0.4
+        }
+      ]
+    },
+    {
+      "say": "The Moon is just a thin crescent, so look up after midnight.",
+      "pill": "When to look",
+      "title": "Best *after midnight*",
+      "art": [
+        {
+          "prop": "person-sit",
+          "x": 300
+        },
+        {
+          "icon": "crescent-moon",
+          "x": 760,
+          "y": 860,
+          "s": 0.9,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "say": "Which country will you watch from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 230,
+          "s": 0.9,
+          "at": 0.5
+        },
+        {
+          "prop": "speech",
+          "x": 500,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "prop": "person-think",
+          "x": 820,
+          "flip": true
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}

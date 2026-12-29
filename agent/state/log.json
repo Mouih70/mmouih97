@@ -836,7 +836,7 @@
         "comments": 0,
         "skip_rate": 0.678,
         "avg_watch_s": 4.9,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 1 : communiqué de la NARSA du vendredi 11/12, articles jusqu'au 13/12, échéance dans 16 jours ; intérêt 3 : conducteurs et MRE avant les vacances de fin d'année, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; Google Trends Maroc inutilisable (copie stockée du 26/10, voir errors) ; autres candidats : prix des carburants du 16/12 (pas encore annoncés le matin du 15, à regarder demain), finale de la Coupe intercontinentale PSG-Mamelodi Sundowns (16/12, gardée pour le 17/12), aucune nouvelle alerte météo trouvée pour le 15 au 17/12 ; questions des gens : « qui doit changer sa plaque et quand ? », « toutes les plaques ? », « combien ? » (titres de Le Matin, Le360, La Vie Eco, TelQuel, Hespress), hook_source questions ; accroches notées : impact « البلاكة ديال السير الدولي خاصها تتبدل قبل 31 دجنبر » 5/5 (retenue : modèle au skip_rate médian le plus bas, 46 %), retournement « ماشي كاع البلايك خاصهم يتبدلو قبل 31 دجنبر » 5/5, question « واش خاصك تبدل البلاكة ديالك قبل 31 دجنبر؟ » 4/5 ; vérifié par SNRTnews (11/12), Hespress FR (12/12), Le360 (12/12), Le Matin (13/12), La Vie Eco (04/09) et Le360 English (22/08) ; laissés de côté : date de l'arrêté 640.26 (3 août ou 26 mars 2026 selon les sources), prix des plaques (150 à 200 DH, une seule source), nouvelles règles des motos au 1er janvier 2027 (une seule source) ; 1er reel en look chalk, accent yellow, caméra pan ; repères : voiture avec étiquette « السير الدولي » et drapeau ma, étiquette « MA » au-dessus de la voiture (signe séparé), grand « MA » en carte stat (signe dans la plaque), icônes calendrier, attention, validé et clé (changement de propriétaire) ; après la prévisualisation, scène 2 refaite (l'étiquette MA touchait la 2e ligne du titre : zoom 1.1 au lieu de 1.15, voiture s 1.45 au lieu de 1.6, point d'exclamation remplacé par l'icône attention) ; voix Laomedeia 18,1 s pour 50 mots (2,8 mots/s), reel de 21,2 s (1er reel dans la cible 15-25 s) ; check_media ok ; publié avec le label IA d'Instagram (is_ai_generated, voix Gemini) vers 09:00 UTC ; TikTok : programmé à 09:04 UTC (Metricool), AWAITING_CONFIRMATION à 09:08 et 09:10 (id provisoire différent), PUBLISHED au contrôle de 09:14 UTC avec l'id final (publicUrl)",
       "tiktok": {
@@ -875,7 +875,7 @@
         "comments": 0,
         "skip_rate": 0.57,
         "avg_watch_s": 7.7,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : nouveaux prix à la pompe depuis ce mercredi 16/12, articles du 15/12 au soir et du 16/12 au matin ; intérêt 3 : catégorie 1 « ce qui change le quotidien », tous les conducteurs ; partage 2 ; faits 2) ; noté la veille comme candidat (prix du 16/12) ; Google Trends Maroc lu avec WebFetch sur la page trending?geo=MA (données du jour : Copa del Rey du 15/12) : carburant 500+ (3 h), afriquia 1K+ (10 h), aussi real saragosse – barcelone 50K+ (Coupe du Roi, club étranger : priorité plus basse), مطر 2K+ et الطقس 5K+ (aucune alerte officielle de 2026 trouvée : les articles d'alerte trouvés dataient de décembre 2025), جياني إنفانتينو 5K+ (cause non trouvée), قانون المالية et محمد نبيل بنعبد الله (politique, écartés) ; finale de la Coupe intercontinentale PSG-Mamelodi Sundowns ce soir, gardée pour le 17/12 ; questions des gens : « pourquoi le gasoil est plus cher que l'essence ? » et « pourquoi les prix ne baissent pas autant que le pétrole ? » (titres de Le360, Bladi, TelQuel, wandaloo) : réponse factuelle à la scène 3 (essence inchangée, toujours moins chère), sans expliquer les causes (hook_source autre) ; accroches notées : impact « الغازوال رخص ب 52 سنتيم ف الليتر ابتداء من اليوم » 5/5 (retenue : modèle au skip_rate le plus bas, carburants 40 %), retournement « الغازوال نقص وليصانص ما تحركاتش » 4/5 (pas de chiffre), chiffre « تالت مرة الغازوال كينقص ف شهر » 4/5 (pas ce que ça change) ; vérifié par Le Matin (15/12, 19:27 : -52 centimes dès le mercredi 16/12, environ 14,98 DH contre 15,50, essence inchangée vers 14,10 DH, 3 baisses de suite depuis la mi-novembre), Hespress FR (15/12, 23:01 : -0,52 DH, moins de 15 DH, essence vers 14 DH, Brent 82,86 dollars le 15/12, offre mondiale attendue au-dessus de la demande en 2027) et Médias24 (16/12, 7:35 : 50 centimes dans le titre, 52 dans le texte, 14,70 à 15,20 DH à Casablanca selon la station, 3e baisse depuis la mi-novembre, Brent vers 83 dollars) ; laissés de côté : baisse cumulée de 1,72 DH (détail du 16/11 dans une seule source), prix exacts par ville ; caption : économie de 26 DH pour 50 litres (calcul sur -0,52) ; look night (rotation paper → chalk → night), accent orange, caméra pan, voix puck (rotation laomedeia → puck) ; repères : pompe avec étiquette « الغازوال » et drapeau ma, flèche vers le bas, pompe « ليصانص », graphique en baisse et globe (marché mondial), personnage au téléphone pour la question ; 1re voix refaite : la scène 2 finissait par un mot seul (« المحطة ») qui rejoignait le groupe de sous-titres précédent (5 mots, sur 2 lignes, sur le @handle) : scène 2 réécrite (« وكيختالف حسب المحطة ») et icône voiture de la scène 3 retirée (trop petite, sous le tuyau de la pompe) ; voix Puck 18,3 s pour 53 mots (2,9 mots/s), frontières des 5 scènes sur les silences (silencedetect), reel de 21,4 s ; check_media ok ; Instagram : URL jsDelivr refusée (container status ERROR) juste après le push, publié avec le fallback raw.githubusercontent à 08:51 UTC, label IA (is_ai_generated, voix Gemini) ; TikTok : programmé à 08:56 UTC (Metricool, URL jsDelivr acceptée) ; PUBLISHED au contrôle de 08:59 UTC (Metricool, publicUrl)",
       "tiktok": {
@@ -921,7 +921,7 @@
         "comments": 0,
         "skip_rate": 0.489,
         "avg_watch_s": 7.5,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : bulletin du 16/12 au soir pour le 17-18/12 ; intérêt 3 : la météo est la 1re tendance de Google Maroc, météo et الطقس 50K+, météo demain 200K+ ; partage 2 ; faits 2), 1er reel du régime à plusieurs reels par jour, créneau 10:00. Accroches notées : tahdir 5/5 (retenue, 1er essai du modèle), date « من 6 د العشية: الثلج ف الأطلس » 5/5, question 3/5 ; hauteur de neige absente des sources, donc pas dite. Titre de la scène 2 refait deux fois (« و » puis une virgule seuls en début de ligne : avec un look, chaque mot hors étoiles est un bloc à part ; solution : mettre la ponctuation dans les étoiles) ; voix Zephyr 16,3 s pour 49 mots, reel 19,4 s, check_media ok.",
       "tiktok": {
@@ -966,7 +966,7 @@
         "comments": 0,
         "skip_rate": 0.45,
         "avg_watch_s": 12.0,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3 : finale la veille, paris-sg – sundowns 20K+ et لويس إنريكي 5K+ sur Google Maroc ; intérêt 2 : Hakimi ; partage 2 ; faits 2), candidat du plan du 16/12. Accroches : resultat 5/5 (retenue, skip_rate médian le plus bas des modèles, 55 %), chiffre « 2-0 ف النهائي » 4/5 ; « 2e fois » dit pour le PSG et pas pour Hakimi (sa présence en finale 2025 n'est pas vérifiée) ; « 1er club africain en finale » laissé de côté (confusion possible avec le Raja, finaliste du Mondial des clubs 2013). Voix Fenrir 21,0 s pour 59 mots, reel 24,1 s, check_media ok.",
       "published_via": "windsor"
@@ -1006,11 +1006,11 @@
         "reach": 192,
         "saves": 1,
         "shares": 1,
-        "likes": 2,
+        "likes": 1,
         "comments": 0,
         "skip_rate": 0.62,
         "avg_watch_s": 5.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 2 : sortie le 16/12, États-Unis le 18/12 ; intérêt 2 : films ; partage 2 : choix entre deux films ; faits 2), candidat du plan (« Dunesday »). Accroches : retournement 5/5 (retenue), date « أفنجرز دومزداي ولا ف السينما » 5/5 ; la sortie au Maroc le 16/12 n'était que sur la page cinéma du Matin (une seule source) : scène 3 réécrite et revoicée (« ف بزاف د البلدان ») avant publication, aucun lien Maroc dit ; durée du film non dite (2 h 30 ou 2 h 45 selon les sources). Titres des scènes 1 et 4 raccourcis (mot seul à la ligne) ; voix Laomedeia 20,5 s pour 59 mots, reel 23,6 s, check_media ok.",
       "tiktok": {
@@ -1057,7 +1057,7 @@
         "comments": 0,
         "skip_rate": 0.56,
         "avg_watch_s": 6.0,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : bulletin du 17/12 au soir ; intérêt 3 : alerte officielle pour toute la côte atlantique, catégorie 1 ; partage 2 ; faits 2). Accroches : tahdir 5/5 (retenue), chiffre « 7 متر د الموج ف الساحل الأطلسي » 4/5, impact « اللي غادي للبحر هاد الويكاند » 3/5 (pas de chiffre) ; ni couleur d'alerte ni conseil de sécurité dans les sources, donc rien dit. Voix Puck 13,75 s pour 40 mots, reel 16,9 s, check_media ok.",
       "published_at": "2026-12-18T10:00:34Z"
@@ -1102,7 +1102,7 @@
         "comments": 0,
         "skip_rate": 0.527,
         "avg_watch_s": 5.6,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 2 : mise à jour du 15/12, reprise le 17/12 par Le360 et SNRTnews ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), resultat « الزابيري تالت هداف ف الليغا » 4/5 (pas le fait le plus fort) ; rumeurs de transfert et « top 5 des Lions les mieux valorisés » (une seule source) laissés de côté. Voix Zephyr 17,5 s pour 49 mots, reel 20,6 s, check_media ok.",
       "published_at": "2026-12-18T12:01:14Z"
@@ -1145,7 +1145,7 @@
         "comments": 0,
         "skip_rate": 0.698,
         "avg_watch_s": 5.0,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 3 : aujourd'hui ; intérêt 2 ; partage 1 ; faits 2). Accroches : date 5/5 (retenue, 1er essai du modèle), question « علاش 18 دجنبر؟ » 4/5, chiffre « وحدة من 6 لغات رسمية » 4/5 ; « plus de 400 millions de locuteurs » et le thème 2026 de l'UNESCO (une seule source chacun) laissés de côté. Voix Fenrir 19,95 s pour 52 mots, reel 23,1 s, check_media ok.",
       "published_at": "2026-12-18T11:00:33Z"
@@ -1190,7 +1190,7 @@
         "comments": 0,
         "skip_rate": 0.867,
         "avg_watch_s": 3.8,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 2 : caisse marocaine des retraites 2K+ sur Google Maroc ; intérêt 2 ; partage 2 ; faits 2), dossier du 17/12 abandonné faute de source, repris avec 4 sources. Accroches : impact 5/5 (retenue), date 4/5, question 3/5. Voix refaite une fois (sous-titre de 30 lettres sur 2 lignes), reel 18,7 s, check_media ok.",
       "published_at": "2026-12-18T16:00:37Z"
@@ -1234,7 +1234,7 @@
         "comments": 0,
         "skip_rate": 0.438,
         "avg_watch_s": 7.7,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3 : real ávila – real madrid 50K+ et إبراهيم دياز 1K+ sur Google Maroc ; intérêt 3 ; partage 1 ; faits 2). Question tirée de ce que les gens cherchent (temps de jeu de Brahim au Real). Titre de la scène 2 raccourci pour tenir sur une ligne (rendu refait), reel 18,4 s.",
       "published_at": "2026-12-18T17:00:56Z"
@@ -1278,7 +1278,7 @@
         "comments": 0,
         "skip_rate": 0.537,
         "avg_watch_s": 6.2,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : bulletin de midi ; intérêt 3 ; partage 2 ; faits 2), autre info que les alertes du 17/12 (neige jeudi-vendredi) et du 18/12 à 10:00 (vagues). Accroches : tahdir 5/5 (retenue), chiffre 4/5 (10 mots), date 4/5. Reel 19,7 s, check_media ok.",
       "published_at": "2026-12-18T18:00:38Z"
@@ -1317,14 +1317,14 @@
       "note": "Radar 9/10 (fraîcheur 2 : عبد الرزاق حمد الله 1K+ sur Google Maroc depuis vendredi soir, égalité du record depuis le 03/12 ; intérêt 3 ; partage 2 ; faits 2). Accroches : chiffre 5/5 (retenue), premiere 4/5 (pas de chiffre), date « 31 دجنبر... » 4/5 ; passe décisive de vendredi laissée de côté (Goal et football.com la donnent à Hamdallah, ysscores à un autre joueur). Voix refaite une fois (sous-titre de 5 mots sur 2 lignes, score 2-0 retiré de la pill), reel 22,4 s, check_media ok.",
       "stats": {
         "views": 1223,
-        "reach": 1053,
+        "reach": 1054,
         "saves": 0,
         "shares": 0,
         "likes": 33,
         "comments": 0,
         "skip_rate": 0.386,
         "avg_watch_s": 10.4,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "published_at": "2026-12-19T10:00:54Z"
     },
@@ -1359,15 +1359,15 @@
       ],
       "note": "Radar 7/10 (fraîcheur 3 : annonce du 18/12 ; intérêt 1 : vidéo réservée aux abonnés payants ; partage 1 ; faits 2). Accroches : impact 4/5 (retenue, 10 mots), premiere « أول مرة تشات جي بي تي كيشوف وكيهضر ف نفس الوقت » 4/5, date 3/5 ; voix égyptiennes (une seule source, version 1.1 ?) laissées de côté. Titre de la scène 3 corrigé (« و » collé à « مساعدة »), reel 23,3 s, check_media ok.",
       "stats": {
-        "views": 3,
-        "reach": 3,
+        "views": 4,
+        "reach": 4,
         "saves": 0,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 0.333,
-        "avg_watch_s": 6.2,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.5,
+        "avg_watch_s": 5.5,
+        "checked": "2026-12-29T07:25"
       },
       "published_at": "2026-12-19T11:01:20Z"
     },
@@ -1402,15 +1402,15 @@
       ],
       "note": "Radar 9/10 (fraîcheur 2 : programme du 14/12 repris le 18/12, événement du plan ; intérêt 3 ; partage 2 : pronostic ; faits 2). Accroches : date 5/5 (retenue), impact « الخميس الجاي: ديربي الرجاء والوداد » 4/5, question 3/5 (pas de fait) ; public du Raja seul (titres du 18/12 sans détail) et refus du Wydad (une seule source) laissés de côté. Raja à droite comme dans le titre (rendu refait), reel 17,2 s, check_media ok.",
       "stats": {
-        "views": 934,
-        "reach": 785,
+        "views": 935,
+        "reach": 786,
         "saves": 3,
         "shares": 9,
-        "likes": 39,
+        "likes": 40,
         "comments": 0,
         "skip_rate": 0.545,
         "avg_watch_s": 6.8,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "published_at": "2026-12-19T12:00:54Z"
     },
@@ -1443,15 +1443,15 @@
       ],
       "question": "شمن وثيقة إدارية بغيتيها تولي أونلاين حتى هي؟",
       "stats": {
-        "views": 45,
-        "reach": 35,
+        "views": 46,
+        "reach": 36,
         "saves": 0,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 0.947,
+        "skip_rate": 0.949,
         "avg_watch_s": 2.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Reel préparé le 19/12 après-midi et jamais publié (exécution arrêtée) ; faits encore vrais le 21/12 (service lancé le 18/12), voix sans date relative. Instagram publié par le secours Windsor à 15:00:54 (limite Metricool) ; essai TikTok Metricool à 15:00."
     },
@@ -1484,15 +1484,15 @@
       ],
       "question": "واش طاحت الشتا عندكم هاد الأيام؟",
       "stats": {
-        "views": 64,
-        "reach": 57,
+        "views": 65,
+        "reach": 58,
         "saves": 2,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 0.729,
+        "skip_rate": 0.733,
         "avg_watch_s": 4.2,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Instagram publié par le secours Windsor à 17:05:30 (limite Metricool), 5 minutes après le créneau à cause de la pause de la session ; pas de TikTok."
     },
@@ -1526,15 +1526,15 @@
       ],
       "question": "واش الرجاء مازال يقدر يدوز للدور الجاي؟",
       "stats": {
-        "views": 1214,
-        "reach": 1031,
+        "views": 1215,
+        "reach": 1033,
         "saves": 0,
         "shares": 1,
-        "likes": 40,
+        "likes": 41,
         "comments": 0,
-        "skip_rate": 0.393,
-        "avg_watch_s": 10.3,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.394,
+        "avg_watch_s": 10.2,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Instagram publié par le secours Windsor à 18:00:49 (limite Metricool) ; pas de TikTok. Minutes du but égalisateur et du 3e but différentes selon les sources : pas dites."
     },
@@ -1568,15 +1568,15 @@
       ],
       "question": "شنو كتفضل: الشتا ولا الصيف؟",
       "stats": {
-        "views": 163,
-        "reach": 132,
+        "views": 164,
+        "reach": 133,
         "saves": 0,
         "shares": 3,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
-        "skip_rate": 0.591,
+        "skip_rate": 0.594,
         "avg_watch_s": 7.2,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Prévu à 16:00, publié au créneau de 19:00 à cause de la pause de la session (avant le solstice de 20:50) ; Instagram par le secours Windsor à 19:00:51 ; pas de TikTok."
     },
@@ -1611,15 +1611,15 @@
       "note": "Reel préparé le 19/12 (7/10) et laissé par les exécutions du 19 et du 21/12 ; faits encore vrais le 22/12. Instagram publié par le secours Windsor à 09:01:48 (limite Metricool) : URL jsDelivr refusée (container ERROR), URL raw acceptée au 2e essai ; pas de TikTok.",
       "duration_s": 20.2,
       "stats": {
-        "views": 1225,
-        "reach": 1068,
+        "views": 1226,
+        "reach": 1069,
         "saves": 0,
         "shares": 0,
-        "likes": 24,
+        "likes": 25,
         "comments": 0,
-        "skip_rate": 0.44,
+        "skip_rate": 0.441,
         "avg_watch_s": 9.6,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       }
     },
     {
@@ -1656,15 +1656,15 @@
       "note": "Instagram publié par le secours Windsor à 10:00 (limite Metricool), URL jsDelivr acceptée ; essai TikTok Metricool à 10:00 (post 479952150) pour voir si la limite est levée.",
       "duration_s": 20.8,
       "stats": {
-        "views": 792,
-        "reach": 676,
+        "views": 793,
+        "reach": 678,
         "saves": 0,
         "shares": 0,
-        "likes": 19,
+        "likes": 20,
         "comments": 0,
-        "skip_rate": 0.489,
+        "skip_rate": 0.49,
         "avg_watch_s": 7.9,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       }
     },
     {
@@ -1698,15 +1698,15 @@
       "note": "Instagram publié par le secours Windsor à 11:00 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "duration_s": 21.2,
       "stats": {
-        "views": 131,
-        "reach": 107,
+        "views": 132,
+        "reach": 108,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.602,
-        "avg_watch_s": 7.9,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.606,
+        "avg_watch_s": 7.8,
+        "checked": "2026-12-29T07:25"
       }
     },
     {
@@ -1741,15 +1741,15 @@
       "note": "Prévu à 12:00 ; la session s'est arrêtée de 11:28 à 12:58 pendant l'attente du créneau, publié au créneau de 13:00 par le secours Windsor (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "duration_s": 22.1,
       "stats": {
-        "views": 200,
-        "reach": 176,
+        "views": 201,
+        "reach": 177,
         "saves": 0,
         "shares": 0,
-        "likes": 6,
+        "likes": 7,
         "comments": 0,
-        "skip_rate": 0.469,
-        "avg_watch_s": 11.2,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.472,
+        "avg_watch_s": 11.1,
+        "checked": "2026-12-29T07:25"
       }
     },
     {
@@ -1778,15 +1778,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 129,
-        "reach": 105,
+        "views": 130,
+        "reach": 106,
         "saves": 0,
         "shares": 0,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "skip_rate": 0.5,
+        "skip_rate": 0.505,
         "avg_watch_s": 7.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2), mis au 1er créneau libre (15:00) pour arriver avant la pluie de 18:00 ; accroches notées : tahdir 5/5 (retenue), date 4/5, question 3/5. Instagram publié par le secours Windsor à 15:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "tiktok": {
@@ -1819,15 +1819,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 236,
-        "reach": 201,
+        "views": 237,
+        "reach": 202,
         "saves": 0,
         "shares": 0,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
-        "skip_rate": 0.545,
+        "skip_rate": 0.548,
         "avg_watch_s": 6.9,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « بونو وصل ل 47 ماتش بلا هدف » 5/5 (gardé pour la scène 2), question 4/5. Instagram publié par le secours Windsor à 16:00 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "tiktok": {
@@ -1861,15 +1861,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 119,
-        "reach": 112,
+        "views": 120,
+        "reach": 113,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.486,
+        "skip_rate": 0.491,
         "avg_watch_s": 6.1,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 7/10 (fraîcheur 1 : course du samedi 19/12, articles du 21/12 ; intérêt 2 ; partage 2 ; faits 2) ; accroches notées : chiffre 5/5 (retenue), question « واش تقدر تعوم ف 4 درجات؟ » 3/5 (gardée pour la dernière scène). Instagram publié par le secours Windsor à 17:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "tiktok": {
@@ -1902,15 +1902,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 168,
-        "reach": 143,
+        "views": 169,
+        "reach": 144,
         "saves": 1,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 0.447,
+        "skip_rate": 0.45,
         "avg_watch_s": 7.7,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2) ; accroches notées : chiffre 5/5 (retenue), resultat « النصيري تاني ف الهدافين ف السعودية » 4/5, question 4/5 ; Al-Nassr sans match de championnat avant le 01/01 (Kooora), donc 13 = 13 encore vrai à 18:00. Instagram publié par le secours Windsor à 18:01 (limite Metricool), URL jsDelivr acceptée ; pas de TikTok.",
       "tiktok": {
@@ -1946,15 +1946,15 @@
         "tiktok": null
       },
       "stats": {
-        "views": 816,
-        "reach": 662,
+        "views": 817,
+        "reach": 664,
         "saves": 0,
         "shares": 3,
-        "likes": 12,
+        "likes": 13,
         "comments": 0,
-        "skip_rate": 0.404,
+        "skip_rate": 0.405,
         "avg_watch_s": 8.1,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 3, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), chiffre « 3 أسود ف لائحة فوربس » 4/5 (titre de la scène 1), question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 10:01 (URL jsDelivr acceptée, media 18182876665448865) malgré la lecture en pause ; permalien à relever quand la lecture reviendra. TikTok publié par Windsor tiktok_organic à 19:01 (créneau de 19:00, pas d'id renvoyé).",
       "tiktok": {
@@ -1990,15 +1990,15 @@
         "tiktok": null
       },
       "stats": {
-        "views": 108,
-        "reach": 103,
+        "views": 109,
+        "reach": 104,
         "saves": 0,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 0.52,
-        "avg_watch_s": 5.3,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.524,
+        "avg_watch_s": 5.2,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 1 : note du 21/12, intérêt 3, partage 2, faits 2), sujet prix (priorité 1) ; accroches notées : chiffre 5/5 (retenue), impact « الأسعار طلعات ب 2,9% » 4/5, question 3/5. Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 12:01 (URL jsDelivr acceptée, media 18002134353101733), lecture Windsor toujours en pause ; permalien à relever."
     },
@@ -2032,15 +2032,15 @@
         "tiktok": null
       },
       "stats": {
-        "views": 172,
-        "reach": 153,
+        "views": 173,
+        "reach": 154,
         "saves": 0,
         "shares": 0,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "skip_rate": 0.516,
+        "skip_rate": 0.519,
         "avg_watch_s": 7.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat 5/5 (retenue), retournement « لاتسيو ردات على إنتر بعد فينال ماي » 4/5, chiffre 3/5 ; score écrit en lettres dans le titre (« 2-1 » s'affichait à l'envers dans un titre). Prévu par le secours Windsor à l'heure du créneau (Metricool à la limite du plan Free jusqu'au 01/01) ; lecture Windsor en pause depuis le 23/12 07:20 (2 comptes connectés sur le plan Free) ; pas de TikTok (aucun envoi automatique possible). Publié sur Instagram par Windsor à 11:00 (URL jsDelivr acceptée, media 17926233846531874), lecture Windsor toujours en pause ; permalien à relever."
     },
@@ -2069,15 +2069,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 143,
-        "reach": 108,
+        "views": 144,
+        "reach": 109,
         "saves": 0,
         "shares": 0,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
-        "skip_rate": 0.623,
+        "skip_rate": 0.626,
         "avg_watch_s": 6.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : date 5/5 (retenue), chiffre « القمر غادي يقرب لينا ل 356 ألف كيلومتر الليلة » 4/5, question 3/5. Prévu par le secours Windsor au créneau de 17:00, juste avant le lever de la Lune (Metricool à la limite du plan Free jusqu'au 01/01) ; pas de TikTok. Publié sur Instagram par Windsor à 17:02 (URL jsDelivr acceptée, media 18113215817317556) ; permalien à relever quand la lecture Windsor reviendra. TikTok publié par Windsor tiktok_organic à 17:54 (URL jsDelivr acceptée, TikTok ne renvoie pas d'id : lien à relever).",
       "tiktok": {
@@ -2110,15 +2110,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 127,
-        "reach": 102,
+        "views": 128,
+        "reach": 103,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.59,
+        "skip_rate": 0.594,
         "avg_watch_s": 6.5,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2), sujet pratique (priorité 1) ; accroches notées : impact 5/5 (retenue), chiffre « كتر من 3 مليون بطاقة وطنية تصاوبو ف 2026 » 4/5, question 3/5 ; seule la partie CNIE du bilan est reprise. Prévu par le secours Windsor au créneau de 18:00 ; pas de TikTok. Publié sur Instagram par Windsor à 18:00 (URL jsDelivr acceptée, media 18005570922016985) et sur TikTok par Windsor tiktok_organic à 18:01 (pas d'id renvoyé) ; permalien et lien TikTok à relever.",
       "tiktok": {
@@ -2152,15 +2152,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 478,
-        "reach": 400,
+        "views": 479,
+        "reach": 401,
         "saves": 0,
         "shares": 0,
-        "likes": 5,
+        "likes": 6,
         "comments": 0,
-        "skip_rate": 0.463,
+        "skip_rate": 0.464,
         "avg_watch_s": 8.7,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2) ; accroches notées : resultat « تلاتة د المغاربة دخلو ف لائحة الغارديان » 5/5 (retenue), chiffre « بوعدي طلع من 219 ل 59 » 4/5, retournement « حكيمي طاح من 7 ل 15 » 3/5. Vérifié par Le360 Sport (23/12 14:54), Morocco World News (23/12 19:49) et H24info (23/12 18:00) ; club de Saibari laissé de côté (Bayern pour Le360 et MWN, PSV pour H24info). Publié par le secours Windsor à 10:01 UTC (URL jsDelivr acceptée), voix Zephyr 18,2 s, pas de TikTok.",
       "tiktok": {
@@ -2193,15 +2193,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 157,
-        "reach": 126,
+        "views": 158,
+        "reach": 127,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.644,
+        "skip_rate": 0.647,
         "avg_watch_s": 6.5,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 1 : à une semaine du 01/01 ; intérêt 3 : catégorie 1, jours fériés et école ; partage 2 ; faits 2) ; accroches notées : chiffre « يناير الجاي فيه 3 د العطل » 5/5 (retenue), date « من 24 يناير، عطلة نص العام » 4/5, impact « 3 د العطل ف يناير » 4/5. Vérifié par Le Matin (calendrier officiel des vacances 2026-2027, 08/07/2026, jours de la semaine compris) et la page jours fériés et vacances de Le360 (mise à jour de septembre 2026). Publié par le secours Windsor à 11:01 UTC (URL jsDelivr acceptée), voix Laomedeia 15,1 s, pas de TikTok.",
       "tiktok": {
@@ -2235,15 +2235,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 169,
-        "reach": 136,
+        "views": 170,
+        "reach": 137,
         "saves": 1,
         "shares": 4,
-        "likes": 6,
+        "likes": 7,
         "comments": 0,
-        "skip_rate": 0.415,
+        "skip_rate": 0.42,
         "avg_watch_s": 8.4,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 2 : début le 25/12, Hespress le 24/12 à 01:33 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : date « غدا كتبدا الليالي: 40 يوم ديال البرد » 5/5 (retenue), chiffre « 40 يوم ديال البرد كتبدا من غدا » 5/5, question « شنو هي الليالي اللي كتبدا غدا؟ » 4/5. Dates vérifiées par Akhbarona (16/12/2026), la MAP reprise par Al3omk (05/01/2021) et SNRTnews (23/01/2022, début le 25/12) ; un article de SNRTnews de 2020 (22/12 au 31/01) laissé de côté, contradictoire. Publié par le secours Windsor à 12:01 UTC (URL jsDelivr acceptée), voix Fenrir 18,6 s, pas de TikTok.",
       "tiktok": {
@@ -2276,15 +2276,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 179,
-        "reach": 158,
+        "views": 180,
+        "reach": 159,
         "saves": 0,
         "shares": 0,
-        "likes": 4,
+        "likes": 5,
         "comments": 0,
-        "skip_rate": 0.556,
+        "skip_rate": 0.558,
         "avg_watch_s": 5.8,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 3, intérêt 2, partage 1, faits 2) ; accroches notées : resultat « بعشرة د اللاعبين، الجيش ربح تيزنيت بجوج لصفر » 5/5 (retenue), chiffre « 17 نقطة: الجيش طلع للبوديوم » 4/5, retournement « ناقصين من الدقيقة 14 وربحو » 4/5. Vérifié par MAP Sport (23/12 22:18) et Le360 Sport (23/12 22:15), qui concordent (rouge d'Okello à la 14e, buts à la 31e sur penalty et à la 69e, 17 points comme l'IR Tanger). Créneau 15:00 (derby Raja-Wydad à 18:00), Instagram par le secours Windsor à l'heure du créneau, pas de TikTok."
     },
@@ -2313,15 +2313,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 1166,
-        "reach": 991,
+        "views": 1167,
+        "reach": 992,
         "saves": 0,
         "shares": 1,
-        "likes": 55,
+        "likes": 56,
         "comments": 0,
         "skip_rate": 0.472,
         "avg_watch_s": 7.1,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 3, intérêt 2, partage 2, faits 2) ; accroches notées : chiffre « رونالدو سجل الهدف رقم 992 » 5/5 (retenue), resultat « النصر ربح كأس السوبر السعودي » 4/5, question « شحال بقا لرونالدو على الألف؟ » 3/5. Vérifié par ESPN (23/12 18:44) et Le360 Sport (23/12 20:49) : finale au Koweït, Al-Nassr 3-1 Al-Ahli, 992e but, à 8 des 1 000 ; penalty et minutes laissés de côté (ESPN seul). Aucun Marocain dans ce match, donc aucun lien avec le Maroc dans le post ; créneau 16:00 par le secours Windsor, pas de TikTok."
     },
@@ -2352,14 +2352,14 @@
       "metricool": null,
       "stats": {
         "views": 285,
-        "reach": 248,
+        "reach": 249,
         "saves": 0,
         "shares": 0,
-        "likes": 5,
+        "likes": 6,
         "comments": 0,
         "skip_rate": 0.488,
         "avg_watch_s": 6.8,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 2 : tirage du 18/12, articles des 23 et 24/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « لاعب مغربي من القسم التالت غادي يواجه ريال مدريد » 5/5 (retenue), chiffre « 6 أهداف ف الكأس، ودابا ريال مدريد » 5/5, question « شكون هو المغربي اللي غادي يواجه الريال؟ » 4/5. Vérifié par la MAP (H24info, 23/12 20:41), Demócrata (18/12) et Mundiario (24/12) ; âge, ville de naissance et détail des autres matchs laissés de côté (MAP seule). Créneau 17:00 plutôt que 18:00 (derby Raja-Wydad à 18:00, public foot devant le match), secours Windsor, pas de TikTok."
     },
@@ -2389,15 +2389,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 108,
-        "reach": 103,
+        "views": 109,
+        "reach": 104,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.667,
+        "skip_rate": 0.67,
         "avg_watch_s": 4.0,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 2, intérêt 3 : catégorie 1, transports ; partage 2 ; faits 1) ; accroches notées : premiere « لأول مرة ف الرباط، الطاكسي بالكارطة البنكية » 5/5 (retenue), impact « ولا تقدر تخلص الطاكسي بالكارطة » 4/5, chiffre « 250 طاكسي ف الرباط كيقبلو الكارطة » 4/5. Vérifié par Le360 (23/12 20:59, reportage avec vidéo) et Mamlaka Press (24/12 12:36), avec la vidéo de Hespress du 18/12 ; 250 dit « حوالي » (chiffre d'un chauffeur chez Le360), nom exact de l'application, prix minimum et frais laissés de côté. Créneau 18:00 (sujet hors foot pendant le derby), secours Windsor, pas de TikTok."
     },
@@ -2430,15 +2430,15 @@
       "metricool": null,
       "note": "Radar 10/10 (fraîcheur 3, intérêt 3, partage 2, faits 2 ; Google Trends Maroc : raja vs wydad 20K+) ; accroches notées : resultat « الرجاء ربح الديربي على الوداد بتلاتة لجوج » 5/5 (retenue, skip_rate médian le plus bas), retournement « الرجاء قلب الطاولة على الوداد وربح بتلاتة لجوج » 5/5, chiffre « خمسة د الأهداف ف ديربي الدار البيضاء » 3/5. Vérifié par SNRTnews (24/12 20:34), MAP Sport (24/12 20:49) et Hespress FR (24/12 20:08) ; équipe des buteurs de 23' et 42' mal donnée par MAP, nom du buteur de 42', place au classement (5e ou 6e) et penalties manqués laissés de côté. Carte satellite en encart (Casablanca) sur la scène 2, la première depuis l'accord du 24/12.",
       "stats": {
-        "views": 1213,
-        "reach": 1069,
+        "views": 1214,
+        "reach": 1071,
         "saves": 1,
         "shares": 1,
-        "likes": 32,
+        "likes": 33,
         "comments": 0,
         "skip_rate": 0.428,
         "avg_watch_s": 9.0,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "tiktok_windsor": "2026-12-25T10:02",
       "tiktok": {
@@ -2478,15 +2478,15 @@
       "metricool": null,
       "note": "Premier dossier (40-60 s, 9 scènes, 119 mots). Radar 8/10 (fraîcheur 1, intérêt 3 avec la question des gens « علاش البرد والأرض قريبة من الشمس » vue chez Sabq et Elwatan, partage 2, faits 2) ; accroches notées : 3lach 4,5/5 (retenue), date « ف 3 يناير الأرض غادي تكون أقرب للشمس » 4,5/5, wach3aref « واش عارف بلي الأرض أقرب للشمس ف الشتا؟ » 4/5. Date et distance : EarthSky et timeanddate ; 5 millions de km : Space.com et Gulf Times ; 7 % : EarthSky et National Geographic ; inclinaison et rayons obliques : EarthSky, The Conversation, Gulf Times ; vitesse et hiver plus court : EarthSky et National Geographic ; vitesse en km/s laissée de côté (une seule source).",
       "stats": {
-        "views": 126,
-        "reach": 110,
+        "views": 127,
+        "reach": 111,
         "saves": 1,
         "shares": 0,
-        "likes": 2,
+        "likes": 3,
         "comments": 0,
-        "skip_rate": 0.533,
-        "avg_watch_s": 11.8,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.537,
+        "avg_watch_s": 11.7,
+        "checked": "2026-12-29T07:25"
       },
       "tiktok_windsor": "2026-12-25T12:01",
       "tiktok": {
@@ -2521,15 +2521,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 2,
-        "reach": 1,
+        "views": 4,
+        "reach": 3,
         "saves": 0,
         "shares": 0,
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
-        "skip_rate": 1.0,
-        "avg_watch_s": 17.2,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.667,
+        "avg_watch_s": 11.8,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 3 : sortie ce matin à 08:00 heure du Maroc ; intérêt 1 : Google Trends Maroc « harry potter » 100+ ; partage 2 ; faits 2) ; accroches notées : date « من اليوم، مسلسل هاري بوتر الجديد بدا » 5/5 (retenue), chiffre « 8 حلقات، وجوج خرجو اليوم » 4/5, premiere « لأول مرة هاري بوتر ف مسلسل » 3/5 (pas vérifié). Vérifié par Deseret News (01/12) et WSB-TV (02/12) : 2 épisodes le 25/12 à 3 h ET (8 h GMT), 8 épisodes, puis du 03/01 au 07/02 ; Lithgow et Frost (une seule source) et disponibilité au Maroc laissés de côté. Aucun dessin de personnage de la saga (télé, livres, étoiles seulement), créneau 17:00 par le secours Windsor.",
       "tiktok_windsor": "2026-12-25T17:01",
@@ -2566,15 +2566,15 @@
       ],
       "metricool": null,
       "stats": {
-        "views": 79,
-        "reach": 64,
+        "views": 80,
+        "reach": 66,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.73,
-        "avg_watch_s": 4.9,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.734,
+        "avg_watch_s": 4.8,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : Google Trends Maroc « سردين » 5K+ depuis 7 h, 1er du jour ; intérêt 3 : prix, catégorie 1 ; partage 2 ; faits 2) ; accroches notées : impact « السردين ب 5 دراهم للكيلو ف مراسي الجنوب » 5/5 (retenue), chiffre « 5 دراهم ف المرسى و7 ف سوق الجملة » 4/5 (trop long), premiere « لأول مرة ثمن السردين غادي يتعلن كل نهار » 4/5. Vérifié par Le360 (25/12 11:13), H24info (25/12 13:14) et Medi1 News (25/12 10:07), qui concordent ; durée de la mesure (Ramadan seulement ou non) et tonnages laissés de côté (sources pas d'accord). Carte satellite en encart (Agadir, Laâyoune, Dakhla) sur la scène 2 ; voix refaite une fois pour un sous-titre sur deux lignes qui cachait le @handle.",
       "tiktok_windsor": "2026-12-25T18:01",
@@ -2613,15 +2613,15 @@
       "note": "Radar 9/10 (fraîcheur 2 : communiqué de la LNFP du 25/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الرجاء بلا قيود، والوداد بشروط » 5/5 (retenue), chiffre « غير 6 د الفرق حرين ف الميركاتو » 5/5, date « من فاتح يناير، 4 فرق ممنوعة » 4/5. Vérifié par SNRTnews (25/12 12:23), Hespress FR (26/12 02:54) et Goud (25/12), qui concordent ; nom du 4e club interdit laissé de côté (Sidi Bennour pour Hespress FR, autre nom pour SNRTnews). Instagram par le secours Windsor à l'heure du créneau, puis TikTok par Windsor tiktok_organic.",
       "duration_s": 25.4,
       "stats": {
-        "views": 1242,
-        "reach": 1087,
+        "views": 1244,
+        "reach": 1088,
         "saves": 1,
         "shares": 0,
-        "likes": 25,
+        "likes": 26,
         "comments": 0,
-        "skip_rate": 0.42,
+        "skip_rate": 0.421,
         "avg_watch_s": 10.2,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "published_via": "windsor",
       "published_at": "2026-12-26T10:01:00Z",
@@ -2660,15 +2660,15 @@
       "note": "Radar 8/10 (fraîcheur 1 : vidéos du 24/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « بونو صد بلانتي ديال لامين يامال » 5/5 (retenue), wach3aref « واش عارف بلي بونو صد بلانتي يامال؟ » 4/5, chiffre « أحسن حارس ف إفريقيا للمرة التالتة » 3/5. Vérifié par Hespress FR (24/12 22:03) et Afrik-Foot (24/12 19:33) ; Fermín López et le maillot de Yamal laissés de côté (une seule source), blessure de Yamal pas détaillée. Carte satellite en encart (Barcelone) sur la scène 4.",
       "duration_s": 20.7,
       "stats": {
-        "views": 1313,
-        "reach": 1148,
+        "views": 1314,
+        "reach": 1149,
         "saves": 0,
         "shares": 1,
-        "likes": 43,
+        "likes": 44,
         "comments": 0,
-        "skip_rate": 0.405,
+        "skip_rate": 0.406,
         "avg_watch_s": 9.8,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "published_via": "windsor",
       "published_at": "2026-12-26T11:01:00Z",
@@ -2708,15 +2708,15 @@
       "note": "Dossier (9 scènes, 111 mots, voix 41,5 s) ; radar 8/10 (fraîcheur 1 : 41 ans de l'inscription de Marrakech, Hespress FR du 25/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue), chiffre « 9 بلايص مغربية تراث عالمي » 4/5, premiere « فاس، أول بلاصة مغربية ف اليونسكو » 4/5. Liste et années : Centre du patrimoine mondial de l'UNESCO (lu le 26/12) et Yabiladi ; Mazagan bâtie par les Portugais : nom officiel UNESCO et Le Matin (2004) ; Jemaa el-Fna : UNESCO (patrimoine immatériel), Yabiladi et Le Matin. Nombre de sites de la liste indicative (UNESCO seul) laissé de côté ; cartes satellite en encart sur les scènes 3 (Marrakech, Aït-Ben-Haddou) et 5 (Essaouira, El Jadida).",
       "duration_s": 44.6,
       "stats": {
-        "views": 128,
-        "reach": 112,
+        "views": 129,
+        "reach": 113,
         "saves": 1,
         "shares": 1,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.518,
-        "avg_watch_s": 12.4,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.522,
+        "avg_watch_s": 12.3,
+        "checked": "2026-12-29T07:25"
       },
       "published_via": "windsor",
       "published_at": "2026-12-26T12:01:00Z",
@@ -2757,15 +2757,15 @@
       "note": "Dossier (9 scènes, 124 mots, voix 40,9 s) ; radar 8/10 (fraîcheur 1 : grand rendez-vous du ciel de 2027, à 6 jours de l'année ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, 2e essai du modèle), date « ف 2 غشت 2027، الشمس غادي تختفي ف طنجة » 5/5 (skip_rate médian du modèle 59,7 %), chiffre « 5 دقايق ديال الظلام ف عز النهار ف طنجة » 4/5. Tanger 4 min 50 s vers 08:45 GMT : Space.com (09:44 WEST) et Eclipseando, « près de 5 minutes » : SNRTnews et Morocco World News ; partielle ailleurs : SNRTnews et Eclipseando ; 6 min 23 s près de Louxor : Space.com, EclipseWise et Le Desk (6 min 22 s pour SNRTnews) ; vers 13 h en Égypte : Space.com et Le Desk ; lunettes : NASA et Eclipseando. Laissés de côté (une seule source ou contradictoires) : Tétouan et les autres villes nommées, pourcentages des villes en partiel, « la plus longue jusqu'en 2114 », largeur de la bande ; carte satellite en encart (Tanger) sur la scène 4.",
       "duration_s": 44.0,
       "stats": {
-        "views": 574,
-        "reach": 479,
+        "views": 577,
+        "reach": 483,
         "saves": 2,
         "shares": 1,
-        "likes": 11,
+        "likes": 12,
         "comments": 0,
-        "skip_rate": 0.48,
+        "skip_rate": 0.482,
         "avg_watch_s": 11.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "published_via": "windsor",
       "published_at": "2026-12-26T18:01:00Z",
@@ -2801,15 +2801,15 @@
       ],
       "question": "شكون كتشوف غادي ياخد البطولة هاد العام؟",
       "stats": {
-        "views": 148,
-        "reach": 124,
+        "views": 150,
+        "reach": 126,
         "saves": 0,
         "shares": 0,
-        "likes": 3,
+        "likes": 4,
         "comments": 0,
-        "skip_rate": 0.521,
+        "skip_rate": 0.528,
         "avg_watch_s": 6.9,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 2 : match de samedi soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الجيش ربح ف تطوان وقرب من الصدارة » 5/5 (retenue, médiane 801 vues), chiffre « جوج أهداف ديال أنس باش رجعو الجيش للسباق » 4/5, date 2/5. Vérifié par Hespress FR (26/12 21:25) et Le360 avec MAP (26/12 20:11) ; points du Kawkab laissés de côté (seulement « à une unité du leader »). Carte satellite en encart (Tétouan) sur la scène 2 ; créneau 17:00, avant la fin d'Amal Tiznit-Raja.",
       "tiktok": {
@@ -2846,15 +2846,15 @@
       ],
       "question": "واش عمرك شفتي الثلج ف إفران؟",
       "stats": {
-        "views": 141,
-        "reach": 127,
+        "views": 142,
+        "reach": 128,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.445,
-        "avg_watch_s": 11.6,
-        "checked": "2026-12-28T13:25"
+        "skip_rate": 0.45,
+        "avg_watch_s": 11.4,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Dossier (9 scènes, 116 mots, voix 45,2 s) ; radar 8/10 (fraîcheur 1 : saison froide et vacances de fin d'année ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, kousouf 2,45×), chiffre « ناقص 23.9 درجة ف إفران » 4/5, premiere 3/5. Record, date et altitude : OMM (tableau des records), Futura Sciences et Hespress FR ; « petite Suisse » : Futura et Hespress FR ; magots : Natural History Museum et UICN ; chiffres de population (une seule source) et nourrissage laissés de côté. Carte satellite en encart (Ifrane, Fès) sur la scène 4.",
       "tiktok": {
@@ -2889,15 +2889,15 @@
       ],
       "question": "أشمن فريق كتشجع ف البطولة؟",
       "stats": {
-        "views": 135,
-        "reach": 122,
+        "views": 138,
+        "reach": 126,
         "saves": 0,
         "shares": 0,
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
-        "skip_rate": 0.492,
+        "skip_rate": 0.504,
         "avg_watch_s": 6.3,
-        "checked": "2026-12-28T13:25"
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : fin du match vers 17:50 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الرجاء خسر قدام أمل تزنيت بجوج لواحد » 5/5 (retenue, médiane 801 vues), retournement « أمل تزنيت قلب الطاولة على الرجاء » 5/5, chiffre « تلاتة د الأيام من بعد الديربي، الرجاء خسر » 4/5. Score et but de Fadiz (78e) : Le Site Info (17:59), Sport7 (17:58) et Ahdath Alyom, score aussi chez Soccerway ; noms des buteurs de la 4e et de la 7e minute laissés de côté (différents selon les sources) ; stade : Le Site Info et YSScores. Question sur l'équipe qu'on soutient, une réponse d'un mot.",
       "tiktok": {
@@ -2915,7 +2915,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-wydad-husa-2-2",
       "media_id": "18115421372306612",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhfPUALvGEM/",
       "voice": "fenrir",
       "look": "night",
       "accent": "orange",
@@ -2935,15 +2935,15 @@
       "topic": "Botola Pro D1, 12e journée : Wydad 2-2 Hassania Agadir (dimanche 27/12, 18:00, complexe Mohammed V de Casablanca) ; le HUSA mène 2-0 à la pause (but contre son camp de Yahya Attiat-Allah, 30e, puis Moustapha Sahd) ; Wydad revient avec Silvère Ganvoula (penalty) et Oussama Zemraoui (65e) ; Wydad à dix après l'expulsion de Salaheddine Koufi (84e)",
       "note": "Radar 9/10 (fraîcheur 2 : match de dimanche soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : retournement « الوداد كان خاسر بجوج لصفر ورجع تعادل » 5/5 (retenue, test 40 %), resultat « الوداد تعادل مع الحسنية بجوج لجوج » 4/5, chiffre « جوج أهداف ف الشوط التاني رجعو الوداد » 4/5. Score, pause 2-0, buteurs, 65e et 84e : Hesport (27/12 20:10), Hiba Zoom (20:35) et Hnews (22:00) ; minutes du 2e but du HUSA et du penalty (une minute d'écart) et classement (16 ou 19 points selon les sources) laissés de côté, protestations contre l'arbitrage pas reprises. Carte satellite en encart (Casablanca) sur la scène 2.",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 250,
+        "reach": 218,
+        "saves": 0,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "skip_rate": 0.576,
+        "avg_watch_s": 8.7,
+        "checked": "2026-12-29T07:25"
       },
       "tiktok": {
         "id": null,
@@ -2963,7 +2963,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-avengers-1-5-milliard",
       "media_id": "18365109049220928",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhfWR0hB0b8/",
       "voice": "laomedeia",
       "look": "paper",
       "accent": "teal",
@@ -2982,15 +2982,15 @@
       "topic": "Box-office : Avengers: Doomsday dépasse 1,54 milliard de dollars dans le monde (chiffres du dimanche 27/12), moins de deux semaines après sa sortie ; 118 millions de dollars en Amérique du Nord sur le week-end de Noël (2e week-end, toujours 1er) ; record de démarrage nord-américain (365,3 millions) et 1 milliard dans le monde en 6 jours",
       "note": "Radar 7/10 (fraîcheur 3 : chiffres du 27/12 ; intérêt 1 : film international, pas d'angle marocain vérifié ; partage 1 ; faits 2) ; accroches notées : chiffre « أفنجرز دومزداي فات مليار ونص دولار » 5/5 (retenue), premiere « أكبر بداية ف التاريخ ديال السينما ف أمريكا » 4/5, resultat « أفنجرز اللول ف الكريسماس للأسبوع التاني » 4/5. Vérifié par TheWrap (via Just Jared sur Yahoo, 27/12 17:18 UTC) et HNGN (27/12 22:14 EST) ; total nord-américain (637,2 M, une seule source) et part internationale laissés de côté.",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 112,
+        "reach": 103,
+        "saves": 0,
+        "shares": 0,
+        "likes": 3,
+        "comments": 0,
+        "skip_rate": 0.558,
+        "avg_watch_s": 5.9,
+        "checked": "2026-12-29T07:25"
       },
       "tiktok": {
         "id": null,
@@ -3010,7 +3010,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-asoud-2026",
       "media_id": "18136919173881721",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhfdEJJhRpD/",
       "voice": "puck",
       "look": "chalk",
       "accent": "yellow",
@@ -3033,15 +3033,15 @@
       "topic": "Dossier, l'année 2026 des Lions de l'Atlas : 5e au classement FIFA du 18/11/2026, meilleur rang depuis 1993, 1re sélection africaine et arabe ; Mondial 2026 : quarts de finale pour la 2e fois de suite (Brésil 1-1, Écosse 1-0, Haïti 4-2, Pays-Bas 1-1 et 3-2 aux tirs au but, Canada 3-0, France 0-2), 10 buts marqués et 6 encaissés en 6 matchs ; Hakimi joueur africain de l'année pour la 2e fois de suite (CAF Awards du 02/12) ; qualifié pour la prochaine CAN",
       "note": "Dossier (10 scènes, 115 mots, voix 43,3 s) ; radar 8/10 (fraîcheur 1 : bilans de fin d'année publiés du 26 au 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref 5/5 (retenue, skip médian du modèle 48 %), resultat « المغرب خامس ف العالم لأول مرة » 5/5, chiffre « 10 أهداف ف 6 ماتشات ف كاس العالم » 4/5. Classement : FIFA (18/11), Le Brief et H24info ; Mondial : SNA (11/12), Al-Mashhad (26/12), Wikipédia et NPR pour France 2-0 ; Hakimi et CAN : Belpresse et Al-Mashhad ; finale de la CAN 2025 et recours devant la CAF et le TAS, buteurs, « 1er pays arabe dans le top 5 » (Al Jazeera seule) et hôtes de la CAN 2027 laissés de côté.",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 301,
+        "reach": 264,
+        "saves": 1,
+        "shares": 0,
+        "likes": 5,
+        "comments": 0,
+        "skip_rate": 0.447,
+        "avg_watch_s": 11.8,
+        "checked": "2026-12-29T07:25"
       },
       "tiktok": {
         "id": null,
@@ -3061,7 +3061,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-bakkali-1349",
       "media_id": "18127891448067444",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhgGOmRgsyj/",
       "voice": "zephyr",
       "look": "night",
       "accent": "pink",
@@ -3080,15 +3080,15 @@
       "question": "شكون أحسن بطل مغربي ف ألعاب القوى عندك؟",
       "topic": "World Athletics, classement mondial du 3000 m steeple à la fin de la saison 2026 (revue du 24/12) : Soufiane El Bakkali 1er avec 1349 points, 5 de plus que l'Éthiopien Gemechu Godana, Simon Koech 3e ; meilleur temps de l'année 7:57.25 au Meeting Mohammed VI de Rabat (31/05), où ont été réalisés les 4 meilleurs temps de 2026 ; victoires à Rabat, Stockholm et Doha ; battu deux fois par Godana (Chorzów, finale de la Ligue de diamant à Bruxelles)",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 116,
+        "reach": 98,
+        "saves": 0,
+        "shares": 0,
+        "likes": 2,
+        "comments": 0,
+        "skip_rate": 0.495,
+        "avg_watch_s": 9.8,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 8/10 (fraîcheur 1 : revue de World Athletics du 24/12, reprise par Hespress et Le12 le 26/12 au soir et par Morocco World News le 27/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « البقالي سالا 2026 الأول ف العالم ف الموانع » 5/5 (retenue, modèle à la médiane la plus haute), chiffre « 5 د النقط فرقات البقالي على غودانا » 4/5, wach3aref 4/5. Vérifié par World Athletics (classement, 7:57.25 à Rabat le 31/05, deux défaites contre Godana), Hespress (26/12 22:04), Le12 (26/12 23:39) et Morocco World News (27/12) ; ordre des 3 victoires (Rabat, Stockholm, Doha) pas dit (sources pas d'accord), âge de Godana laissé de côté (une seule source). Carte satellite en encart (Rabat) sur la scène 3 ; titre de la scène 2 raccourci après le 1er rendu (mot seul à la ligne) ; voix Zephyr 21,5 s pour 60 mots, reel de 24,6 s, check_media ok.",
       "published_via": "windsor",
@@ -3109,7 +3109,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-vignette-2027",
       "media_id": "18086907785765036",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/Dhf_YOwPOwT/",
       "voice": "fenrir",
       "look": "paper",
       "accent": "teal",
@@ -3128,15 +3128,15 @@
       "question": "واش كتخلص الفينييت من التيليفون ولا ف البنكة؟",
       "topic": "Vignette (taxe spéciale annuelle sur les véhicules) 2027 : véhicules en circulation jusqu'à 9 t, paiement en janvier (1er au 31) ; véhicule immatriculé en cours d'année : 60 jours après le récépissé de la demande de carte grise ; paiement en ligne gratuit (applis et sites des banques, guichets automatiques, établissements de paiement agréés) ; véhicules électriques et hybrides exonérés ; retard : pénalité et majoration, 100 DH au minimum",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 120,
+        "reach": 106,
+        "saves": 0,
+        "shares": 0,
+        "likes": 3,
+        "comments": 0,
+        "skip_rate": 0.514,
+        "avg_watch_s": 8.0,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 9/10 (fraîcheur 2 : guide de Médias24 du 28/12 à 12:04, banques déjà ouvertes au paiement de 2027 ; intérêt 3 : tous les automobilistes, catégorie 1 « ce qui change le quotidien » ; partage 2 ; faits 2) ; accroches notées : tahdir « الفينييت ديال 2027 خاصك تخلصها قبل 31 يناير » 5/5 (retenue), date « من 1 يناير، خلص الفينييت ديال 2027 أونلاين بلاش » 4/5, khorafa 3/5 (idée fausse pas vérifiée). Vérifié par Médias24 (28/12/2026, articles 208, 260, 261 du CGI), Le Matin (07/01/2026), Maroc.ma avec la MAP (communiqué de la DGI du 21/01/2026) et finances.gov.ma (paiement électronique gratuit) ; laissés de côté : tarifs 2027 (une seule source de 2027), effacement des arriérés des véhicules de plus de 10 ans (loi de finances 2027, gouvernement), détail des pénalités (10 % ou 15 % selon les sources). Scène 3 réécrite et revoicée après le 1er rendu (groupe de sous-titres de 5 mots sur 2 lignes, sur le @handle ; titre avec un mot seul à la ligne) ; voix Fenrir 21,2 s pour 52 mots, reel de 24,3 s, check_media ok.",
       "published_via": "windsor",
@@ -3157,7 +3157,7 @@
       "trial": false,
       "folder": "posts/2026-12-28-hakimi-globe",
       "media_id": "17969120691246540",
-      "permalink": null,
+      "permalink": "https://www.instagram.com/reel/DhgNDZZONn_/",
       "voice": "laomedeia",
       "look": "chalk",
       "accent": "yellow",
@@ -3177,15 +3177,15 @@
       "question": "شكون أحسن لاعب مغربي ف 2026 عندك؟",
       "topic": "Globe Soccer Awards 2026 (lundi 28/12, Atlantis The Palm, Dubaï) : Achraf Hakimi (PSG) élu meilleur défenseur, devant notamment Pau Cubarsí (Barcelone), l'année de sa 2e Ligue des champions de suite avec le PSG ; meilleur joueur du Moyen-Orient : João Félix (Al-Nassr), devant les finalistes marocains Yassine Bounou (Al-Hilal) et Soufiane Rahimi (Al Ain), après 3 éditions gagnées par Cristiano Ronaldo",
       "stats": {
-        "views": null,
-        "reach": null,
-        "saves": null,
-        "shares": null,
-        "likes": null,
-        "comments": null,
-        "skip_rate": null,
-        "avg_watch_s": null,
-        "checked": null
+        "views": 119,
+        "reach": 102,
+        "saves": 0,
+        "shares": 0,
+        "likes": 1,
+        "comments": 0,
+        "skip_rate": 0.567,
+        "avg_watch_s": 7.0,
+        "checked": "2026-12-29T07:25"
       },
       "note": "Radar 10/10 (fraîcheur 3 : prix remis vers 16:50, cérémonie en cours ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « حكيمي أحسن مدافع ف العالم ف غلوب سوكر » 5/5 (retenue), chiffre « جوج د دوري الأبطال وجائزة أحسن مدافع » 3/5, premiere 2/5 (pas vérifiée). Vérifié par Asharq Sports (16:53 et 17:00), Goal, Al Moharir et Btolat (17:04) ; meilleur joueur du monde (Kylian Mbappé, Hakimi parmi les 14 finalistes) annoncé vers 17:45 et ajouté à 18:05 dans la légende seulement, vérifié par beIN SPORTS (liste complète) et Goal, « 1re fois pour un Marocain » et finale de la CAN laissés de côté. Titres des scènes 1 et 5 raccourcis après le 1er rendu (mot seul à la ligne) ; voix Laomedeia 19,4 s pour 58 mots, reel de 22,5 s, check_media ok.",
       "published_via": "windsor",
@@ -3195,6 +3195,131 @@
         "url": null
       },
       "tiktok_windsor": "2026-12-28T19:02"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29T10:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "lang": "ar",
+      "trial": false,
+      "folder": "posts/2026-12-29-clasico-wac-far",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "night",
+      "accent": "teal",
+      "card": true,
+      "seed": 202612291,
+      "metricool": null,
+      "hook": "غدا الأربعاء: الكلاسيكو بين الوداد والجيش الملكي ف كازا",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "لوماتان",
+        "أفريكا سوكر",
+        "هسبريس"
+      ],
+      "question": "شكون غادي يربح الكلاسيكو غدا؟",
+      "topic": "Clasico Wydad-AS FAR, match en retard de la 8e journée de la Botola Pro (reporté pour les engagements continentaux de l'AS FAR) : mercredi 30/12/2026 à 18:00 au complexe Mohammed V de Casablanca ; l'AS FAR à 20 points après MAT 0-2 (26/12) ; Wydad 2-2 HUSA au complexe Mohammed V (27/12)",
+      "note": "Radar 9/10 (fraîcheur 2 : match demain à 18:00 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : date « غدا الكلاسيكو بين الوداد والجيش ف كازا » 5/5 (retenue), chiffre « الجيش بعشرين نقطة قبل الكلاسيكو ديال غدا » 4/5, question 3/5 (réponse pas dans le post). Date, heure, stade et raison du report : Le Matin (15/12) et Africa Soccer (15/12), date encore chez SportyTrader le 28/12 ; points du Wydad laissés de côté (16 ou 19 selon les sources) et pas de « si l'AS FAR gagne, il passe 1er » (classement après le 27/12 pas vérifié). Carte satellite en encart (Casablanca) sur la scène 4 ; 2 scènes réécrites et revoicées après le 1er rendu (groupe de sous-titres sur 2 lignes) ; voix Puck 17,6 s pour 54 mots, reel de 20,7 s.",
+      "duration_s": 20.67,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29T11:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "dossier",
+      "lang": "ar",
+      "trial": false,
+      "folder": "posts/2026-12-29-can-2025-ar9am",
+      "media_id": null,
+      "permalink": null,
+      "voice": "zephyr",
+      "look": "paper",
+      "accent": "orange",
+      "card": false,
+      "seed": 202612292,
+      "metricool": null,
+      "hook": "كان المغرب 2025 جمعات 6 مليار مشاهدة ف مواقع التواصل",
+      "hook_source": "autre",
+      "hook_model": "wach3aref",
+      "sources": [
+        "الكاف",
+        "ميديا 24",
+        "أخبارنا"
+      ],
+      "question": "فين تفرجتي ف الكان: ف الملعب ولا ف الدار؟",
+      "topic": "Dossier : la CAN Maroc 2025 en chiffres (CAF) : 6 milliards de vues numériques et 5,2 milliards de vues de vidéos sur les réseaux sociaux, plus d'un million de vidéos de fans sur TikTok ; édition la plus largement diffusée de l'histoire ; audiences +61 % en Europe, Asie et Amérique du Sud, partenaires de diffusion +50 % ; Brésil plus de 24 millions de téléspectateurs, finale suivie par plus de 4 millions en Allemagne ; revenus de la CAF +90 %, 23 sponsors (17 en 2023, 9 en 2021) ; CAN 2027 au Kenya, en Tanzanie et en Ouganda",
+      "note": "Dossier (10 scènes, 120 mots) ; radar 8/10 (fraîcheur 1 : bilans de fin d'année, « كأس الأمم الإفريقية » dans Google Trends Maroc le 28/12 et article de LeSiteinfo ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : wach3aref « 6 مليار مشاهدة » 5/5 (retenue), chiffre « المشاهدة طلعات ب 61% » 4/5, resultat « أكثر نسخة تنقلات ف التاريخ » 4/5. Chiffres de la CAF (16/01, 28/01 et 16/03/2026) repris par Médias24 (16/01 et 17/03) et Akhbarona avec la MAP (28/01) ; 3,2 ou 3,45 milliards de téléspectateurs (chiffres différents selon les sources), finale et recours, dates de la CAN 2027 (une seule source) laissés de côté ; titres raccourcis et 4 scènes réécrites puis revoicées (groupes de sous-titres de 22 lettres sur 2 lignes dans le look paper) ; voix Zephyr 38,6 s pour 114 mots, reel de 41,7 s.",
+      "duration_s": 41.73,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29T12:00",
+      "category": "science",
+      "scope": "international",
+      "format": "reel",
+      "kind": "news",
+      "lang": "en",
+      "trial": false,
+      "folder": "posts/2026-12-29-quadrantids-en",
+      "media_id": null,
+      "permalink": null,
+      "voice": "fenrir",
+      "look": "night",
+      "accent": "yellow",
+      "card": false,
+      "seed": 202612293,
+      "metricool": null,
+      "hook": "The first big meteor shower of 2027 peaks on the night of January 3 to 4",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "EarthSky",
+        "Star Walk"
+      ],
+      "question": "Which country will you watch it from?",
+      "topic": "Quadrantides 2027 (reel en anglais) : pic vers 03:30 UTC le 04/01/2027 (prévisions AMS et IMO), nuit du 3 au 4 janvier ; des dizaines de météores par heure sous un ciel noir ; fin croissant de Lune décroissante (nouvelle lune le 07/01) ; meilleur depuis l'hémisphère Nord, après minuit et avant l'aube ; essaim lié à l'astéroïde 2003 EH1 ; 03:30 heure du Maroc (GMT)",
+      "note": "1er reel en anglais (demande de Mohammed du 28/12) ; radar 7/10 (fraîcheur 1 : essaim actif depuis le 28/12, pic dans 6 jours ; intérêt international 2 ; partage 2 ; faits 2) ; accroches notées : date « Meteor shower on Jan 4 » 5/5 (retenue), chiffre « Dozens of meteors every hour » 4/5, premiere 3/5. Vérifié par EarthSky (18/12, 03:30 UTC d'après l'AMS et l'IMO, plus de 100 par heure au plus fort) et Star Walk (21/12, vers 03:25 UTC, 80 par heure, de 60 à 200) : seulement « des dizaines par heure » et « vers 3:30 UTC » gardés ; look night pour le ciel de nuit (exception à la rotation) ; heure dite en lettres après le 1er rendu (sous-titre « 330 am ») ; voix Fenrir 18,2 s pour 60 mots, reel de 21,3 s.",
+      "duration_s": 21.33,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
@@ -4233,6 +4358,41 @@
       "date": "2026-12-28",
       "step": "config",
       "detail": "19:05 : demande de Mohammed en direct (« dir mélange 7ta b akhir akhbar b l'anglais bach njibo akbar nisba dyal mochahada f international ») : reel2.py accepte \"lang\": \"en\" (page lue de gauche à droite ; rendu arabe identique, vérifié sur 4 reels du jour ; Shorts anglais de make_short.py toujours bons), playbook mis à jour (2 reels en anglais par jour au plus dans les 6, un par exécution, sur une info différente), reel de test avec voix Puck en anglais dans agent/voice/lab/reel-test-en (17,9 s pour 60 mots, jamais publié) ; 6 posts par réseau déjà faits le 28/12 : 1ers reels en anglais le 29/12."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (683 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free), @handle non lu ; Metricool : limite du plan Free (aucun essai avant le 01/01), getScheduledPosts vide ; notification de début envoyée vers 07:25 avec les 6 liens Instagram du 28/12."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "stats",
+      "detail": "07:25 : stats des 55 reels du 15 au 28/12 et permaliens des 6 reels du 28/12 lus par Metricool (IGRE) ; TikTok du 28/12 pas encore dans Metricool (TKPO s'arrête au 27/12 19:02) : liens à relever."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "comments",
+      "detail": "07:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 55 reels du 15 au 28/12 et TKPO09 = 0 sur les 30 TikTok : rien à traiter."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "radar",
+      "detail": "07:20-07:35 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA lue (25 recherches) et Google Actualités Maroc ; retenus : Clasico Wydad-AS FAR de demain (9/10), dossier CAN 2025 en chiffres (8/10), Quadrantides en anglais (7/10) ; écartés : Cuba, Iran, de Villepin, Mansouri, listes électorales, mariage des mineures (politique), Toto (polémique, enquête), variant de Covid (santé), décès d'un commentateur, Bounou à 5 M$, Zabiri, Diomandé, Brahim Díaz, Ezzalzouli (rumeurs), Benzema à Marrakech (vie privée), Harry Potter HBO (traité le 25/12), Disney 6 milliards (box-office traité le 28/12), Mbappé aux Globe Soccer (déjà dans la légende du 28/12), Binance (crypto), WhatsApp et vieux iPhone (annonce du 02/12, date de janvier d'une seule source), froid de la semaine (prévision du 27/12, sans alerte)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "voice",
+      "detail": "07:42 : 1er rendu du Clasico : 2 groupes de sous-titres de 5 mots sur 2 lignes, sur le @handle ; textes réécrits (2 scènes du Clasico, scène 1 du dossier, 2 scènes du reel anglais) et voix redemandées à 07:45 ; voix du Clasico et du dossier revenues, voix anglaise refusée par Gemini (HTTP 429, « limit: 10 requests per day on Free Tier », « retry in 13m18s » : le quota repart vers 08:00 UTC)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "voice",
+      "detail": "07:56 : 2e rendu du dossier : titres raccourcis (mot seul à la ligne, « +61% » affiché « 61%+ ») et un groupe de sous-titres de 22 lettres sur 2 lignes dans le look paper (scène 1) : 4 scènes réécrites (groupes de 21 lettres au plus) ; voix du dossier et du reel anglais redemandées après 08:00 UTC."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "voice",
+      "detail": "08:01-08:09 : voix du dossier (Zephyr 38,6 s) et du reel anglais (Fenrir 18,3 s) revenues après le retour du quota ; 1er rendu anglais : « 3:30 a.m. » affiché « 330 am » dans les sous-titres (reel2.py enlève « : » et « . ») : heure dite en lettres, voix anglaise redemandée une fois (08:06, 18,2 s) ; 3 reels prêts à 08:09, check_media ok, images contrôlées ; 5 voix demandées depuis 08:00 UTC."
     }
   ],
   "plan": [
@@ -4362,6 +4522,11 @@
     "Semaine W52 (21-27/12, Metricool) : 32 reels, 12 869 vues (W51 : 3 825) ; modèle resultat (12 reels) médiane 801,5 vues et skip 45 %, chiffre (7) 157 vues et 48,6 %, date (5) 143 et 60 %, impact (3) 79 et 73 % : resultat d'abord pour le foot marocain ; dossiers 126 à 385 vues.",
     "Outliers (27/12, médiane des reels de 24 h ou plus sur 30 jours : 157 vues) : hauts : bounou-yamal (26/12 11:00, resultat, puck, night) 1306 = 8,3× ; mercato-lnfp (26/12 10:00, resultat, laomedeia, chalk) 1241 = 7,9× ; raja-wydad-3-2 1213 = 7,7× ; kousouf-2027 (26/12 18:00, dossier, wach3aref, fenrir, chalk) 385 = 2,45×, premier dossier au-dessus de 2× ; bas : harry-potter-hbo 2 vues = 0,01×, sardine-5-dh 79 = 0,5×.",
     "GitHub (27/12, 13:35) : git push refusé (403, accès de l'app Claude au repo) alors que gh api lit le repo ; commit par l'API GitHub bloqué par le mode auto : sans push, pas de voix Gemini ni d'URL publique, donc aucun post possible.",
-    "Anglais (28/12) : reel2.py avec \"lang\": \"en\" ; la voix Gemini Puck lit 60 mots en 17,9 s (3,3 mots/s, plus vite que la darija) ; titre anglais de 27 lettres sur 2 lignes (garder 22 lettres environ), « ? » après une étoile se détache : le mettre dans les étoiles."
+    "Anglais (28/12) : reel2.py avec \"lang\": \"en\" ; la voix Gemini Puck lit 60 mots en 17,9 s (3,3 mots/s, plus vite que la darija) ; titre anglais de 27 lettres sur 2 lignes (garder 22 lettres environ), « ? » après une étoile se détache : le mettre dans les étoiles.",
+    "Sous-titres (29/12) : reel2.py fait des groupes de 4 mots (ou dès 20 lettres) et colle un dernier mot seul au groupe d'avant ; un groupe de 22 lettres passe sur 2 lignes dans le look paper (21 tiennent), 22 tiennent dans le look night : avant voice.py send, simuler subtitle_chunks sur les textes et réécrire les scènes qui font un groupe de plus de 21 lettres (souvent un mot seul à la fin, comme « الكومنتير »).",
+    "Voix Gemini (29/12) : le quota gratuit de gemini-3.8-flash-tts (« 10 requests per day ») repart vers 08:00 UTC et il est partagé avec les Shorts YouTube et le lab (yt-03 à yt-06 et reel-test-en le 28/12) : vérifier les sous-titres avant d'envoyer les voix, pour ne pas en redemander, surtout à l'exécution de 07:15 (fin de la fenêtre du quota).",
+    "Titres (29/12) : « +61% » dans un titre arabe s'affiche « 61%+ » (le signe passe à la fin) : écrire « طلعات 61% » ; dans une stat, « +61% » s'affiche bien.",
+    "Anglais (29/12) : les sous-titres perdent « : » et « . » (« 3:30 a.m. » devient « 330 am ») : écrire les heures en lettres dans « say » (« three thirty in the morning ») et garder les chiffres dans le titre et la stat.",
+    "Rendu (29/12) : le mot surligné des sous-titres grossit (scale 1.08) et colle presque à ses voisins (« bigmeteor », « والوداداتعادل ») ; plus visible en anglais : à signaler à Mohammed, seul lui fait changer reel2.py."
   ]
 }
