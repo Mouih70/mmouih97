@@ -1,326 +1,326 @@
 {
- "duration": 18.29,
+ "duration": 18.24,
  "segments": [
   {
-   "start": 0.05,
-   "end": 4.8
+   "start": 0.0,
+   "end": 5.0
   },
   {
-   "start": 4.8,
-   "end": 9.14
+   "start": 5.0,
+   "end": 9.29
   },
   {
-   "start": 9.14,
-   "end": 12.82
+   "start": 9.29,
+   "end": 12.69
   },
   {
-   "start": 12.82,
-   "end": 15.76
+   "start": 12.69,
+   "end": 15.97
   },
   {
-   "start": 15.76,
-   "end": 18.29
+   "start": 15.97,
+   "end": 18.24
   }
  ],
  "words": [
   {
    "text": "2027's",
-   "start": 0.05,
-   "end": 0.52
+   "start": 0.0,
+   "end": 0.4
   },
   {
    "text": "first",
-   "start": 0.54,
-   "end": 0.87
+   "start": 0.42,
+   "end": 0.88
   },
   {
    "text": "big",
-   "start": 0.89,
-   "end": 0.97
+   "start": 0.9,
+   "end": 1.16
   },
   {
    "text": "meteor",
-   "start": 0.99,
-   "end": 1.37
+   "start": 1.18,
+   "end": 1.51
   },
   {
    "text": "shower",
-   "start": 1.39,
-   "end": 1.89
+   "start": 1.53,
+   "end": 1.94
   },
   {
    "text": "peaks",
-   "start": 1.91,
-   "end": 2.29
+   "start": 1.96,
+   "end": 2.39
   },
   {
    "text": "on",
-   "start": 2.31,
-   "end": 2.48
+   "start": 2.41,
+   "end": 2.53
   },
   {
    "text": "the",
-   "start": 2.5,
-   "end": 2.73
+   "start": 2.55,
+   "end": 2.93
   },
   {
    "text": "night",
-   "start": 2.75,
-   "end": 3.05
+   "start": 2.95,
+   "end": 3.29
   },
   {
    "text": "of",
-   "start": 3.07,
-   "end": 3.22
+   "start": 3.31,
+   "end": 3.36
   },
   {
    "text": "January",
-   "start": 3.24,
-   "end": 3.58
+   "start": 3.38,
+   "end": 3.93
   },
   {
    "text": "3",
-   "start": 3.6,
-   "end": 3.86
-  },
-  {
-   "text": "to",
-   "start": 3.88,
-   "end": 3.91
-  },
-  {
-   "text": "4!",
-   "start": 3.93,
+   "start": 3.95,
    "end": 4.12
   },
   {
+   "text": "to",
+   "start": 4.14,
+   "end": 4.39
+  },
+  {
+   "text": "4!",
+   "start": 4.41,
+   "end": 4.46
+  },
+  {
    "text": "The",
-   "start": 4.8,
-   "end": 5.01
+   "start": 5.0,
+   "end": 5.33
   },
   {
    "text": "Quadrantids",
-   "start": 5.03,
-   "end": 5.8
+   "start": 5.35,
+   "end": 6.04
   },
   {
    "text": "peak",
-   "start": 5.82,
-   "end": 6.21
+   "start": 6.06,
+   "end": 6.36
   },
   {
-   "text": "at",
-   "start": 6.23,
-   "end": 6.46
+   "text": "around",
+   "start": 6.38,
+   "end": 6.78
   },
   {
-   "text": "about",
-   "start": 6.48,
-   "end": 6.79
+   "text": "three",
+   "start": 6.8,
+   "end": 7.24
   },
   {
-   "text": "3:30",
-   "start": 6.81,
-   "end": 7.12
-  },
-  {
-   "text": "a.m.",
-   "start": 7.14,
-   "end": 7.39
-  },
-  {
-   "text": "UTC",
-   "start": 7.41,
-   "end": 7.73
-  },
-  {
-   "text": "on",
-   "start": 7.75,
-   "end": 7.88
-  },
-  {
-   "text": "January",
-   "start": 7.9,
-   "end": 8.35
-  },
-  {
-   "text": "4.",
-   "start": 8.37,
-   "end": 8.59
-  },
-  {
-   "text": "Under",
-   "start": 9.14,
-   "end": 9.37
-  },
-  {
-   "text": "dark",
-   "start": 9.39,
-   "end": 9.71
-  },
-  {
-   "text": "skies,",
-   "start": 9.73,
-   "end": 10.01
-  },
-  {
-   "text": "you",
-   "start": 10.23,
-   "end": 10.43
-  },
-  {
-   "text": "could",
-   "start": 10.45,
-   "end": 10.69
-  },
-  {
-   "text": "see",
-   "start": 10.71,
-   "end": 10.91
-  },
-  {
-   "text": "dozens",
-   "start": 10.93,
-   "end": 11.19
-  },
-  {
-   "text": "of",
-   "start": 11.21,
-   "end": 11.34
-  },
-  {
-   "text": "meteors",
-   "start": 11.36,
-   "end": 11.83
-  },
-  {
-   "text": "every",
-   "start": 11.85,
-   "end": 12.02
-  },
-  {
-   "text": "hour.",
-   "start": 12.04,
-   "end": 12.34
-  },
-  {
-   "text": "The",
-   "start": 12.82,
-   "end": 12.85
-  },
-  {
-   "text": "Moon",
-   "start": 12.86,
-   "end": 13.04
-  },
-  {
-   "text": "is",
-   "start": 13.06,
-   "end": 13.1
-  },
-  {
-   "text": "just",
-   "start": 13.12,
-   "end": 13.15
-  },
-  {
-   "text": "a",
-   "start": 13.17,
-   "end": 13.2
-  },
-  {
-   "text": "thin",
-   "start": 13.17,
-   "end": 13.31
-  },
-  {
-   "text": "crescent,",
-   "start": 13.33,
-   "end": 13.4
-  },
-  {
-   "text": "so",
-   "start": 13.52,
-   "end": 13.69
-  },
-  {
-   "text": "look",
-   "start": 13.71,
-   "end": 14.09
-  },
-  {
-   "text": "up",
-   "start": 14.11,
-   "end": 14.21
-  },
-  {
-   "text": "after",
-   "start": 14.23,
-   "end": 14.61
-  },
-  {
-   "text": "midnight.",
-   "start": 14.63,
-   "end": 15.26
-  },
-  {
-   "text": "Which",
-   "start": 15.76,
-   "end": 15.93
-  },
-  {
-   "text": "country",
-   "start": 15.95,
-   "end": 16.23
-  },
-  {
-   "text": "will",
-   "start": 16.25,
-   "end": 16.38
-  },
-  {
-   "text": "you",
-   "start": 16.4,
-   "end": 16.57
-  },
-  {
-   "text": "watch",
-   "start": 16.59,
-   "end": 16.74
-  },
-  {
-   "text": "it",
-   "start": 16.76,
-   "end": 16.86
-  },
-  {
-   "text": "from?",
-   "start": 16.88,
-   "end": 17.09
-  },
-  {
-   "text": "Tell",
-   "start": 17.39,
-   "end": 17.61
-  },
-  {
-   "text": "us",
-   "start": 17.63,
-   "end": 17.74
+   "text": "thirty",
+   "start": 7.26,
+   "end": 7.61
   },
   {
    "text": "in",
-   "start": 17.76,
-   "end": 17.79
+   "start": 7.63,
+   "end": 7.93
   },
   {
    "text": "the",
-   "start": 17.76,
-   "end": 17.99
+   "start": 7.95,
+   "end": 8.14
+  },
+  {
+   "text": "morning,",
+   "start": 8.16,
+   "end": 8.67
+  },
+  {
+   "text": "UTC,",
+   "start": 8.79,
+   "end": 8.82
+  },
+  {
+   "text": "January",
+   "start": 8.84,
+   "end": 8.98
+  },
+  {
+   "text": "4.",
+   "start": 9.0,
+   "end": 9.03
+  },
+  {
+   "text": "Under",
+   "start": 9.29,
+   "end": 9.32
+  },
+  {
+   "text": "dark",
+   "start": 9.3,
+   "end": 9.33
+  },
+  {
+   "text": "skies,",
+   "start": 9.3,
+   "end": 9.34
+  },
+  {
+   "text": "you",
+   "start": 9.49,
+   "end": 9.73
+  },
+  {
+   "text": "could",
+   "start": 9.75,
+   "end": 10.13
+  },
+  {
+   "text": "see",
+   "start": 10.15,
+   "end": 10.46
+  },
+  {
+   "text": "dozens",
+   "start": 10.48,
+   "end": 10.83
+  },
+  {
+   "text": "of",
+   "start": 10.85,
+   "end": 11.12
+  },
+  {
+   "text": "meteors",
+   "start": 11.14,
+   "end": 11.65
+  },
+  {
+   "text": "every",
+   "start": 11.67,
+   "end": 12.01
+  },
+  {
+   "text": "hour.",
+   "start": 12.03,
+   "end": 12.41
+  },
+  {
+   "text": "The",
+   "start": 12.69,
+   "end": 12.82
+  },
+  {
+   "text": "Moon",
+   "start": 12.84,
+   "end": 13.15
+  },
+  {
+   "text": "is",
+   "start": 13.17,
+   "end": 13.21
+  },
+  {
+   "text": "just",
+   "start": 13.23,
+   "end": 13.36
+  },
+  {
+   "text": "a",
+   "start": 13.38,
+   "end": 13.57
+  },
+  {
+   "text": "thin",
+   "start": 13.59,
+   "end": 13.8
+  },
+  {
+   "text": "crescent,",
+   "start": 13.82,
+   "end": 14.12
+  },
+  {
+   "text": "so",
+   "start": 14.22,
+   "end": 14.3
+  },
+  {
+   "text": "look",
+   "start": 14.32,
+   "end": 14.54
+  },
+  {
+   "text": "up",
+   "start": 14.56,
+   "end": 14.75
+  },
+  {
+   "text": "after",
+   "start": 14.77,
+   "end": 15.14
+  },
+  {
+   "text": "midnight.",
+   "start": 15.16,
+   "end": 15.53
+  },
+  {
+   "text": "Which",
+   "start": 15.97,
+   "end": 16.11
+  },
+  {
+   "text": "country",
+   "start": 16.13,
+   "end": 16.44
+  },
+  {
+   "text": "will",
+   "start": 16.46,
+   "end": 16.58
+  },
+  {
+   "text": "you",
+   "start": 16.6,
+   "end": 16.85
+  },
+  {
+   "text": "watch",
+   "start": 16.87,
+   "end": 16.99
+  },
+  {
+   "text": "from?",
+   "start": 17.01,
+   "end": 17.16
+  },
+  {
+   "text": "Tell",
+   "start": 17.4,
+   "end": 17.49
+  },
+  {
+   "text": "us",
+   "start": 17.51,
+   "end": 17.65
+  },
+  {
+   "text": "in",
+   "start": 17.67,
+   "end": 17.78
+  },
+  {
+   "text": "the",
+   "start": 17.8,
+   "end": 17.93
   },
   {
    "text": "comments!",
-   "start": 18.01,
+   "start": 17.95,
    "end": 18.21
   }
  ],
@@ -328,5 +328,5 @@
  "engine": "gemini",
  "model": "gemini-3.8-flash-tts",
  "timing": "estimated",
- "source_sha": "8072c697544f94c8ca13ac6a0082a4789bbb1e912ce1e24c9a79395278476830"
+ "source_sha": "f5a191b50cc7b547b0c1cd3edb7e003ab3acc72d4898e683e28fc7d6e3e8f3e9"
 }
