@@ -1,0 +1,332 @@
+{
+ "duration": 18.29,
+ "segments": [
+  {
+   "start": 0.05,
+   "end": 4.8
+  },
+  {
+   "start": 4.8,
+   "end": 9.14
+  },
+  {
+   "start": 9.14,
+   "end": 12.82
+  },
+  {
+   "start": 12.82,
+   "end": 15.76
+  },
+  {
+   "start": 15.76,
+   "end": 18.29
+  }
+ ],
+ "words": [
+  {
+   "text": "2027's",
+   "start": 0.05,
+   "end": 0.52
+  },
+  {
+   "text": "first",
+   "start": 0.54,
+   "end": 0.87
+  },
+  {
+   "text": "big",
+   "start": 0.89,
+   "end": 0.97
+  },
+  {
+   "text": "meteor",
+   "start": 0.99,
+   "end": 1.37
+  },
+  {
+   "text": "shower",
+   "start": 1.39,
+   "end": 1.89
+  },
+  {
+   "text": "peaks",
+   "start": 1.91,
+   "end": 2.29
+  },
+  {
+   "text": "on",
+   "start": 2.31,
+   "end": 2.48
+  },
+  {
+   "text": "the",
+   "start": 2.5,
+   "end": 2.73
+  },
+  {
+   "text": "night",
+   "start": 2.75,
+   "end": 3.05
+  },
+  {
+   "text": "of",
+   "start": 3.07,
+   "end": 3.22
+  },
+  {
+   "text": "January",
+   "start": 3.24,
+   "end": 3.58
+  },
+  {
+   "text": "3",
+   "start": 3.6,
+   "end": 3.86
+  },
+  {
+   "text": "to",
+   "start": 3.88,
+   "end": 3.91
+  },
+  {
+   "text": "4!",
+   "start": 3.93,
+   "end": 4.12
+  },
+  {
+   "text": "The",
+   "start": 4.8,
+   "end": 5.01
+  },
+  {
+   "text": "Quadrantids",
+   "start": 5.03,
+   "end": 5.8
+  },
+  {
+   "text": "peak",
+   "start": 5.82,
+   "end": 6.21
+  },
+  {
+   "text": "at",
+   "start": 6.23,
+   "end": 6.46
+  },
+  {
+   "text": "about",
+   "start": 6.48,
+   "end": 6.79
+  },
+  {
+   "text": "3:30",
+   "start": 6.81,
+   "end": 7.12
+  },
+  {
+   "text": "a.m.",
+   "start": 7.14,
+   "end": 7.39
+  },
+  {
+   "text": "UTC",
+   "start": 7.41,
+   "end": 7.73
+  },
+  {
+   "text": "on",
+   "start": 7.75,
+   "end": 7.88
+  },
+  {
+   "text": "January",
+   "start": 7.9,
+   "end": 8.35
+  },
+  {
+   "text": "4.",
+   "start": 8.37,
+   "end": 8.59
+  },
+  {
+   "text": "Under",
+   "start": 9.14,
+   "end": 9.37
+  },
+  {
+   "text": "dark",
+   "start": 9.39,
+   "end": 9.71
+  },
+  {
+   "text": "skies,",
+   "start": 9.73,
+   "end": 10.01
+  },
+  {
+   "text": "you",
+   "start": 10.23,
+   "end": 10.43
+  },
+  {
+   "text": "could",
+   "start": 10.45,
+   "end": 10.69
+  },
+  {
+   "text": "see",
+   "start": 10.71,
+   "end": 10.91
+  },
+  {
+   "text": "dozens",
+   "start": 10.93,
+   "end": 11.19
+  },
+  {
+   "text": "of",
+   "start": 11.21,
+   "end": 11.34
+  },
+  {
+   "text": "meteors",
+   "start": 11.36,
+   "end": 11.83
+  },
+  {
+   "text": "every",
+   "start": 11.85,
+   "end": 12.02
+  },
+  {
+   "text": "hour.",
+   "start": 12.04,
+   "end": 12.34
+  },
+  {
+   "text": "The",
+   "start": 12.82,
+   "end": 12.85
+  },
+  {
+   "text": "Moon",
+   "start": 12.86,
+   "end": 13.04
+  },
+  {
+   "text": "is",
+   "start": 13.06,
+   "end": 13.1
+  },
+  {
+   "text": "just",
+   "start": 13.12,
+   "end": 13.15
+  },
+  {
+   "text": "a",
+   "start": 13.17,
+   "end": 13.2
+  },
+  {
+   "text": "thin",
+   "start": 13.17,
+   "end": 13.31
+  },
+  {
+   "text": "crescent,",
+   "start": 13.33,
+   "end": 13.4
+  },
+  {
+   "text": "so",
+   "start": 13.52,
+   "end": 13.69
+  },
+  {
+   "text": "look",
+   "start": 13.71,
+   "end": 14.09
+  },
+  {
+   "text": "up",
+   "start": 14.11,
+   "end": 14.21
+  },
+  {
+   "text": "after",
+   "start": 14.23,
+   "end": 14.61
+  },
+  {
+   "text": "midnight.",
+   "start": 14.63,
+   "end": 15.26
+  },
+  {
+   "text": "Which",
+   "start": 15.76,
+   "end": 15.93
+  },
+  {
+   "text": "country",
+   "start": 15.95,
+   "end": 16.23
+  },
+  {
+   "text": "will",
+   "start": 16.25,
+   "end": 16.38
+  },
+  {
+   "text": "you",
+   "start": 16.4,
+   "end": 16.57
+  },
+  {
+   "text": "watch",
+   "start": 16.59,
+   "end": 16.74
+  },
+  {
+   "text": "it",
+   "start": 16.76,
+   "end": 16.86
+  },
+  {
+   "text": "from?",
+   "start": 16.88,
+   "end": 17.09
+  },
+  {
+   "text": "Tell",
+   "start": 17.39,
+   "end": 17.61
+  },
+  {
+   "text": "us",
+   "start": 17.63,
+   "end": 17.74
+  },
+  {
+   "text": "in",
+   "start": 17.76,
+   "end": 17.79
+  },
+  {
+   "text": "the",
+   "start": 17.76,
+   "end": 17.99
+  },
+  {
+   "text": "comments!",
+   "start": 18.01,
+   "end": 18.21
+  }
+ ],
+ "voice": "gemini:Fenrir",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "8072c697544f94c8ca13ac6a0082a4789bbb1e912ce1e24c9a79395278476830"
+}
