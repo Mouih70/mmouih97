@@ -3341,6 +3341,90 @@
         "url": null
       },
       "tiktok_windsor": "2026-12-29T12:01"
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29T18:00",
+      "category": "sport",
+      "scope": "maroc",
+      "format": "reel",
+      "kind": "news",
+      "lang": "ar",
+      "trial": false,
+      "folder": "posts/2026-12-29-finale-2030-aips",
+      "media_id": null,
+      "permalink": null,
+      "voice": "laomedeia",
+      "look": "paper",
+      "accent": "pink",
+      "card": true,
+      "seed": 202612294,
+      "metricool": {},
+      "hook": "الصحافة الرياضية ف إفريقيا بغات فينال كاس العالم 2030 ف المغرب",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "لو360",
+        "موروكو وورلد نيوز",
+        "هسبريس"
+      ],
+      "question": "فين بغيتي يتلعب الفينال ديال كاس العالم؟",
+      "topic": "Mondial 2030 : AIPS Afrique (section africaine de l'Association internationale de la presse sportive) soutient, dans un communiqué du lundi 28/12/2026, la candidature du Maroc pour accueillir la finale (« L'Afrique revendique sa place, elle ne demande pas de faveur ») ; Grand Stade Hassan II de Benslimane, 115 000 places prévues, fin des travaux vers début 2028 selon Fouzi Lekjaa ; la RFEF veut aussi la finale en Espagne ; la FIFA seule choisira le stade et n'a pas encore décidé",
+      "note": "Radar 9/10 (fraîcheur 2 : communiqué du 28/12, repris le 29/12 ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الصحافة الإفريقية بغات فينال 2030 ف المغرب » 5/5 (retenue), chiffre « ملعب ديال 115 ألف بلاصة باغي الفينال » 4/5, question 3/5. Communiqué : Le360 (28/12 11:35) et Morocco World News (28/12), Hespress FR ; stade : Hespress FR (30/10, 21/06) et MWN ; critique d'une journaliste espagnole et stade Bernabéu (une seule source) laissés de côté ; voix Laomedeia 19,7 s pour 58 mots, reel de 22,8 s, encart satellite sur Benslimane.",
+      "duration_s": 22.8,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
+    },
+    {
+      "date": "2026-12-29",
+      "slot": "2026-12-29T17:00",
+      "category": "sport",
+      "scope": "international",
+      "format": "reel",
+      "kind": "news",
+      "lang": "en",
+      "trial": false,
+      "folder": "posts/2026-12-29-records-2026-en",
+      "media_id": null,
+      "permalink": null,
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "teal",
+      "card": false,
+      "seed": 202612295,
+      "metricool": {},
+      "hook": "2026 gave us the first marathon ever run under two hours",
+      "hook_source": "autre",
+      "hook_model": "premiere",
+      "sources": [
+        "World Athletics",
+        "Al Jazeera",
+        "Pulse"
+      ],
+      "question": "Which country are you watching from?",
+      "topic": "Records sportifs de 2026 (reel en anglais, bilans de fin d'année) : Sabastian Sawe (Kenya) gagne le marathon de Londres le 26/04/2026 en 1:59:30, premier marathon officiel sous les 2 heures ; Kylian Mbappé marque son 22e but en Coupe du monde, record de l'histoire du tournoi ; Kimi Antonelli (Mercedes) champion du monde de F1 au GP de Mexico, le plus jeune de l'histoire à 20 ans et 68 jours",
+      "note": "2e reel en anglais du jour ; radar 8/10 (fraîcheur 1 : bilans de l'année publiés du 24 au 29/12 ; intérêt international 3 ; partage 2 ; faits 2) ; accroches notées : premiere « 2026 gave us the first marathon under two hours » 5/5 (retenue), chiffre « Three records that made 2026 » 4/5, question 3/5. Sawe : World Athletics (26/04) et Pulse (27/12) ; Mbappé : Al Jazeera (18/07) et Pulse ; Antonelli : Al Jazeera (02/11) et Pulse ; nombres en chiffres dans say (22, 20) et temps dit « one fifty-nine thirty » ; voix Puck 19,5 s pour 56 mots, reel de 22,6 s.",
+      "duration_s": 22.57,
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      }
     }
   ],
   "comments": [],
@@ -4429,6 +4513,36 @@
       "date": "2026-12-29",
       "step": "publish",
       "detail": "12:01 : reel anglais quadrantids-en publié sur Instagram par le secours Windsor (media 17964833544293630, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 12:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 12:02 : 3 reels Instagram et 3 TikTok dans la matinée (clasico-wac-far 10:01, media 17939903727145125 ; can-2025-ar9am 11:01, 18121965175833033, dossier ; quadrantids-en 12:01, 17964833544293630, 1er reel en anglais), tous par Windsor ; getScheduledPosts Metricool vide ; reels du 29/12 pas encore dans Metricool (IGRE) et TikTok du 28 et du 29/12 pas encore dans TKPO : permaliens et liens TikTok à relever à 13:15 ; notification de fin envoyée vers 08:10 avec ces 3 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (720 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free) ; Metricool : limite du plan Free (aucun essai avant le 01/01), getScheduledPosts vide ; notification de début envoyée vers 13:25 (liens des 3 reels du matin pas encore dans Metricool)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "stats",
+      "detail": "13:25 : stats des 55 reels du 15 au 28/12 lues par Metricool (IGRE) ; reels du 29/12 pas encore dans IGRE ; TikTok du 28 et du 29/12 pas encore dans TKPO (s'arrête au 27/12 19:02)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "comments",
+      "detail": "13:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 55 reels du 15 au 28/12 et TKPO09 = 0 sur les 29 TikTok : rien à traiter."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "radar",
+      "detail": "13:20-13:35 : page trending?geo=MA lue (25 recherches), Hespress FR et AR, revue de presse H24info et WebSearch ; retenus : AIPS Afrique pour la finale du Mondial 2030 au Maroc (9/10, darija) et records sportifs de 2026 (8/10, anglais) ; écartés : vignette (traitée le 28/12), diesel (aucune annonce pour le 01/01), Cuba, Iran, justice, listes électorales (politique), Jannat (vie privée), Toto (polémique), Covid PJ.2.1 (santé), chèques sans provision (pénal), décès de Clint Eastwood, trafic aérien à fin novembre et futsal top 5 (annonces du 21/12 et de mi-décembre), faille iOS 27.3.1 (22/12), CAN 2028 (sujet lié à l'Algérie), Brahim Díaz et Ezzalzouli (rumeurs), Safri (polémique)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "voice",
+      "detail": "13:37 : 2 voix demandées en un push après simulation des sous-titres (groupes de 21 lettres au plus) ; revenues à 13:50 (Laomedeia 19,7 s, Puck 19,5 s) ; quota Gemini : 7 voix depuis 08:00 UTC (dont 2 Shorts YouTube à 11:39) ; aperçus muets rendus avant la voix : encart satellite passé en vue area pour que l'étiquette de Benslimane ne soit plus cachée par les chips ; check_media ok, images contrôlées."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "publish",
+      "detail": "13:56 : 2 reels prêts et poussés (commit a227ab6) : secours Windsor aux créneaux 17:00 (records-2026-en, anglais) et 18:00 (finale-2030-aips), réveil de la session par send_later, puis TikTok par Windsor tiktok_organic au même créneau ; 16:00 et 19:00 laissés libres (aucun autre sujet sûr à 7/10) ; total du jour prévu : 5 reels par réseau, dont 2 en anglais."
     }
   ],
   "plan": [
