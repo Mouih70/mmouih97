@@ -3255,14 +3255,14 @@
       "lang": "ar",
       "trial": false,
       "folder": "posts/2026-12-29-can-2025-ar9am",
-      "media_id": null,
+      "media_id": "18121965175833033",
       "permalink": null,
       "voice": "zephyr",
       "look": "paper",
       "accent": "orange",
       "card": false,
       "seed": 202612292,
-      "metricool": null,
+      "metricool": {},
       "hook": "كان المغرب 2025 جمعات 6 مليار مشاهدة ف مواقع التواصل",
       "hook_source": "autre",
       "hook_model": "wach3aref",
@@ -3285,7 +3285,14 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-29T11:01:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-29T11:01"
     },
     {
       "date": "2026-12-29",
@@ -4405,6 +4412,11 @@
       "date": "2026-12-29",
       "step": "publish",
       "detail": "10:01 : reel clasico-wac-far publié sur Instagram par le secours Windsor (media 17939903727145125, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 10:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever ; date du Clasico revérifiée à 10:01 (pas d'annonce de report)."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "publish",
+      "detail": "11:01 : dossier can-2025-ar9am publié sur Instagram par le secours Windsor (media 18121965175833033, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 11:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
