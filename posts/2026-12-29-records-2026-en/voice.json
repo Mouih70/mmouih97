@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "2026 gave us the first marathon ever run under two hours!",
+  "Sabastian Sawe of Kenya won in London in one fifty-nine thirty.",
+  "At the World Cup, Mbappé reached 22 goals, the most in history.",
+  "In F1, Kimi Antonelli, aged 20, is the youngest champion ever.",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798551428
+}
