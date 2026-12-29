@@ -3206,14 +3206,14 @@
       "lang": "ar",
       "trial": false,
       "folder": "posts/2026-12-29-clasico-wac-far",
-      "media_id": null,
+      "media_id": "17939903727145125",
       "permalink": null,
       "voice": "puck",
       "look": "night",
       "accent": "teal",
       "card": true,
       "seed": 202612291,
-      "metricool": null,
+      "metricool": {},
       "hook": "غدا الأربعاء: الكلاسيكو بين الوداد والجيش الملكي ف كازا",
       "hook_source": "autre",
       "hook_model": "date",
@@ -3236,7 +3236,14 @@
         "skip_rate": null,
         "avg_watch_s": null,
         "checked": null
-      }
+      },
+      "published_via": "windsor",
+      "published_at": "2026-12-29T10:01:00Z",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "tiktok_windsor": "2026-12-29T10:01"
     },
     {
       "date": "2026-12-29",
@@ -4393,6 +4400,11 @@
       "date": "2026-12-29",
       "step": "voice",
       "detail": "08:01-08:09 : voix du dossier (Zephyr 38,6 s) et du reel anglais (Fenrir 18,3 s) revenues après le retour du quota ; 1er rendu anglais : « 3:30 a.m. » affiché « 330 am » dans les sous-titres (reel2.py enlève « : » et « . ») : heure dite en lettres, voix anglaise redemandée une fois (08:06, 18,2 s) ; 3 reels prêts à 08:09, check_media ok, images contrôlées ; 5 voix demandées depuis 08:00 UTC."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "publish",
+      "detail": "10:01 : reel clasico-wac-far publié sur Instagram par le secours Windsor (media 17939903727145125, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 10:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever ; date du Clasico revérifiée à 10:01 (pas d'annonce de report)."
     }
   ],
   "plan": [
