@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "channel_checked": "2026-12-28",
+  "channel_checked": "2026-12-29",
   "shorts": [
     {
       "date": "2026-12-27",
@@ -12,7 +12,12 @@
       "buffer_post": "6b319490d04507edc8a636d3",
       "sent_at": "2026-12-27T22:43",
       "duration_s": 36.6,
-      "stats": null,
+      "stats": {
+        "date": "2026-12-29T11:38",
+        "views": 27,
+        "likes": 1,
+        "source": "YouTube"
+      },
       "in_playlist": true
     },
     {
@@ -25,7 +30,12 @@
       "status": "published",
       "due_at": "2026-12-28T10:00",
       "duration_s": 40.7,
-      "stats": null,
+      "stats": {
+        "date": "2026-12-29T11:38",
+        "views": 180,
+        "likes": 2,
+        "source": "YouTube"
+      },
       "via": "api",
       "sent_at": "2026-12-28T10:00",
       "in_playlist": true
@@ -40,7 +50,12 @@
       "status": "published",
       "due_at": "2026-12-28T13:00",
       "duration_s": 34.7,
-      "stats": null,
+      "stats": {
+        "date": "2026-12-29T11:38",
+        "views": 84,
+        "likes": 2,
+        "source": "YouTube"
+      },
       "via": "api",
       "in_playlist": true
     },
@@ -54,7 +69,12 @@
       "status": "published",
       "due_at": "2026-12-28T16:00",
       "duration_s": 40.3,
-      "stats": null,
+      "stats": {
+        "date": "2026-12-29T11:38",
+        "views": 59,
+        "likes": 1,
+        "source": "YouTube"
+      },
       "via": "api",
       "in_playlist": true
     },
@@ -65,11 +85,18 @@
       "theme": "budget",
       "video_id": "cQSrwu1Qwa0",
       "url": "https://www.youtube.com/watch?v=cQSrwu1Qwa0",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-29T10:00",
       "duration_s": 35.6,
-      "stats": null,
-      "via": "api"
+      "stats": {
+        "date": "2026-12-29T11:38",
+        "views": 0,
+        "likes": 0,
+        "source": "YouTube"
+      },
+      "via": "api",
+      "sent_at": "2026-12-29T10:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-29",
@@ -82,6 +109,32 @@
       "status": "scheduled",
       "due_at": "2026-12-29T16:00",
       "duration_s": 31.3,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-29",
+      "folder": "youtube/yt-07-rtoba",
+      "title": "الرطوبة ف الدار والزاج كيعرق؟ 3 حلول ساهلة ف البرد",
+      "theme": "maison",
+      "video_id": "dzrmuNT8YKM",
+      "url": "https://www.youtube.com/watch?v=dzrmuNT8YKM",
+      "status": "scheduled",
+      "due_at": "2026-12-29T13:00",
+      "duration_s": 40.4,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-30",
+      "folder": "youtube/yt-08-whatsapp",
+      "title": "واتساب يقدر يتسرق بكود واحد: 3 خطوات باش تحميه",
+      "theme": "sécurité",
+      "video_id": "c3S532hCgsk",
+      "url": "https://www.youtube.com/watch?v=c3S532hCgsk",
+      "status": "scheduled",
+      "due_at": "2026-12-30T10:00",
+      "duration_s": 37.1,
       "stats": null,
       "via": "api"
     }
@@ -104,16 +157,8 @@
       "idea": "La nourriture jetée chaque semaine : ranger le frigo"
     },
     {
-      "theme": "sécurité",
-      "idea": "WhatsApp piraté : activer la vérification en deux étapes"
-    },
-    {
       "theme": "achats",
       "idea": "Acheter en ligne sans se faire avoir : 4 vérifications"
-    },
-    {
-      "theme": "maison",
-      "idea": "Humidité et moisissure l'hiver : les gestes simples"
     },
     {
       "theme": "téléphone",
@@ -145,7 +190,8 @@
     "Publication (27/12) : Buffer marche du premier coup (upload_asset avec l'URL raw, create_post automatic, en ligne en 25 s) ; get_post donne le lien YouTube dans externalLink. Zapier upload_video : 429 à 4 essais sur 4.",
     "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API.",
     "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier.",
-    "Dessins (28/12) : dans yt-03, le routeur est dessiné comme une radio ; vérifier que chaque dessin montre le bon objet."
+    "Dessins (28/12) : dans yt-03, le routeur est dessiné comme une radio ; vérifier que chaque dessin montre le bon objet.",
+    "Rendu (29/12) : un titre qui passe à la 2e ligne touche le soulignement du mot en couleur ; garder les titres sur une ligne (25 lettres environ)."
   ],
   "errors": [
     {
@@ -157,6 +203,11 @@
       "date": "2026-12-27",
       "step": "publish",
       "detail": "yt-02 : Buffer refuse un 2e Short le même jour (1 par 24 h sur le plan gratuit), Zapier 429 ; programmé dans Buffer le 28/12 à 22:50."
+    },
+    {
+      "date": "2026-12-29",
+      "step": "stats",
+      "detail": "Metricool ne renvoie aucune ligne pour les vidéos YouTube du 26 au 29/12 ; vues et j'aime lus sur YouTube, durée regardée, commentaires et partages inconnus."
     }
   ],
   "pending": [],
