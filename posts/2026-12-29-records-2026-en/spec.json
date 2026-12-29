@@ -1,0 +1,141 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "chalk",
+  "accent": "teal",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "puck",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202612295,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "2026 gave us the first marathon ever run under two hours!",
+      "pill": "2026 records",
+      "title": "Marathon *under 2 hours*",
+      "art": [
+        {
+          "prop": "person-run",
+          "x": 300,
+          "label": "Sawe",
+          "flag": "ke"
+        },
+        {
+          "icon": "stopwatch",
+          "x": 780,
+          "y": 950,
+          "s": 0.8,
+          "anim": "pop",
+          "loop": "pulse",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "say": "Sabastian Sawe of Kenya won in London in one fifty-nine thirty.",
+      "pill": "London, April 26",
+      "title": "*1:59:30* in London",
+      "stat": {
+        "value": "1:59:30",
+        "label": "London Marathon"
+      },
+      "art": [
+        {
+          "icon": "1st-place-medal",
+          "x": 840,
+          "y": 1180,
+          "s": 0.7,
+          "anim": "pop",
+          "at": 0.3
+        }
+      ]
+    },
+    {
+      "say": "At the World Cup, Mbappé reached 22 goals, the most in history.",
+      "pill": "World Cup",
+      "title": "*Mbappé*: 22 goals",
+      "art": [
+        {
+          "icon": "soccer-ball",
+          "x": 260,
+          "s": 1.0,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.35
+        },
+        {
+          "icon": "trophy",
+          "x": 500,
+          "y": 880,
+          "s": 0.6,
+          "anim": "pop",
+          "at": 0.55
+        },
+        {
+          "prop": "player-cheer",
+          "x": 800,
+          "flip": true,
+          "kit": "blue",
+          "label": "Mbappé",
+          "flag": "fr"
+        }
+      ]
+    },
+    {
+      "say": "In F1, Kimi Antonelli, aged 20, is the youngest champion ever.",
+      "pill": "Formula 1",
+      "title": "Youngest *F1* champion",
+      "art": [
+        {
+          "icon": "racing-car",
+          "x": 240,
+          "s": 1.0,
+          "label": "Antonelli",
+          "flag": "it"
+        },
+        {
+          "icon": "chequered-flag",
+          "x": 540,
+          "s": 0.9,
+          "at": 0.25
+        },
+        {
+          "icon": "trophy",
+          "x": 840,
+          "s": 0.9,
+          "at": 0.5
+        }
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "prop": "person-think",
+          "x": 260
+        },
+        {
+          "prop": "speech",
+          "x": 590,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 860,
+          "s": 0.9,
+          "at": 0.5
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
