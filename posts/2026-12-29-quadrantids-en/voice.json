@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "2027's first big meteor shower peaks on the night of January 3 to 4!",
+  "It's the Quadrantids, peaking around 3:30 a.m. UTC, January 4.",
+  "Under dark skies, you could see dozens of meteors every hour.",
+  "The Moon is just a thin crescent. Look up after midnight, before dawn.",
+  "Which country will you watch it from? Tell us in the comments!"
+ ],
+ "nonce": 1798529982
+}
