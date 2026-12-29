@@ -1,0 +1,5 @@
+{
+ "ok": false,
+ "source_sha": "886d81b92952bac46e60c5bb1fc289287755b501a3efc02485058bf8c64da826",
+ "error": "Gemini a refusé la synthèse (gemini-3.8-flash-tts: HTTP 429: {\"error\":{\"message\":\"Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 13m18s or upgrade your tier at https://aistudio.google.com/rate-limit.\",\"code\":\"too_many_requests\"}})"
+}
