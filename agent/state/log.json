@@ -3492,7 +3492,7 @@
       "date": "2026-12-30",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18087310040753736",
       "permalink": null,
       "metricool": {},
       "stats": {
@@ -3507,12 +3507,12 @@
         "checked": null
       },
       "published_via": "windsor",
-      "published_at": null,
+      "published_at": "2026-12-30T11:01:00Z",
       "tiktok": {
         "id": null,
         "url": null
       },
-      "tiktok_windsor": null,
+      "tiktok_windsor": "2026-12-30T11:02",
       "slot": "2026-12-30T11:00",
       "category": "transport",
       "scope": "maroc",
@@ -4749,6 +4749,11 @@
       "date": "2026-12-30",
       "step": "publish",
       "detail": "10:01 : reel akhomach-valencia publié sur Instagram par le secours Windsor (media 18096760073701477, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (transfert pas annulé) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-30",
+      "step": "publish",
+      "detail": "11:01 : reel oncf-7-trains publié sur Instagram par le secours Windsor (media 18087310040753736, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune correction trouvée) ; 11:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
