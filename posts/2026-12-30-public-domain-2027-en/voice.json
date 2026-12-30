@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "On January 1, Dracula and Frankenstein become free to use in the US!",
+  "These are the 1931 films, with Bela Lugosi and Boris Karloff.",
+  "US copyright lasts 95 years. After that, anyone can reuse them.",
+  "Dr. Jekyll and Mr. Hyde and the first Joy of Cooking too!",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798637638
+}
