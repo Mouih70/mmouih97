@@ -1,0 +1,322 @@
+{
+ "duration": 19.65,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.97
+  },
+  {
+   "start": 4.97,
+   "end": 8.93
+  },
+  {
+   "start": 8.93,
+   "end": 12.07
+  },
+  {
+   "start": 12.07,
+   "end": 17.36
+  },
+  {
+   "start": 17.36,
+   "end": 19.65
+  }
+ ],
+ "words": [
+  {
+   "text": "On",
+   "start": 0.0,
+   "end": 0.14
+  },
+  {
+   "text": "January",
+   "start": 0.16,
+   "end": 0.57
+  },
+  {
+   "text": "1,",
+   "start": 0.59,
+   "end": 0.62
+  },
+  {
+   "text": "Dracula",
+   "start": 0.7,
+   "end": 1.16
+  },
+  {
+   "text": "and",
+   "start": 1.18,
+   "end": 1.45
+  },
+  {
+   "text": "Frankenstein",
+   "start": 1.47,
+   "end": 2.5
+  },
+  {
+   "text": "become",
+   "start": 2.52,
+   "end": 2.9
+  },
+  {
+   "text": "free",
+   "start": 2.92,
+   "end": 3.22
+  },
+  {
+   "text": "to",
+   "start": 3.24,
+   "end": 3.46
+  },
+  {
+   "text": "use",
+   "start": 3.48,
+   "end": 3.83
+  },
+  {
+   "text": "in",
+   "start": 3.85,
+   "end": 4.03
+  },
+  {
+   "text": "the",
+   "start": 4.05,
+   "end": 4.41
+  },
+  {
+   "text": "US!",
+   "start": 4.43,
+   "end": 4.56
+  },
+  {
+   "text": "These",
+   "start": 4.97,
+   "end": 5.42
+  },
+  {
+   "text": "are",
+   "start": 5.44,
+   "end": 5.6
+  },
+  {
+   "text": "the",
+   "start": 5.62,
+   "end": 5.83
+  },
+  {
+   "text": "1931",
+   "start": 5.85,
+   "end": 6.14
+  },
+  {
+   "text": "films,",
+   "start": 6.16,
+   "end": 6.61
+  },
+  {
+   "text": "with",
+   "start": 6.75,
+   "end": 7.04
+  },
+  {
+   "text": "Bela",
+   "start": 7.06,
+   "end": 7.11
+  },
+  {
+   "text": "Lugosi",
+   "start": 7.13,
+   "end": 7.49
+  },
+  {
+   "text": "and",
+   "start": 7.51,
+   "end": 7.72
+  },
+  {
+   "text": "Boris",
+   "start": 7.74,
+   "end": 7.97
+  },
+  {
+   "text": "Karloff.",
+   "start": 7.99,
+   "end": 8.33
+  },
+  {
+   "text": "US",
+   "start": 8.93,
+   "end": 9.14
+  },
+  {
+   "text": "copyright",
+   "start": 9.16,
+   "end": 9.41
+  },
+  {
+   "text": "lasts",
+   "start": 9.43,
+   "end": 9.68
+  },
+  {
+   "text": "95",
+   "start": 9.7,
+   "end": 9.94
+  },
+  {
+   "text": "years.",
+   "start": 9.96,
+   "end": 10.18
+  },
+  {
+   "text": "After",
+   "start": 10.2,
+   "end": 10.78
+  },
+  {
+   "text": "that,",
+   "start": 10.8,
+   "end": 11.15
+  },
+  {
+   "text": "anyone",
+   "start": 11.29,
+   "end": 11.42
+  },
+  {
+   "text": "can",
+   "start": 11.44,
+   "end": 11.47
+  },
+  {
+   "text": "reuse",
+   "start": 11.44,
+   "end": 11.55
+  },
+  {
+   "text": "them.",
+   "start": 11.57,
+   "end": 11.74
+  },
+  {
+   "text": "Dr.",
+   "start": 12.07,
+   "end": 13.0
+  },
+  {
+   "text": "Jekyll",
+   "start": 13.39,
+   "end": 13.53
+  },
+  {
+   "text": "and",
+   "start": 13.55,
+   "end": 13.58
+  },
+  {
+   "text": "Mr.",
+   "start": 13.55,
+   "end": 13.58
+  },
+  {
+   "text": "Hyde",
+   "start": 13.58,
+   "end": 13.88
+  },
+  {
+   "text": "and",
+   "start": 13.9,
+   "end": 14.21
+  },
+  {
+   "text": "the",
+   "start": 14.23,
+   "end": 14.53
+  },
+  {
+   "text": "first",
+   "start": 14.55,
+   "end": 15.04
+  },
+  {
+   "text": "Joy",
+   "start": 15.06,
+   "end": 15.28
+  },
+  {
+   "text": "of",
+   "start": 15.3,
+   "end": 15.69
+  },
+  {
+   "text": "Cooking",
+   "start": 15.71,
+   "end": 16.21
+  },
+  {
+   "text": "too!",
+   "start": 16.23,
+   "end": 16.53
+  },
+  {
+   "text": "Which",
+   "start": 17.36,
+   "end": 17.46
+  },
+  {
+   "text": "country",
+   "start": 17.48,
+   "end": 17.71
+  },
+  {
+   "text": "are",
+   "start": 17.73,
+   "end": 17.91
+  },
+  {
+   "text": "you",
+   "start": 17.93,
+   "end": 18.02
+  },
+  {
+   "text": "watching",
+   "start": 18.04,
+   "end": 18.3
+  },
+  {
+   "text": "from?",
+   "start": 18.32,
+   "end": 18.51
+  },
+  {
+   "text": "Tell",
+   "start": 18.83,
+   "end": 19.03
+  },
+  {
+   "text": "us",
+   "start": 19.05,
+   "end": 19.16
+  },
+  {
+   "text": "in",
+   "start": 19.18,
+   "end": 19.21
+  },
+  {
+   "text": "the",
+   "start": 19.18,
+   "end": 19.32
+  },
+  {
+   "text": "comments!",
+   "start": 19.34,
+   "end": 19.62
+  }
+ ],
+ "voice": "gemini:Puck",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "c7cda4b477f9738501c60ab747880af5ac61ad6ec67ae4f0a991fb827567a7b1"
+}
