@@ -1,0 +1,64 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "night",
+  "accent": "teal",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "puck",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202612304,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "On January 1, Dracula and Frankenstein become free to use in the US!",
+      "pill": "Public Domain Day",
+      "title": "*Dracula* is free",
+      "art": [
+        {"icon": "clapper-board", "x": 290, "s": 1.1},
+        {"icon": "full-moon", "x": 600, "y": 760, "s": 0.7, "anim": "pop", "loop": "pulse", "at": 0.3},
+        {"prop": "person-cheer", "x": 830, "flip": true, "at": 0.2}
+      ]
+    },
+    {
+      "say": "These are the 1931 films, with Bela Lugosi and Boris Karloff.",
+      "pill": "Jan 1, 2027",
+      "title": "The *1931* classics",
+      "art": [
+        {"icon": "film-frames", "x": 250, "s": 1.0},
+        {"prop": "tv", "x": 540, "at": 0.2},
+        {"icon": "movie-camera", "x": 840, "s": 0.95, "at": 0.4}
+      ]
+    },
+    {
+      "say": "US copyright lasts 95 years. After that, anyone can reuse them.",
+      "pill": "The rule",
+      "title": "*95 years* of copyright",
+      "stat": {"value": "95", "label": "years"},
+      "art": [
+        {"icon": "hourglass-not-done", "x": 850, "y": 1150, "s": 0.7, "anim": "pop", "loop": "swing", "at": 0.3}
+      ]
+    },
+    {
+      "say": "Dr. Jekyll and Mr. Hyde and the first Joy of Cooking too!",
+      "pill": "Also joining",
+      "title": "*Jekyll*, *Hyde* and more",
+      "art": [
+        {"prop": "person-walk", "x": 230, "move": 280},
+        {"icon": "pot-of-food", "x": 650, "y": 880, "s": 0.6, "anim": "pop", "at": 0.5},
+        {"icon": "books", "x": 840, "s": 1.0, "at": 0.3}
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {"prop": "person-think", "x": 260},
+        {"prop": "speech", "x": 590, "y": 800, "s": 0.7, "anim": "pop", "loop": "bob", "at": 0.3},
+        {"icon": "globe-showing-europe-africa", "x": 860, "s": 0.9, "at": 0.5}
+      ]
+    }
+  ],
+  "outro": {"seconds": 2.5}
+}
