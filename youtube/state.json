@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "channel_checked": "2026-12-29",
+  "channel_checked": "2026-12-30",
   "shorts": [
     {
       "date": "2026-12-27",
@@ -13,9 +13,10 @@
       "sent_at": "2026-12-27T22:43",
       "duration_s": 36.6,
       "stats": {
-        "date": "2026-12-29T11:38",
-        "views": 27,
+        "date": "2026-12-30T11:38",
+        "views": 29,
         "likes": 1,
+        "comments": 0,
         "source": "YouTube"
       },
       "in_playlist": true
@@ -31,9 +32,10 @@
       "due_at": "2026-12-28T10:00",
       "duration_s": 40.7,
       "stats": {
-        "date": "2026-12-29T11:38",
+        "date": "2026-12-30T11:38",
         "views": 180,
         "likes": 2,
+        "comments": 0,
         "source": "YouTube"
       },
       "via": "api",
@@ -51,9 +53,10 @@
       "due_at": "2026-12-28T13:00",
       "duration_s": 34.7,
       "stats": {
-        "date": "2026-12-29T11:38",
-        "views": 84,
+        "date": "2026-12-30T11:38",
+        "views": 124,
         "likes": 2,
+        "comments": 0,
         "source": "YouTube"
       },
       "via": "api",
@@ -70,9 +73,10 @@
       "due_at": "2026-12-28T16:00",
       "duration_s": 40.3,
       "stats": {
-        "date": "2026-12-29T11:38",
-        "views": 59,
+        "date": "2026-12-30T11:38",
+        "views": 179,
         "likes": 1,
+        "comments": 0,
         "source": "YouTube"
       },
       "via": "api",
@@ -89,9 +93,10 @@
       "due_at": "2026-12-29T10:00",
       "duration_s": 35.6,
       "stats": {
-        "date": "2026-12-29T11:38",
-        "views": 0,
+        "date": "2026-12-30T11:38",
+        "views": 13,
         "likes": 0,
+        "comments": 0,
         "source": "YouTube"
       },
       "via": "api",
@@ -106,11 +111,19 @@
       "lang": "en",
       "video_id": "dad8VQSGkdc",
       "url": "https://www.youtube.com/watch?v=dad8VQSGkdc",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-29T16:00",
       "duration_s": 31.3,
-      "stats": null,
-      "via": "api"
+      "stats": {
+        "date": "2026-12-30T11:38",
+        "views": 3,
+        "likes": 0,
+        "comments": 0,
+        "source": "YouTube"
+      },
+      "via": "api",
+      "sent_at": "2026-12-29T16:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-29",
@@ -119,11 +132,19 @@
       "theme": "maison",
       "video_id": "dzrmuNT8YKM",
       "url": "https://www.youtube.com/watch?v=dzrmuNT8YKM",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-29T13:00",
       "duration_s": 40.4,
-      "stats": null,
-      "via": "api"
+      "stats": {
+        "date": "2026-12-30T11:38",
+        "views": 152,
+        "likes": 4,
+        "comments": 0,
+        "source": "YouTube"
+      },
+      "via": "api",
+      "sent_at": "2026-12-29T13:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-30",
@@ -132,9 +153,56 @@
       "theme": "sécurité",
       "video_id": "c3S532hCgsk",
       "url": "https://www.youtube.com/watch?v=c3S532hCgsk",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-30T10:00",
       "duration_s": 37.1,
+      "stats": {
+        "date": "2026-12-30T11:38",
+        "views": 108,
+        "likes": 2,
+        "comments": 0,
+        "source": "YouTube"
+      },
+      "via": "api",
+      "sent_at": "2026-12-30T10:00",
+      "in_playlist": true
+    },
+    {
+      "date": "2026-12-30",
+      "folder": "youtube/yt-09-batterie",
+      "title": "الطوموبيل ما بغاتش تخدم ف البرد؟ 3 علامات ديال الباطري",
+      "theme": "voiture",
+      "video_id": "WUrwhso9usI",
+      "url": "https://www.youtube.com/watch?v=WUrwhso9usI",
+      "status": "scheduled",
+      "due_at": "2026-12-30T13:00",
+      "duration_s": 38.6,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-30",
+      "folder": "youtube/yt-10-tellaja",
+      "title": "كتلوح الماكلة كل سيمانة؟ بدل ترتيب التلاجة ف 3 خطوات",
+      "theme": "cuisine",
+      "video_id": "qNUrd_Fp4K8",
+      "url": "https://www.youtube.com/watch?v=qNUrd_Fp4K8",
+      "status": "scheduled",
+      "due_at": "2026-12-30T16:00",
+      "duration_s": 37.2,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-31",
+      "folder": "youtube/yt-11-mouraja3a",
+      "title": "كتقرا الدرس وكتنساه؟ طريقة ساهلة باش تراجع وتعقل",
+      "theme": "études",
+      "video_id": "1keWN8UIdTg",
+      "url": "https://www.youtube.com/watch?v=1keWN8UIdTg",
+      "status": "scheduled",
+      "due_at": "2026-12-31T10:00",
+      "duration_s": 39.9,
       "stats": null,
       "via": "api"
     }
@@ -153,10 +221,6 @@
       "idea": "Papiers de l'administration : la liste à vérifier avant de sortir"
     },
     {
-      "theme": "cuisine",
-      "idea": "La nourriture jetée chaque semaine : ranger le frigo"
-    },
-    {
       "theme": "achats",
       "idea": "Acheter en ligne sans se faire avoir : 4 vérifications"
     },
@@ -169,20 +233,12 @@
       "idea": "CV sans réponse : les 3 erreurs les plus courantes"
     },
     {
-      "theme": "études",
-      "idea": "On relit et on oublie : réviser avec des questions"
-    },
-    {
       "theme": "achats",
       "idea": "Promo vraie ou fausse : comment vérifier le prix"
     },
     {
       "theme": "organisation",
       "idea": "Toujours en retard le matin : préparer la veille en 10 minutes"
-    },
-    {
-      "theme": "voiture",
-      "idea": "Batterie de voiture faible quand il fait froid : les signes"
     }
   ],
   "weekly": [],
@@ -191,7 +247,8 @@
     "Publication (28/12) : API YouTube directe prête (clés et chaîne marketmall vérifiées), 3 Shorts par jour ; yt-02 passé en brouillon dans Buffer et programmé par l'API.",
     "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier.",
     "Dessins (28/12) : dans yt-03, le routeur est dessiné comme une radio ; vérifier que chaque dessin montre le bon objet.",
-    "Rendu (29/12) : un titre qui passe à la 2e ligne touche le soulignement du mot en couleur ; garder les titres sur une ligne (25 lettres environ)."
+    "Rendu (29/12) : un titre qui passe à la 2e ligne touche le soulignement du mot en couleur ; garder les titres sur une ligne (25 lettres environ).",
+    "Rendu (30/12) : « الميكانيسيان » avec 3 autres mots longs passe sur 2 lignes ; raccourcir la phrase et refaire la voix avant de publier."
   ],
   "errors": [
     {
@@ -208,6 +265,11 @@
       "date": "2026-12-29",
       "step": "stats",
       "detail": "Metricool ne renvoie aucune ligne pour les vidéos YouTube du 26 au 29/12 ; vues et j'aime lus sur YouTube, durée regardée, commentaires et partages inconnus."
+    },
+    {
+      "date": "2026-12-30",
+      "step": "stats",
+      "detail": "Metricool ne renvoie toujours aucune ligne pour les vidéos YouTube du 26 au 30/12 ; vues, j'aime et commentaires lus sur YouTube, durée regardée et partages inconnus."
     }
   ],
   "pending": [],
