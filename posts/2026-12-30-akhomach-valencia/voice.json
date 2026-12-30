@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "رسميا، إلياس أخوماش ولا لاعب ف فالنسيا!",
+  "فالنسيا علن الصفقة نهار التلات: جا معار من فياريال، وملزم يشريه ف آخر الموسم.",
+  "أخوماش عندو تنين وعشرين عام، كيلعب جناح، ولعب أربعطاش ماتش مع المنتخب.",
+  "قبل، لعب مع منتخبات إسبانيا الصغار، ومن بعد اختار المغرب.",
+  "وأنت، شمن فريق كتشجع ف الليغا؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798617681
+}
