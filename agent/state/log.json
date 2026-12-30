@@ -3639,7 +3639,7 @@
       "date": "2026-12-30",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18233395951328852",
       "permalink": null,
       "metricool": {},
       "stats": {
@@ -3653,8 +3653,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "published_via": null,
-      "published_at": null,
+      "published_via": "windsor",
+      "published_at": "2026-12-30T18:01:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3681,7 +3681,8 @@
       ],
       "question": "شنو كتستعمل: أندرويد ولا آيفون؟",
       "topic": "Idée fausse de fin d'année : la liste virale des téléphones où WhatsApp s'arrêterait le 01/01/2027 n'est pas officielle (WhatsApp n'a publié aucune nouvelle liste) ; conditions déjà changées : Android 6 ou plus depuis le 08/09/2026, iOS 15.5 ou plus depuis le 30/11/2026 ; Android 5 et iPhone qui ne peuvent pas passer à iOS 15.5 déjà sans WhatsApp ; iPhone sous iOS 15 : la mise à jour suffit",
-      "note": "Radar 9/10 (fraîcheur 2 : liste virale de fin décembre, fact-check de Gizbot mis à jour le 30/12 ; intérêt 3 ; partage 2 ; faits 2), idée fausse bien en circulation (La Nación du 28/12, legit.ng, presse arabe) ; accroches notées : khorafa « الليستة ماشي رسمية » 5/5 (retenue), tahdir « أندرويد 6 ولا أحدث » 4/5, question 4/5. Vérifié par Notebookcheck (06/09), The Star (28/04), Gizbot (27/12, mis à jour le 30/12) et Borncity (25/12), qui citent le centre d'aide de WhatsApp (page officielle pas lisible par WebFetch) ; liaison SIM au 01/01 et coupure en janvier pour des iOS vulnérables (Gizbot seul) laissées de côté. Titre de la scène 1 raccourci deux fois (mot seul à la ligne) et tag « ترند عالمي » (sujet international, comme chatgpt-video du 19/12) ; voix Zephyr 20,3 s pour 58 mots, reel de 23,3 s, check_media ok."
+      "note": "Radar 9/10 (fraîcheur 2 : liste virale de fin décembre, fact-check de Gizbot mis à jour le 30/12 ; intérêt 3 ; partage 2 ; faits 2), idée fausse bien en circulation (La Nación du 28/12, legit.ng, presse arabe) ; accroches notées : khorafa « الليستة ماشي رسمية » 5/5 (retenue), tahdir « أندرويد 6 ولا أحدث » 4/5, question 4/5. Vérifié par Notebookcheck (06/09), The Star (28/04), Gizbot (27/12, mis à jour le 30/12) et Borncity (25/12), qui citent le centre d'aide de WhatsApp (page officielle pas lisible par WebFetch) ; liaison SIM au 01/01 et coupure en janvier pour des iOS vulnérables (Gizbot seul) laissées de côté. Titre de la scène 1 raccourci deux fois (mot seul à la ligne) et tag « ترند عالمي » (sujet international, comme chatgpt-video du 19/12) ; voix Zephyr 20,3 s pour 58 mots, reel de 23,3 s, check_media ok.",
+      "tiktok_windsor": "2026-12-30T18:01"
     }
   ],
   "comments": [],
@@ -4885,6 +4886,11 @@
       "date": "2026-12-30",
       "step": "publish",
       "detail": "17:01 : reel anglais public-domain-2027-en publié sur Instagram par le secours Windsor (media 18145212313627378, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-30",
+      "step": "publish",
+      "detail": "18:01 : reel whatsapp-liste-2027 publié sur Instagram par le secours Windsor (media 18233395951328852, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune liste officielle de WhatsApp pour le 01/01/2027) ; 18:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan : 5 reels Instagram et 5 TikTok dans la journée (10:01, 11:01, 12:01, 17:01, 18:01), dont 1 en anglais, tous par Windsor ; créneaux 16:00 et 19:00 laissés libres (aucun autre sujet sûr à 7/10) ; getScheduledPosts Metricool vide ; reels du 30/12 pas encore dans IGRE et TikTok du 28 au 30/12 pas encore dans TKPO à 18:02 : permaliens et liens TikTok à relever le 31/12 ; notification de fin envoyée vers 13:45 avec ces 2 posts."
     }
   ],
   "plan": [
