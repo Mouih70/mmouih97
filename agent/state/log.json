@@ -3591,7 +3591,7 @@
       "date": "2026-12-30",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18145212313627378",
       "permalink": null,
       "metricool": {},
       "stats": {
@@ -3605,8 +3605,8 @@
         "avg_watch_s": null,
         "checked": null
       },
-      "published_via": null,
-      "published_at": null,
+      "published_via": "windsor",
+      "published_at": "2026-12-30T17:01:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3632,7 +3632,8 @@
       ],
       "question": "Which country are you watching from?",
       "topic": "Public Domain Day 2027 (reel en anglais) : le 01/01/2027, les films de 1931 Dracula (Bela Lugosi) et Frankenstein (Boris Karloff) entrent dans le domaine public aux États-Unis, après 95 ans de copyright américain ; aussi Dr. Jekyll and Mr. Hyde (1931), la 1re édition de The Joy of Cooking et The Good Earth de Pearl S. Buck ; règles différentes dans les autres pays",
-      "note": "Radar 9/10 en anglais (fraîcheur 2 : entrée le 01/01, articles du 13 au 27/12 ; intérêt international 3 ; partage 2 ; faits 2) ; accroches notées : date « From January 1, Dracula and Frankenstein are public domain in the US » 5/5 (retenue), chiffre « 95 years later, Dracula is free in the US » 4/5, premiere 2/5 (le personnage du roman était déjà libre). Vérifié par AP (13/12, repris par ABC7) et Popular Science (27/12) ; City Lights, M, Pluto et les chansons (une seule source chacun) laissés de côté. Voix Puck 19,7 s pour 58 mots, reel de 22,7 s, look night pour le thème des monstres, check_media ok."
+      "note": "Radar 9/10 en anglais (fraîcheur 2 : entrée le 01/01, articles du 13 au 27/12 ; intérêt international 3 ; partage 2 ; faits 2) ; accroches notées : date « From January 1, Dracula and Frankenstein are public domain in the US » 5/5 (retenue), chiffre « 95 years later, Dracula is free in the US » 4/5, premiere 2/5 (le personnage du roman était déjà libre). Vérifié par AP (13/12, repris par ABC7) et Popular Science (27/12) ; City Lights, M, Pluto et les chansons (une seule source chacun) laissés de côté. Voix Puck 19,7 s pour 58 mots, reel de 22,7 s, look night pour le thème des monstres, check_media ok.",
+      "tiktok_windsor": "2026-12-30T17:01"
     },
     {
       "date": "2026-12-30",
@@ -4879,6 +4880,11 @@
       "date": "2026-12-30",
       "step": "voice",
       "detail": "13:34 : 2 voix demandées en un push après simulation des sous-titres (groupes de 21 lettres au plus) et aperçus muets ; revenues à 13:36 (Puck 19,7 s, Zephyr 20,3 s), aucune voix redemandée ; quota Gemini : environ 7 voix depuis 08:00 UTC (3 le matin, 2 Shorts à 11:40, 2 maintenant)."
+    },
+    {
+      "date": "2026-12-30",
+      "step": "publish",
+      "detail": "17:01 : reel anglais public-domain-2027-en publié sur Instagram par le secours Windsor (media 18145212313627378, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
