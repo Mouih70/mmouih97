@@ -5157,6 +5157,7 @@
     "Titres (29/12) : « +61% » dans un titre arabe s'affiche « 61%+ » (le signe passe à la fin) : écrire « طلعات 61% » ; dans une stat, « +61% » s'affiche bien.",
     "Anglais (29/12) : les sous-titres perdent « : » et « . » (« 3:30 a.m. » devient « 330 am ») : écrire les heures en lettres dans « say » (« three thirty in the morning ») et garder les chiffres dans le titre et la stat.",
     "Rendu (29/12) : le mot surligné des sous-titres grossit (scale 1.08) et colle presque à ses voisins (« bigmeteor », « والوداداتعادل ») ; plus visible en anglais : à signaler à Mohammed, seul lui fait changer reel2.py.",
-    "Rendu (30/12) : une stat dont la valeur est un nombre (« 1582 ») est comptée et affichée avec un séparateur (« 1,582 ») : pour une année, la mettre dans le titre, pas dans « stat »."
+    "Rendu (30/12) : une stat dont la valeur est un nombre (« 1582 ») est comptée et affichée avec un séparateur (« 1,582 ») : pour une année, la mettre dans le titre, pas dans « stat ».",
+    "Outliers (31/12, médiane des reels de 24 h ou plus du 01 au 30/12 : 144 vues) : hauts : clasico-wac-far (29/12 10:00, date, puck, night, annonce du Clasico la veille) 1255 vues = 8,7×, asoud-2026 (28/12 12:00, dossier, wach3aref, puck, chalk) 303 = 2,1× ; bas : records-2026-en (29/12 17:00, premiere, puck, chalk, anglais) 37 = 0,26× ; les 2 autres reels anglais restent sous la médiane (quadrantids-en 109, public-domain-2027-en 1 vue à 14 h) : le foot marocain fait toujours 5 à 9× plus que le reste."
   ]
 }
