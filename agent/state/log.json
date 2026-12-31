@@ -3688,7 +3688,7 @@
       "date": "2026-12-31",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18143409049653011",
       "permalink": null,
       "metricool": {},
       "stats": {
@@ -3703,7 +3703,7 @@
         "checked": null
       },
       "published_via": "windsor",
-      "published_at": null,
+      "published_at": "2026-12-31T10:01:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3731,7 +3731,8 @@
       ],
       "question": "وأنت، الوداد ولا الجيش: شمن فريق كتشجع؟",
       "topic": "Résultat du Clasico de Botola : Wydad 1-0 AS FAR, match en retard de la 8e journée, mercredi 30/12/2026 au complexe Mohammed V (Casablanca) ; but de Silvère Ganvoula dans les 5 premières minutes ; Wydad 19 points, AS FAR 20",
-      "note": "Radar 10/10 (fraîcheur 3 : match d'hier soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الوداد ربح الجيش الملكي بواحد لصفر ف الكلاسيكو » 5/5 (retenue), question « شكون ربح الكلاسيكو؟ الوداد بهدف غانفولا » 4/5, chiffre « 19 نقطة للوداد، غير نقطة ورا الجيش » 3/5. Score, buteur, lieu, journée et points vérifiés par MAP Sport (30/12 20:11), Le360 (20:08), H24info (22:02) et SNRTnews (23:30) ; minute du but (4e ou 5e selon les sources), rang du Wydad (4e ou 5e), passe de Nassi, match en moins de l'AS FAR et « 205 jours sans victoire » (Le360 seul) laissés de côté. Voix Fenrir 17,6 s pour 45 mots, carte satellite en encart (Casablanca), check_media ok, images contrôlées."
+      "note": "Radar 10/10 (fraîcheur 3 : match d'hier soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : resultat « الوداد ربح الجيش الملكي بواحد لصفر ف الكلاسيكو » 5/5 (retenue), question « شكون ربح الكلاسيكو؟ الوداد بهدف غانفولا » 4/5, chiffre « 19 نقطة للوداد، غير نقطة ورا الجيش » 3/5. Score, buteur, lieu, journée et points vérifiés par MAP Sport (30/12 20:11), Le360 (20:08), H24info (22:02) et SNRTnews (23:30) ; minute du but (4e ou 5e selon les sources), rang du Wydad (4e ou 5e), passe de Nassi, match en moins de l'AS FAR et « 205 jours sans victoire » (Le360 seul) laissés de côté. Voix Fenrir 17,6 s pour 45 mots, carte satellite en encart (Casablanca), check_media ok, images contrôlées.",
+      "tiktok_windsor": "2026-12-31T10:02"
     },
     {
       "date": "2026-12-31",
@@ -5012,6 +5013,11 @@
       "date": "2026-12-31",
       "step": "voice",
       "detail": "07:42 : 2 voix demandées en un push après simulation des sous-titres (groupes de 20 lettres au plus) et aperçus muets ; revenues à 07:44 (Fenrir 17,6 s, Laomedeia 20,9 s), avant le retour du quota Gemini de 08:00 UTC ; aucune voix redemandée ; rendus de 20,7 s et 24,0 s, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu de reel2.py)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "publish",
+      "detail": "10:01 : reel wydad-far-1-0 publié sur Instagram par le secours Windsor (media 18143409049653011, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire au 1-0) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
