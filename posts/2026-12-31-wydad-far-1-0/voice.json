@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "الوداد ربح الجيش الملكي بواحد لصفر ف الكلاسيكو!",
+  "سيلفير غانفولا هو اللي سجل الهدف الوحيد، ف أول خمس دقايق.",
+  "الماتش مؤجل من الدورة التامنة، ولعبوه ف كازا.",
+  "دابا الوداد عندو تسعطاش نقطة، والجيش عشرين.",
+  "وأنت، الوداد ولا الجيش: شمن فريق كتشجع؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798702922
+}

@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "Kiribati is the first country to enter 2027, at 10 a.m. GMT!",
+  "New Zealand follows an hour later, then Sydney at 1 p.m. GMT.",
+  "Morocco and the UK enter 2027 at midnight GMT, 14 hours later.",
+  "And last of all, empty Baker Island, 26 hours after the first!",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798702922
+}
