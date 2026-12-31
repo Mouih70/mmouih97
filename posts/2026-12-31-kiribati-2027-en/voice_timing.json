@@ -1,0 +1,327 @@
+{
+ "duration": 20.88,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 4.69
+  },
+  {
+   "start": 4.69,
+   "end": 8.58
+  },
+  {
+   "start": 8.58,
+   "end": 13.75
+  },
+  {
+   "start": 13.75,
+   "end": 18.35
+  },
+  {
+   "start": 18.35,
+   "end": 20.88
+  }
+ ],
+ "words": [
+  {
+   "text": "Kiribati",
+   "start": 0.0,
+   "end": 0.56
+  },
+  {
+   "text": "is",
+   "start": 0.58,
+   "end": 0.83
+  },
+  {
+   "text": "the",
+   "start": 0.85,
+   "end": 1.09
+  },
+  {
+   "text": "first",
+   "start": 1.11,
+   "end": 1.58
+  },
+  {
+   "text": "country",
+   "start": 1.6,
+   "end": 2.12
+  },
+  {
+   "text": "to",
+   "start": 2.14,
+   "end": 2.41
+  },
+  {
+   "text": "enter",
+   "start": 2.43,
+   "end": 2.85
+  },
+  {
+   "text": "2027,",
+   "start": 2.87,
+   "end": 3.24
+  },
+  {
+   "text": "at",
+   "start": 3.34,
+   "end": 3.46
+  },
+  {
+   "text": "10",
+   "start": 3.48,
+   "end": 3.74
+  },
+  {
+   "text": "a.m.",
+   "start": 3.76,
+   "end": 3.85
+  },
+  {
+   "text": "GMT!",
+   "start": 3.87,
+   "end": 4.24
+  },
+  {
+   "text": "New",
+   "start": 4.69,
+   "end": 4.82
+  },
+  {
+   "text": "Zealand",
+   "start": 4.84,
+   "end": 5.28
+  },
+  {
+   "text": "follows",
+   "start": 5.3,
+   "end": 5.72
+  },
+  {
+   "text": "an",
+   "start": 5.74,
+   "end": 5.92
+  },
+  {
+   "text": "hour",
+   "start": 5.94,
+   "end": 6.17
+  },
+  {
+   "text": "later,",
+   "start": 6.19,
+   "end": 6.4
+  },
+  {
+   "text": "then",
+   "start": 6.56,
+   "end": 6.87
+  },
+  {
+   "text": "Sydney",
+   "start": 6.89,
+   "end": 7.19
+  },
+  {
+   "text": "at",
+   "start": 7.21,
+   "end": 7.47
+  },
+  {
+   "text": "1",
+   "start": 7.49,
+   "end": 7.53
+  },
+  {
+   "text": "p.m.",
+   "start": 7.55,
+   "end": 7.81
+  },
+  {
+   "text": "GMT.",
+   "start": 7.83,
+   "end": 8.12
+  },
+  {
+   "text": "Morocco",
+   "start": 8.58,
+   "end": 9.14
+  },
+  {
+   "text": "and",
+   "start": 9.16,
+   "end": 9.28
+  },
+  {
+   "text": "the",
+   "start": 9.3,
+   "end": 9.62
+  },
+  {
+   "text": "UK",
+   "start": 9.64,
+   "end": 9.8
+  },
+  {
+   "text": "enter",
+   "start": 9.82,
+   "end": 10.25
+  },
+  {
+   "text": "2027",
+   "start": 10.27,
+   "end": 10.54
+  },
+  {
+   "text": "at",
+   "start": 10.56,
+   "end": 10.73
+  },
+  {
+   "text": "midnight",
+   "start": 10.75,
+   "end": 11.46
+  },
+  {
+   "text": "GMT,",
+   "start": 11.48,
+   "end": 11.67
+  },
+  {
+   "text": "14",
+   "start": 11.89,
+   "end": 12.05
+  },
+  {
+   "text": "hours",
+   "start": 12.07,
+   "end": 12.55
+  },
+  {
+   "text": "later.",
+   "start": 12.57,
+   "end": 12.89
+  },
+  {
+   "text": "And",
+   "start": 13.75,
+   "end": 14.02
+  },
+  {
+   "text": "last",
+   "start": 14.04,
+   "end": 14.24
+  },
+  {
+   "text": "of",
+   "start": 14.26,
+   "end": 14.32
+  },
+  {
+   "text": "all,",
+   "start": 14.34,
+   "end": 14.61
+  },
+  {
+   "text": "empty",
+   "start": 14.84,
+   "end": 15.28
+  },
+  {
+   "text": "Baker",
+   "start": 15.3,
+   "end": 15.51
+  },
+  {
+   "text": "Island,",
+   "start": 15.53,
+   "end": 16.03
+  },
+  {
+   "text": "26",
+   "start": 16.18,
+   "end": 16.38
+  },
+  {
+   "text": "hours",
+   "start": 16.4,
+   "end": 16.86
+  },
+  {
+   "text": "after",
+   "start": 16.88,
+   "end": 17.22
+  },
+  {
+   "text": "the",
+   "start": 17.24,
+   "end": 17.53
+  },
+  {
+   "text": "first!",
+   "start": 17.55,
+   "end": 17.86
+  },
+  {
+   "text": "Which",
+   "start": 18.35,
+   "end": 18.51
+  },
+  {
+   "text": "country",
+   "start": 18.53,
+   "end": 18.86
+  },
+  {
+   "text": "are",
+   "start": 18.88,
+   "end": 18.91
+  },
+  {
+   "text": "you",
+   "start": 18.88,
+   "end": 19.09
+  },
+  {
+   "text": "watching",
+   "start": 19.11,
+   "end": 19.42
+  },
+  {
+   "text": "from?",
+   "start": 19.44,
+   "end": 19.55
+  },
+  {
+   "text": "Tell",
+   "start": 19.94,
+   "end": 20.14
+  },
+  {
+   "text": "us",
+   "start": 20.16,
+   "end": 20.19
+  },
+  {
+   "text": "in",
+   "start": 20.16,
+   "end": 20.29
+  },
+  {
+   "text": "the",
+   "start": 20.31,
+   "end": 20.46
+  },
+  {
+   "text": "comments!",
+   "start": 20.48,
+   "end": 20.72
+  }
+ ],
+ "voice": "gemini:Laomedeia",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "5269550fc3deae9b4173e0f48149041c5e093626a4f9506015c7313f9f807f98"
+}
