@@ -3835,11 +3835,11 @@
       "date": "2026-12-31",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "17967405734998237",
       "permalink": null,
       "metricool": {},
       "published_via": "windsor",
-      "published_at": null,
+      "published_at": "2026-12-31T17:01:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3877,7 +3877,8 @@
       ],
       "question": "واش عمرك خديتي التران من النسيم؟",
       "topic": "ONCF : fermeture définitive de la gare Casa Ennassim (Casablanca) à partir du samedi 02/01/2027, pour la 2e phase des travaux de la LGV Kénitra-Marrakech ; alternative indiquée par l'ONCF : gare Casa Oasis, la plus proche ; gare des Facultés aussi fermée, voyageurs redirigés vers Casa Oasis ; vérifier les nouveaux horaires",
-      "note": "Radar 8/10 (fraîcheur 2 : « oncf » en hausse sur Google Trends Maroc, fermeture samedi ; intérêt 2 ; partage 2 ; faits 2). Accroches notées : tahdir « رد البال: محطة النسيم كتسد نهائيا من السبت » 5/5 (retenue : skip_rate du modèle plus bas que date), date « من السبت، محطة النسيم ف كازا غادي تسد نهائيا » 5/5, impact « محطة النسيم غادي تسد، والبديل هو الوازيس » 4/5. Voix Zephyr 19,45 s pour 52 mots, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu)."
+      "note": "Radar 8/10 (fraîcheur 2 : « oncf » en hausse sur Google Trends Maroc, fermeture samedi ; intérêt 2 ; partage 2 ; faits 2). Accroches notées : tahdir « رد البال: محطة النسيم كتسد نهائيا من السبت » 5/5 (retenue : skip_rate du modèle plus bas que date), date « من السبت، محطة النسيم ف كازا غادي تسد نهائيا » 5/5, impact « محطة النسيم غادي تسد، والبديل هو الوازيس » 4/5. Voix Zephyr 19,45 s pour 52 mots, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu).",
+      "tiktok_windsor": "2026-12-31T17:01"
     }
   ],
   "comments": [],
@@ -5151,6 +5152,11 @@
       "date": "2026-12-31",
       "step": "publish",
       "detail": "13:50 : 2 reels prêts et poussés (commit 0724aa2 ; check_media ok, images contrôlées) : Instagram par le secours Windsor aux créneaux 17:00 (gare-ennassim) et 18:00 (ir-60000-2027, dossier), réveil de la session par un rappel send_later à chaque créneau, puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 15:00, 16:00 et 19:00 laissés libres (aucun autre sujet sûr vérifié à 7/10) ; notification de fin envoyée vers 13:55 avec ces 2 posts."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "publish",
+      "detail": "17:01 : reel gare-ennassim publié sur Instagram par le secours Windsor (media 17967405734998237, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire à la fermeture du 02/01) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
     }
   ],
   "plan": [
