@@ -3703,7 +3703,7 @@
         "checked": null
       },
       "published_via": "windsor",
-      "published_at": "2026-12-31T10:01:00Z",
+      "published_at": "2026-12-31T10:02:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3738,7 +3738,7 @@
       "date": "2026-12-31",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18123898184032589",
       "permalink": null,
       "metricool": {},
       "stats": {
@@ -3753,7 +3753,7 @@
         "checked": null
       },
       "published_via": "windsor",
-      "published_at": null,
+      "published_at": "2026-12-31T12:02:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3779,7 +3779,8 @@
       ],
       "question": "Which country are you watching from?",
       "topic": "Nouvel An 2027 (reel en anglais) : Kiritimati (îles de la Ligne, Kiribati) entre la première dans 2027 à 10:00 GMT le 31/12 ; Chatham 10:15, Nouvelle-Zélande, Tonga et Samoa 11:00, Sydney 13:00 GMT ; Maroc (GMT depuis le 20/09/2026), Royaume-Uni et Portugal à minuit GMT, 14 h après ; derniers lieux habités : Samoa américaines et Niue à 11:00 GMT le 01/01 ; îles Baker et Howland (inhabitées) à 12:00 GMT, 26 h après",
-      "note": "Radar 10/10 en anglais (fraîcheur 3 : aujourd'hui ; intérêt international 3 ; partage 2 ; faits 2), gardé pour l'anglais plutôt qu'un dossier en darija sur le même sujet (une info, un post) ; questions des gens : « أول دولة تستقبل 2027 وأين تقع؟ », « who celebrates first? » ; accroches notées : premiere « Kiribati is the first country to enter 2027 » 5/5 (retenue), date « At 10:00 GMT, Kiribati enters 2027 » 4/5, chiffre « 26 hours between the first and last New Year » 3/5. Heures vérifiées par timeanddate (liste des fuseaux) et Al Bayan (27/12, heures des Émirats, cite timeanddate) ; Maroc à GMT : Medias24 (25/06/2026) et tzdata 2026f ; changement de ligne de date de Kiribati en 1995 (Al Bayan seul) laissé de côté. Voix Laomedeia 20,9 s pour 59 mots, check_media ok, images contrôlées."
+      "note": "Radar 10/10 en anglais (fraîcheur 3 : aujourd'hui ; intérêt international 3 ; partage 2 ; faits 2), gardé pour l'anglais plutôt qu'un dossier en darija sur le même sujet (une info, un post) ; questions des gens : « أول دولة تستقبل 2027 وأين تقع؟ », « who celebrates first? » ; accroches notées : premiere « Kiribati is the first country to enter 2027 » 5/5 (retenue), date « At 10:00 GMT, Kiribati enters 2027 » 4/5, chiffre « 26 hours between the first and last New Year » 3/5. Heures vérifiées par timeanddate (liste des fuseaux) et Al Bayan (27/12, heures des Émirats, cite timeanddate) ; Maroc à GMT : Medias24 (25/06/2026) et tzdata 2026f ; changement de ligne de date de Kiribati en 1995 (Al Bayan seul) laissé de côté. Voix Laomedeia 20,9 s pour 59 mots, check_media ok, images contrôlées.",
+      "tiktok_windsor": "2026-12-31T12:02"
     }
   ],
   "comments": [],
@@ -5017,7 +5018,12 @@
     {
       "date": "2026-12-31",
       "step": "publish",
-      "detail": "10:01 : reel wydad-far-1-0 publié sur Instagram par le secours Windsor (media 18143409049653011, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire au 1-0) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+      "detail": "10:02 : reel wydad-far-1-0 publié sur Instagram par le secours Windsor (media 18143409049653011, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire au 1-0) ; 10:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "publish",
+      "detail": "12:02 : reel anglais kiribati-2027-en publié sur Instagram par le secours Windsor (media 18123898184032589, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 12:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 12:03 : 2 reels Instagram et 2 TikTok dans la matinée (wydad-far-1-0 10:02, media 18143409049653011 ; kiribati-2027-en 12:02, 18123898184032589, anglais), tous par Windsor et confirmés réussis par l'historique des actions ; getScheduledPosts Metricool vide ; reels du 31/12 pas encore dans Metricool (IGRE s'arrête au 30/12) : permaliens et liens TikTok à relever à 13:15 ; notification de fin envoyée vers 07:50 avec ces 2 posts (à ne pas renvoyer)."
     }
   ],
   "plan": [
