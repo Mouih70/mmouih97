@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "channel_checked": "2026-12-30",
+  "channel_checked": "2026-12-31",
   "shorts": [
     {
       "date": "2026-12-27",
@@ -17,7 +17,10 @@
         "views": 29,
         "likes": 1,
         "comments": 0,
-        "source": "YouTube"
+        "source": "YouTube",
+        "avg_view_s": 26,
+        "shares": 0,
+        "analytics_date": "2026-12-31"
       },
       "in_playlist": true
     },
@@ -36,7 +39,10 @@
         "views": 180,
         "likes": 2,
         "comments": 0,
-        "source": "YouTube"
+        "source": "YouTube",
+        "avg_view_s": 19,
+        "shares": 0,
+        "analytics_date": "2026-12-31"
       },
       "via": "api",
       "sent_at": "2026-12-28T10:00",
@@ -57,7 +63,10 @@
         "views": 124,
         "likes": 2,
         "comments": 0,
-        "source": "YouTube"
+        "source": "YouTube",
+        "avg_view_s": 24,
+        "shares": 1,
+        "analytics_date": "2026-12-31"
       },
       "via": "api",
       "in_playlist": true
@@ -77,7 +86,10 @@
         "views": 179,
         "likes": 1,
         "comments": 0,
-        "source": "YouTube"
+        "source": "YouTube",
+        "avg_view_s": 19,
+        "shares": 0,
+        "analytics_date": "2026-12-31"
       },
       "via": "api",
       "in_playlist": true
@@ -174,11 +186,13 @@
       "theme": "voiture",
       "video_id": "WUrwhso9usI",
       "url": "https://www.youtube.com/watch?v=WUrwhso9usI",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-30T13:00",
       "duration_s": 38.6,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "sent_at": "2026-12-30T13:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-30",
@@ -187,11 +201,13 @@
       "theme": "cuisine",
       "video_id": "qNUrd_Fp4K8",
       "url": "https://www.youtube.com/watch?v=qNUrd_Fp4K8",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-30T16:00",
       "duration_s": 37.2,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "sent_at": "2026-12-30T16:00",
+      "in_playlist": true
     },
     {
       "date": "2026-12-31",
@@ -200,18 +216,56 @@
       "theme": "études",
       "video_id": "1keWN8UIdTg",
       "url": "https://www.youtube.com/watch?v=1keWN8UIdTg",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2026-12-31T10:00",
       "duration_s": 39.9,
+      "stats": null,
+      "via": "api",
+      "sent_at": "2026-12-31T10:00",
+      "in_playlist": true
+    },
+    {
+      "date": "2026-12-31",
+      "folder": "youtube/yt-12-nmra",
+      "title": "نمرة ما كتعرفهاش كتعيط ليك بزاف؟ ها كيفاش تحبسها",
+      "theme": "téléphone",
+      "video_id": "dQbRxLrBAV8",
+      "url": "https://www.youtube.com/watch?v=dQbRxLrBAV8",
+      "status": "scheduled",
+      "due_at": "2026-12-31T13:00",
+      "duration_s": 39.1,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2026-12-31",
+      "folder": "youtube/yt-13-morning-en",
+      "title": "Late Every Morning? Fix It Tonight in 10 Minutes",
+      "theme": "organisation",
+      "lang": "en",
+      "video_id": "5HXlOFi1tos",
+      "url": "https://www.youtube.com/watch?v=5HXlOFi1tos",
+      "status": "scheduled",
+      "due_at": "2026-12-31T16:00",
+      "duration_s": 35.0,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2027-01-01",
+      "folder": "youtube/yt-14-facture-do",
+      "title": "فاتورة الضو طالعة ف البرد؟ شوف شكون كيستهلك كتر",
+      "theme": "maison",
+      "video_id": "eOyko4vHA1M",
+      "url": "https://www.youtube.com/watch?v=eOyko4vHA1M",
+      "status": "scheduled",
+      "due_at": "2027-01-01T10:00",
+      "duration_s": 35.4,
       "stats": null,
       "via": "api"
     }
   ],
   "ideas": [
-    {
-      "theme": "maison",
-      "idea": "Facture d'électricité qui monte : quels appareils consomment le plus"
-    },
     {
       "theme": "organisation",
       "idea": "On oublie tout : la méthode d'une seule feuille"
@@ -225,20 +279,12 @@
       "idea": "Acheter en ligne sans se faire avoir : 4 vérifications"
     },
     {
-      "theme": "téléphone",
-      "idea": "Numéros inconnus qui appellent sans arrêt : les bloquer"
-    },
-    {
       "theme": "travail",
       "idea": "CV sans réponse : les 3 erreurs les plus courantes"
     },
     {
       "theme": "achats",
       "idea": "Promo vraie ou fausse : comment vérifier le prix"
-    },
-    {
-      "theme": "organisation",
-      "idea": "Toujours en retard le matin : préparer la veille en 10 minutes"
     }
   ],
   "weekly": [],
@@ -248,7 +294,8 @@
     "Rendu (28/12) : 4 mots de sous-titre de plus de 24 lettres passent sur 2 lignes et couvrent le nom de la chaîne ; vérifier tous les sous-titres (2 images par seconde, bande y 1290-1530) avant de publier.",
     "Dessins (28/12) : dans yt-03, le routeur est dessiné comme une radio ; vérifier que chaque dessin montre le bon objet.",
     "Rendu (29/12) : un titre qui passe à la 2e ligne touche le soulignement du mot en couleur ; garder les titres sur une ligne (25 lettres environ).",
-    "Rendu (30/12) : « الميكانيسيان » avec 3 autres mots longs passe sur 2 lignes ; raccourcir la phrase et refaire la voix avant de publier."
+    "Rendu (30/12) : « الميكانيسيان » avec 3 autres mots longs passe sur 2 lignes ; raccourcir la phrase et refaire la voix avant de publier.",
+    "Chiffres (31/12) : le rapport Zapier YouTube « video_top » donne la durée moyenne regardée et les partages (sort_by « -views », avec le tiret) ; il a 1 à 3 jours de retard, donc ses vues sont plus basses que celles de YouTube."
   ],
   "errors": [
     {
@@ -270,6 +317,11 @@
       "date": "2026-12-30",
       "step": "stats",
       "detail": "Metricool ne renvoie toujours aucune ligne pour les vidéos YouTube du 26 au 30/12 ; vues, j'aime et commentaires lus sur YouTube, durée regardée et partages inconnus."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "stats",
+      "detail": "Metricool ne renvoie toujours aucune ligne ; vues du jour non lues, celles du 30/12 gardées. Durée regardée et partages lus dans YouTube Analytics pour yt-01 à yt-04 seulement."
     }
   ],
   "pending": [],
