@@ -1,0 +1,146 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "night",
+  "accent": "pink",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "laomedeia",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202612312,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "Kiribati is the first country to enter 2027, at 10 a.m. GMT!",
+      "pill": "Dec 31, 10:00 GMT",
+      "title": "*Kiribati* goes first",
+      "art": [
+        {
+          "icon": "fireworks",
+          "x": 280,
+          "s": 1.1
+        },
+        {
+          "icon": "palm-tree",
+          "x": 560,
+          "s": 0.95,
+          "label": "Kiribati",
+          "at": 0.2
+        },
+        {
+          "prop": "person-cheer",
+          "x": 840,
+          "flip": true,
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "New Zealand follows an hour later, then Sydney at 1 p.m. GMT.",
+      "pill": "Next up",
+      "title": "*Auckland*, then *Sydney*",
+      "art": [
+        {
+          "prop": "person-cheer",
+          "x": 280,
+          "label": "New Zealand",
+          "flag": "nz"
+        },
+        {
+          "icon": "sparkler",
+          "x": 540,
+          "y": 1050,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "pulse",
+          "at": 0.4
+        },
+        {
+          "prop": "person-cheer",
+          "x": 820,
+          "flip": true,
+          "label": "Sydney",
+          "flag": "au",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "say": "Morocco and the UK enter 2027 at midnight GMT, 14 hours later.",
+      "pill": "Morocco",
+      "title": "Morocco: *14 hours* later",
+      "stat": {
+        "value": "14",
+        "label": "hours"
+      },
+      "art": [
+        {
+          "icon": "flag-ma",
+          "x": 840,
+          "y": 1170,
+          "s": 0.7,
+          "anim": "pop",
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "say": "And last of all, empty Baker Island, 26 hours after the first!",
+      "pill": "Last of all",
+      "title": "*26 hours* first to last",
+      "art": [
+        {
+          "prop": "person-walk",
+          "x": 230,
+          "move": 300
+        },
+        {
+          "icon": "hourglass-not-done",
+          "x": 560,
+          "y": 760,
+          "s": 0.6,
+          "anim": "pop",
+          "loop": "swing",
+          "at": 0.4
+        },
+        {
+          "icon": "palm-tree",
+          "x": 830,
+          "s": 1.0,
+          "label": "Baker Island",
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 250,
+          "s": 0.9,
+          "at": 0.5
+        },
+        {
+          "prop": "speech",
+          "x": 500,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "prop": "person-think",
+          "x": 800,
+          "flip": true
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
