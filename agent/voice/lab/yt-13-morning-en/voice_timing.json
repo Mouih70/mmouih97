@@ -1,0 +1,550 @@
+{
+ "duration": 32.4,
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 3.69
+  },
+  {
+   "start": 3.69,
+   "end": 8.13
+  },
+  {
+   "start": 8.13,
+   "end": 14.6
+  },
+  {
+   "start": 14.6,
+   "end": 19.63
+  },
+  {
+   "start": 19.63,
+   "end": 23.29
+  },
+  {
+   "start": 23.29,
+   "end": 27.58
+  },
+  {
+   "start": 27.58,
+   "end": 32.4
+  }
+ ],
+ "words": [
+  {
+   "text": "Late",
+   "start": 0.01,
+   "end": 0.3
+  },
+  {
+   "text": "again",
+   "start": 0.32,
+   "end": 0.48
+  },
+  {
+   "text": "this",
+   "start": 0.5,
+   "end": 0.67
+  },
+  {
+   "text": "morning?",
+   "start": 0.69,
+   "end": 1.08
+  },
+  {
+   "text": "Fix",
+   "start": 1.44,
+   "end": 1.54
+  },
+  {
+   "text": "it",
+   "start": 1.56,
+   "end": 1.72
+  },
+  {
+   "text": "tonight,",
+   "start": 1.74,
+   "end": 2.12
+  },
+  {
+   "text": "in",
+   "start": 2.33,
+   "end": 2.45
+  },
+  {
+   "text": "about",
+   "start": 2.47,
+   "end": 2.66
+  },
+  {
+   "text": "ten",
+   "start": 2.68,
+   "end": 3.0
+  },
+  {
+   "text": "minutes.",
+   "start": 3.02,
+   "end": 3.28
+  },
+  {
+   "text": "The",
+   "start": 3.69,
+   "end": 3.92
+  },
+  {
+   "text": "usual",
+   "start": 3.94,
+   "end": 4.15
+  },
+  {
+   "text": "mistake:",
+   "start": 4.17,
+   "end": 4.48
+  },
+  {
+   "text": "you",
+   "start": 4.74,
+   "end": 4.9
+  },
+  {
+   "text": "guess",
+   "start": 4.92,
+   "end": 5.14
+  },
+  {
+   "text": "how",
+   "start": 5.16,
+   "end": 5.29
+  },
+  {
+   "text": "long",
+   "start": 5.31,
+   "end": 5.53
+  },
+  {
+   "text": "getting",
+   "start": 5.55,
+   "end": 5.96
+  },
+  {
+   "text": "ready",
+   "start": 5.98,
+   "end": 6.1
+  },
+  {
+   "text": "takes,",
+   "start": 6.12,
+   "end": 6.39
+  },
+  {
+   "text": "and",
+   "start": 6.49,
+   "end": 6.75
+  },
+  {
+   "text": "you",
+   "start": 6.77,
+   "end": 6.81
+  },
+  {
+   "text": "guess",
+   "start": 6.83,
+   "end": 7.16
+  },
+  {
+   "text": "too",
+   "start": 7.18,
+   "end": 7.4
+  },
+  {
+   "text": "short.",
+   "start": 7.42,
+   "end": 7.72
+  },
+  {
+   "text": "So",
+   "start": 8.13,
+   "end": 8.26
+  },
+  {
+   "text": "tomorrow,",
+   "start": 8.28,
+   "end": 8.83
+  },
+  {
+   "text": "time",
+   "start": 9.13,
+   "end": 9.54
+  },
+  {
+   "text": "it",
+   "start": 9.56,
+   "end": 9.6
+  },
+  {
+   "text": "once.",
+   "start": 9.62,
+   "end": 10.03
+  },
+  {
+   "text": "Shower,",
+   "start": 10.38,
+   "end": 10.78
+  },
+  {
+   "text": "clothes,",
+   "start": 10.94,
+   "end": 11.29
+  },
+  {
+   "text": "breakfast,",
+   "start": 11.48,
+   "end": 11.78
+  },
+  {
+   "text": "shoes.",
+   "start": 11.91,
+   "end": 12.34
+  },
+  {
+   "text": "Now",
+   "start": 12.72,
+   "end": 13.0
+  },
+  {
+   "text": "you",
+   "start": 13.02,
+   "end": 13.11
+  },
+  {
+   "text": "have",
+   "start": 13.13,
+   "end": 13.48
+  },
+  {
+   "text": "your",
+   "start": 13.5,
+   "end": 13.75
+  },
+  {
+   "text": "real",
+   "start": 13.77,
+   "end": 14.01
+  },
+  {
+   "text": "number.",
+   "start": 14.03,
+   "end": 14.3
+  },
+  {
+   "text": "Next,",
+   "start": 14.6,
+   "end": 14.63
+  },
+  {
+   "text": "count",
+   "start": 14.86,
+   "end": 15.16
+  },
+  {
+   "text": "back",
+   "start": 15.18,
+   "end": 15.53
+  },
+  {
+   "text": "from",
+   "start": 15.55,
+   "end": 15.74
+  },
+  {
+   "text": "the",
+   "start": 15.76,
+   "end": 16.0
+  },
+  {
+   "text": "time",
+   "start": 16.02,
+   "end": 16.29
+  },
+  {
+   "text": "you",
+   "start": 16.31,
+   "end": 16.69
+  },
+  {
+   "text": "must",
+   "start": 16.71,
+   "end": 16.91
+  },
+  {
+   "text": "arrive,",
+   "start": 16.93,
+   "end": 17.33
+  },
+  {
+   "text": "and",
+   "start": 17.64,
+   "end": 17.75
+  },
+  {
+   "text": "add",
+   "start": 17.77,
+   "end": 17.98
+  },
+  {
+   "text": "ten",
+   "start": 18.0,
+   "end": 18.12
+  },
+  {
+   "text": "minutes",
+   "start": 18.14,
+   "end": 18.52
+  },
+  {
+   "text": "for",
+   "start": 18.54,
+   "end": 18.72
+  },
+  {
+   "text": "surprises.",
+   "start": 18.74,
+   "end": 19.2
+  },
+  {
+   "text": "Tonight,",
+   "start": 19.63,
+   "end": 19.92
+  },
+  {
+   "text": "pack",
+   "start": 20.23,
+   "end": 20.34
+  },
+  {
+   "text": "your",
+   "start": 20.36,
+   "end": 20.66
+  },
+  {
+   "text": "bag.",
+   "start": 20.68,
+   "end": 20.74
+  },
+  {
+   "text": "Put",
+   "start": 21.13,
+   "end": 21.29
+  },
+  {
+   "text": "it",
+   "start": 21.31,
+   "end": 21.34
+  },
+  {
+   "text": "by",
+   "start": 21.31,
+   "end": 21.43
+  },
+  {
+   "text": "the",
+   "start": 21.45,
+   "end": 21.55
+  },
+  {
+   "text": "door,",
+   "start": 21.57,
+   "end": 21.79
+  },
+  {
+   "text": "with",
+   "start": 21.89,
+   "end": 22.07
+  },
+  {
+   "text": "your",
+   "start": 22.09,
+   "end": 22.39
+  },
+  {
+   "text": "keys",
+   "start": 22.41,
+   "end": 22.61
+  },
+  {
+   "text": "on",
+   "start": 22.63,
+   "end": 22.66
+  },
+  {
+   "text": "top.",
+   "start": 22.64,
+   "end": 22.85
+  },
+  {
+   "text": "Choose",
+   "start": 23.29,
+   "end": 23.56
+  },
+  {
+   "text": "your",
+   "start": 23.58,
+   "end": 23.61
+  },
+  {
+   "text": "clothes",
+   "start": 23.62,
+   "end": 23.88
+  },
+  {
+   "text": "tonight",
+   "start": 23.9,
+   "end": 24.12
+  },
+  {
+   "text": "too.",
+   "start": 24.14,
+   "end": 24.33
+  },
+  {
+   "text": "That",
+   "start": 24.7,
+   "end": 24.89
+  },
+  {
+   "text": "is",
+   "start": 24.91,
+   "end": 24.94
+  },
+  {
+   "text": "one",
+   "start": 24.91,
+   "end": 25.2
+  },
+  {
+   "text": "less",
+   "start": 25.22,
+   "end": 25.25
+  },
+  {
+   "text": "decision",
+   "start": 25.25,
+   "end": 25.69
+  },
+  {
+   "text": "when",
+   "start": 25.71,
+   "end": 25.74
+  },
+  {
+   "text": "you",
+   "start": 25.74,
+   "end": 25.91
+  },
+  {
+   "text": "are",
+   "start": 25.93,
+   "end": 26.07
+  },
+  {
+   "text": "half",
+   "start": 26.09,
+   "end": 26.24
+  },
+  {
+   "text": "asleep.",
+   "start": 26.26,
+   "end": 26.5
+  },
+  {
+   "text": "So,",
+   "start": 27.58,
+   "end": 27.88
+  },
+  {
+   "text": "what",
+   "start": 28.03,
+   "end": 28.19
+  },
+  {
+   "text": "makes",
+   "start": 28.21,
+   "end": 28.47
+  },
+  {
+   "text": "you",
+   "start": 28.49,
+   "end": 28.6
+  },
+  {
+   "text": "late",
+   "start": 28.62,
+   "end": 28.82
+  },
+  {
+   "text": "most",
+   "start": 28.84,
+   "end": 29.13
+  },
+  {
+   "text": "often:",
+   "start": 29.15,
+   "end": 29.3
+  },
+  {
+   "text": "clothes,",
+   "start": 29.42,
+   "end": 30.07
+  },
+  {
+   "text": "keys,",
+   "start": 30.22,
+   "end": 30.51
+  },
+  {
+   "text": "or",
+   "start": 30.7,
+   "end": 30.86
+  },
+  {
+   "text": "your",
+   "start": 30.88,
+   "end": 30.91
+  },
+  {
+   "text": "phone?",
+   "start": 30.93,
+   "end": 31.13
+  },
+  {
+   "text": "Tell",
+   "start": 31.52,
+   "end": 31.62
+  },
+  {
+   "text": "me",
+   "start": 31.64,
+   "end": 31.86
+  },
+  {
+   "text": "in",
+   "start": 31.88,
+   "end": 31.91
+  },
+  {
+   "text": "the",
+   "start": 31.88,
+   "end": 32.13
+  },
+  {
+   "text": "comments.",
+   "start": 32.15,
+   "end": 32.35
+  }
+ ],
+ "voice": "gemini:Zephyr",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "dedbee2de0773293285223bb1b17fb94b2845be55cf35c8634508e2a1d60b4a8"
+}
