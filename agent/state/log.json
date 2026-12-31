@@ -3786,11 +3786,11 @@
       "date": "2026-12-31",
       "format": "reel",
       "trial": false,
-      "media_id": null,
+      "media_id": "18152058502584611",
       "permalink": null,
       "metricool": {},
       "published_via": "windsor",
-      "published_at": null,
+      "published_at": "2026-12-31T18:03:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3829,7 +3829,8 @@
       ],
       "question": "شمن تغيير فيهم كيهمك كتر؟",
       "topic": "Dossier, loi de finances 2027 (loi n° 60.26, BO 7568 bis du 11/12/2026), en vigueur le 01/01/2027 : seuil d'exonération de l'IR de 40 000 à 60 000 DH de revenu net imposable annuel, puis 10 % (60 001 à 80 000), 20 % (80 001 à 100 000), 34 % (100 001 à 180 000) et 37 % au-delà ; frais professionnels des salariés 45 %, plafond 35 000 DH ; réduction pour charges de famille 700 DH par personne (600 avant), plafond 4 200 DH ; en 2027 : pension minimale 1 700 DH par mois, réversion des veuves et veufs de 50 à 100 %, minimum de l'aide sociale directe de 500 à 600 DH par mois",
-      "note": "Radar 9/10 (fraîcheur 2 : « loi de finances » en hausse sur Google Trends Maroc et entrée en vigueur demain ; intérêt 3 ; partage 2 ; faits 2), dossier de l'exécution au créneau 18:00 ; accroches notées : date « من غدا: 60 ألف درهم بلا ضريبة على الدخل » 5/5 (retenue), wach3aref « واش عارف بلي من غدا 60 ألف درهم ولات بلا ضريبة؟ » 4/5, impact « 60 ألف درهم ف العام بلا ضريبة على الدخل، من غدا » 4/5. Laissés de côté : électricité (pas de date), droits de douane des smartphones (une seule source), objectifs 2028-2031 (sources contradictoires). Voix Puck 38,0 s pour 125 mots, check_media ok, images contrôlées."
+      "note": "Radar 9/10 (fraîcheur 2 : « loi de finances » en hausse sur Google Trends Maroc et entrée en vigueur demain ; intérêt 3 ; partage 2 ; faits 2), dossier de l'exécution au créneau 18:00 ; accroches notées : date « من غدا: 60 ألف درهم بلا ضريبة على الدخل » 5/5 (retenue), wach3aref « واش عارف بلي من غدا 60 ألف درهم ولات بلا ضريبة؟ » 4/5, impact « 60 ألف درهم ف العام بلا ضريبة على الدخل، من غدا » 4/5. Laissés de côté : électricité (pas de date), droits de douane des smartphones (une seule source), objectifs 2028-2031 (sources contradictoires). Voix Puck 38,0 s pour 125 mots, check_media ok, images contrôlées.",
+      "tiktok_windsor": "2026-12-31T18:04"
     },
     {
       "date": "2026-12-31",
@@ -3839,7 +3840,7 @@
       "permalink": null,
       "metricool": {},
       "published_via": "windsor",
-      "published_at": "2026-12-31T17:01:00Z",
+      "published_at": "2026-12-31T17:02:00Z",
       "tiktok": {
         "id": null,
         "url": null
@@ -3878,7 +3879,7 @@
       "question": "واش عمرك خديتي التران من النسيم؟",
       "topic": "ONCF : fermeture définitive de la gare Casa Ennassim (Casablanca) à partir du samedi 02/01/2027, pour la 2e phase des travaux de la LGV Kénitra-Marrakech ; alternative indiquée par l'ONCF : gare Casa Oasis, la plus proche ; gare des Facultés aussi fermée, voyageurs redirigés vers Casa Oasis ; vérifier les nouveaux horaires",
       "note": "Radar 8/10 (fraîcheur 2 : « oncf » en hausse sur Google Trends Maroc, fermeture samedi ; intérêt 2 ; partage 2 ; faits 2). Accroches notées : tahdir « رد البال: محطة النسيم كتسد نهائيا من السبت » 5/5 (retenue : skip_rate du modèle plus bas que date), date « من السبت، محطة النسيم ف كازا غادي تسد نهائيا » 5/5, impact « محطة النسيم غادي تسد، والبديل هو الوازيس » 4/5. Voix Zephyr 19,45 s pour 52 mots, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu).",
-      "tiktok_windsor": "2026-12-31T17:01"
+      "tiktok_windsor": "2026-12-31T17:03"
     }
   ],
   "comments": [],
@@ -5156,7 +5157,12 @@
     {
       "date": "2026-12-31",
       "step": "publish",
-      "detail": "17:01 : reel gare-ennassim publié sur Instagram par le secours Windsor (media 17967405734998237, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire à la fermeture du 02/01) ; 17:01 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+      "detail": "17:02 : reel gare-ennassim publié sur Instagram par le secours Windsor (media 17967405734998237, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (aucune annonce contraire à la fermeture du 02/01) ; 17:03 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé : lien à relever."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "publish",
+      "detail": "18:03 : dossier ir-60000-2027 publié sur Instagram par le secours Windsor (media 18152058502584611, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (loi publiée au BO, aucune annonce de report) ; 18:04 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan : 4 reels Instagram et 4 TikTok dans la journée (10:02, 12:02, 17:02, 18:03), dont 1 en anglais et 1 dossier, tous par Windsor et confirmés réussis par l'historique des actions ; créneaux 15:00, 16:00 et 19:00 laissés libres ; getScheduledPosts Metricool vide ; reels du 31/12 pas encore dans IGRE et TikTok du 28 au 31/12 pas encore dans TKPO : permaliens et liens TikTok à relever le 01/01 (un essai TikTok par Metricool possible le 01/01, 1er du mois)."
     }
   ],
   "plan": [
