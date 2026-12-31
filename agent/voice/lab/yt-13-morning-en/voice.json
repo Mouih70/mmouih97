@@ -1,0 +1,16 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, clear and friendly, like a smart friend giving a quick useful tip in natural American English, fast-paced",
+ "segments": [
+  "Late again this morning? Fix it tonight, in about ten minutes.",
+  "The usual mistake: you guess how long getting ready takes, and you guess too short.",
+  "So tomorrow, time it once. Shower, clothes, breakfast, shoes. Now you have your real number.",
+  "Next, count back from the time you must arrive, and add ten minutes for surprises.",
+  "Tonight, pack your bag. Put it by the door, with your keys on top.",
+  "Choose your clothes tonight too. That is one less decision when you are half asleep.",
+  "So, what makes you late most often: clothes, keys, or your phone? Tell me in the comments."
+ ],
+ "nonce": 1798717498
+}
