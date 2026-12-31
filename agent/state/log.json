@@ -3781,6 +3781,103 @@
       "topic": "Nouvel An 2027 (reel en anglais) : Kiritimati (îles de la Ligne, Kiribati) entre la première dans 2027 à 10:00 GMT le 31/12 ; Chatham 10:15, Nouvelle-Zélande, Tonga et Samoa 11:00, Sydney 13:00 GMT ; Maroc (GMT depuis le 20/09/2026), Royaume-Uni et Portugal à minuit GMT, 14 h après ; derniers lieux habités : Samoa américaines et Niue à 11:00 GMT le 01/01 ; îles Baker et Howland (inhabitées) à 12:00 GMT, 26 h après",
       "note": "Radar 10/10 en anglais (fraîcheur 3 : aujourd'hui ; intérêt international 3 ; partage 2 ; faits 2), gardé pour l'anglais plutôt qu'un dossier en darija sur le même sujet (une info, un post) ; questions des gens : « أول دولة تستقبل 2027 وأين تقع؟ », « who celebrates first? » ; accroches notées : premiere « Kiribati is the first country to enter 2027 » 5/5 (retenue), date « At 10:00 GMT, Kiribati enters 2027 » 4/5, chiffre « 26 hours between the first and last New Year » 3/5. Heures vérifiées par timeanddate (liste des fuseaux) et Al Bayan (27/12, heures des Émirats, cite timeanddate) ; Maroc à GMT : Medias24 (25/06/2026) et tzdata 2026f ; changement de ligne de date de Kiribati en 1995 (Al Bayan seul) laissé de côté. Voix Laomedeia 20,9 s pour 59 mots, check_media ok, images contrôlées.",
       "tiktok_windsor": "2026-12-31T12:02"
+    },
+    {
+      "date": "2026-12-31",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {},
+      "published_via": "windsor",
+      "published_at": null,
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2026-12-31T18:00",
+      "category": "services",
+      "scope": "maroc",
+      "kind": "dossier",
+      "lang": "ar",
+      "folder": "posts/2026-12-31-ir-60000-2027",
+      "voice": "puck",
+      "look": "paper",
+      "accent": "orange",
+      "card": false,
+      "seed": 202612313,
+      "duration_s": 41.1,
+      "hook": "من غدا: 60 ألف درهم ف العام بلا ضريبة على الدخل",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "لوماتان",
+        "هسبريس",
+        "إس إن آر تي نيوز",
+        "لو360"
+      ],
+      "question": "شمن تغيير فيهم كيهمك كتر؟",
+      "topic": "Dossier, loi de finances 2027 (loi n° 60.26, BO 7568 bis du 11/12/2026), en vigueur le 01/01/2027 : seuil d'exonération de l'IR de 40 000 à 60 000 DH de revenu net imposable annuel, puis 10 % (60 001 à 80 000), 20 % (80 001 à 100 000), 34 % (100 001 à 180 000) et 37 % au-delà ; frais professionnels des salariés 45 %, plafond 35 000 DH ; réduction pour charges de famille 700 DH par personne (600 avant), plafond 4 200 DH ; en 2027 : pension minimale 1 700 DH par mois, réversion des veuves et veufs de 50 à 100 %, minimum de l'aide sociale directe de 500 à 600 DH par mois",
+      "note": "Radar 9/10 (fraîcheur 2 : « loi de finances » en hausse sur Google Trends Maroc et entrée en vigueur demain ; intérêt 3 ; partage 2 ; faits 2), dossier de l'exécution au créneau 18:00 ; accroches notées : date « من غدا: 60 ألف درهم بلا ضريبة على الدخل » 5/5 (retenue), wach3aref « واش عارف بلي من غدا 60 ألف درهم ولات بلا ضريبة؟ » 4/5, impact « 60 ألف درهم ف العام بلا ضريبة على الدخل، من غدا » 4/5. Laissés de côté : électricité (pas de date), droits de douane des smartphones (une seule source), objectifs 2028-2031 (sources contradictoires). Voix Puck 38,0 s pour 125 mots, check_media ok, images contrôlées."
+    },
+    {
+      "date": "2026-12-31",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {},
+      "published_via": "windsor",
+      "published_at": null,
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2026-12-31T17:00",
+      "category": "transport",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2026-12-31-gare-ennassim",
+      "voice": "zephyr",
+      "look": "chalk",
+      "accent": "teal",
+      "card": true,
+      "seed": 202612314,
+      "duration_s": 22.53,
+      "hook": "رد البال: من السبت، محطة النسيم ف كازا غادي تسد نهائيا",
+      "hook_source": "autre",
+      "hook_model": "tahdir",
+      "sources": [
+        "لوماتان",
+        "إس إن آر تي نيوز",
+        "هسبريس"
+      ],
+      "question": "واش عمرك خديتي التران من النسيم؟",
+      "topic": "ONCF : fermeture définitive de la gare Casa Ennassim (Casablanca) à partir du samedi 02/01/2027, pour la 2e phase des travaux de la LGV Kénitra-Marrakech ; alternative indiquée par l'ONCF : gare Casa Oasis, la plus proche ; gare des Facultés aussi fermée, voyageurs redirigés vers Casa Oasis ; vérifier les nouveaux horaires",
+      "note": "Radar 8/10 (fraîcheur 2 : « oncf » en hausse sur Google Trends Maroc, fermeture samedi ; intérêt 2 ; partage 2 ; faits 2). Accroches notées : tahdir « رد البال: محطة النسيم كتسد نهائيا من السبت » 5/5 (retenue : skip_rate du modèle plus bas que date), date « من السبت، محطة النسيم ف كازا غادي تسد نهائيا » 5/5, impact « محطة النسيم غادي تسد، والبديل هو الوازيس » 4/5. Voix Zephyr 19,45 s pour 52 mots, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu)."
     }
   ],
   "comments": [],
@@ -5024,6 +5121,36 @@
       "date": "2026-12-31",
       "step": "publish",
       "detail": "12:02 : reel anglais kiribati-2027-en publié sur Instagram par le secours Windsor (media 18123898184032589, URL jsDelivr acceptée, légende identique à caption.txt, label IA) ; 12:02 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan 12:03 : 2 reels Instagram et 2 TikTok dans la matinée (wydad-far-1-0 10:02, media 18143409049653011 ; kiribati-2027-en 12:02, 18123898184032589, anglais), tous par Windsor et confirmés réussis par l'historique des actions ; getScheduledPosts Metricool vide ; reels du 31/12 pas encore dans Metricool (IGRE s'arrête au 30/12) : permaliens et liens TikTok à relever à 13:15 ; notification de fin envoyée vers 07:50 avec ces 2 posts (à ne pas renvoyer)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (831 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free) ; Metricool : limite du plan Free (aucun essai avant le 01/01), getScheduledPosts vide ; les 4 publications Windsor du matin (2 Instagram, 2 TikTok) confirmées réussies par l'historique des actions ; notification de début envoyée vers 13:22 (liens du matin pas encore dans Metricool)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "stats",
+      "detail": "13:25 : stats des 63 reels du 17 au 30/12 relues par Metricool (IGRE), mêmes chiffres qu'à 07:25 ; reels du 31/12 pas encore dans IGRE ; TikTok du 28 au 31/12 toujours absents de TKPO (s'arrête au 27/12 19:02)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "comments",
+      "detail": "13:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 63 reels du 17 au 30/12 et TKPO09 = 0 sur les 27 TikTok lus : rien à traiter."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "radar",
+      "detail": "13:20-13:35 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA lue (réveillon, 2027, météo, oncf, carburant, loi de finances, Regragui, Premier League...), Hespress FR (copie de 08:08), Le Matin, SNRTnews, Le360 et WebSearch ; accueil de Hespress AR refusé par l'outil ; retenus : loi de finances 2027 (9/10, dossier) et fermeture de la gare Casa Ennassim (8/10) ; aucun sujet anglais vérifié à 7/10 (résultats de Premier League du 30/12 : dates contradictoires entre les sources) ; écartés : Netanyahou, Conseil de sécurité, président algérien, PJD et PAM, RNI, Sahara (politique), archevêque de Rabat, rappeur Toto, vol de secrets chez Google (enquête, crime), neurochirurgie à Agadir et variant Covid (santé), or (finance), Ziyech à Botafogo et Ben Seghir (rumeurs), Zabiri (traité les 09 et 18/12), CNIE à distance (pas encore lancée, traité le 23/12), plaques internationales (traité le 15/12), Raja 1-1 Wydad Témara et concert d'Andrea Bocelli à Rabat le 14/01 (une seule source), météo du 31/12 (aucune alerte, minimales de la nuit pas encore publiées), Al-Ittihad-Al-Taawoun (coup d'envoi 17:00 UTC, après les créneaux : candidat le 01/01 si Hamdallah marque)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "voice",
+      "detail": "13:38 : 2 voix demandées en un push après simulation des sous-titres (groupes de 20 lettres au plus) et aperçus muets (2 titres raccourcis dans gare-ennassim : « ؟ » seul sur une 2e ligne, titre sur 2 lignes) ; revenues à 13:43 (Puck 38,0 s, Zephyr 19,45 s) ; quota Gemini : 5 voix depuis 08:00 UTC (3 Shorts YouTube à 11:44, 2 maintenant)."
+    },
+    {
+      "date": "2026-12-31",
+      "step": "publish",
+      "detail": "13:50 : 2 reels prêts et poussés (commit 0724aa2 ; check_media ok, images contrôlées) : Instagram par le secours Windsor aux créneaux 17:00 (gare-ennassim) et 18:00 (ir-60000-2027, dossier), réveil de la session par un rappel send_later à chaque créneau, puis TikTok par Windsor tiktok_organic au même créneau ; créneaux 15:00, 16:00 et 19:00 laissés libres (aucun autre sujet sûr vérifié à 7/10) ; notification de fin envoyée vers 13:55 avec ces 2 posts."
     }
   ],
   "plan": [
@@ -5034,7 +5161,7 @@
     },
     {
       "date": "2026-12-31",
-      "event": "Saudi Pro League, 17e journée : Al-Ittihad (club de Youssef En-Nesyri, 12 buts) contre Al-Taawoun (Abderrazak Hamdallah, 161 buts, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat), jeudi 31/12 à Jeddah ; candidat le 31/12 au soir ou le 01/01 si Hamdallah marque (record seul)",
+      "event": "Saudi Pro League, 17e journée : Al-Ittihad (club de Youssef En-Nesyri, 12 buts) contre Al-Taawoun (Abderrazak Hamdallah, 161 buts, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat), jeudi 31/12 à Jeddah ; candidat le 31/12 au soir ou le 01/01 si Hamdallah marque (record seul) ; coup d'envoi 17:00 UTC (FotMob, Sports Mole), après le dernier créneau du 31/12",
       "source": "Goal (18/12), football.com (18/12) ; En-Nesyri : site de la Saudi Pro League, Infosport (17/12)"
     },
     {
@@ -5170,6 +5297,7 @@
     "Anglais (29/12) : les sous-titres perdent « : » et « . » (« 3:30 a.m. » devient « 330 am ») : écrire les heures en lettres dans « say » (« three thirty in the morning ») et garder les chiffres dans le titre et la stat.",
     "Rendu (29/12) : le mot surligné des sous-titres grossit (scale 1.08) et colle presque à ses voisins (« bigmeteor », « والوداداتعادل ») ; plus visible en anglais : à signaler à Mohammed, seul lui fait changer reel2.py.",
     "Rendu (30/12) : une stat dont la valeur est un nombre (« 1582 ») est comptée et affichée avec un séparateur (« 1,582 ») : pour une année, la mettre dans le titre, pas dans « stat ».",
-    "Outliers (31/12, médiane des reels de 24 h ou plus du 01 au 30/12 : 144 vues) : hauts : clasico-wac-far (29/12 10:00, date, puck, night, annonce du Clasico la veille) 1255 vues = 8,7×, asoud-2026 (28/12 12:00, dossier, wach3aref, puck, chalk) 303 = 2,1× ; bas : records-2026-en (29/12 17:00, premiere, puck, chalk, anglais) 37 = 0,26× ; les 2 autres reels anglais restent sous la médiane (quadrantids-en 109, public-domain-2027-en 1 vue à 14 h) : le foot marocain fait toujours 5 à 9× plus que le reste."
+    "Outliers (31/12, médiane des reels de 24 h ou plus du 01 au 30/12 : 144 vues) : hauts : clasico-wac-far (29/12 10:00, date, puck, night, annonce du Clasico la veille) 1255 vues = 8,7×, asoud-2026 (28/12 12:00, dossier, wach3aref, puck, chalk) 303 = 2,1× ; bas : records-2026-en (29/12 17:00, premiere, puck, chalk, anglais) 37 = 0,26× ; les 2 autres reels anglais restent sous la médiane (quadrantids-en 109, public-domain-2027-en 1 vue à 14 h) : le foot marocain fait toujours 5 à 9× plus que le reste.",
+    "Radar (31/12) : WebSearch renvoie surtout de vieux comptes rendus pour la Premier League, et une page de résultats datée (footballwebpages) contredisait le site du club sur la date d'Aston Villa-Liverpool : pas de reel de résultat étranger sans 2 comptes rendus datés du jour."
   ]
 }
