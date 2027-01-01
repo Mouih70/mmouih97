@@ -86,9 +86,9 @@
      "at": 0.3
     },
     {
-     "icon": "musical-notes",
+     "prop": "music",
      "x": 870,
-     "s": 1.0,
+     "s": 0.8,
      "label": "موسيقى",
      "at": 0.6
     }
