@@ -4121,6 +4121,54 @@
       "question": "شمن مدينة مغربية كتنصح بيها السياح؟",
       "topic": "Recettes voyages (Office des changes) : environ 143 milliards de DH (142,96 à 142,97) de janvier à fin novembre 2026, +13 % sur un an, déjà plus que tout 2025 (138,1 milliards de DH) ; transferts des MRE 128,46 milliards de DH sur la même période",
       "note": "Radar 8/10 (fraîcheur 3 : bulletin publié le 01/01 ; intérêt 2 ; partage 1 ; faits 2) ; accroches : chiffre « 143 مليار درهم ف 11 شهر » 5/5 (retenue), resultat « السياحة ضربات رقم قياسي » 4/5, impact 3/5. Chiffres vérifiés par Hespress FR (01/01 00:00), Le360 (01/01 09:59) et La Vie éco/MAP (01/01 12:16) ; le titre de La Vie éco (+8 %) contredit son texte (+13 %) : gardé +13 %, comme Le360 et Hespress. Carte satellite en encart (Maroc), 2 titres raccourcis après l'aperçu."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497738534,
+        "tiktok": 497738555
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T16:00",
+      "category": "sport",
+      "scope": "maroc",
+      "kind": "dossier",
+      "lang": "ar",
+      "folder": "posts/2027-01-01-botola-alqab",
+      "voice": "laomedeia",
+      "look": "chalk",
+      "accent": "yellow",
+      "card": true,
+      "seed": 202701016,
+      "duration_s": 42.13,
+      "hook": "واش عارف بلي الوداد هو اللي ربح كتر د البطولات ف المغرب؟ 22 بطولة",
+      "hook_source": "autre",
+      "hook_model": "wach3aref",
+      "sources": [
+        "ويكيبيديا",
+        "فوت ميركاتو",
+        "لوماتان",
+        "سنرت نيوز",
+        "تيلكيل"
+      ],
+      "question": "شمن فريق كتشجع ف البطولة؟",
+      "topic": "Dossier, palmarès du championnat du Maroc : Wydad 22 titres (5 avant l'indépendance, 17 depuis 1956-57, dernier en 2022), Raja et AS FAR 13 chacun (derniers en 2024 et 2023), MAS Fès champion 2025-26 (5e titre, 41 ans après 1985), RS Berkane premier titre en 2025, KAC 4, KACM, HUSA et MAT 2 chacun ; 6 champions différents sur les 10 dernières saisons, dont le Wydad 4 fois",
+      "note": "Radar 8/10 (fraîcheur 1 : lié à la séparation AS FAR-Gonçalves et à la 13e journée du week-end ; intérêt 3 ; partage 2 ; faits 2) ; accroches : wach3aref 4/5 (retenue, dossier), chiffre « الوداد 22، الرجاء والجيش 13 » 4,5/5 mais trop chargée pour la scène 1, resultat 4,5/5. Palmarès vérifié par Wikipédia et Foot Mercato (concordants), 22e titre du Wydad par Telquel et SNRTnews (2022), titre du MAS et 1985 par Le Matin et SNRTnews (juillet 2026). Voix demandée dans un 2e push (recherche du dossier faite pendant les 2 premières voix), carte satellite en encart (Fès)."
     }
   ],
   "comments": [],
@@ -5434,6 +5482,36 @@
       "date": "2027-01-01",
       "step": "publish",
       "detail": "07:50-07:51 : nouveau mois, Metricool accepte de nouveau Instagram et TikTok (essai du 1er du mois) : 6 posts programmés, 10:00 hamdallah-162 (Instagram 497381640, TikTok 497381906), 11:00 gazoil-25c (497382241, 497382417), 12:00 bocelli-rabat-en (497382432, 497382521), tous PENDING ; créneaux 09:00 et 13:00 laissés libres (3 reels par exécution au plus)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (890 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free) ; posts Metricool du matin : Instagram PUBLISHED aux 3 créneaux (10:00 DhpjMwwMaM2, 11:00 Dhppf-Hhtbl, 12:00 DhpwzYYIJAs), TikTok PUBLISHED à 11:00 (7725793087443750165), AWAITING_CONFIRMATION à 10:00 et 12:00 (ids pas gardés, voir 03/12) ; notification de début envoyée vers 13:25."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "stats",
+      "detail": "13:25 : stats des 64 reels du 18 au 31/12 lues par Metricool (IGRE) et notées, permaliens des 4 reels du 31/12 notés ; reels du 01/01 pas encore dans IGRE ; TikTok toujours absents de TKPO après le 27/12 19:02 ; médiane des vues des 7 derniers jours 129 (garde-fou à 62 : pas atteint)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "comments",
+      "detail": "13:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 64 reels du 18 au 31/12 et TKPO09 = 0 sur les 25 TikTok lus : rien à traiter."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "radar",
+      "detail": "13:20-13:40 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA lue (new year's day, visa, 2028, permis de conduire, Wydad, carburants, Polisario...), Hespress FR (À la une), Medi1, Le360, La Vie éco et WebSearch ; retenus : séparation AS FAR-Gonçalves (10/10), recettes voyages à 143 milliards de DH (8/10), dossier palmarès de la Botola (8/10) ; aucun sujet anglais à 7/10 (records du Nouvel An aux Émirats : résultats pas confirmés par 2 sources) ; écartés : rappel d'atropine (santé), nouvelle grille du tabac, Cuba, Polisario, Niger, visa (politique), DGSN et Le Figaro (enquête), SAMIR (justice), Bourse (finance), permis de conduire (rien de nouveau au 01/01), météo (prévision sans bulletin d'alerte), dossier lion de l'Atlas (dates d'extinction contradictoires entre les sources), calendrier des examens 2026-2027 (seulement des portails scolaires, mis au plan)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "voice",
+      "detail": "13:36 : 2 voix demandées en un push après simulation des sous-titres (2 phrases réécrites) et aperçus muets (2 titres raccourcis) ; revenues à 13:39 (Zephyr 18,8 s, Fenrir 21,32 s) ; 13:41 : voix du dossier dans un 2e push (recherche faite pendant les premières voix), revenue à 13:44 (Laomedeia 39,05 s, 112 mots) ; aucune voix redemandée ; quota Gemini : 3 voix des Shorts YouTube et 3 maintenant depuis 08:00 UTC."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "publish",
+      "detail": "13:45-13:47 : 3 reels programmés sur Metricool, Instagram et TikTok, tous PENDING : 16:00 botola-alqab (dossier, 497738534 / 497738555), 17:00 siyaha-143 (497735321 / 497735348), 18:00 far-goncalves (497734563 / 497734795) ; check_media ok, images contrôlées ; créneaux 15:00 et 19:00 laissés libres (3 reels par exécution au plus) ; 6 reels dans la journée, dont 1 en anglais et 1 dossier ; notification de fin envoyée vers 13:50."
     }
   ],
   "plan": [
@@ -5461,6 +5539,11 @@
       "date": "2027-01-14",
       "event": "Andrea Bocelli au Théâtre royal de Rabat (reel anglais publié le 01/01) : seul un compte rendu après le concert est un candidat",
       "source": "Le Matin (30/12), Hespress FR (30/12)"
+    },
+    {
+      "date": "2027-01-18",
+      "event": "Examens locaux unifiés (6e année du primaire et 3e année du collège) les 18 et 19/01/2027 d'après la décision ministérielle 047.26 du 03/07/2026 (annexe 2) ; pour l'instant seulement des portails scolaires : source de presse reconnue ou officielle à trouver avant tout post (candidat vers le 14-15/01)",
+      "source": "9rayti, tawjih.pro (mis à jour le 28/12)"
     }
   ],
   "learnings": [
