@@ -1,0 +1,151 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "chalk",
+  "accent": "pink",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "puck",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202701013,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "Andrea Bocelli sings in Rabat on January 14!",
+      "pill": "Jan 14",
+      "title": "*Bocelli* in *Rabat*",
+      "art": [
+        {
+          "icon": "classical-building",
+          "x": 270,
+          "s": 1.1,
+          "label": "Rabat",
+          "flag": "ma"
+        },
+        {
+          "icon": "musical-notes",
+          "x": 540,
+          "y": 800,
+          "s": 0.6,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "prop": "person",
+          "x": 820,
+          "flip": true,
+          "label": "Bocelli",
+          "flag": "it",
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "The Italian star plays the Royal Theatre of Rabat, his only date in Morocco.",
+      "pill": "Only date in Morocco",
+      "title": "*Royal Theatre*, Rabat",
+      "art": [],
+      "card": {
+        "view": "area",
+        "center": [
+          34.0,
+          -6.8
+        ],
+        "width_deg": 12,
+        "pins": [
+          {
+            "name": "Rabat",
+            "lat": 34.0209,
+            "lon": -6.8416,
+            "flag": "ma"
+          }
+        ],
+        "chips": [
+          {
+            "t": "January 14",
+            "icon": "spiral-calendar"
+          },
+          {
+            "t": "Royal Theatre of Rabat",
+            "icon": "performing-arts"
+          }
+        ]
+      }
+    },
+    {
+      "say": "It is his world tour for the thirtieth anniversary of Romanza.",
+      "pill": "World tour",
+      "title": "*30 years* of Romanza",
+      "art": [
+        {
+          "icon": "performing-arts",
+          "x": 270,
+          "s": 0.95
+        },
+        {
+          "icon": "birthday-cake",
+          "x": 540,
+          "s": 1.0,
+          "label": "30 years",
+          "at": 0.25
+        },
+        {
+          "icon": "studio-microphone",
+          "x": 810,
+          "s": 0.95,
+          "at": 0.45
+        }
+      ]
+    },
+    {
+      "say": "Bocelli has sold nearly ninety million records!",
+      "pill": "Career",
+      "title": "*90 million* records",
+      "stat": {
+        "value": "90",
+        "label": "million records"
+      },
+      "art": [
+        {
+          "icon": "glowing-star",
+          "x": 840,
+          "y": 1170,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "pulse",
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "prop": "person-think",
+          "x": 270
+        },
+        {
+          "prop": "speech",
+          "x": 530,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 820,
+          "s": 0.9,
+          "at": 0.5
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
