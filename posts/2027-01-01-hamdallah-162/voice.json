@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "حمد الله ولا الهداف التاريخي ف الدوري السعودي!",
+  "نهار الخميس، سجل هدف ف الدقيقة سبعة وخمسين.",
+  "دابا عندو مية وجوج وستين هدف، وفات السوري عمر السومة.",
+  "ف نفس الماتش، النصيري سجل حتى هو، وسالات جوج لجوج.",
+  "وأنت، شكون أحسن هداف مغربي ف التاريخ عندك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798789135
+}

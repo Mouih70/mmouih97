@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "من اليوم، الغازوال نقص تقريبا خمسة وعشرين سنتيم!",
+  "الليصانص نقصات حتى هي، بين اتناش وتلاتين سنتيم.",
+  "ف كازا، الليصانص ولات تحت ربعطاش، والغازوال تحت خمسطاش درهم.",
+  "هادي رابع مرة كينقص فيها الغازوال من نص نونبر، قريب جوج دراهم ف اللتر.",
+  "وأنت، بشحال كاين الغازوال ف مدينتك؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798789135
+}

@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Puck",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "Andrea Bocelli sings in Rabat on January 14!",
+  "The Italian star plays the Royal Theatre of Rabat, his only date in Morocco.",
+  "It is his world tour for the thirtieth anniversary of Romanza.",
+  "Bocelli has sold nearly ninety million records!",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798789135
+}
