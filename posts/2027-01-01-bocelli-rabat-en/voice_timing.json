@@ -1,0 +1,287 @@
+{
+ "duration": 17.43,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.61
+  },
+  {
+   "start": 3.61,
+   "end": 7.9
+  },
+  {
+   "start": 7.9,
+   "end": 11.63
+  },
+  {
+   "start": 11.63,
+   "end": 14.88
+  },
+  {
+   "start": 14.88,
+   "end": 17.43
+  }
+ ],
+ "words": [
+  {
+   "text": "Andrea",
+   "start": 0.0,
+   "end": 0.52
+  },
+  {
+   "text": "Bocelli",
+   "start": 0.54,
+   "end": 0.96
+  },
+  {
+   "text": "sings",
+   "start": 0.98,
+   "end": 1.47
+  },
+  {
+   "text": "in",
+   "start": 1.49,
+   "end": 1.75
+  },
+  {
+   "text": "Rabat",
+   "start": 1.77,
+   "end": 2.03
+  },
+  {
+   "text": "on",
+   "start": 2.05,
+   "end": 2.31
+  },
+  {
+   "text": "January",
+   "start": 2.33,
+   "end": 2.88
+  },
+  {
+   "text": "14!",
+   "start": 2.9,
+   "end": 3.13
+  },
+  {
+   "text": "The",
+   "start": 3.61,
+   "end": 3.73
+  },
+  {
+   "text": "Italian",
+   "start": 3.75,
+   "end": 4.16
+  },
+  {
+   "text": "star",
+   "start": 4.18,
+   "end": 4.37
+  },
+  {
+   "text": "plays",
+   "start": 4.39,
+   "end": 4.59
+  },
+  {
+   "text": "the",
+   "start": 4.61,
+   "end": 4.74
+  },
+  {
+   "text": "Royal",
+   "start": 4.76,
+   "end": 5.06
+  },
+  {
+   "text": "Theatre",
+   "start": 5.08,
+   "end": 5.46
+  },
+  {
+   "text": "of",
+   "start": 5.48,
+   "end": 5.65
+  },
+  {
+   "text": "Rabat,",
+   "start": 5.67,
+   "end": 5.85
+  },
+  {
+   "text": "his",
+   "start": 6.08,
+   "end": 6.28
+  },
+  {
+   "text": "only",
+   "start": 6.3,
+   "end": 6.49
+  },
+  {
+   "text": "date",
+   "start": 6.51,
+   "end": 6.87
+  },
+  {
+   "text": "in",
+   "start": 6.89,
+   "end": 6.92
+  },
+  {
+   "text": "Morocco.",
+   "start": 6.93,
+   "end": 7.4
+  },
+  {
+   "text": "It",
+   "start": 7.9,
+   "end": 8.07
+  },
+  {
+   "text": "is",
+   "start": 8.09,
+   "end": 8.23
+  },
+  {
+   "text": "his",
+   "start": 8.25,
+   "end": 8.33
+  },
+  {
+   "text": "world",
+   "start": 8.35,
+   "end": 8.63
+  },
+  {
+   "text": "tour",
+   "start": 8.65,
+   "end": 8.95
+  },
+  {
+   "text": "for",
+   "start": 8.97,
+   "end": 9.24
+  },
+  {
+   "text": "the",
+   "start": 9.26,
+   "end": 9.3
+  },
+  {
+   "text": "thirtieth",
+   "start": 9.32,
+   "end": 9.91
+  },
+  {
+   "text": "anniversary",
+   "start": 9.93,
+   "end": 10.42
+  },
+  {
+   "text": "of",
+   "start": 10.44,
+   "end": 10.56
+  },
+  {
+   "text": "Romanza.",
+   "start": 10.58,
+   "end": 10.99
+  },
+  {
+   "text": "Bocelli",
+   "start": 11.63,
+   "end": 12.13
+  },
+  {
+   "text": "has",
+   "start": 12.15,
+   "end": 12.27
+  },
+  {
+   "text": "sold",
+   "start": 12.29,
+   "end": 12.65
+  },
+  {
+   "text": "nearly",
+   "start": 12.67,
+   "end": 12.95
+  },
+  {
+   "text": "ninety",
+   "start": 12.97,
+   "end": 13.31
+  },
+  {
+   "text": "million",
+   "start": 13.33,
+   "end": 13.87
+  },
+  {
+   "text": "records!",
+   "start": 13.89,
+   "end": 14.23
+  },
+  {
+   "text": "Which",
+   "start": 14.88,
+   "end": 15.06
+  },
+  {
+   "text": "country",
+   "start": 15.08,
+   "end": 15.45
+  },
+  {
+   "text": "are",
+   "start": 15.47,
+   "end": 15.5
+  },
+  {
+   "text": "you",
+   "start": 15.49,
+   "end": 15.75
+  },
+  {
+   "text": "watching",
+   "start": 15.77,
+   "end": 15.95
+  },
+  {
+   "text": "from?",
+   "start": 15.97,
+   "end": 16.18
+  },
+  {
+   "text": "Tell",
+   "start": 16.51,
+   "end": 16.76
+  },
+  {
+   "text": "us",
+   "start": 16.78,
+   "end": 16.88
+  },
+  {
+   "text": "in",
+   "start": 16.9,
+   "end": 16.93
+  },
+  {
+   "text": "the",
+   "start": 16.92,
+   "end": 17.15
+  },
+  {
+   "text": "comments!",
+   "start": 17.17,
+   "end": 17.39
+  }
+ ],
+ "voice": "gemini:Puck",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "3d12226e47865398a38e55d815be7bbece5632e95272d6b63379f77c1ac36830"
+}
