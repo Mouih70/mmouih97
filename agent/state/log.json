@@ -3880,6 +3880,155 @@
       "topic": "ONCF : fermeture définitive de la gare Casa Ennassim (Casablanca) à partir du samedi 02/01/2027, pour la 2e phase des travaux de la LGV Kénitra-Marrakech ; alternative indiquée par l'ONCF : gare Casa Oasis, la plus proche ; gare des Facultés aussi fermée, voyageurs redirigés vers Casa Oasis ; vérifier les nouveaux horaires",
       "note": "Radar 8/10 (fraîcheur 2 : « oncf » en hausse sur Google Trends Maroc, fermeture samedi ; intérêt 2 ; partage 2 ; faits 2). Accroches notées : tahdir « رد البال: محطة النسيم كتسد نهائيا من السبت » 5/5 (retenue : skip_rate du modèle plus bas que date), date « من السبت، محطة النسيم ف كازا غادي تسد نهائيا » 5/5, impact « محطة النسيم غادي تسد، والبديل هو الوازيس » 4/5. Voix Zephyr 19,45 s pour 52 mots, check_media ok, images contrôlées (mot surligné collé à son voisin dans les sous-titres, défaut connu).",
       "tiktok_windsor": "2026-12-31T17:03"
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497381640,
+        "tiktok": 497381906
+      },
+      "published_via": "metricool",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T10:00",
+      "category": "sport",
+      "scope": "international",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-01-hamdallah-162",
+      "voice": "fenrir",
+      "look": "night",
+      "accent": "orange",
+      "card": false,
+      "seed": 202701011,
+      "duration_s": 18.73,
+      "hook": "حمد الله ولا الهداف التاريخي ف الدوري السعودي",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "اليوم السابع",
+        "سعودي",
+        "أخبار 24"
+      ],
+      "question": "شكون أحسن هداف مغربي ف التاريخ عندك؟",
+      "topic": "Saudi Pro League, 17e journée (jeudi 31/12/2026) : Al-Ittihad 2-2 Al-Taawoun ; Abderrazak Hamdallah (Al-Taawoun) marque à la 57e et atteint 162 buts, seul meilleur buteur de l'histoire du championnat devant Omar Al-Somah (161) ; Youssef En-Nesyri marque pour Al-Ittihad (29e)",
+      "note": "Radar 10/10 (fraîcheur 3 : match d'hier soir ; intérêt 3 ; partage 2 ; faits 2), suite du reel hamdallah-record du 19/12 (1223 vues) qui demandait « حمد الله ولا النصيري؟ » : les deux ont marqué ; accroches notées : resultat « حمد الله ولا الهداف التاريخي ف الدوري السعودي » 5/5 (retenue, modèle aux vues médianes les plus hautes), chiffre « 162 هدف: حمد الله بوحدو ف القمة » 4/5, wach3aref 3/5 (trop long). Score, minutes et 162 buts vérifiés par Youm7 (31/12 21:15), so3ody (31/12 22:58) et Akhbaar24 (31/12 22:03, minutes) ; stade, buts de la fin du match et prochain match laissés hors de la voix. Voix Fenrir 15,65 s pour 48 mots, 2 titres raccourcis (mot seul à la ligne), check_media ok, images contrôlées."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497382241,
+        "tiktok": 497382417
+      },
+      "published_via": "metricool",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T11:00",
+      "category": "économie",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-01-gazoil-25c",
+      "voice": "laomedeia",
+      "look": "paper",
+      "accent": "yellow",
+      "card": true,
+      "seed": 202701012,
+      "duration_s": 21.65,
+      "hook": "من اليوم، الغازوال نقص تقريبا 25 سنتيم ف اللتر",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "sources": [
+        "لوماتان",
+        "لو360",
+        "ميدياس 24"
+      ],
+      "question": "بشحال كاين الغازوال ف مدينتك؟",
+      "topic": "Carburants au 01/01/2027 : gasoil -24 à -25 centimes par litre, essence -12 à -30 centimes selon la société ; à Casablanca, gasoil sous 15 DH et essence sous 14 DH (indicatif, prix différents selon les villes et les stations) ; 4e baisse du gasoil depuis la mi-novembre, près de 2 DH au total",
+      "note": "Radar 10/10 (fraîcheur 3 : en vigueur aujourd'hui ; intérêt 3 ; partage 2 ; faits 2) ; accroches notées : chiffre « الغازوال نقص 25 سنتيم من اليوم » 5/5 (retenue : skip_rate médian du modèle 52,7 % contre 57,9 % pour impact), impact « من اليوم، الغازوال والليصانص رخاصو » 5/5, date 4/5. Baisses, prix de Casablanca et 4e baisse du gasoil vérifiés par Le Matin (31/12 18:05), Le360 (31/12 20:06) et Médias24 (31/12 16:11) ; prix exacts (14,74 DH chez Le Matin, 14,95 DH chez Le360) laissés de côté. Voix Laomedeia 18,55 s, carte satellite en encart (Casablanca), 1 titre raccourci, check_media ok, images contrôlées."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497382432,
+        "tiktok": 497382521
+      },
+      "published_via": "metricool",
+      "tiktok": {
+        "id": null,
+        "url": null
+      },
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T12:00",
+      "category": "musique",
+      "scope": "international",
+      "kind": "news",
+      "lang": "en",
+      "folder": "posts/2027-01-01-bocelli-rabat-en",
+      "voice": "puck",
+      "look": "chalk",
+      "accent": "pink",
+      "card": true,
+      "seed": 202701013,
+      "duration_s": 20.53,
+      "hook": "Andrea Bocelli sings in Rabat on January 14",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "Le Matin",
+        "Hespress"
+      ],
+      "question": "Which country are you watching from?",
+      "topic": "Andrea Bocelli en concert au Théâtre royal de Rabat le 14/01/2027 (reel en anglais), seule date au Maroc de sa tournée mondiale « Romanza 30th Anniversary » (AEG Presents), avec l'Orchestre symphonique royal ; né en 1958 à Lajatico (Toscane), près de 90 millions de disques vendus, plus de 25 milliards d'écoutes",
+      "note": "Radar 7/10 en anglais (fraîcheur 1 : annonce du 30/12 ; intérêt international 2 ; partage 2 ; faits 2), info internationale avec un angle marocain ; accroches notées : date « Andrea Bocelli sings in Rabat on January 14 » 5/5 (retenue), chiffre « 90 million records, and now Rabat » 4/5, « Did you know… » 4/5. Faits vérifiés par Le Matin (30/12 15:12) et Hespress FR (30/12 02:54), d'après le communiqué du Théâtre royal ; heure et billets (non publiés) laissés de côté. Voix Puck 17,43 s pour 51 mots, carte en encart (Rabat), check_media ok, images contrôlées."
     }
   ],
   "comments": [],
@@ -5163,33 +5312,63 @@
       "date": "2026-12-31",
       "step": "publish",
       "detail": "18:03 : dossier ir-60000-2027 publié sur Instagram par le secours Windsor (media 18152058502584611, URL jsDelivr acceptée, légende identique à caption.txt, label IA), après revérification (loi publiée au BO, aucune annonce de report) ; 18:04 : publié sur TikTok par Windsor tiktok_organic (même URL, texte TikTok, label IA coché), sans id renvoyé. Bilan : 4 reels Instagram et 4 TikTok dans la journée (10:02, 12:02, 17:02, 18:03), dont 1 en anglais et 1 dossier, tous par Windsor et confirmés réussis par l'historique des actions ; créneaux 15:00, 16:00 et 19:00 laissés libres ; getScheduledPosts Metricool vide ; reels du 31/12 pas encore dans IGRE et TikTok du 28 au 31/12 pas encore dans TKPO : permaliens et liens TikTok à relever le 01/01 (un essai TikTok par Metricool possible le 01/01, 1er du mois)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (845 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free), @handle non lu (Metricool donne trend_chno_wa9e3) ; les 4 publications Windsor de l'après-midi du 31/12 (2 Instagram, 2 TikTok) confirmées réussies par l'historique des actions ; notification de début envoyée vers 07:25 (liens du 31/12 pas encore dans Metricool)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "stats",
+      "detail": "07:25 : stats des 60 reels du 18 au 30/12 relues par Metricool (IGRE), mêmes vues ; reels du 31/12 pas encore dans IGRE ; TikTok du 28 au 31/12 toujours absents de TKPO (s'arrête au 27/12 19:02)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "comments",
+      "detail": "07:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 60 reels du 18 au 30/12 et TKPO09 = 0 sur les 25 TikTok lus : rien à traiter."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "radar",
+      "detail": "07:20-07:35 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA lue seulement en copie du 26/10 ; presse (Youm7, so3ody, Akhbaar24, Le Matin, Le360, Médias24, Hespress FR, SNRTnews) et WebSearch ; retenus : Hamdallah seul meilleur buteur de l'histoire de la Saudi Pro League (10/10), baisse des carburants au 01/01 (10/10), Bocelli à Rabat le 14/01 (7/10, anglais) ; écartés : amnistie de la vignette des véhicules de plus de 10 ans (vignette traitée le 28/12 : candidat à partir du 05/01), barrages à 11 milliards de m³ (traité le 21/12), records du Nouvel An à Abu Dhabi (résultats pas encore publiés), Galaxy S27 (date fuitée), CES 2027 (6/10), aéroport Mohammed V à 12 millions (contenu de marque du 22/12), 13e journée de Botola (une seule source), SMIG 2027 (aucune annonce), Netanyahou, Cuba (politique)."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "voice",
+      "detail": "07:38 : 3 voix demandées en un push avant le retour du quota Gemini de 08:00 UTC (il restait 5 voix sur la fenêtre de la veille), après simulation des sous-titres ; revenues à 07:41 (Fenrir 15,65 s, Laomedeia 18,55 s, Puck 17,43 s), aucune voix redemandée ; 3 titres raccourcis et une pastille changée après le 1er rendu, rendus refaits sans nouvelle voix."
+    },
+    {
+      "date": "2027-01-01",
+      "step": "publish",
+      "detail": "07:50-07:51 : nouveau mois, Metricool accepte de nouveau Instagram et TikTok (essai du 1er du mois) : 6 posts programmés, 10:00 hamdallah-162 (Instagram 497381640, TikTok 497381906), 11:00 gazoil-25c (497382241, 497382417), 12:00 bocelli-rabat-en (497382432, 497382521), tous PENDING ; créneaux 09:00 et 13:00 laissés libres (3 reels par exécution au plus)."
     }
   ],
   "plan": [
-    {
-      "date": "2026-12-24",
-      "event": "Derby casablancais Raja-Wydad (Botola, 11e journée), jeudi 24/12 à 18:00, complexe Mohammed V (déjà publié le 19/12 : seulement le résultat est un candidat, le 24/12 au soir ou le 25/12) ; Clasico Wydad-AS FAR (match en retard de la 8e journée) mercredi 30/12 à 18:00, une seule source",
-      "source": "SNRTnews, Hespress (reel du 19/12) ; Le Matin (15/12) pour le Clasico"
-    },
-    {
-      "date": "2026-12-31",
-      "event": "Saudi Pro League, 17e journée : Al-Ittihad (club de Youssef En-Nesyri, 12 buts) contre Al-Taawoun (Abderrazak Hamdallah, 161 buts, à égalité avec Omar Al-Somah, meilleur buteur de l'histoire du championnat), jeudi 31/12 à Jeddah ; candidat le 31/12 au soir ou le 01/01 si Hamdallah marque (record seul) ; coup d'envoi 17:00 UTC (FotMob, Sports Mole), après le dernier créneau du 31/12",
-      "source": "Goal (18/12), football.com (18/12) ; En-Nesyri : site de la Saudi Pro League, Infosport (17/12)"
-    },
     {
       "date": "2027-01-08",
       "event": "Coupe de la CAF, 4e journée : Raja-Al Ahly à Casablanca, entre le 8 et le 10/01/2027 (après Al Ahly 3-1 Raja le 20/12) ; une seule source pour la date : 2e source à trouver avant tout post",
       "source": "SNRTnews (20/12)"
     },
     {
-      "date": "2026-12-31",
-      "event": "Résultat du Clasico Wydad-AS FAR (match en retard de la 8e journée, mercredi 30/12 à 18:00, complexe Mohammed V) : candidat à l'exécution de 07:15, score et buteurs à vérifier par 2 sources",
-      "source": "Le Matin (15/12), Africa Soccer (15/12), reel du 29/12"
+      "date": "2027-01-03",
+      "event": "Botola Pro, 13e journée (02 et 03/01/2027) : Raja-KACM (leader) dimanche 03/01 à 18:00 au complexe Mohammed V, RSB-Wydad dimanche 16:00 à Berkane, FUS-AS FAR dimanche 20:00 à Rabat ; une seule source, avec une erreur (Ittihad Tanger listé deux fois) : 2e source à trouver avant tout post",
+      "source": "YSScores (27/12)"
     },
     {
-      "date": "2026-12-31",
-      "event": "Nouvel An 2027 : Kiribati (îles de la Ligne, UTC+14) entre la première dans 2027, à 10:00 UTC le 31/12 : candidat pour un reel en anglais au créneau 09:00, heures à revérifier par 2 sources",
-      "source": "Mental Floss, timeanddate (à revérifier)"
+      "date": "2027-01-05",
+      "event": "Vignette 2027 : arriérés d'avant 2026 et pénalités effacés pour les véhicules de plus de 10 ans, si la taxe de la dernière année exigible est payée entre le 01/01 et le 31/12/2027 (loi de finances 2027) ; candidat à partir du 05/01 (vignette traitée le 28/12)",
+      "source": "Consonews d'après Médias24 (29/12), Aujourd'hui le Maroc (30/12), SNRTnews (30/12)"
+    },
+    {
+      "date": "2027-01-06",
+      "event": "CES 2027 à Las Vegas du 06 au 09/01 : candidat anglais le 05 ou le 06/01, annonces à vérifier par 2 sources",
+      "source": "audioXpress, ces.tech (résultats de recherche du 01/01)"
+    },
+    {
+      "date": "2027-01-14",
+      "event": "Andrea Bocelli au Théâtre royal de Rabat (reel anglais publié le 01/01) : seul un compte rendu après le concert est un candidat",
+      "source": "Le Matin (30/12), Hespress FR (30/12)"
     }
   ],
   "learnings": [
@@ -5310,6 +5489,8 @@
     "Rendu (29/12) : le mot surligné des sous-titres grossit (scale 1.08) et colle presque à ses voisins (« bigmeteor », « والوداداتعادل ») ; plus visible en anglais : à signaler à Mohammed, seul lui fait changer reel2.py.",
     "Rendu (30/12) : une stat dont la valeur est un nombre (« 1582 ») est comptée et affichée avec un séparateur (« 1,582 ») : pour une année, la mettre dans le titre, pas dans « stat ».",
     "Outliers (31/12, médiane des reels de 24 h ou plus du 01 au 30/12 : 144 vues) : hauts : clasico-wac-far (29/12 10:00, date, puck, night, annonce du Clasico la veille) 1255 vues = 8,7×, asoud-2026 (28/12 12:00, dossier, wach3aref, puck, chalk) 303 = 2,1× ; bas : records-2026-en (29/12 17:00, premiere, puck, chalk, anglais) 37 = 0,26× ; les 2 autres reels anglais restent sous la médiane (quadrantids-en 109, public-domain-2027-en 1 vue à 14 h) : le foot marocain fait toujours 5 à 9× plus que le reste.",
-    "Radar (31/12) : WebSearch renvoie surtout de vieux comptes rendus pour la Premier League, et une page de résultats datée (footballwebpages) contredisait le site du club sur la date d'Aston Villa-Liverpool : pas de reel de résultat étranger sans 2 comptes rendus datés du jour."
+    "Radar (31/12) : WebSearch renvoie surtout de vieux comptes rendus pour la Premier League, et une page de résultats datée (footballwebpages) contredisait le site du club sur la date d'Aston Villa-Liverpool : pas de reel de résultat étranger sans 2 comptes rendus datés du jour.",
+    "Metricool (01/01/2027) : au 1er du mois, la limite du plan Free est levée : createScheduledPost accepte de nouveau Instagram et TikTok (6 posts programmés à l'exécution de 07:15) ; au prochain refus (« account limit »), revenir au secours Windsor jusqu'au 1er du mois suivant.",
+    "Voix Gemini (01/01) : à l'exécution de 07:15, envoyer les voix avant 08:00 UTC utilise le reste du quota de la veille (3 voix sur les 5 restantes) et laisse le quota du jour entier aux Shorts YouTube et à l'exécution de 13:15."
   ]
 }
