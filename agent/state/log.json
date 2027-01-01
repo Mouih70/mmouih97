@@ -4029,6 +4029,98 @@
       "question": "Which country are you watching from?",
       "topic": "Andrea Bocelli en concert au Théâtre royal de Rabat le 14/01/2027 (reel en anglais), seule date au Maroc de sa tournée mondiale « Romanza 30th Anniversary » (AEG Presents), avec l'Orchestre symphonique royal ; né en 1958 à Lajatico (Toscane), près de 90 millions de disques vendus, plus de 25 milliards d'écoutes",
       "note": "Radar 7/10 en anglais (fraîcheur 1 : annonce du 30/12 ; intérêt international 2 ; partage 2 ; faits 2), info internationale avec un angle marocain ; accroches notées : date « Andrea Bocelli sings in Rabat on January 14 » 5/5 (retenue), chiffre « 90 million records, and now Rabat » 4/5, « Did you know… » 4/5. Faits vérifiés par Le Matin (30/12 15:12) et Hespress FR (30/12 02:54), d'après le communiqué du Théâtre royal ; heure et billets (non publiés) laissés de côté. Voix Puck 17,43 s pour 51 mots, carte en encart (Rabat), check_media ok, images contrôlées."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497734563,
+        "tiktok": 497734795
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T18:00",
+      "category": "sport",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-01-far-goncalves",
+      "voice": "zephyr",
+      "look": "night",
+      "accent": "teal",
+      "seed": 202701014,
+      "duration_s": 21.9,
+      "hook": "رسميا، الجيش الملكي فارق غونسالفيس بالتراضي",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "هسبريس",
+        "ميدي 1",
+        "تيلكيل",
+        "موروكو وورلد نيوز"
+      ],
+      "question": "شكون بغيتي يكون المدرب الجديد ديال الجيش؟",
+      "topic": "AS FAR se sépare à l'amiable de son entraîneur portugais Pedro Gonçalves (annonce du jeudi 31/12/2026), au lendemain de la défaite 0-1 contre le Wydad (match en retard de la 8e journée) ; arrivé en juillet 2026 pour deux saisons, ancien sélectionneur de l'Angola (2019-2025) ; Younes (Yunis) Abdelhamid dirige l'équipe par intérim jusqu'à la nomination d'un nouvel entraîneur",
+      "note": "Radar 10/10 (fraîcheur 3 : annonce de la veille au soir ; intérêt 3 ; partage 2 ; faits 2) ; accroches : resultat « رسميا، الجيش الملكي فارق غونسالفيس » 5/5 (retenue), date 4/5, 3lach 2/5 (raison officielle non donnée). Séparation, date et intérim vérifiés par Hespress FR (31/12 23:58) et Medi1 News (31/12 21:11), encadré de Morocco World News ; arrivée en juillet 2026 pour deux saisons par Telquel (10/07) et Morocco World News (09/07)."
+    },
+    {
+      "date": "2027-01-01",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 497735321,
+        "tiktok": 497735348
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-01T17:00",
+      "category": "économie",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-01-siyaha-143",
+      "voice": "fenrir",
+      "look": "paper",
+      "accent": "orange",
+      "card": true,
+      "seed": 202701015,
+      "duration_s": 24.42,
+      "hook": "مداخيل السياحة ف المغرب وصلات ل 143 مليار درهم ف 11 شهر",
+      "hook_source": "autre",
+      "hook_model": "chiffre",
+      "sources": [
+        "هسبريس",
+        "لو360",
+        "لافي إيكو (لاماب)"
+      ],
+      "question": "شمن مدينة مغربية كتنصح بيها السياح؟",
+      "topic": "Recettes voyages (Office des changes) : environ 143 milliards de DH (142,96 à 142,97) de janvier à fin novembre 2026, +13 % sur un an, déjà plus que tout 2025 (138,1 milliards de DH) ; transferts des MRE 128,46 milliards de DH sur la même période",
+      "note": "Radar 8/10 (fraîcheur 3 : bulletin publié le 01/01 ; intérêt 2 ; partage 1 ; faits 2) ; accroches : chiffre « 143 مليار درهم ف 11 شهر » 5/5 (retenue), resultat « السياحة ضربات رقم قياسي » 4/5, impact 3/5. Chiffres vérifiés par Hespress FR (01/01 00:00), Le360 (01/01 09:59) et La Vie éco/MAP (01/01 12:16) ; le titre de La Vie éco (+8 %) contredit son texte (+13 %) : gardé +13 %, comme Le360 et Hespress. Carte satellite en encart (Maroc), 2 titres raccourcis après l'aperçu."
     }
   ],
   "comments": [],
