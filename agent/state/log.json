@@ -4416,6 +4416,51 @@
       "question": "واش طاحت الشتا ف مدينتك هاد الأسبوع؟",
       "topic": "Dossier météo, qu'est-ce qu'une dépression (« منخفض جوي ») : pression de l'air plus basse qu'autour, pression normale au niveau de la mer environ 1013 hPa ; l'air monte et se refroidit, la vapeur donne nuages et pluie ; vent dans le sens inverse des aiguilles d'une montre dans l'hémisphère Nord ; une dépression forte peut devenir une tempête ; en hiver, l'anticyclone peut amener du brouillard ; vigilance de la DGM en jaune, orange ou rouge (rouge = niveau le plus haut)",
       "note": "Radar 8/10 (fraîcheur 2, intérêt 3 : « منخفض جوي » 5K+ et « موجة برد » 1K+ sur Google Trends Maroc, partage 1, faits 2) ; aucun bulletin d'alerte de la DGM en cours (prévisions du 02/01 : froid, gelées, faibles pluies), donc explication sans annonce. Accroches : impact 4/5 (retenue), 3lach 4/5, wach3aref écartée (trop longue) ; titres des scènes 1 et 6 raccourcis et icône déplacée après le 1er rendu."
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499567573,
+        "tiktok": 499567595
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T19:00",
+      "category": "sport",
+      "scope": "international",
+      "kind": "news",
+      "lang": "en",
+      "folder": "posts/2027-01-02-brighton-united-en",
+      "voice": "zephyr",
+      "look": "chalk",
+      "accent": "orange",
+      "seed": 202701026,
+      "duration_s": 20.96,
+      "hook": "Brighton beat Man United 4-2 in a game with six goals",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "TNT Sports",
+        "ESPN",
+        "Khel Now"
+      ],
+      "question": "Which country are you watching from?",
+      "topic": "Premier League, samedi 02/01/2027 (Amex Stadium) : Brighton 4-2 Manchester United ; Maxim De Cuyper ouvre le score tôt ; après la pause, United égalise deux fois (but contre son camp de Pascal Struijk, puis Bryan Mbeumo), autour d'un but de Jack Hinshelwood ; Diego Gomez et Pascal Gross donnent la victoire à Brighton",
+      "note": "Radar anglais 10/10 (fraîcheur 3, intérêt international 3 : brighton – man utd 5K+ sur Google Trends Maroc, partage 2, faits 2) ; score final et buteurs par Khel Now (compte rendu), ESPN (page du match à la 80e, mêmes 5 premiers buts) et le titre de TNT Sports (4-2, but de Gross) ; minutes différentes d'une source à l'autre et place de Brighton au classement (une seule source) laissées de côté. Accroches : resultat 5/5 (retenue), chiffre « six goals » 4/5."
     }
   ],
   "comments": [],
@@ -5789,6 +5834,36 @@
       "date": "2027-01-02",
       "step": "publish",
       "detail": "07:38-07:46 : 3 reels programmés sur Metricool, Instagram et TikTok, tous PENDING : 10:00 raja-kacm (499042036 / 499042050), 12:00 perihelie (dossier, 499036026 / 499036208), 13:00 dakar-morocco-en (anglais, 499043698 / 499043715) ; check_media ok, images contrôlées (titre de la scène 1 du dossier raccourci, maillot du KACM, carte de Faro recentrée) ; créneaux 09:00 et 11:00 laissés libres (3 reels par exécution au plus)."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "prepare",
+      "detail": "Exécution de 13:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (956 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free, revérifié à 13:52) ; posts Metricool du matin : Instagram PUBLISHED aux 3 créneaux (10:00 DhsHlwdyx2-, 12:00 DhsVeGshIm3, 13:00 DhscilHhI-u), TikTok PUBLISHED à 10:00 (7726149469871361287), AWAITING_CONFIRMATION à 12:00 et 13:00 (ids pas gardés, voir 03/12) ; notification de début envoyée vers 13:20."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "stats",
+      "detail": "13:25 : stats des 64 reels du 19/12 au 01/01 lues par Metricool (IGRE) et notées, media_id des 6 reels du 01/01 ajoutés ; reels du 02/01 pas encore dans IGRE ; TKPO donne les TikTok jusqu'au 01/01 18:09 ; médiane des vues des 7 derniers jours 131 (garde-fou à 62 : pas atteint)."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "comments",
+      "detail": "13:25 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 64 reels du 19/12 au 01/01 et TKPO09 = 0 sur les 51 TikTok lus : rien à traiter."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "radar",
+      "detail": "13:20-13:35 puis 14:25-14:35 : flux RSS de Google Trends refusé (permission sans réponse), page trending?geo=MA lue (brighton – man utd 5K+, منخفض جوي 5K+, al-nassr – al-hilal 10K+, أيوب بوعدي, موجة برد, iran...), Hespress (toutes les news) et WebSearch ; retenus : derby de Riyad et Bounou (10/10), dossier « منخفض جوي » (8/10), Brighton 4-2 Man United (10/10, anglais, après le coup de sifflet final) ; écartés : Iran, aéroport Ben Gourion, méthanier (politique, guerre), Hammouchi (sécurité), alerte météo (aucun bulletin de la DGM en cours), Bouaddi (rien de nouveau), record de feu d'artifice de Ras Al Khaimah (7/10, 40 h), intérêt de clubs pour Yassine Khalifi (rumeur)."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "voice",
+      "detail": "13:36 : 2 voix demandées en un push après simulation des sous-titres (6 phrases réécrites), revenues à 13:39 (Laomedeia 18,96 s, Puck 46,24 s, 112 mots) ; 14:35 : voix anglaise seule après le match (Zephyr 17,86 s), revenue en 2 min ; aucune voix redemandée."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "publish",
+      "detail": "13:47-14:40 : 3 reels programmés sur Metricool, Instagram et TikTok, tous PENDING : 17:00 mankhafad-jawi (dossier, 499490931 / 499490974), 18:00 bounou-derby (499490813 / 499490847), 19:00 brighton-united-en (anglais, 499567573 / 499567595) ; check_media ok, images contrôlées (2 titres du dossier raccourcis et une icône déplacée, re-rendu) ; créneaux 15:00 et 16:00 laissés libres ; 6 reels dans la journée, dont 2 en anglais et 2 dossiers."
     }
   ],
   "plan": [
@@ -5951,6 +6026,8 @@
     "Voix Gemini (01/01) : à l'exécution de 07:15, envoyer les voix avant 08:00 UTC utilise le reste du quota de la veille (3 voix sur les 5 restantes) et laisse le quota du jour entier aux Shorts YouTube et à l'exécution de 13:15.",
     "Outliers (01/01, médiane des reels de 24 h ou plus du 02 au 31/12 : 140,5 vues) : haut : wydad-far-1-0 (31/12 10:02, resultat, fenrir, chalk, 20,7 s, résultat du Clasico le lendemain) 1269 vues = 9,0× ; bas : kiribati-2027-en (31/12 12:02, premiere, laomedeia, night, anglais) 66 = 0,47× ; les 4 reels anglais publiés avant le 01/01 font 1 à 109 vues (médiane 51,5), contre environ 130 pour la darija.",
     "Rendu (02/01) : sans « kit », un joueur prend la couleur d'accent du reel (le KACM était orange) : toujours donner le « kit » des deux équipes ; dans une « card », une étiquette de lieu en haut à gauche passe sous les chips : mettre le lieu à droite du centre de la carte.",
-    "Metricool (02/01) : TKPO a fini par montrer les TikTok publiés par Windsor du 28 au 31/12 (5 jours de retard) : leurs liens se retrouvent par l'heure de publication (créneau + 0 à 30 min)."
+    "Metricool (02/01) : TKPO a fini par montrer les TikTok publiés par Windsor du 28 au 31/12 (5 jours de retard) : leurs liens se retrouvent par l'heure de publication (créneau + 0 à 30 min).",
+    "Outliers (02/01, médiane des reels de 24 h ou plus du 03/12 au 01/01 : 134 vues) : bas : bocelli-rabat-en (01/01 12:00, date, puck, chalk, anglais) 54 vues = 0,40× ; les 5 reels anglais de 24 h ou plus font 1 à 109 vues (médiane 54) contre 131,5 pour les 12 reels en darija depuis le 29/12 (0,41×) ; botola-alqab (dossier du 01/01 16:00, wach3aref, laomedeia, chalk) déjà à 1293 vues en 22 h.",
+    "Radar (02/01) : WebFetch rend des copies enregistrées des pages en direct (NBC, Al Jazeera, Sky : avant le match) ; le résultat d'un match étranger arrive par les titres de WebSearch 10 à 20 min après la fin (Khel Now, VAVEL, TNT Sports), les comptes rendus de BBC, Sky et ESPN plus tard."
   ]
 }
