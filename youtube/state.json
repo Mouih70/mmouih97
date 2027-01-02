@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "channel_checked": "2027-01-01",
+  "channel_checked": "2027-01-02",
   "shorts": [
     {
       "date": "2026-12-27",
@@ -13,14 +13,14 @@
       "sent_at": "2026-12-27T22:43",
       "duration_s": 36.6,
       "stats": {
-        "date": "2026-12-30T11:38",
+        "date": "2027-01-02T11:40",
         "views": 29,
         "likes": 1,
         "comments": 0,
-        "source": "YouTube",
+        "source": "YouTube Analytics",
         "avg_view_s": 25,
         "shares": 0,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "in_playlist": true
     },
@@ -35,14 +35,14 @@
       "due_at": "2026-12-28T10:00",
       "duration_s": 40.7,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 180,
+        "date": "2027-01-02T11:40",
+        "views": 181,
         "likes": 2,
         "comments": 0,
-        "source": "YouTube",
+        "source": "YouTube Analytics",
         "avg_view_s": 19,
         "shares": 0,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "sent_at": "2026-12-28T10:00",
@@ -59,14 +59,14 @@
       "due_at": "2026-12-28T13:00",
       "duration_s": 34.7,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 124,
+        "date": "2027-01-02T11:40",
+        "views": 125,
         "likes": 2,
         "comments": 0,
-        "source": "YouTube",
+        "source": "YouTube Analytics",
         "avg_view_s": 22,
         "shares": 1,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "in_playlist": true
@@ -82,14 +82,14 @@
       "due_at": "2026-12-28T16:00",
       "duration_s": 40.3,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 179,
+        "date": "2027-01-02T11:40",
+        "views": 188,
         "likes": 1,
         "comments": 0,
-        "source": "YouTube",
-        "avg_view_s": 21,
+        "source": "YouTube Analytics",
+        "avg_view_s": 22,
         "shares": 0,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "in_playlist": true
@@ -105,14 +105,14 @@
       "due_at": "2026-12-29T10:00",
       "duration_s": 35.6,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 13,
+        "date": "2027-01-02T11:40",
+        "views": 45,
         "likes": 0,
         "comments": 0,
-        "source": "YouTube",
+        "source": "YouTube Analytics",
+        "avg_view_s": 64,
         "shares": 0,
-        "avg_view_s": 15,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "sent_at": "2026-12-29T10:00",
@@ -137,7 +137,7 @@
         "source": "YouTube",
         "shares": 0,
         "avg_view_s": 9,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "sent_at": "2026-12-29T16:00",
@@ -154,14 +154,14 @@
       "due_at": "2026-12-29T13:00",
       "duration_s": 40.4,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 152,
+        "date": "2027-01-02T11:40",
+        "views": 168,
         "likes": 4,
         "comments": 0,
-        "source": "YouTube",
-        "shares": 0,
+        "source": "YouTube Analytics",
         "avg_view_s": 23,
-        "analytics_date": "2027-01-01"
+        "shares": 0,
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "sent_at": "2026-12-29T13:00",
@@ -178,14 +178,14 @@
       "due_at": "2026-12-30T10:00",
       "duration_s": 37.1,
       "stats": {
-        "date": "2026-12-30T11:38",
-        "views": 108,
-        "likes": 2,
+        "date": "2027-01-02T11:40",
+        "views": 195,
+        "likes": 3,
         "comments": 0,
-        "source": "YouTube",
+        "source": "YouTube Analytics",
+        "avg_view_s": 13,
         "shares": 0,
-        "avg_view_s": 23,
-        "analytics_date": "2027-01-01"
+        "analytics_date": "2027-01-02"
       },
       "via": "api",
       "sent_at": "2026-12-30T10:00",
@@ -201,7 +201,16 @@
       "status": "published",
       "due_at": "2026-12-30T13:00",
       "duration_s": 38.6,
-      "stats": null,
+      "stats": {
+        "date": "2027-01-02T11:40",
+        "views": 54,
+        "likes": 1,
+        "comments": 0,
+        "source": "YouTube Analytics",
+        "avg_view_s": 14,
+        "shares": 0,
+        "analytics_date": "2027-01-02"
+      },
       "via": "api",
       "sent_at": "2026-12-30T13:00",
       "in_playlist": true
@@ -216,7 +225,16 @@
       "status": "published",
       "due_at": "2026-12-30T16:00",
       "duration_s": 37.2,
-      "stats": null,
+      "stats": {
+        "date": "2027-01-02T11:40",
+        "views": 668,
+        "likes": 3,
+        "comments": 0,
+        "source": "YouTube Analytics",
+        "avg_view_s": 14,
+        "shares": 0,
+        "analytics_date": "2027-01-02"
+      },
       "via": "api",
       "sent_at": "2026-12-30T16:00",
       "in_playlist": true
@@ -289,11 +307,13 @@
       "theme": "voiture",
       "video_id": "PeCZpB2xzhk",
       "url": "https://www.youtube.com/watch?v=PeCZpB2xzhk",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2027-01-01T13:00",
       "duration_s": 40.9,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "sent_at": "2027-01-01T13:00",
+      "in_playlist": true
     },
     {
       "date": "2027-01-01",
@@ -302,11 +322,13 @@
       "theme": "achats",
       "video_id": "2oN9nSvs9Hc",
       "url": "https://www.youtube.com/watch?v=2oN9nSvs9Hc",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2027-01-01T16:00",
       "duration_s": 39.5,
       "stats": null,
-      "via": "api"
+      "via": "api",
+      "sent_at": "2027-01-01T16:00",
+      "in_playlist": true
     },
     {
       "date": "2027-01-02",
@@ -315,9 +337,51 @@
       "theme": "téléphone",
       "video_id": "YzRsaWMXFY4",
       "url": "https://www.youtube.com/watch?v=YzRsaWMXFY4",
-      "status": "scheduled",
+      "status": "published",
       "due_at": "2027-01-02T10:00",
       "duration_s": 40.0,
+      "stats": null,
+      "via": "api",
+      "sent_at": "2027-01-02T10:00",
+      "in_playlist": true
+    },
+    {
+      "date": "2027-01-02",
+      "folder": "youtube/yt-18-hwayej",
+      "title": "الحوايج ما بغاوش ينشفو ف البرد؟ 3 أغلاط كتعطلهم",
+      "theme": "maison",
+      "video_id": "Kk7I5P_6T_g",
+      "url": "https://www.youtube.com/watch?v=Kk7I5P_6T_g",
+      "status": "scheduled",
+      "due_at": "2027-01-02T13:00",
+      "duration_s": 35.1,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2027-01-02",
+      "folder": "youtube/yt-19-keys-en",
+      "title": "Always Losing Your Keys? 3 Easy Fixes That Stick",
+      "theme": "organisation",
+      "lang": "en",
+      "video_id": "NJEbH3YvKEc",
+      "url": "https://www.youtube.com/watch?v=NJEbH3YvKEc",
+      "status": "scheduled",
+      "due_at": "2027-01-02T16:00",
+      "duration_s": 32.6,
+      "stats": null,
+      "via": "api"
+    },
+    {
+      "date": "2027-01-03",
+      "folder": "youtube/yt-20-tele-da3",
+      "title": "التيليفون ضاع ولا تسرق؟ دير هاد 3 حوايج قبل ما يوقع ليك",
+      "theme": "téléphone",
+      "video_id": "0lQC0NwzqzU",
+      "url": "https://www.youtube.com/watch?v=0lQC0NwzqzU",
+      "status": "scheduled",
+      "due_at": "2027-01-03T10:00",
+      "duration_s": 37.0,
       "stats": null,
       "via": "api"
     }
@@ -340,17 +404,21 @@
       "idea": "Promo vraie ou fausse : comment vérifier le prix"
     },
     {
-      "theme": "téléphone",
-      "idea": "Téléphone perdu ou volé : ce qu'il faut préparer avant (localisation, code, numéro IMEI)"
+      "theme": "cuisine",
+      "idea": "Pain dur chaque jour : congeler en portions, réchauffer"
     },
     {
-      "theme": "maison",
-      "idea": "Vêtements qui ne sèchent pas l'hiver : 3 gestes"
+      "theme": "voiture",
+      "idea": "Pneus et pression en hiver : vérifier en 5 minutes"
     },
     {
-      "theme": "maison",
+      "theme": "organisation",
       "lang": "en",
-      "idea": "Keys always lost : one fixed spot (Short en anglais)"
+      "idea": "Laundry or dishes pile up : the small daily reset (Short en anglais)"
+    },
+    {
+      "theme": "téléphone",
+      "idea": "Trop de notifications : garder seulement les importantes"
     }
   ],
   "weekly": [],
@@ -363,7 +431,9 @@
     "Rendu (30/12) : « الميكانيسيان » avec 3 autres mots longs passe sur 2 lignes ; raccourcir la phrase et refaire la voix avant de publier.",
     "Chiffres (31/12) : le rapport Zapier YouTube « video_top » donne la durée moyenne regardée et les partages (sort_by « -views », avec le tiret) ; il a 1 à 3 jours de retard, donc ses vues sont plus basses que celles de YouTube.",
     "Chiffres (01/01) : chaîne à 2 387 vues, 2 abonnés, 14 vidéos publiques ; YouTube Analytics ne donne encore que yt-01 à yt-08. Thèmes en tête : téléphone, voiture, maison.",
-    "Rendu (01/01) : l'icône « musical-notes » est illisible sur le fond « night » ; prendre le dessin « music ». Le rapport « video_top » accepte averageViewPercentage et subscribersGained."
+    "Rendu (01/01) : l'icône « musical-notes » est illisible sur le fond « night » ; prendre le dessin « music ». Le rapport « video_top » accepte averageViewPercentage et subscribersGained.",
+    "Chiffres (02/01) : chaîne à 3 017 vues, 4 abonnés, 17 vidéos publiques. yt-10 (frigo, 30/12 à 16:00) est en tête avec 668 vues dans YouTube Analytics, loin devant la 2e (195).",
+    "Rendu (02/01) : « وعطي الإيمي للبوليس ملي تصرح » passe sur 2 lignes ; quand une virgule suit 5 mots de ce type, en garder 3. Pour afficher *#06# dans « stat », couper le nombre par un caractère invisible (U+2060), sinon le 0 disparaît."
   ],
   "errors": [
     {
@@ -395,6 +465,11 @@
       "date": "2027-01-01",
       "step": "stats",
       "detail": "Metricool ne renvoie toujours aucune ligne ; vues par vidéo du jour non lues pour yt-09 à yt-14, laissées vides."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "stats",
+      "detail": "Metricool ne renvoie toujours aucune ligne ; YouTube Analytics ne donne que les vidéos yt-01 à yt-10, yt-11 à yt-17 laissées vides."
     }
   ],
   "pending": [],
