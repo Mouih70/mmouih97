@@ -1,0 +1,198 @@
+{
+ "version": 2,
+ "lang": "en",
+ "style": "lineart",
+ "tag": "Problem solved",
+ "crf": 24,
+ "voice_style": "energetic, clear and friendly, like a smart friend giving a quick useful tip in natural American English, fast-paced",
+ "outro": {
+  "title": "Follow for more",
+  "points": [
+   "One daily problem",
+   "One easy fix"
+  ],
+  "footer": "Send it to someone who needs it",
+  "seconds": 2.0
+ },
+ "look": "chalk",
+ "accent": "pink",
+ "voice": "fenrir",
+ "seed": 202701022,
+ "scenes": [
+  {
+   "say": "Lost your keys again? Stop searching every morning. Give them a home.",
+   "pill": "Daily problem",
+   "title": "Lost your *keys*?",
+   "art": [
+    {
+     "prop": "person-think",
+     "x": 250,
+     "s": 1.0
+    },
+    {
+     "icon": "key",
+     "x": 590,
+     "s": 1.2,
+     "loop": "shake",
+     "at": 0.1
+    },
+    {
+     "prop": "question",
+     "x": 870,
+     "s": 0.9,
+     "loop": "bob",
+     "at": 0.3
+    }
+   ]
+  },
+  {
+   "say": "Why does it happen? You drop them while thinking about something else, so your brain barely saves the spot.",
+   "pill": "Why",
+   "title": "Your mind was *elsewhere*",
+   "art": [
+    {
+     "prop": "person-phone",
+     "x": 250,
+     "s": 1.0
+    },
+    {
+     "icon": "speech-balloon",
+     "x": 580,
+     "s": 1.0,
+     "at": 0.3
+    },
+    {
+     "icon": "key",
+     "x": 870,
+     "s": 0.9,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Fix one: pick a single spot by the front door. A bowl, a hook, anything. Keys live there, and nowhere else.",
+   "pill": "Fix 1",
+   "title": "One spot, *by the door*",
+   "art": [
+    {
+     "prop": "house",
+     "x": 300,
+     "s": 1.1
+    },
+    {
+     "prop": "arrow-down",
+     "x": 600,
+     "s": 0.8,
+     "loop": "bob",
+     "at": 0.3
+    },
+    {
+     "icon": "key",
+     "x": 870,
+     "s": 1.0,
+     "label": "Only here",
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "Fix two: for one week, say it out loud when you drop them. \"Keys in the bowl.\" It sounds silly, but it helps.",
+   "pill": "Fix 2",
+   "title": "Say it *out loud*",
+   "art": [
+    {
+     "prop": "person-point",
+     "x": 260,
+     "s": 1.0
+    },
+    {
+     "prop": "speech",
+     "x": 640,
+     "s": 1.0,
+     "at": 0.3
+    },
+    {
+     "icon": "key",
+     "x": 890,
+     "s": 0.8,
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Fix three: put your wallet in the same spot. Now there is only one place to check.",
+   "pill": "Fix 3",
+   "title": "*Wallet* goes there too",
+   "art": [
+    {
+     "prop": "wallet",
+     "x": 300,
+     "s": 1.1,
+     "label": "Wallet"
+    },
+    {
+     "icon": "key",
+     "x": 610,
+     "s": 1.0,
+     "label": "Keys",
+     "at": 0.3
+    },
+    {
+     "icon": "check-mark-button",
+     "x": 880,
+     "s": 0.9,
+     "anim": "pop",
+     "at": 0.6
+    }
+   ]
+  },
+  {
+   "say": "Lost right now? Go back to the last place you had them, then search one room at a time.",
+   "pill": "Right now",
+   "title": "One *room* at a time",
+   "art": [
+    {
+     "prop": "search",
+     "x": 300,
+     "s": 1.0
+    },
+    {
+     "prop": "house",
+     "x": 620,
+     "s": 1.0,
+     "at": 0.3
+    },
+    {
+     "icon": "eyes",
+     "x": 880,
+     "s": 0.9,
+     "at": 0.5
+    }
+   ]
+  },
+  {
+   "say": "So where do your keys hide most: the couch, your pockets, or your bag? Tell me in the comments.",
+   "pill": "Your turn",
+   "title": "Where do they *hide*?",
+   "art": [
+    {
+     "prop": "person-think",
+     "x": 250,
+     "s": 1.0
+    },
+    {
+     "prop": "shopping-bag",
+     "x": 590,
+     "s": 0.9,
+     "at": 0.3
+    },
+    {
+     "icon": "key",
+     "x": 870,
+     "s": 1.0,
+     "at": 0.5
+    }
+   ]
+  }
+ ]
+}
