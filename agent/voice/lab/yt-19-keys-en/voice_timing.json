@@ -1,0 +1,690 @@
+{
+ "duration": 35.96,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.97
+  },
+  {
+   "start": 3.97,
+   "end": 9.95
+  },
+  {
+   "start": 9.95,
+   "end": 15.95
+  },
+  {
+   "start": 15.95,
+   "end": 22.17
+  },
+  {
+   "start": 22.17,
+   "end": 26.63
+  },
+  {
+   "start": 26.63,
+   "end": 31.23
+  },
+  {
+   "start": 31.23,
+   "end": 35.96
+  }
+ ],
+ "words": [
+  {
+   "text": "Lost",
+   "start": 0.0,
+   "end": 0.23
+  },
+  {
+   "text": "your",
+   "start": 0.25,
+   "end": 0.37
+  },
+  {
+   "text": "keys",
+   "start": 0.39,
+   "end": 0.67
+  },
+  {
+   "text": "again?",
+   "start": 0.69,
+   "end": 0.93
+  },
+  {
+   "text": "Stop",
+   "start": 1.21,
+   "end": 1.33
+  },
+  {
+   "text": "searching",
+   "start": 1.35,
+   "end": 1.72
+  },
+  {
+   "text": "every",
+   "start": 1.74,
+   "end": 1.97
+  },
+  {
+   "text": "morning.",
+   "start": 1.99,
+   "end": 2.36
+  },
+  {
+   "text": "Give",
+   "start": 2.66,
+   "end": 2.8
+  },
+  {
+   "text": "them",
+   "start": 2.82,
+   "end": 3.12
+  },
+  {
+   "text": "a",
+   "start": 3.14,
+   "end": 3.17
+  },
+  {
+   "text": "home.",
+   "start": 3.14,
+   "end": 3.34
+  },
+  {
+   "text": "Why",
+   "start": 3.97,
+   "end": 4.16
+  },
+  {
+   "text": "does",
+   "start": 4.18,
+   "end": 4.21
+  },
+  {
+   "text": "it",
+   "start": 4.2,
+   "end": 4.45
+  },
+  {
+   "text": "happen?",
+   "start": 4.47,
+   "end": 4.6
+  },
+  {
+   "text": "You",
+   "start": 4.95,
+   "end": 5.06
+  },
+  {
+   "text": "drop",
+   "start": 5.08,
+   "end": 5.3
+  },
+  {
+   "text": "them",
+   "start": 5.32,
+   "end": 5.36
+  },
+  {
+   "text": "while",
+   "start": 5.38,
+   "end": 5.68
+  },
+  {
+   "text": "thinking",
+   "start": 5.7,
+   "end": 5.97
+  },
+  {
+   "text": "about",
+   "start": 5.99,
+   "end": 6.24
+  },
+  {
+   "text": "something",
+   "start": 6.26,
+   "end": 6.51
+  },
+  {
+   "text": "else,",
+   "start": 6.53,
+   "end": 6.69
+  },
+  {
+   "text": "so",
+   "start": 6.88,
+   "end": 7.17
+  },
+  {
+   "text": "your",
+   "start": 7.19,
+   "end": 7.55
+  },
+  {
+   "text": "brain",
+   "start": 7.57,
+   "end": 7.97
+  },
+  {
+   "text": "barely",
+   "start": 7.99,
+   "end": 8.35
+  },
+  {
+   "text": "saves",
+   "start": 8.37,
+   "end": 8.85
+  },
+  {
+   "text": "the",
+   "start": 8.87,
+   "end": 9.07
+  },
+  {
+   "text": "spot.",
+   "start": 9.09,
+   "end": 9.52
+  },
+  {
+   "text": "Fix",
+   "start": 9.95,
+   "end": 10.23
+  },
+  {
+   "text": "one:",
+   "start": 10.25,
+   "end": 10.38
+  },
+  {
+   "text": "pick",
+   "start": 10.4,
+   "end": 10.74
+  },
+  {
+   "text": "a",
+   "start": 10.76,
+   "end": 10.79
+  },
+  {
+   "text": "single",
+   "start": 10.78,
+   "end": 11.19
+  },
+  {
+   "text": "spot",
+   "start": 11.21,
+   "end": 11.52
+  },
+  {
+   "text": "by",
+   "start": 11.54,
+   "end": 11.58
+  },
+  {
+   "text": "the",
+   "start": 11.6,
+   "end": 11.79
+  },
+  {
+   "text": "front",
+   "start": 11.81,
+   "end": 12.2
+  },
+  {
+   "text": "door.",
+   "start": 12.22,
+   "end": 12.49
+  },
+  {
+   "text": "A",
+   "start": 12.59,
+   "end": 12.62
+  },
+  {
+   "text": "bowl,",
+   "start": 12.64,
+   "end": 12.67
+  },
+  {
+   "text": "a",
+   "start": 12.78,
+   "end": 12.92
+  },
+  {
+   "text": "hook,",
+   "start": 12.94,
+   "end": 13.03
+  },
+  {
+   "text": "anything.",
+   "start": 13.49,
+   "end": 13.53
+  },
+  {
+   "text": "Keys",
+   "start": 13.55,
+   "end": 13.8
+  },
+  {
+   "text": "live",
+   "start": 13.82,
+   "end": 14.08
+  },
+  {
+   "text": "there,",
+   "start": 14.1,
+   "end": 14.37
+  },
+  {
+   "text": "and",
+   "start": 14.58,
+   "end": 14.71
+  },
+  {
+   "text": "nowhere",
+   "start": 14.73,
+   "end": 15.17
+  },
+  {
+   "text": "else.",
+   "start": 15.19,
+   "end": 15.31
+  },
+  {
+   "text": "Fix",
+   "start": 15.95,
+   "end": 16.12
+  },
+  {
+   "text": "two:",
+   "start": 16.14,
+   "end": 16.36
+  },
+  {
+   "text": "for",
+   "start": 16.69,
+   "end": 16.78
+  },
+  {
+   "text": "one",
+   "start": 16.8,
+   "end": 17.02
+  },
+  {
+   "text": "week,",
+   "start": 17.04,
+   "end": 17.18
+  },
+  {
+   "text": "say",
+   "start": 17.35,
+   "end": 17.45
+  },
+  {
+   "text": "it",
+   "start": 17.47,
+   "end": 17.6
+  },
+  {
+   "text": "out",
+   "start": 17.62,
+   "end": 17.79
+  },
+  {
+   "text": "loud",
+   "start": 17.81,
+   "end": 18.03
+  },
+  {
+   "text": "when",
+   "start": 18.05,
+   "end": 18.08
+  },
+  {
+   "text": "you",
+   "start": 18.08,
+   "end": 18.31
+  },
+  {
+   "text": "drop",
+   "start": 18.33,
+   "end": 18.54
+  },
+  {
+   "text": "them.",
+   "start": 18.56,
+   "end": 18.68
+  },
+  {
+   "text": "\"Keys",
+   "start": 19.05,
+   "end": 19.37
+  },
+  {
+   "text": "in",
+   "start": 19.39,
+   "end": 19.55
+  },
+  {
+   "text": "the",
+   "start": 19.57,
+   "end": 19.77
+  },
+  {
+   "text": "bowl.\"",
+   "start": 19.79,
+   "end": 19.95
+  },
+  {
+   "text": "It",
+   "start": 19.97,
+   "end": 20.11
+  },
+  {
+   "text": "sounds",
+   "start": 20.13,
+   "end": 20.56
+  },
+  {
+   "text": "silly,",
+   "start": 20.58,
+   "end": 20.85
+  },
+  {
+   "text": "but",
+   "start": 21.01,
+   "end": 21.13
+  },
+  {
+   "text": "it",
+   "start": 21.15,
+   "end": 21.36
+  },
+  {
+   "text": "helps.",
+   "start": 21.38,
+   "end": 21.52
+  },
+  {
+   "text": "Fix",
+   "start": 22.17,
+   "end": 22.27
+  },
+  {
+   "text": "three:",
+   "start": 22.29,
+   "end": 22.55
+  },
+  {
+   "text": "put",
+   "start": 22.85,
+   "end": 22.95
+  },
+  {
+   "text": "your",
+   "start": 22.97,
+   "end": 23.13
+  },
+  {
+   "text": "wallet",
+   "start": 23.15,
+   "end": 23.4
+  },
+  {
+   "text": "in",
+   "start": 23.42,
+   "end": 23.58
+  },
+  {
+   "text": "the",
+   "start": 23.6,
+   "end": 23.71
+  },
+  {
+   "text": "same",
+   "start": 23.73,
+   "end": 23.99
+  },
+  {
+   "text": "spot.",
+   "start": 24.01,
+   "end": 24.18
+  },
+  {
+   "text": "Now",
+   "start": 24.61,
+   "end": 24.75
+  },
+  {
+   "text": "there",
+   "start": 24.77,
+   "end": 24.96
+  },
+  {
+   "text": "is",
+   "start": 24.98,
+   "end": 25.01
+  },
+  {
+   "text": "only",
+   "start": 25.03,
+   "end": 25.22
+  },
+  {
+   "text": "one",
+   "start": 25.24,
+   "end": 25.46
+  },
+  {
+   "text": "place",
+   "start": 25.48,
+   "end": 25.68
+  },
+  {
+   "text": "to",
+   "start": 25.7,
+   "end": 25.73
+  },
+  {
+   "text": "check.",
+   "start": 25.7,
+   "end": 25.95
+  },
+  {
+   "text": "Lost",
+   "start": 26.63,
+   "end": 26.84
+  },
+  {
+   "text": "right",
+   "start": 26.86,
+   "end": 27.0
+  },
+  {
+   "text": "now?",
+   "start": 27.02,
+   "end": 27.24
+  },
+  {
+   "text": "Go",
+   "start": 27.58,
+   "end": 27.69
+  },
+  {
+   "text": "back",
+   "start": 27.71,
+   "end": 27.87
+  },
+  {
+   "text": "to",
+   "start": 27.89,
+   "end": 27.92
+  },
+  {
+   "text": "the",
+   "start": 27.93,
+   "end": 28.07
+  },
+  {
+   "text": "last",
+   "start": 28.09,
+   "end": 28.37
+  },
+  {
+   "text": "place",
+   "start": 28.39,
+   "end": 28.42
+  },
+  {
+   "text": "you",
+   "start": 28.44,
+   "end": 28.62
+  },
+  {
+   "text": "had",
+   "start": 28.64,
+   "end": 28.85
+  },
+  {
+   "text": "them,",
+   "start": 28.87,
+   "end": 28.97
+  },
+  {
+   "text": "then",
+   "start": 29.27,
+   "end": 29.5
+  },
+  {
+   "text": "search",
+   "start": 29.52,
+   "end": 29.71
+  },
+  {
+   "text": "one",
+   "start": 29.73,
+   "end": 29.95
+  },
+  {
+   "text": "room",
+   "start": 29.97,
+   "end": 30.16
+  },
+  {
+   "text": "at",
+   "start": 30.18,
+   "end": 30.27
+  },
+  {
+   "text": "a",
+   "start": 30.29,
+   "end": 30.32
+  },
+  {
+   "text": "time.",
+   "start": 30.29,
+   "end": 30.49
+  },
+  {
+   "text": "So",
+   "start": 31.23,
+   "end": 31.43
+  },
+  {
+   "text": "where",
+   "start": 31.45,
+   "end": 31.52
+  },
+  {
+   "text": "do",
+   "start": 31.54,
+   "end": 31.71
+  },
+  {
+   "text": "your",
+   "start": 31.73,
+   "end": 31.92
+  },
+  {
+   "text": "keys",
+   "start": 31.94,
+   "end": 32.09
+  },
+  {
+   "text": "hide",
+   "start": 32.11,
+   "end": 32.46
+  },
+  {
+   "text": "most:",
+   "start": 32.48,
+   "end": 32.59
+  },
+  {
+   "text": "the",
+   "start": 32.93,
+   "end": 33.01
+  },
+  {
+   "text": "couch,",
+   "start": 33.03,
+   "end": 33.35
+  },
+  {
+   "text": "your",
+   "start": 33.37,
+   "end": 33.66
+  },
+  {
+   "text": "pockets,",
+   "start": 33.68,
+   "end": 34.09
+  },
+  {
+   "text": "or",
+   "start": 34.11,
+   "end": 34.21
+  },
+  {
+   "text": "your",
+   "start": 34.23,
+   "end": 34.49
+  },
+  {
+   "text": "bag?",
+   "start": 34.51,
+   "end": 34.73
+  },
+  {
+   "text": "Tell",
+   "start": 35.18,
+   "end": 35.27
+  },
+  {
+   "text": "me",
+   "start": 35.29,
+   "end": 35.5
+  },
+  {
+   "text": "in",
+   "start": 35.52,
+   "end": 35.55
+  },
+  {
+   "text": "the",
+   "start": 35.56,
+   "end": 35.59
+  },
+  {
+   "text": "comments.",
+   "start": 35.59,
+   "end": 35.93
+  }
+ ],
+ "voice": "gemini:Fenrir",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "6bdeba19b7c06abc160756259b6083b502ef2b99d45502fa1d1edcc5c11da077"
+}
