@@ -1,0 +1,312 @@
+{
+ "duration": 17.86,
+ "segments": [
+  {
+   "start": 0.0,
+   "end": 3.91
+  },
+  {
+   "start": 3.91,
+   "end": 6.58
+  },
+  {
+   "start": 6.58,
+   "end": 11.67
+  },
+  {
+   "start": 11.67,
+   "end": 15.24
+  },
+  {
+   "start": 15.24,
+   "end": 17.86
+  }
+ ],
+ "words": [
+  {
+   "text": "Brighton",
+   "start": 0.0,
+   "end": 0.32
+  },
+  {
+   "text": "beat",
+   "start": 0.34,
+   "end": 0.58
+  },
+  {
+   "text": "Man",
+   "start": 0.6,
+   "end": 0.72
+  },
+  {
+   "text": "United",
+   "start": 0.74,
+   "end": 1.07
+  },
+  {
+   "text": "four-two,",
+   "start": 1.09,
+   "end": 1.41
+  },
+  {
+   "text": "in",
+   "start": 1.53,
+   "end": 1.76
+  },
+  {
+   "text": "a",
+   "start": 1.78,
+   "end": 1.85
+  },
+  {
+   "text": "game",
+   "start": 1.87,
+   "end": 2.3
+  },
+  {
+   "text": "with",
+   "start": 2.32,
+   "end": 2.63
+  },
+  {
+   "text": "six",
+   "start": 2.65,
+   "end": 3.06
+  },
+  {
+   "text": "goals!",
+   "start": 3.08,
+   "end": 3.49
+  },
+  {
+   "text": "Maxim",
+   "start": 3.91,
+   "end": 4.18
+  },
+  {
+   "text": "De",
+   "start": 4.2,
+   "end": 4.41
+  },
+  {
+   "text": "Cuyper",
+   "start": 4.43,
+   "end": 4.77
+  },
+  {
+   "text": "gave",
+   "start": 4.79,
+   "end": 4.93
+  },
+  {
+   "text": "Brighton",
+   "start": 4.95,
+   "end": 5.55
+  },
+  {
+   "text": "an",
+   "start": 5.57,
+   "end": 5.61
+  },
+  {
+   "text": "early",
+   "start": 5.63,
+   "end": 5.96
+  },
+  {
+   "text": "lead.",
+   "start": 5.98,
+   "end": 6.22
+  },
+  {
+   "text": "After",
+   "start": 6.58,
+   "end": 6.72
+  },
+  {
+   "text": "the",
+   "start": 6.74,
+   "end": 6.93
+  },
+  {
+   "text": "break,",
+   "start": 6.95,
+   "end": 7.18
+  },
+  {
+   "text": "United",
+   "start": 7.35,
+   "end": 7.71
+  },
+  {
+   "text": "equalised",
+   "start": 7.73,
+   "end": 8.12
+  },
+  {
+   "text": "twice,",
+   "start": 8.14,
+   "end": 8.3
+  },
+  {
+   "text": "with",
+   "start": 8.4,
+   "end": 8.73
+  },
+  {
+   "text": "an",
+   "start": 8.75,
+   "end": 8.85
+  },
+  {
+   "text": "own",
+   "start": 8.87,
+   "end": 9.03
+  },
+  {
+   "text": "goal",
+   "start": 9.05,
+   "end": 9.43
+  },
+  {
+   "text": "and",
+   "start": 9.45,
+   "end": 9.57
+  },
+  {
+   "text": "a",
+   "start": 9.59,
+   "end": 9.84
+  },
+  {
+   "text": "Bryan",
+   "start": 9.86,
+   "end": 10.21
+  },
+  {
+   "text": "Mbeumo",
+   "start": 10.23,
+   "end": 10.62
+  },
+  {
+   "text": "strike.",
+   "start": 10.64,
+   "end": 10.94
+  },
+  {
+   "text": "Then",
+   "start": 11.67,
+   "end": 12.0
+  },
+  {
+   "text": "Diego",
+   "start": 12.02,
+   "end": 12.32
+  },
+  {
+   "text": "Gomez",
+   "start": 12.34,
+   "end": 12.48
+  },
+  {
+   "text": "and",
+   "start": 12.5,
+   "end": 12.8
+  },
+  {
+   "text": "Pascal",
+   "start": 12.82,
+   "end": 13.16
+  },
+  {
+   "text": "Gross",
+   "start": 13.18,
+   "end": 13.49
+  },
+  {
+   "text": "scored",
+   "start": 13.51,
+   "end": 13.93
+  },
+  {
+   "text": "to",
+   "start": 13.95,
+   "end": 13.98
+  },
+  {
+   "text": "seal",
+   "start": 13.99,
+   "end": 14.22
+  },
+  {
+   "text": "the",
+   "start": 14.24,
+   "end": 14.6
+  },
+  {
+   "text": "win.",
+   "start": 14.62,
+   "end": 14.74
+  },
+  {
+   "text": "Which",
+   "start": 15.24,
+   "end": 15.41
+  },
+  {
+   "text": "country",
+   "start": 15.43,
+   "end": 15.74
+  },
+  {
+   "text": "are",
+   "start": 15.76,
+   "end": 15.99
+  },
+  {
+   "text": "you",
+   "start": 16.01,
+   "end": 16.18
+  },
+  {
+   "text": "watching",
+   "start": 16.2,
+   "end": 16.56
+  },
+  {
+   "text": "from?",
+   "start": 16.58,
+   "end": 16.75
+  },
+  {
+   "text": "Tell",
+   "start": 16.9,
+   "end": 17.15
+  },
+  {
+   "text": "us",
+   "start": 17.17,
+   "end": 17.2
+  },
+  {
+   "text": "in",
+   "start": 17.17,
+   "end": 17.29
+  },
+  {
+   "text": "the",
+   "start": 17.31,
+   "end": 17.47
+  },
+  {
+   "text": "comments!",
+   "start": 17.49,
+   "end": 17.83
+  }
+ ],
+ "voice": "gemini:Zephyr",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "6b6c79222ed02d717bd0489c7afbff2c5fd96c5f5853e529df6c8184511a5eef"
+}
