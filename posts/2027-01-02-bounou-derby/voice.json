@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Laomedeia",
+ "style": "energetic, upbeat and fast-paced, like a young Moroccan social-media news presenter speaking Moroccan Darija",
+ "segments": [
+  "بونو وقف رونالدو، والهلال ربح الديربي بواحد لصفر!",
+  "الهدف الوحيد سجلو سلطان مندش، اللي دخل بديل.",
+  "رونالدو ضرب العارضة، ومن بعد بونو صد ليه فرصة من قريب.",
+  "الهلال دابا الأول ف الدوري السعودي، بستة د النقط قدام النصر.",
+  "وأنت، شكون غادي ياخد البطولة: الهلال ولا النصر؟ كتب لينا ف الكومنتير."
+ ],
+ "nonce": 1798896988
+}
