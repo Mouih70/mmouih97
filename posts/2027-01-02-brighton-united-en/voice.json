@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Zephyr",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "Brighton beat Man United four-two, in a game with six goals!",
+  "Maxim De Cuyper gave Brighton an early lead.",
+  "After the break, United equalised twice, with an own goal and a Bryan Mbeumo strike.",
+  "Then Diego Gomez and Pascal Gross scored to seal the win.",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798900555
+}
