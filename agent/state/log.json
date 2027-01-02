@@ -4181,6 +4181,145 @@
         "id": "7725870540430380308",
         "url": "https://www.tiktok.com/@mohammed1983mm/video/7725870540430380308"
       }
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499036026,
+        "tiktok": 499036208
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T12:00",
+      "category": "science",
+      "scope": "international",
+      "kind": "dossier",
+      "lang": "ar",
+      "folder": "posts/2027-01-02-perihelie",
+      "voice": "puck",
+      "look": "night",
+      "accent": "teal",
+      "seed": 202701021,
+      "duration_s": 50.07,
+      "hook": "واش عارف بلي الأرض، ف عز هاد البرد، أقرب للشمس ف العام كامل؟",
+      "hook_source": "questions",
+      "hook_model": "wach3aref",
+      "sources": [
+        "إيرث سكاي",
+        "تايم آند ديت",
+        "ناشيونال جيوغرافيك",
+        "سبيس دوت كوم"
+      ],
+      "question": "شحال د الدرجة عندكم اليوم ف مدينتك؟",
+      "topic": "Dossier science : périhélie 2027, la Terre au plus près du Soleil dans la nuit du samedi 02 au dimanche 03/01/2027 (vers 02:00-02:40 UTC), environ 147,1 millions de km ; aphélie le 05/07/2027, environ 152,1 millions de km (5 millions de plus) ; les saisons viennent de l'inclinaison de l'axe, pas de la distance ; en janvier l'hémisphère Nord penche loin du Soleil, été en Australie et en Afrique du Sud ; la Terre va environ 1 km/s plus vite qu'en juillet, l'hiver boréal est plus court que l'été de quelques jours",
+      "note": "Radar 8/10 (fraîcheur 1 : périhélie la nuit suivante, pas une recherche qui monte ; intérêt 3 avec la question « pourquoi froid si plus près ? » ; partage 2 ; faits 2) ; accroches : wach3aref 4,5/5 (retenue), khorafa 4/5, date 4,5/5. Distance et dates : EarthSky et timeanddate (même 91 406 556 milles), heure non dite (02:00 ou 02:38 UTC selon la source) ; inclinaison, vitesse, hiver plus court et été austral : EarthSky, National Geographic et Space.com. Voix envoyée seule à 07:28 UTC (avant la fin de la fenêtre du quota Gemini), titre de la scène 1 raccourci après le 1er rendu (2 lignes)."
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499042036,
+        "tiktok": 499042050
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T10:00",
+      "category": "sport",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-02-raja-kacm",
+      "voice": "zephyr",
+      "look": "paper",
+      "accent": "orange",
+      "card": true,
+      "seed": 202701022,
+      "duration_s": 25.13,
+      "hook": "غدا الأحد: الرجاء ضد الكوكب المراكشي، واحد من جوج فرق الصدارة",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "هسبريس",
+        "واي إس سكورز",
+        "سنرت نيوز",
+        "لوماتان"
+      ],
+      "question": "شكون غادي يربح: الرجاء ولا الكوكب؟",
+      "topic": "Botola Pro D1, 13e journée (02 et 03/01/2027) : Raja-KACM dimanche 03/01 à 18:00 au complexe Mohammed V ; KACM et CODM co-leaders à 21 points ; IRT-CODM samedi 02/01 à 20:00 au Grand Stade de Tanger ; RSB-Wydad dimanche 16:00 à Berkane ; derby de Rabat FUS-AS FAR dimanche 20:00 au stade Moulay Hassan",
+      "note": "Radar 9/10 (fraîcheur 2 : matchs du jour et du lendemain ; intérêt 3 ; partage 2 ; faits 2) ; accroches : date 5/5 (retenue, modèle du reel clasico-wac-far à 1 256 vues), chiffre 4/5, question 3,5/5 (réponse pas dans le post). Programme par YSScores (27/12) et Hespress (28/12), concordants sauf l'erreur connue de YSScores (MAS-UTS, pas IRT) ; classement par SNRTnews (28/12) et Le Matin (27/12), aucun match en retard du 30/12 ne touchait le CODM ni le KACM. Maillot du KACM mis en rouge après le 1er rendu (couleur par défaut = accent, orange)."
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499043698,
+        "tiktok": 499043715
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T13:00",
+      "category": "sport",
+      "scope": "international",
+      "kind": "news",
+      "lang": "en",
+      "folder": "posts/2027-01-02-dakar-morocco-en",
+      "voice": "fenrir",
+      "look": "chalk",
+      "accent": "pink",
+      "card": true,
+      "seed": 202701023,
+      "duration_s": 20.89,
+      "hook": "The Dakar Rally comes to Morocco this month",
+      "hook_source": "autre",
+      "hook_model": "date",
+      "sources": [
+        "Reuters (Al Jazeera)",
+        "Red Bull",
+        "TimesLIVE"
+      ],
+      "question": "Which country are you watching from?",
+      "topic": "Dakar 2027 (reel en anglais) : 49e édition du 09 au 23/01/2027, prologue à Loulé-Faro (Portugal), puis le Maroc accueille 11 des 12 étapes, repos à Agadir, arrivée à Marrakech le 23/01 ; 7 824 km dont 4 341 km de spéciales ; retour en Afrique environ 20 ans après la dernière édition africaine",
+      "note": "Radar anglais 8/10 (fraîcheur 1 : départ dans une semaine ; intérêt international 3 ; partage 2 ; faits 2), angle marocain vrai (grand événement au Maroc, 2.3) ; accroches : date 4,5/5 (retenue), premiere « back in Africa after 20 years » écartée (2007 ou 2008 selon la source), impact 4/5. Dates, départ, arrivée, 11 étapes, Agadir et distances par Reuters (30/10), TimesLIVE (30/10) et Red Bull (parcours détaillé) ; raison du départ d'Arabie saoudite et étapes de Smara laissées de côté (règle 5). Carte de la scène 2 recentrée 2 fois (étiquette de Faro coupée puis cachée par les chips)."
     }
   ],
   "comments": [],
@@ -5524,6 +5663,36 @@
       "date": "2027-01-01",
       "step": "publish",
       "detail": "13:45-13:47 : 3 reels programmés sur Metricool, Instagram et TikTok, tous PENDING : 16:00 botola-alqab (dossier, 497738534 / 497738555), 17:00 siyaha-143 (497735321 / 497735348), 18:00 far-goncalves (497734563 / 497734795) ; check_media ok, images contrôlées ; créneaux 15:00 et 19:00 laissés libres (3 reels par exécution au plus) ; 6 reels dans la journée, dont 1 en anglais et 1 dossier ; notification de fin envoyée vers 13:50."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "prepare",
+      "detail": "Exécution de 07:15 : outils add_repo et register_repo_root absents ; branche marketmall-media récupérée par git fetch --depth 1 dans le clone existant (main), main pas touchée ; check_secrets --all ok (911 fichiers) ; Windsor : lecture toujours en pause (2 comptes, plan Free), @handle non lu (Metricool donne trend_chno_wa9e3) ; les 12 posts Metricool du 01/01 (6 Instagram, 6 TikTok) confirmés PUBLISHED, dont les TikTok de 10:00 et 12:00 ; notification de début envoyée vers 07:20 avec les liens de l'après-midi du 01/01."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "stats",
+      "detail": "07:40 : stats des 58 reels du 19 au 31/12 relues par Metricool (IGRE) ; TKPO donne enfin les TikTok du 28/12 au 01/01 : 20 liens TikTok manquants notés par l'heure de publication ; reels du 01/01 pas encore dans IGRE ; médiane des vues des 7 derniers jours 129 (garde-fou à 62 : pas atteint)."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "comments",
+      "detail": "07:40 : textes des commentaires non lus (lecture Windsor en pause) ; Metricool IGRE07 = 0 commentaire sur les 58 reels du 19 au 31/12 et TKPO09 = 0 sur les 51 TikTok lus : rien à traiter."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "radar",
+      "detail": "07:17-07:35 : flux RSS de Google Trends refusé (permission sans réponse) ; WebSearch, Hespress, SNRTnews, Le Matin, YSScores, btolat, EarthSky, timeanddate, Red Bull, Al Jazeera ; retenus : 13e journée de Botola, Raja-KACM (9/10), périhélie de la nuit du 02 au 03/01 (8/10, dossier), Dakar 2027 au Maroc (8/10, anglais) ; écartés : aide sociale directe à 600 DH et pension minimale à 1 700 DH (déjà dans le dossier ir-60000-2027 du 31/12), pensions de réversion (sujet lié à la mort), billets de banque retirés (article du 12/01/2026, pas nouveau), alertes météo trouvées (toutes de janvier-février 2026), matchs du jour (résultats après les créneaux)."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "voice",
+      "detail": "07:28 : voix du dossier perihelie envoyée seule avant 08:00 UTC (fin de la fenêtre du quota Gemini), revenue à 07:31 (Puck 46,97 s, 128 mots) ; 07:35 : 2 voix en un push (Zephyr 22,03 s, Fenrir 17,79 s), revenues à 07:38 ; sous-titres simulés avant l'envoi (3 phrases réécrites), aucune voix redemandée."
+    },
+    {
+      "date": "2027-01-02",
+      "step": "publish",
+      "detail": "07:38-07:46 : 3 reels programmés sur Metricool, Instagram et TikTok, tous PENDING : 10:00 raja-kacm (499042036 / 499042050), 12:00 perihelie (dossier, 499036026 / 499036208), 13:00 dakar-morocco-en (anglais, 499043698 / 499043715) ; check_media ok, images contrôlées (titre de la scène 1 du dossier raccourci, maillot du KACM, carte de Faro recentrée) ; créneaux 09:00 et 11:00 laissés libres (3 reels par exécution au plus)."
     }
   ],
   "plan": [
@@ -5556,6 +5725,11 @@
       "date": "2027-01-18",
       "event": "Examens locaux unifiés (6e année du primaire et 3e année du collège) les 18 et 19/01/2027 d'après la décision ministérielle 047.26 du 03/07/2026 (annexe 2) ; pour l'instant seulement des portails scolaires : source de presse reconnue ou officielle à trouver avant tout post (candidat vers le 14-15/01)",
       "source": "9rayti, tawjih.pro (mis à jour le 28/12)"
+    },
+    {
+      "date": "2027-01-09",
+      "event": "Dakar 2027 : prologue à Loulé-Faro (Portugal) le 09/01, étapes au Maroc (Bouarfa, Zagora, Agadir, Marrakech), repos à Agadir, arrivée à Marrakech le 23/01 ; reel anglais d'annonce publié le 02/01 : nouveau post seulement à partir du 09/01, sur un résultat ou une étape au Maroc",
+      "source": "Reuters via Al Jazeera (30/10), TimesLIVE (30/10), Red Bull (parcours)"
     }
   ],
   "learnings": [
@@ -5679,6 +5853,8 @@
     "Radar (31/12) : WebSearch renvoie surtout de vieux comptes rendus pour la Premier League, et une page de résultats datée (footballwebpages) contredisait le site du club sur la date d'Aston Villa-Liverpool : pas de reel de résultat étranger sans 2 comptes rendus datés du jour.",
     "Metricool (01/01/2027) : au 1er du mois, la limite du plan Free est levée : createScheduledPost accepte de nouveau Instagram et TikTok (6 posts programmés à l'exécution de 07:15) ; au prochain refus (« account limit »), revenir au secours Windsor jusqu'au 1er du mois suivant.",
     "Voix Gemini (01/01) : à l'exécution de 07:15, envoyer les voix avant 08:00 UTC utilise le reste du quota de la veille (3 voix sur les 5 restantes) et laisse le quota du jour entier aux Shorts YouTube et à l'exécution de 13:15.",
-    "Outliers (01/01, médiane des reels de 24 h ou plus du 02 au 31/12 : 140,5 vues) : haut : wydad-far-1-0 (31/12 10:02, resultat, fenrir, chalk, 20,7 s, résultat du Clasico le lendemain) 1269 vues = 9,0× ; bas : kiribati-2027-en (31/12 12:02, premiere, laomedeia, night, anglais) 66 = 0,47× ; les 4 reels anglais publiés avant le 01/01 font 1 à 109 vues (médiane 51,5), contre environ 130 pour la darija."
+    "Outliers (01/01, médiane des reels de 24 h ou plus du 02 au 31/12 : 140,5 vues) : haut : wydad-far-1-0 (31/12 10:02, resultat, fenrir, chalk, 20,7 s, résultat du Clasico le lendemain) 1269 vues = 9,0× ; bas : kiribati-2027-en (31/12 12:02, premiere, laomedeia, night, anglais) 66 = 0,47× ; les 4 reels anglais publiés avant le 01/01 font 1 à 109 vues (médiane 51,5), contre environ 130 pour la darija.",
+    "Rendu (02/01) : sans « kit », un joueur prend la couleur d'accent du reel (le KACM était orange) : toujours donner le « kit » des deux équipes ; dans une « card », une étiquette de lieu en haut à gauche passe sous les chips : mettre le lieu à droite du centre de la carte.",
+    "Metricool (02/01) : TKPO a fini par montrer les TikTok publiés par Windsor du 28 au 31/12 (5 jours de retard) : leurs liens se retrouvent par l'heure de publication (créneau + 0 à 30 min)."
   ]
 }
