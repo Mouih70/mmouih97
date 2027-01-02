@@ -1,0 +1,14 @@
+{
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "Fenrir",
+ "style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+ "segments": [
+  "The Dakar Rally comes to Morocco this month!",
+  "It starts on January ninth near Faro, Portugal, then enters Morocco.",
+  "Morocco hosts eleven of the twelve stages, with a rest day in Agadir.",
+  "The finish is in Marrakech, on the twenty third of January.",
+  "Which country are you watching from? Tell us in the comments!"
+ ],
+ "nonce": 1798875298
+}
