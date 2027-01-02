@@ -4,13 +4,13 @@
  "voice": "Fenrir",
  "style": "energetic, clear and friendly, like a smart friend giving a quick useful tip in natural American English, fast-paced",
  "segments": [
-  "Lost your keys again? Stop searching every morning. Give them a home.",
-  "Why does it happen? You drop them while thinking about something else, so your brain barely saves the spot.",
-  "Fix one: pick a single spot by the front door. A bowl, a hook, anything. Keys live there, and nowhere else.",
-  "Fix two: for one week, say it out loud when you drop them. \"Keys in the bowl.\" It sounds silly, but it helps.",
-  "Fix three: put your wallet in the same spot. Now there is only one place to check.",
+  "Lost your keys again? Stop searching. Give them a home.",
+  "It happens because you drop them while thinking about something else. Your brain barely saves the spot.",
+  "Fix one: pick one spot by the front door. A bowl, a hook, anything.",
+  "Fix two: for one week, say it out loud. Keys in the bowl! It sounds silly, but it helps.",
+  "Fix three: put your wallet there too. Now there is only one place to check.",
   "Lost right now? Go back to the last place you had them, then search one room at a time.",
-  "So where do your keys hide most: the couch, your pockets, or your bag? Tell me in the comments."
+  "Where do your keys hide most: the couch, your pockets, or your bag? Tell me in the comments."
  ],
- "nonce": 1798890027
+ "nonce": 1798890045
 }
