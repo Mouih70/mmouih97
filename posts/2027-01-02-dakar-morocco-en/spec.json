@@ -1,0 +1,167 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "chalk",
+  "accent": "pink",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "fenrir",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202701023,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "The Dakar Rally comes to Morocco this month!",
+      "pill": "January 2027",
+      "title": "Dakar comes to *Morocco*",
+      "art": [
+        {
+          "icon": "racing-car",
+          "x": 280,
+          "s": 1.15,
+          "anim": "slide"
+        },
+        {
+          "icon": "chequered-flag",
+          "x": 560,
+          "y": 800,
+          "s": 0.6,
+          "anim": "pop",
+          "loop": "swing",
+          "at": 0.3
+        },
+        {
+          "icon": "flag-ma",
+          "x": 820,
+          "s": 0.9,
+          "label": "Morocco",
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "It starts on January ninth near Faro, Portugal, then enters Morocco.",
+      "pill": "January 9",
+      "title": "Start in *Portugal*",
+      "art": [],
+      "card": {
+        "view": "area",
+        "center": [
+          34.3,
+          -10.5
+        ],
+        "width_deg": 16,
+        "pins": [
+          {
+            "name": "Faro",
+            "lat": 37.0194,
+            "lon": -7.9322,
+            "flag": "pt"
+          },
+          {
+            "name": "Marrakech",
+            "lat": 31.6295,
+            "lon": -7.9811,
+            "flag": "ma"
+          }
+        ],
+        "chips": [
+          {
+            "t": "Prologue: January 9",
+            "icon": "spiral-calendar"
+          },
+          {
+            "t": "Loulé-Faro, Portugal",
+            "icon": "round-pushpin"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Morocco hosts eleven of the twelve stages, with a rest day in Agadir.",
+      "pill": "The route",
+      "title": "*11 stages* in Morocco",
+      "stat": {
+        "value": "11",
+        "label": "stages in Morocco"
+      },
+      "art": [
+        {
+          "icon": "chequered-flag",
+          "x": 840,
+          "y": 1170,
+          "s": 0.7,
+          "anim": "pop",
+          "at": 0.35
+        }
+      ]
+    },
+    {
+      "say": "The finish is in Marrakech, on the twenty third of January.",
+      "pill": "Finish",
+      "title": "Finish in *Marrakech*",
+      "art": [],
+      "card": {
+        "view": "area",
+        "center": [
+          31.0,
+          -8.8
+        ],
+        "width_deg": 9,
+        "pins": [
+          {
+            "name": "Agadir",
+            "lat": 30.4278,
+            "lon": -9.5981,
+            "flag": "ma"
+          },
+          {
+            "name": "Marrakech",
+            "lat": 31.6295,
+            "lon": -7.9811,
+            "flag": "ma"
+          }
+        ],
+        "chips": [
+          {
+            "t": "Finish: January 23",
+            "icon": "chequered-flag"
+          },
+          {
+            "t": "7,824 km in total",
+            "icon": "racing-car"
+          }
+        ]
+      }
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "prop": "person-think",
+          "x": 270
+        },
+        {
+          "prop": "speech",
+          "x": 530,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 820,
+          "s": 0.9,
+          "at": 0.5
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
