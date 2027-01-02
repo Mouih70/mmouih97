@@ -1,0 +1,302 @@
+{
+ "duration": 17.79,
+ "segments": [
+  {
+   "start": 0.01,
+   "end": 2.78
+  },
+  {
+   "start": 2.78,
+   "end": 7.0
+  },
+  {
+   "start": 7.0,
+   "end": 11.9
+  },
+  {
+   "start": 11.9,
+   "end": 15.08
+  },
+  {
+   "start": 15.08,
+   "end": 17.79
+  }
+ ],
+ "words": [
+  {
+   "text": "The",
+   "start": 0.01,
+   "end": 0.12
+  },
+  {
+   "text": "Dakar",
+   "start": 0.14,
+   "end": 0.58
+  },
+  {
+   "text": "Rally",
+   "start": 0.6,
+   "end": 0.89
+  },
+  {
+   "text": "comes",
+   "start": 0.91,
+   "end": 1.15
+  },
+  {
+   "text": "to",
+   "start": 1.17,
+   "end": 1.36
+  },
+  {
+   "text": "Morocco",
+   "start": 1.38,
+   "end": 1.63
+  },
+  {
+   "text": "this",
+   "start": 1.65,
+   "end": 1.94
+  },
+  {
+   "text": "month!",
+   "start": 1.96,
+   "end": 2.25
+  },
+  {
+   "text": "It",
+   "start": 2.78,
+   "end": 2.94
+  },
+  {
+   "text": "starts",
+   "start": 2.96,
+   "end": 3.36
+  },
+  {
+   "text": "on",
+   "start": 3.38,
+   "end": 3.62
+  },
+  {
+   "text": "January",
+   "start": 3.64,
+   "end": 4.12
+  },
+  {
+   "text": "ninth",
+   "start": 4.14,
+   "end": 4.51
+  },
+  {
+   "text": "near",
+   "start": 4.53,
+   "end": 4.99
+  },
+  {
+   "text": "Faro,",
+   "start": 5.01,
+   "end": 5.27
+  },
+  {
+   "text": "Portugal,",
+   "start": 5.54,
+   "end": 5.63
+  },
+  {
+   "text": "then",
+   "start": 5.78,
+   "end": 5.95
+  },
+  {
+   "text": "enters",
+   "start": 5.97,
+   "end": 6.27
+  },
+  {
+   "text": "Morocco.",
+   "start": 6.29,
+   "end": 6.68
+  },
+  {
+   "text": "Morocco",
+   "start": 7.0,
+   "end": 7.41
+  },
+  {
+   "text": "hosts",
+   "start": 7.43,
+   "end": 7.82
+  },
+  {
+   "text": "eleven",
+   "start": 7.84,
+   "end": 8.19
+  },
+  {
+   "text": "of",
+   "start": 8.21,
+   "end": 8.38
+  },
+  {
+   "text": "the",
+   "start": 8.4,
+   "end": 8.76
+  },
+  {
+   "text": "twelve",
+   "start": 8.78,
+   "end": 9.12
+  },
+  {
+   "text": "stages,",
+   "start": 9.14,
+   "end": 9.54
+  },
+  {
+   "text": "with",
+   "start": 9.8,
+   "end": 10.01
+  },
+  {
+   "text": "a",
+   "start": 10.03,
+   "end": 10.26
+  },
+  {
+   "text": "rest",
+   "start": 10.28,
+   "end": 10.57
+  },
+  {
+   "text": "day",
+   "start": 10.59,
+   "end": 10.73
+  },
+  {
+   "text": "in",
+   "start": 10.75,
+   "end": 10.89
+  },
+  {
+   "text": "Agadir.",
+   "start": 10.91,
+   "end": 11.3
+  },
+  {
+   "text": "The",
+   "start": 11.9,
+   "end": 12.0
+  },
+  {
+   "text": "finish",
+   "start": 12.02,
+   "end": 12.39
+  },
+  {
+   "text": "is",
+   "start": 12.41,
+   "end": 12.5
+  },
+  {
+   "text": "in",
+   "start": 12.52,
+   "end": 12.82
+  },
+  {
+   "text": "Marrakech,",
+   "start": 12.84,
+   "end": 13.21
+  },
+  {
+   "text": "on",
+   "start": 13.37,
+   "end": 13.53
+  },
+  {
+   "text": "the",
+   "start": 13.55,
+   "end": 13.64
+  },
+  {
+   "text": "twenty",
+   "start": 13.66,
+   "end": 13.89
+  },
+  {
+   "text": "third",
+   "start": 13.91,
+   "end": 14.16
+  },
+  {
+   "text": "of",
+   "start": 14.18,
+   "end": 14.33
+  },
+  {
+   "text": "January.",
+   "start": 14.35,
+   "end": 14.72
+  },
+  {
+   "text": "Which",
+   "start": 15.08,
+   "end": 15.4
+  },
+  {
+   "text": "country",
+   "start": 15.42,
+   "end": 15.62
+  },
+  {
+   "text": "are",
+   "start": 15.64,
+   "end": 15.89
+  },
+  {
+   "text": "you",
+   "start": 15.91,
+   "end": 15.96
+  },
+  {
+   "text": "watching",
+   "start": 15.98,
+   "end": 16.38
+  },
+  {
+   "text": "from?",
+   "start": 16.4,
+   "end": 16.61
+  },
+  {
+   "text": "Tell",
+   "start": 16.91,
+   "end": 17.1
+  },
+  {
+   "text": "us",
+   "start": 17.12,
+   "end": 17.15
+  },
+  {
+   "text": "in",
+   "start": 17.12,
+   "end": 17.32
+  },
+  {
+   "text": "the",
+   "start": 17.34,
+   "end": 17.48
+  },
+  {
+   "text": "comments!",
+   "start": 17.5,
+   "end": 17.75
+  }
+ ],
+ "voice": "gemini:Fenrir",
+ "engine": "gemini",
+ "model": "gemini-3.8-flash-tts",
+ "timing": "estimated",
+ "source_sha": "aa0dfe917313b083dc41e50c3f38a7b146b0cc46e0a3a70998525066dc404a80"
+}
