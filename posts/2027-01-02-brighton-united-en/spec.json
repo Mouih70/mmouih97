@@ -1,0 +1,168 @@
+{
+  "version": 2,
+  "style": "lineart",
+  "look": "chalk",
+  "accent": "orange",
+  "lang": "en",
+  "tag": "TRENDING TODAY",
+  "voice": "zephyr",
+  "voice_style": "energetic, upbeat and fast-paced, like a young social-media news presenter speaking clear, natural international English",
+  "seed": 202701026,
+  "crf": 26,
+  "scenes": [
+    {
+      "say": "Brighton beat Man United four-two, in a game with six goals!",
+      "pill": "Premier League",
+      "title": "*Brighton* 4-2 *Man Utd*",
+      "art": [
+        {
+          "prop": "player-cheer",
+          "x": 250,
+          "s": 1.1,
+          "kit": "blue",
+          "label": "Brighton"
+        },
+        {
+          "prop": "ball",
+          "x": 540,
+          "y": 1120,
+          "s": 0.55,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.35
+        },
+        {
+          "prop": "player",
+          "x": 830,
+          "s": 1.1,
+          "kit": "red",
+          "label": "Man Utd",
+          "flip": true,
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "Maxim De Cuyper gave Brighton an early lead.",
+      "pill": "Early goal",
+      "title": "*De Cuyper* scores early",
+      "art": [
+        {
+          "prop": "player-run",
+          "x": 240,
+          "kit": "blue",
+          "label": "De Cuyper",
+          "flag": "be",
+          "move": 260
+        },
+        {
+          "prop": "ball",
+          "x": 660,
+          "y": 1150,
+          "s": 0.5,
+          "anim": "pop",
+          "at": 0.45
+        },
+        {
+          "prop": "goal",
+          "x": 870,
+          "s": 0.85,
+          "at": 0.1
+        }
+      ]
+    },
+    {
+      "say": "After the break, United equalised twice, with an own goal and a Bryan Mbeumo strike.",
+      "pill": "Second half",
+      "title": "United level *twice*",
+      "zoom": 1.05,
+      "art": [
+        {
+          "prop": "player-run",
+          "x": 830,
+          "kit": "red",
+          "label": "Mbeumo",
+          "flag": "cm",
+          "flip": true
+        },
+        {
+          "prop": "bolt",
+          "x": 540,
+          "y": 1110,
+          "s": 0.75,
+          "anim": "pop",
+          "loop": "shake",
+          "at": 0.45
+        },
+        {
+          "prop": "player",
+          "x": 240,
+          "kit": "blue",
+          "label": "Brighton",
+          "at": 0.15
+        }
+      ]
+    },
+    {
+      "say": "Then Diego Gomez and Pascal Gross scored to seal the win.",
+      "pill": "Brighton win",
+      "title": "*Gomez* and *Gross*",
+      "art": [
+        {
+          "prop": "player-cheer",
+          "x": 250,
+          "kit": "blue",
+          "label": "Gomez",
+          "flag": "py"
+        },
+        {
+          "icon": "trophy",
+          "x": 540,
+          "y": 900,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.4
+        },
+        {
+          "prop": "player-cheer",
+          "x": 830,
+          "kit": "blue",
+          "label": "Gross",
+          "flag": "de",
+          "flip": true,
+          "at": 0.2
+        }
+      ]
+    },
+    {
+      "say": "Which country are you watching from? Tell us in the comments!",
+      "pill": "Your turn",
+      "title": "Watching from *where?*",
+      "art": [
+        {
+          "prop": "person-think",
+          "x": 270
+        },
+        {
+          "prop": "speech",
+          "x": 530,
+          "y": 800,
+          "s": 0.7,
+          "anim": "pop",
+          "loop": "bob",
+          "at": 0.3
+        },
+        {
+          "icon": "globe-showing-europe-africa",
+          "x": 820,
+          "s": 0.9,
+          "at": 0.5
+        }
+      ]
+    }
+  ],
+  "outro": {
+    "seconds": 2.5
+  }
+}
