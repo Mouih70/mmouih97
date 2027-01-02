@@ -4324,6 +4324,98 @@
       "question": "Which country are you watching from?",
       "topic": "Dakar 2027 (reel en anglais) : 49e édition du 09 au 23/01/2027, prologue à Loulé-Faro (Portugal), puis le Maroc accueille 11 des 12 étapes, repos à Agadir, arrivée à Marrakech le 23/01 ; 7 824 km dont 4 341 km de spéciales ; retour en Afrique environ 20 ans après la dernière édition africaine",
       "note": "Radar anglais 8/10 (fraîcheur 1 : départ dans une semaine ; intérêt international 3 ; partage 2 ; faits 2), angle marocain vrai (grand événement au Maroc, 2.3) ; accroches : date 4,5/5 (retenue), premiere « back in Africa after 20 years » écartée (2007 ou 2008 selon la source), impact 4/5. Dates, départ, arrivée, 11 étapes, Agadir et distances par Reuters (30/10), TimesLIVE (30/10) et Red Bull (parcours détaillé) ; raison du départ d'Arabie saoudite et étapes de Smara laissées de côté (règle 5). Carte de la scène 2 recentrée 2 fois (étiquette de Faro coupée puis cachée par les chips)."
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499490813,
+        "tiktok": 499490847
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T18:00",
+      "category": "sport",
+      "scope": "maroc",
+      "kind": "news",
+      "lang": "ar",
+      "folder": "posts/2027-01-02-bounou-derby",
+      "voice": "laomedeia",
+      "look": "night",
+      "accent": "yellow",
+      "seed": 202701024,
+      "duration_s": 22.06,
+      "hook": "بونو وقف رونالدو والهلال ربح ديربي الرياض",
+      "hook_source": "autre",
+      "hook_model": "resultat",
+      "sources": [
+        "Arab News",
+        "Morocco World News",
+        "Africa Soccer"
+      ],
+      "question": "شكون غادي ياخد البطولة: الهلال ولا النصر؟",
+      "topic": "Saudi Pro League, derby de Riyad (vendredi 01/01/2027, Al-Awwal Park) : Al-Hilal 1-0 Al-Nassr, but de Sultan Mandash (entré en jeu) ; Cristiano Ronaldo touche la barre avant la pause, Yassine Bounou l'arrête de près en 2e période et garde sa cage inviolée ; Al-Hilal en tête avec 46 points, 6 de plus qu'Al-Nassr (40)",
+      "note": "Radar 10/10 (fraîcheur 3, intérêt 3 : al-nassr – al-hilal 10K+ sur Google Trends Maroc, partage 2, faits 2) ; accroches : resultat 5/5 (retenue), chiffre « 6 points » 4/5, wach3aref 4/5. Minute de l'arrêt de Bounou différente selon les sources (22e pour Africa Soccer, 61e pour Morocco World News, « juste après l'heure » pour Arab News) : seulement « en 2e période » (2 sources) ; minute du but (une seule source) laissée de côté."
+    },
+    {
+      "date": "2027-01-02",
+      "format": "reel",
+      "trial": false,
+      "media_id": null,
+      "permalink": null,
+      "metricool": {
+        "instagram": 499490931,
+        "tiktok": 499490974
+      },
+      "published_via": "metricool",
+      "stats": {
+        "views": null,
+        "reach": null,
+        "saves": null,
+        "shares": null,
+        "likes": null,
+        "comments": null,
+        "skip_rate": null,
+        "avg_watch_s": null,
+        "checked": null
+      },
+      "slot": "2027-01-02T17:00",
+      "category": "science",
+      "scope": "maroc",
+      "kind": "dossier",
+      "lang": "ar",
+      "folder": "posts/2027-01-02-mankhafad-jawi",
+      "voice": "puck",
+      "look": "paper",
+      "accent": "teal",
+      "seed": 202701025,
+      "duration_s": 49.33,
+      "hook": "ملي كيجي منخفض جوي، تسنى الشتا والريح",
+      "hook_source": "autre",
+      "hook_model": "impact",
+      "sources": [
+        "Met Office",
+        "IRM (meteo.be)",
+        "Météo-France",
+        "SNRTnews",
+        "Le Matin"
+      ],
+      "question": "واش طاحت الشتا ف مدينتك هاد الأسبوع؟",
+      "topic": "Dossier météo, qu'est-ce qu'une dépression (« منخفض جوي ») : pression de l'air plus basse qu'autour, pression normale au niveau de la mer environ 1013 hPa ; l'air monte et se refroidit, la vapeur donne nuages et pluie ; vent dans le sens inverse des aiguilles d'une montre dans l'hémisphère Nord ; une dépression forte peut devenir une tempête ; en hiver, l'anticyclone peut amener du brouillard ; vigilance de la DGM en jaune, orange ou rouge (rouge = niveau le plus haut)",
+      "note": "Radar 8/10 (fraîcheur 2, intérêt 3 : « منخفض جوي » 5K+ et « موجة برد » 1K+ sur Google Trends Maroc, partage 1, faits 2) ; aucun bulletin d'alerte de la DGM en cours (prévisions du 02/01 : froid, gelées, faibles pluies), donc explication sans annonce. Accroches : impact 4/5 (retenue), 3lach 4/5, wach3aref écartée (trop longue) ; titres des scènes 1 et 6 raccourcis et icône déplacée après le 1er rendu."
     }
   ],
   "comments": [],
